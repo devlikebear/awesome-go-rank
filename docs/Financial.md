@@ -6,10 +6,10 @@ Packages for accounting and finance.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 698 | 2026-11-27T03:02:51Z |  Arbitrary-precision fixed-point decimal numbers. |
-| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 698 | 2026-11-27T03:02:51Z | and int64, including Weight and Length. |
+| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 700 | 2026-11-28T15:38:41Z |  Arbitrary-precision fixed-point decimal numbers. |
+| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 700 | 2026-11-28T15:38:41Z | and int64, including Weight and Length. |
 | [achannarasappa/ticker](https://github.com/achannarasappa/ticker) | 6k | 346 | 2026-11-27T03:57:41Z |  Terminal stock watcher and stock position tracker. |
-| [cinar/indicator](https://github.com/cinar/indicator) | 2k | 289 | 2026-11-27T20:47:21Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
+| [cinar/indicator](https://github.com/cinar/indicator) | 2k | 289 | 2026-11-28T15:53:10Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
 | [rhymond/go-money](https://github.com/rhymond/go-money) | 2k | 165 | 2026-11-24T13:12:31Z |  Implementation of Fowler's Money pattern. |
 | [c9s/bbgo](https://github.com/c9s/bbgo) | 2k | 385 | 2026-11-24T10:15:26Z |  A crypto trading bot framework written in Go. Including common crypto exchange API, standard indicators, back-testing and many built-in strategies. |
 | [formancehq/ledger](https://github.com/formancehq/ledger) | 1k | 230 | 2026-11-26T21:15:52Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
@@ -40,7 +40,7 @@ Packages for accounting and finance.
 | [tigusigalpa/bitget-go](https://github.com/tigusigalpa/bitget-go) | 25 | 0 | 2026-11-20T09:06:31Z |  Go client for Bitget UTA API v3 with typed models, string-based prices, auto-reconnecting WebSocket, and demo trading. |
 | [tigusigalpa/glassnode-go](https://github.com/tigusigalpa/glassnode-go) | 23 | 1 | 2026-11-08T20:22:47Z |  Go client for Glassnode Basic API with 25 metric categories, typed structs, bulk endpoints, Point-in-Time data, and zero dependencies. |
 | [tigusigalpa/kucoin-go](https://github.com/tigusigalpa/kucoin-go) | 21 | 0 | 2026-11-08T20:22:55Z |  Go client for KuCoin UTA and Classic REST & WebSocket APIs with HMAC-SHA256 auth, string-typed prices, and typed error hierarchy. |
-| [osauer/canary](https://github.com/osauer/canary) | 12 | 3 | 2026-11-19T10:26:14Z |  Clean-room client for the Interactive Brokers TWS socket protocol, in pkg/ibkr. |
+| [osauer/canary](https://github.com/osauer/canary) | 12 | 2 | 2026-11-19T10:26:14Z |  Clean-room client for the Interactive Brokers TWS socket protocol, in pkg/ibkr. |
 | [matm/go-nowpayments](https://github.com/matm/go-nowpayments) | 5 | 9 | 2026-03-04T22:22:08Z |  Library for the crypto NOWPayments API. |
 | [samaasi/paystack-sdk-go](https://github.com/samaasi/paystack-sdk-go) | 5 | 0 | 2026-09-16T20:21:37Z |  A comprehensive, zero-dependency, and fully typed Go SDK for the Paystack API. |
 | [carvalab/openbymadata](https://github.com/carvalab/openbymadata) | 4 | 0 | 2026-10-16T18:59:57Z |  Client for the BYMA (Buenos Aires stock exchange) Open Data API with stocks, CEDEARs, bonds, options, quotes and historical OHLCV. |
@@ -52,11 +52,11 @@ Packages for accounting and finance.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 698 | 2026-11-27T03:02:51Z | and int64, including Weight and Length. |
-| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 698 | 2026-11-27T03:02:51Z |  Arbitrary-precision fixed-point decimal numbers. |
+| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 700 | 2026-11-28T15:38:41Z | and int64, including Weight and Length. |
+| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 700 | 2026-11-28T15:38:41Z |  Arbitrary-precision fixed-point decimal numbers. |
 | [c9s/bbgo](https://github.com/c9s/bbgo) | 2k | 385 | 2026-11-24T10:15:26Z |  A crypto trading bot framework written in Go. Including common crypto exchange API, standard indicators, back-testing and many built-in strategies. |
 | [achannarasappa/ticker](https://github.com/achannarasappa/ticker) | 6k | 346 | 2026-11-27T03:57:41Z |  Terminal stock watcher and stock position tracker. |
-| [cinar/indicator](https://github.com/cinar/indicator) | 2k | 289 | 2026-11-27T20:47:21Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
+| [cinar/indicator](https://github.com/cinar/indicator) | 2k | 289 | 2026-11-28T15:53:10Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
 | [formancehq/ledger](https://github.com/formancehq/ledger) | 1k | 230 | 2026-11-26T21:15:52Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
 | [moov-io/ach](https://github.com/moov-io/ach) | 573 | 222 | 2026-11-22T15:36:55Z |  A reader, writer, and validator for Automated Clearing House (ACH) files. |
 | [i25959341/orderbook](https://github.com/i25959341/orderbook) | 557 | 166 | 2026-11-19T20:55:23Z |  Matching Engine for Limit Order Book in Golang. |
@@ -78,8 +78,8 @@ Packages for accounting and finance.
 | [jovandeginste/payme](https://github.com/jovandeginste/payme) | 92 | 6 | 2026-11-09T08:27:44Z |  QR code generator (ASCII & PNG) for SEPA payments. |
 | [pieterclaerhout/go-finance](https://github.com/pieterclaerhout/go-finance) | 32 | 6 | 2026-08-24T07:08:35Z |  Module to fetch exchange rates, check VAT numbers via VIES and check IBAN bank account numbers. |
 | [tigusigalpa/okx-go](https://github.com/tigusigalpa/okx-go) | 35 | 4 | 2026-11-20T09:06:25Z |  Go client for OKX v5 API with 335 REST endpoints, 53 WebSocket channels, generics support and auto-reconnect. |
-| [osauer/canary](https://github.com/osauer/canary) | 12 | 3 | 2026-11-19T10:26:14Z |  Clean-room client for the Interactive Brokers TWS socket protocol, in pkg/ibkr. |
 | [tigusigalpa/bingx-go](https://github.com/tigusigalpa/bingx-go) | 42 | 2 | 2026-11-25T19:12:39Z |  Go client for BingX API v3 with 260+ methods, USDT-M/Coin-M futures, spot, TradFi, WebSocket streams, and copy trading. |
+| [osauer/canary](https://github.com/osauer/canary) | 12 | 2 | 2026-11-19T10:26:14Z |  Clean-room client for the Interactive Brokers TWS socket protocol, in pkg/ibkr. |
 | [nikolaydubina/fpdecimal](https://github.com/nikolaydubina/fpdecimal) | 34 | 2 | 2026-11-03T10:57:31Z |  Fast and precise serialization and arithmetic for small fixed-point decimals |
 | [tigusigalpa/bybit-go](https://github.com/tigusigalpa/bybit-go) | 36 | 1 | 2026-11-20T09:06:10Z |  Go client for Bybit V5 API with HMAC/RSA authentication, WebSocket streams, demo trading, and TradFi instruments. |
 | [tigusigalpa/glassnode-go](https://github.com/tigusigalpa/glassnode-go) | 23 | 1 | 2026-11-08T20:22:47Z |  Go client for Glassnode Basic API with 25 metric categories, typed structs, bulk endpoints, Point-in-Time data, and zero dependencies. |
@@ -98,10 +98,10 @@ Packages for accounting and finance.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [cinar/indicator](https://github.com/cinar/indicator) | 2k | 289 | 2026-11-27T20:47:21Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
+| [cinar/indicator](https://github.com/cinar/indicator) | 2k | 289 | 2026-11-28T15:53:10Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
+| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 700 | 2026-11-28T15:38:41Z |  Arbitrary-precision fixed-point decimal numbers. |
+| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 700 | 2026-11-28T15:38:41Z | and int64, including Weight and Length. |
 | [achannarasappa/ticker](https://github.com/achannarasappa/ticker) | 6k | 346 | 2026-11-27T03:57:41Z |  Terminal stock watcher and stock position tracker. |
-| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 698 | 2026-11-27T03:02:51Z |  Arbitrary-precision fixed-point decimal numbers. |
-| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 698 | 2026-11-27T03:02:51Z | and int64, including Weight and Length. |
 | [formancehq/ledger](https://github.com/formancehq/ledger) | 1k | 230 | 2026-11-26T21:15:52Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
 | [tigusigalpa/bingx-go](https://github.com/tigusigalpa/bingx-go) | 42 | 2 | 2026-11-25T19:12:39Z |  Go client for BingX API v3 with 260+ methods, USDT-M/Coin-M futures, spot, TradFi, WebSocket streams, and copy trading. |
 | [rhymond/go-money](https://github.com/rhymond/go-money) | 2k | 165 | 2026-11-24T13:12:31Z |  Implementation of Fowler's Money pattern. |
@@ -118,7 +118,7 @@ Packages for accounting and finance.
 | [bojanz/currency](https://github.com/bojanz/currency) | 643 | 58 | 2026-11-19T21:47:03Z |  Handles currency amounts, provides currency information and formatting. |
 | [i25959341/orderbook](https://github.com/i25959341/orderbook) | 557 | 166 | 2026-11-19T20:55:23Z |  Matching Engine for Limit Order Book in Golang. |
 | [leekchan/accounting](https://github.com/leekchan/accounting) | 909 | 75 | 2026-11-19T19:40:28Z |  money and currency formatting for golang. |
-| [osauer/canary](https://github.com/osauer/canary) | 12 | 3 | 2026-11-19T10:26:14Z |  Clean-room client for the Interactive Brokers TWS socket protocol, in pkg/ibkr. |
+| [osauer/canary](https://github.com/osauer/canary) | 12 | 2 | 2026-11-19T10:26:14Z |  Clean-room client for the Interactive Brokers TWS socket protocol, in pkg/ibkr. |
 | [intrepidkarthi/orderbook](https://github.com/intrepidkarthi/orderbook) | 30 | 9 | 2026-11-16T14:27:21Z |  Embeddable limit order book and matching engine with integer-exact pricing, a single-writer core, and write-ahead-log crash recovery. |
 | [jovandeginste/payme](https://github.com/jovandeginste/payme) | 92 | 6 | 2026-11-09T08:27:44Z |  QR code generator (ASCII & PNG) for SEPA payments. |
 | [tigusigalpa/kucoin-go](https://github.com/tigusigalpa/kucoin-go) | 21 | 0 | 2026-11-08T20:22:55Z |  Go client for KuCoin UTA and Classic REST & WebSocket APIs with HMAC-SHA256 auth, string-typed prices, and typed error hierarchy. |

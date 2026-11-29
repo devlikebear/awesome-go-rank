@@ -6,7 +6,7 @@ Libraries for programming devices of the IoT.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [hybridgroup/gobot](https://github.com/hybridgroup/gobot/) | 10k | 1k | 2026-11-25T16:19:12Z |  Gobot is a framework for robotics, physical computing, and the Internet of Things. |
+| [hybridgroup/gobot](https://github.com/hybridgroup/gobot/) | 10k | 1k | 2026-11-29T03:25:35Z |  Gobot is a framework for robotics, physical computing, and the Internet of Things. |
 | [tibcosoftware/flogo](https://github.com/tibcosoftware/flogo) | 2k | 288 | 2026-11-26T08:15:43Z |  Project Flogo is an Open Source Framework for IoT Edge Apps & Integration. |
 | [lf-edge/ekuiper](https://github.com/lf-edge/ekuiper) | 2k | 467 | 2026-11-26T10:17:01Z |  Lightweight data stream processing engine for IoT edge. |
 | [rulego/rulego](https://github.com/rulego/rulego) | 2k | 163 | 2026-11-27T13:41:49Z |  RuleGo is a lightweight, high-performance, embedded, orchestrable component-based rule engine for IoT edge. |
@@ -24,7 +24,7 @@ Libraries for programming devices of the IoT.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [hybridgroup/gobot](https://github.com/hybridgroup/gobot/) | 10k | 1k | 2026-11-25T16:19:12Z |  Gobot is a framework for robotics, physical computing, and the Internet of Things. |
+| [hybridgroup/gobot](https://github.com/hybridgroup/gobot/) | 10k | 1k | 2026-11-29T03:25:35Z |  Gobot is a framework for robotics, physical computing, and the Internet of Things. |
 | [lf-edge/ekuiper](https://github.com/lf-edge/ekuiper) | 2k | 467 | 2026-11-26T10:17:01Z |  Lightweight data stream processing engine for IoT edge. |
 | [tibcosoftware/flogo](https://github.com/tibcosoftware/flogo) | 2k | 288 | 2026-11-26T08:15:43Z |  Project Flogo is an Open Source Framework for IoT Edge Apps & Integration. |
 | [paypal/gatt](https://github.com/paypal/gatt) | 1k | 284 | 2026-11-26T06:13:50Z |  Gatt is a Go package for building Bluetooth Low Energy peripherals. |
@@ -42,11 +42,11 @@ Libraries for programming devices of the IoT.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [hybridgroup/gobot](https://github.com/hybridgroup/gobot/) | 10k | 1k | 2026-11-29T03:25:35Z |  Gobot is a framework for robotics, physical computing, and the Internet of Things. |
 | [rulego/rulego](https://github.com/rulego/rulego) | 2k | 163 | 2026-11-27T13:41:49Z |  RuleGo is a lightweight, high-performance, embedded, orchestrable component-based rule engine for IoT edge. |
 | [lf-edge/ekuiper](https://github.com/lf-edge/ekuiper) | 2k | 467 | 2026-11-26T10:17:01Z |  Lightweight data stream processing engine for IoT edge. |
 | [tibcosoftware/flogo](https://github.com/tibcosoftware/flogo) | 2k | 288 | 2026-11-26T08:15:43Z |  Project Flogo is an Open Source Framework for IoT Edge Apps & Integration. |
 | [paypal/gatt](https://github.com/paypal/gatt) | 1k | 284 | 2026-11-26T06:13:50Z |  Gatt is a Go package for building Bluetooth Low Energy peripherals. |
-| [hybridgroup/gobot](https://github.com/hybridgroup/gobot/) | 10k | 1k | 2026-11-25T16:19:12Z |  Gobot is a framework for robotics, physical computing, and the Internet of Things. |
 | [Edgenesis/shifu](https://github.com/Edgenesis/shifu) | 1k | 136 | 2026-11-20T21:02:44Z |  Kubernetes native IoT development framework. |
 | [connectordb/connectordb](https://github.com/connectordb/connectordb) | 425 | 31 | 2026-11-20T20:18:10Z |  Open-Source Platform for Quantified Self & IoT. |
 | [goiot/devices](https://github.com/goiot/devices) | 266 | 29 | 2026-10-31T00:26:37Z |  Suite of libraries for IoT devices, experimental for x/exp/io. |
