@@ -8,7 +8,7 @@ Libraries for working with JSON.
 |------------|-------|-------|--------------|-------------|
 | [tidwall/gjson](https://github.com/tidwall/gjson) | 16k | 2k | 2026-11-29T00:36:18Z |  Get a JSON value with one line of code. |
 | [Jeffail/gabs](https://github.com/Jeffail/gabs) | 4k | 204 | 2026-11-28T13:36:38Z |  For parsing, creating and editing unknown or dynamic JSON in Go. |
-| [tidwall/sjson](https://github.com/tidwall/sjson) | 3k | 360 | 2026-11-29T00:36:19Z |  Set a JSON value with one line of code. |
+| [tidwall/sjson](https://github.com/tidwall/sjson) | 3k | 363 | 2026-11-29T00:36:19Z |  Set a JSON value with one line of code. |
 | [ChimeraCoder/gojson](https://github.com/ChimeraCoder/gojson) | 3k | 205 | 2026-11-27T10:51:37Z |  Automatically generate Go (golang) struct definitions from example JSON. |
 | [valyala/fastjson](https://github.com/valyala/fastjson) | 2k | 171 | 2026-11-23T09:39:56Z |  Fast JSON parser and validator for Go. No custom structs, no code generation, no reflection. |
 | [ohler55/ojg](https://github.com/ohler55/ojg) | 955 | 69 | 2026-11-24T11:29:13Z |  Optimized JSON for Go is a high performance parser with a variety of additional JSON tools including JSONPath. |
@@ -53,7 +53,7 @@ Libraries for working with JSON.
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
 | [tidwall/gjson](https://github.com/tidwall/gjson) | 16k | 2k | 2026-11-29T00:36:18Z |  Get a JSON value with one line of code. |
-| [tidwall/sjson](https://github.com/tidwall/sjson) | 3k | 360 | 2026-11-29T00:36:19Z |  Set a JSON value with one line of code. |
+| [tidwall/sjson](https://github.com/tidwall/sjson) | 3k | 363 | 2026-11-29T00:36:19Z |  Set a JSON value with one line of code. |
 | [ChimeraCoder/gojson](https://github.com/ChimeraCoder/gojson) | 3k | 205 | 2026-11-27T10:51:37Z |  Automatically generate Go (golang) struct definitions from example JSON. |
 | [Jeffail/gabs](https://github.com/Jeffail/gabs) | 4k | 204 | 2026-11-28T13:36:38Z |  For parsing, creating and editing unknown or dynamic JSON in Go. |
 | [valyala/fastjson](https://github.com/valyala/fastjson) | 2k | 171 | 2026-11-23T09:39:56Z |  Fast JSON parser and validator for Go. No custom structs, no code generation, no reflection. |
@@ -98,7 +98,7 @@ Libraries for working with JSON.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [tidwall/sjson](https://github.com/tidwall/sjson) | 3k | 360 | 2026-11-29T00:36:19Z |  Set a JSON value with one line of code. |
+| [tidwall/sjson](https://github.com/tidwall/sjson) | 3k | 363 | 2026-11-29T00:36:19Z |  Set a JSON value with one line of code. |
 | [tidwall/gjson](https://github.com/tidwall/gjson) | 16k | 2k | 2026-11-29T00:36:18Z |  Get a JSON value with one line of code. |
 | [qdxiao/llmjsonrepair](https://github.com/qdxiao/llmjsonrepair) | 13 | 0 | 2026-11-28T18:47:27Z |  Repairs malformed or truncated JSON from large language models. |
 | [Jeffail/gabs](https://github.com/Jeffail/gabs) | 4k | 204 | 2026-11-28T13:36:38Z |  For parsing, creating and editing unknown or dynamic JSON in Go. |

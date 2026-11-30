@@ -6,16 +6,16 @@ Embedding other languages inside your go code.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [dunglas/frankenphp](https://github.com/dunglas/frankenphp) | 12k | 521 | 2026-11-28T13:38:04Z |  PHP embedded in Go, with a `net/http` handler. |
-| [antonmedv/expr](https://github.com/antonmedv/expr) | 8k | 547 | 2026-11-29T03:50:47Z |  Expression evaluation engine for Go: fast, non-Turing complete, dynamic typing, static typing. |
-| [dop251/goja](https://github.com/dop251/goja) | 7k | 524 | 2026-11-27T03:44:46Z |  ECMAScript 5.1(+) implementation in Go. |
+| [dunglas/frankenphp](https://github.com/dunglas/frankenphp) | 12k | 522 | 2026-11-29T20:30:06Z |  PHP embedded in Go, with a `net/http` handler. |
+| [antonmedv/expr](https://github.com/antonmedv/expr) | 8k | 548 | 2026-11-29T20:44:13Z |  Expression evaluation engine for Go: fast, non-Turing complete, dynamic typing, static typing. |
+| [dop251/goja](https://github.com/dop251/goja) | 7k | 524 | 2026-11-30T00:32:42Z |  ECMAScript 5.1(+) implementation in Go. |
 | [yuin/gopher-lua](https://github.com/yuin/gopher-lua) | 7k | 721 | 2026-11-28T11:14:43Z | . |
 | [yuin/gopher-lua](https://github.com/yuin/gopher-lua) | 7k | 721 | 2026-11-28T11:14:43Z |  Lua 5.1 VM and compiler written in Go. |
 | [d5/tengo](https://github.com/d5/tengo) | 4k | 344 | 2026-11-29T02:44:28Z |  Bytecode compiled script language for Go. |
 | [Shopify/go-lua](https://github.com/Shopify/go-lua) | 3k | 217 | 2026-11-28T03:41:22Z |  Port of the Lua 5.2 VM to pure Go. |
-| [google/starlark-go](https://github.com/google/starlark-go) | 3k | 265 | 2026-11-28T16:12:52Z | that simplifies script execution, offers data conversion, and useful Starlark libraries and extensions. |
-| [google/starlark-go](https://github.com/google/starlark-go) | 3k | 265 | 2026-11-28T16:12:52Z |  Go implementation of Starlark: Python-like language with deterministic evaluation and hermetic execution. |
-| [metacall/core](https://github.com/metacall/core) | 2k | 290 | 2026-11-28T06:49:15Z |  Cross-platform Polyglot Runtime which supports NodeJS, JavaScript, TypeScript, Python, Ruby, C#, WebAssembly, Java, Cobol and more. |
+| [google/starlark-go](https://github.com/google/starlark-go) | 3k | 265 | 2026-11-30T03:15:37Z | that simplifies script execution, offers data conversion, and useful Starlark libraries and extensions. |
+| [google/starlark-go](https://github.com/google/starlark-go) | 3k | 265 | 2026-11-30T03:15:37Z |  Go implementation of Starlark: Python-like language with deterministic evaluation and hermetic execution. |
+| [metacall/core](https://github.com/metacall/core) | 2k | 290 | 2026-11-29T21:33:07Z |  Cross-platform Polyglot Runtime which supports NodeJS, JavaScript, TypeScript, Python, Ruby, C#, WebAssembly, Java, Cobol and more. |
 | [wa-lang/wa](https://github.com/wa-lang/wa) | 2k | 65 | 2026-11-26T02:07:52Z |  The Wa Programming Language embedded in Go. |
 | [mattn/anko](https://github.com/mattn/anko) | 2k | 137 | 2026-11-19T19:12:03Z |  Scriptable interpreter written in Go. |
 | [deuill/go-php](https://github.com/deuill/go-php) | 939 | 106 | 2026-11-19T19:43:09Z |  PHP bindings for Go. |
@@ -37,13 +37,13 @@ Embedding other languages inside your go code.
 |------------|-------|-------|--------------|-------------|
 | [yuin/gopher-lua](https://github.com/yuin/gopher-lua) | 7k | 721 | 2026-11-28T11:14:43Z | . |
 | [yuin/gopher-lua](https://github.com/yuin/gopher-lua) | 7k | 721 | 2026-11-28T11:14:43Z |  Lua 5.1 VM and compiler written in Go. |
-| [antonmedv/expr](https://github.com/antonmedv/expr) | 8k | 547 | 2026-11-29T03:50:47Z |  Expression evaluation engine for Go: fast, non-Turing complete, dynamic typing, static typing. |
-| [dop251/goja](https://github.com/dop251/goja) | 7k | 524 | 2026-11-27T03:44:46Z |  ECMAScript 5.1(+) implementation in Go. |
-| [dunglas/frankenphp](https://github.com/dunglas/frankenphp) | 12k | 521 | 2026-11-28T13:38:04Z |  PHP embedded in Go, with a `net/http` handler. |
+| [antonmedv/expr](https://github.com/antonmedv/expr) | 8k | 548 | 2026-11-29T20:44:13Z |  Expression evaluation engine for Go: fast, non-Turing complete, dynamic typing, static typing. |
+| [dop251/goja](https://github.com/dop251/goja) | 7k | 524 | 2026-11-30T00:32:42Z |  ECMAScript 5.1(+) implementation in Go. |
+| [dunglas/frankenphp](https://github.com/dunglas/frankenphp) | 12k | 522 | 2026-11-29T20:30:06Z |  PHP embedded in Go, with a `net/http` handler. |
 | [d5/tengo](https://github.com/d5/tengo) | 4k | 344 | 2026-11-29T02:44:28Z |  Bytecode compiled script language for Go. |
-| [metacall/core](https://github.com/metacall/core) | 2k | 290 | 2026-11-28T06:49:15Z |  Cross-platform Polyglot Runtime which supports NodeJS, JavaScript, TypeScript, Python, Ruby, C#, WebAssembly, Java, Cobol and more. |
-| [google/starlark-go](https://github.com/google/starlark-go) | 3k | 265 | 2026-11-28T16:12:52Z | that simplifies script execution, offers data conversion, and useful Starlark libraries and extensions. |
-| [google/starlark-go](https://github.com/google/starlark-go) | 3k | 265 | 2026-11-28T16:12:52Z |  Go implementation of Starlark: Python-like language with deterministic evaluation and hermetic execution. |
+| [metacall/core](https://github.com/metacall/core) | 2k | 290 | 2026-11-29T21:33:07Z |  Cross-platform Polyglot Runtime which supports NodeJS, JavaScript, TypeScript, Python, Ruby, C#, WebAssembly, Java, Cobol and more. |
+| [google/starlark-go](https://github.com/google/starlark-go) | 3k | 265 | 2026-11-30T03:15:37Z | that simplifies script execution, offers data conversion, and useful Starlark libraries and extensions. |
+| [google/starlark-go](https://github.com/google/starlark-go) | 3k | 265 | 2026-11-30T03:15:37Z |  Go implementation of Starlark: Python-like language with deterministic evaluation and hermetic execution. |
 | [Shopify/go-lua](https://github.com/Shopify/go-lua) | 3k | 217 | 2026-11-28T03:41:22Z |  Port of the Lua 5.2 VM to pure Go. |
 | [aarzilli/golua](https://github.com/aarzilli/golua) | 701 | 167 | 2026-11-22T21:43:50Z |  Go bindings for Lua C API. |
 | [mattn/anko](https://github.com/mattn/anko) | 2k | 137 | 2026-11-19T19:12:03Z |  Scriptable interpreter written in Go. |
@@ -64,16 +64,16 @@ Embedding other languages inside your go code.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [antonmedv/expr](https://github.com/antonmedv/expr) | 8k | 547 | 2026-11-29T03:50:47Z |  Expression evaluation engine for Go: fast, non-Turing complete, dynamic typing, static typing. |
+| [google/starlark-go](https://github.com/google/starlark-go) | 3k | 265 | 2026-11-30T03:15:37Z |  Go implementation of Starlark: Python-like language with deterministic evaluation and hermetic execution. |
+| [google/starlark-go](https://github.com/google/starlark-go) | 3k | 265 | 2026-11-30T03:15:37Z | that simplifies script execution, offers data conversion, and useful Starlark libraries and extensions. |
+| [dop251/goja](https://github.com/dop251/goja) | 7k | 524 | 2026-11-30T00:32:42Z |  ECMAScript 5.1(+) implementation in Go. |
+| [metacall/core](https://github.com/metacall/core) | 2k | 290 | 2026-11-29T21:33:07Z |  Cross-platform Polyglot Runtime which supports NodeJS, JavaScript, TypeScript, Python, Ruby, C#, WebAssembly, Java, Cobol and more. |
+| [antonmedv/expr](https://github.com/antonmedv/expr) | 8k | 548 | 2026-11-29T20:44:13Z |  Expression evaluation engine for Go: fast, non-Turing complete, dynamic typing, static typing. |
+| [dunglas/frankenphp](https://github.com/dunglas/frankenphp) | 12k | 522 | 2026-11-29T20:30:06Z |  PHP embedded in Go, with a `net/http` handler. |
 | [d5/tengo](https://github.com/d5/tengo) | 4k | 344 | 2026-11-29T02:44:28Z |  Bytecode compiled script language for Go. |
-| [google/starlark-go](https://github.com/google/starlark-go) | 3k | 265 | 2026-11-28T16:12:52Z |  Go implementation of Starlark: Python-like language with deterministic evaluation and hermetic execution. |
-| [google/starlark-go](https://github.com/google/starlark-go) | 3k | 265 | 2026-11-28T16:12:52Z | that simplifies script execution, offers data conversion, and useful Starlark libraries and extensions. |
-| [dunglas/frankenphp](https://github.com/dunglas/frankenphp) | 12k | 521 | 2026-11-28T13:38:04Z |  PHP embedded in Go, with a `net/http` handler. |
 | [yuin/gopher-lua](https://github.com/yuin/gopher-lua) | 7k | 721 | 2026-11-28T11:14:43Z |  Lua 5.1 VM and compiler written in Go. |
 | [yuin/gopher-lua](https://github.com/yuin/gopher-lua) | 7k | 721 | 2026-11-28T11:14:43Z | . |
-| [metacall/core](https://github.com/metacall/core) | 2k | 290 | 2026-11-28T06:49:15Z |  Cross-platform Polyglot Runtime which supports NodeJS, JavaScript, TypeScript, Python, Ruby, C#, WebAssembly, Java, Cobol and more. |
 | [Shopify/go-lua](https://github.com/Shopify/go-lua) | 3k | 217 | 2026-11-28T03:41:22Z |  Port of the Lua 5.2 VM to pure Go. |
-| [dop251/goja](https://github.com/dop251/goja) | 7k | 524 | 2026-11-27T03:44:46Z |  ECMAScript 5.1(+) implementation in Go. |
 | [hxkhan/evie](https://github.com/hxkhan/evie) | 4 | 0 | 2026-11-26T18:13:42Z |  Embeddable scripting language with classes, fibers and per-engine sandboxing. |
 | [wa-lang/wa](https://github.com/wa-lang/wa) | 2k | 65 | 2026-11-26T02:07:52Z |  The Wa Programming Language embedded in Go. |
 | [ichiban/prolog](https://github.com/ichiban/prolog) | 742 | 38 | 2026-11-26T02:03:03Z |  Embeddable Prolog. |

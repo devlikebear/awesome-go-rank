@@ -6,11 +6,11 @@ Interaction
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [fyne-io/fyne](https://github.com/fyne-io/fyne) | 29k | 2k | 2026-11-28T23:32:23Z |  Cross platform native GUIs designed for Go based on Material Design. Supports: Linux, macOS, Windows, BSD, iOS and Android. |
-| [zserge/webview](https://github.com/zserge/webview) | 14k | 1k | 2026-11-28T04:01:54Z |  Cross-platform webview window with simple two-way JavaScript bindings (Windows / macOS / Linux). |
+| [fyne-io/fyne](https://github.com/fyne-io/fyne) | 29k | 2k | 2026-11-29T09:53:57Z |  Cross platform native GUIs designed for Go based on Material Design. Supports: Linux, macOS, Windows, BSD, iOS and Android. |
+| [zserge/webview](https://github.com/zserge/webview) | 14k | 1k | 2026-11-29T21:18:37Z |  Cross-platform webview window with simple two-way JavaScript bindings (Windows / macOS / Linux). |
 | [go-vgo/robotgo](https://github.com/go-vgo/robotgo) | 11k | 969 | 2026-11-29T01:10:54Z |  Go Native cross-platform GUI system automation. Control the mouse, keyboard and other. |
 | [therecipe/qt](https://github.com/therecipe/qt) | 11k | 743 | 2026-11-27T03:35:02Z |  Qt binding for Go (support for Windows / macOS / Linux / Android / iOS / Sailfish OS / Raspberry Pi). |
-| [murlokswarm/app](https://github.com/murlokswarm/app) | 9k | 406 | 2026-11-28T22:45:21Z |  Package to create apps with GO, HTML and CSS. Supports: MacOS, Windows in progress. |
+| [murlokswarm/app](https://github.com/murlokswarm/app) | 9k | 406 | 2026-11-29T11:20:31Z |  Package to create apps with GO, HTML and CSS. Supports: MacOS, Windows in progress. |
 | [andlabs/ui](https://github.com/andlabs/ui) | 8k | 633 | 2026-11-28T22:41:25Z |  Platform-native GUI library for Go. Cross platform. |
 | [lxn/walk](https://github.com/lxn/walk) | 7k | 899 | 2026-11-25T23:17:09Z |  Windows application library kit for Go. |
 | [progrium/darwinkit](https://github.com/progrium/darwinkit) | 5k | 179 | 2026-11-28T11:24:10Z |  Build native macOS applications using Go. |
@@ -36,14 +36,14 @@ Interaction
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [fyne-io/fyne](https://github.com/fyne-io/fyne) | 29k | 2k | 2026-11-28T23:32:23Z |  Cross platform native GUIs designed for Go based on Material Design. Supports: Linux, macOS, Windows, BSD, iOS and Android. |
-| [zserge/webview](https://github.com/zserge/webview) | 14k | 1k | 2026-11-28T04:01:54Z |  Cross-platform webview window with simple two-way JavaScript bindings (Windows / macOS / Linux). |
+| [fyne-io/fyne](https://github.com/fyne-io/fyne) | 29k | 2k | 2026-11-29T09:53:57Z |  Cross platform native GUIs designed for Go based on Material Design. Supports: Linux, macOS, Windows, BSD, iOS and Android. |
+| [zserge/webview](https://github.com/zserge/webview) | 14k | 1k | 2026-11-29T21:18:37Z |  Cross-platform webview window with simple two-way JavaScript bindings (Windows / macOS / Linux). |
 | [go-vgo/robotgo](https://github.com/go-vgo/robotgo) | 11k | 969 | 2026-11-29T01:10:54Z |  Go Native cross-platform GUI system automation. Control the mouse, keyboard and other. |
 | [lxn/walk](https://github.com/lxn/walk) | 7k | 899 | 2026-11-25T23:17:09Z |  Windows application library kit for Go. |
 | [therecipe/qt](https://github.com/therecipe/qt) | 11k | 743 | 2026-11-27T03:35:02Z |  Qt binding for Go (support for Windows / macOS / Linux / Android / iOS / Sailfish OS / Raspberry Pi). |
 | [andlabs/ui](https://github.com/andlabs/ui) | 8k | 633 | 2026-11-28T22:41:25Z |  Platform-native GUI library for Go. Cross platform. |
 | [getlantern/systray](https://github.com/getlantern/systray) | 4k | 547 | 2026-11-28T03:04:31Z |  Cross platform Go library to place an icon and menu in the notification area. |
-| [murlokswarm/app](https://github.com/murlokswarm/app) | 9k | 406 | 2026-11-28T22:45:21Z |  Package to create apps with GO, HTML and CSS. Supports: MacOS, Windows in progress. |
+| [murlokswarm/app](https://github.com/murlokswarm/app) | 9k | 406 | 2026-11-29T11:20:31Z |  Package to create apps with GO, HTML and CSS. Supports: MacOS, Windows in progress. |
 | [cimgui/cimgui](https://github.com/cimgui/cimgui) | 2k | 376 | 2026-11-29T00:41:42Z | . |
 | [sciter-sdk/go-sciter](https://github.com/sciter-sdk/go-sciter) | 3k | 267 | 2026-11-27T06:34:14Z |  Go bindings for Sciter: the Embeddable HTML/CSS/script engine for modern desktop UI development. Cross platform. |
 | [gotk3/gotk3](https://github.com/gotk3/gotk3) | 2k | 229 | 2026-11-28T18:33:51Z |  Go bindings for GTK3. |
@@ -66,15 +66,15 @@ Interaction
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [zserge/webview](https://github.com/zserge/webview) | 14k | 1k | 2026-11-29T21:18:37Z |  Cross-platform webview window with simple two-way JavaScript bindings (Windows / macOS / Linux). |
+| [murlokswarm/app](https://github.com/murlokswarm/app) | 9k | 406 | 2026-11-29T11:20:31Z |  Package to create apps with GO, HTML and CSS. Supports: MacOS, Windows in progress. |
+| [fyne-io/fyne](https://github.com/fyne-io/fyne) | 29k | 2k | 2026-11-29T09:53:57Z |  Cross platform native GUIs designed for Go based on Material Design. Supports: Linux, macOS, Windows, BSD, iOS and Android. |
 | [go-vgo/robotgo](https://github.com/go-vgo/robotgo) | 11k | 969 | 2026-11-29T01:10:54Z |  Go Native cross-platform GUI system automation. Control the mouse, keyboard and other. |
 | [cimgui/cimgui](https://github.com/cimgui/cimgui) | 2k | 376 | 2026-11-29T00:41:42Z | . |
-| [fyne-io/fyne](https://github.com/fyne-io/fyne) | 29k | 2k | 2026-11-28T23:32:23Z |  Cross platform native GUIs designed for Go based on Material Design. Supports: Linux, macOS, Windows, BSD, iOS and Android. |
-| [murlokswarm/app](https://github.com/murlokswarm/app) | 9k | 406 | 2026-11-28T22:45:21Z |  Package to create apps with GO, HTML and CSS. Supports: MacOS, Windows in progress. |
 | [andlabs/ui](https://github.com/andlabs/ui) | 8k | 633 | 2026-11-28T22:41:25Z |  Platform-native GUI library for Go. Cross platform. |
 | [gotk3/gotk3](https://github.com/gotk3/gotk3) | 2k | 229 | 2026-11-28T18:33:51Z |  Go bindings for GTK3. |
 | [progrium/darwinkit](https://github.com/progrium/darwinkit) | 5k | 179 | 2026-11-28T11:24:10Z |  Build native macOS applications using Go. |
 | [cogentcore/core](https://github.com/cogentcore/core) | 2k | 106 | 2026-11-28T11:19:44Z |  A framework for building 2D and 3D apps that run on macOS, Windows, Linux, iOS, Android, and the web. |
-| [zserge/webview](https://github.com/zserge/webview) | 14k | 1k | 2026-11-28T04:01:54Z |  Cross-platform webview window with simple two-way JavaScript bindings (Windows / macOS / Linux). |
 | [getlantern/systray](https://github.com/getlantern/systray) | 4k | 547 | 2026-11-28T03:04:31Z |  Cross platform Go library to place an icon and menu in the notification area. |
 | [ncruces/zenity](https://github.com/ncruces/zenity) | 934 | 43 | 2026-11-27T16:36:56Z |  Cross-platform Go library and CLI to create simple dialogs that interact graphically with the user. |
 | [sciter-sdk/go-sciter](https://github.com/sciter-sdk/go-sciter) | 3k | 267 | 2026-11-27T06:34:14Z |  Go bindings for Sciter: the Embeddable HTML/CSS/script engine for modern desktop UI development. Cross platform. |

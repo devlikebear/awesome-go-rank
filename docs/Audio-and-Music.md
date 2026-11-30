@@ -6,7 +6,7 @@ Libraries for manipulating audio and music.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [hajimehoshi/oto](https://github.com/hajimehoshi/oto) | 2k | 173 | 2026-11-28T09:54:09Z |  A low-level library to play sound on multiple platforms. |
+| [hajimehoshi/oto](https://github.com/hajimehoshi/oto) | 2k | 173 | 2026-11-29T19:15:12Z |  A low-level library to play sound on multiple platforms. |
 | [gordonklaus/portaudio](https://github.com/gordonklaus/portaudio) | 845 | 109 | 2026-11-14T15:50:52Z |  Go bindings for the PortAudio audio I/O library. |
 | [gopxl/beep](https://github.com/gopxl/beep) | 604 | 32 | 2026-11-21T18:42:12Z |  A simple library for playback and audio manipulation. |
 | [go-music-theory/music-theory](https://github.com/go-music-theory/music-theory) | 465 | 49 | 2026-11-13T02:26:10Z |  Music theory models in Go. |
@@ -31,7 +31,7 @@ Libraries for manipulating audio and music.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [hajimehoshi/oto](https://github.com/hajimehoshi/oto) | 2k | 173 | 2026-11-28T09:54:09Z |  A low-level library to play sound on multiple platforms. |
+| [hajimehoshi/oto](https://github.com/hajimehoshi/oto) | 2k | 173 | 2026-11-29T19:15:12Z |  A low-level library to play sound on multiple platforms. |
 | [gordonklaus/portaudio](https://github.com/gordonklaus/portaudio) | 845 | 109 | 2026-11-14T15:50:52Z |  Go bindings for the PortAudio audio I/O library. |
 | [gen2brain/malgo](https://github.com/gen2brain/malgo) | 440 | 64 | 2026-11-26T13:15:18Z |  Mini audio library. |
 | [bogem/id3v2](https://github.com/bogem/id3v2) | 369 | 62 | 2026-11-22T20:14:27Z |  ID3 decoding and encoding library for Go. |
@@ -56,9 +56,9 @@ Libraries for manipulating audio and music.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [hajimehoshi/oto](https://github.com/hajimehoshi/oto) | 2k | 173 | 2026-11-29T19:15:12Z |  A low-level library to play sound on multiple platforms. |
 | [mewkiz/flac](https://github.com/mewkiz/flac) | 368 | 56 | 2026-11-28T21:10:40Z |  Native Go FLAC encoder/decoder with support for FLAC streams. |
 | [tphakala/go-aac](https://github.com/tphakala/go-aac) | 8 | 4 | 2026-11-28T18:51:24Z |  Pure-Go AAC-LC encoder and decoder ported from FFmpeg. |
-| [hajimehoshi/oto](https://github.com/hajimehoshi/oto) | 2k | 173 | 2026-11-28T09:54:09Z |  A low-level library to play sound on multiple platforms. |
 | [DylanMeeus/GoAudio](https://github.com/DylanMeeus/GoAudio) | 441 | 39 | 2026-11-28T02:42:12Z |  Native Go Audio Processing Library. |
 | [gojargo/go-resample](https://github.com/gojargo/go-resample) | 1 | 2 | 2026-11-27T15:51:14Z |  Pure-Go (no cgo) audio sample-rate converter with sinc, linear, and zero-order-hold converters. |
 | [gen2brain/malgo](https://github.com/gen2brain/malgo) | 440 | 64 | 2026-11-26T13:15:18Z |  Mini audio library. |

@@ -6,7 +6,7 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | 18k | 1k | 2026-11-29T03:35:48Z |  Go compiler for small places. Microcontrollers, WebAssembly, and command-line tools. Based on LLVM. |
+| [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | 18k | 1k | 2026-11-30T03:00:56Z |  Go compiler for small places. Microcontrollers, WebAssembly, and command-line tools. Based on LLVM. |
 | [bytecodealliance/wasmtime-go](https://github.com/bytecodealliance/wasmtime-go) | 923 | 103 | 2026-11-24T21:26:14Z |  Go bindings for the Wasmtime WebAssembly runtime (WASI support, JIT/AOT, secure and fast embedding). |
 | [dennwc/dom](https://github.com/dennwc/dom) | 506 | 59 | 2026-11-19T21:00:26Z |  DOM library. |
 | [markfarnan/go-canvas](https://github.com/markfarnan/go-canvas) | 269 | 20 | 2026-09-18T08:08:22Z |  Library to use HTML5 Canvas, with all drawing within go code. |
@@ -19,7 +19,7 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | 18k | 1k | 2026-11-29T03:35:48Z |  Go compiler for small places. Microcontrollers, WebAssembly, and command-line tools. Based on LLVM. |
+| [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | 18k | 1k | 2026-11-30T03:00:56Z |  Go compiler for small places. Microcontrollers, WebAssembly, and command-line tools. Based on LLVM. |
 | [bytecodealliance/wasmtime-go](https://github.com/bytecodealliance/wasmtime-go) | 923 | 103 | 2026-11-24T21:26:14Z |  Go bindings for the Wasmtime WebAssembly runtime (WASI support, JIT/AOT, secure and fast embedding). |
 | [dennwc/dom](https://github.com/dennwc/dom) | 506 | 59 | 2026-11-19T21:00:26Z |  DOM library. |
 | [agnivade/wasmbrowsertest](https://github.com/agnivade/wasmbrowsertest) | 213 | 27 | 2026-11-24T03:28:39Z |  Run Go WASM tests in your browser. |
@@ -32,7 +32,7 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | 18k | 1k | 2026-11-29T03:35:48Z |  Go compiler for small places. Microcontrollers, WebAssembly, and command-line tools. Based on LLVM. |
+| [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | 18k | 1k | 2026-11-30T03:00:56Z |  Go compiler for small places. Microcontrollers, WebAssembly, and command-line tools. Based on LLVM. |
 | [gowebapi/webapi](https://github.com/gowebapi/webapi) | 187 | 13 | 2026-11-28T09:05:10Z |  Bindings for DOM and HTML generated from WebIDL. |
 | [bytecodealliance/wasmtime-go](https://github.com/bytecodealliance/wasmtime-go) | 923 | 103 | 2026-11-24T21:26:14Z |  Go bindings for the Wasmtime WebAssembly runtime (WASI support, JIT/AOT, secure and fast embedding). |
 | [agnivade/wasmbrowsertest](https://github.com/agnivade/wasmbrowsertest) | 213 | 27 | 2026-11-24T03:28:39Z |  Run Go WASM tests in your browser. |
