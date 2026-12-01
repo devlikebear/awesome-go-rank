@@ -6,22 +6,22 @@ Libraries for building programs that leverage AI.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [jmorganca/ollama](https://github.com/jmorganca/ollama) | 189k | 19k | 2026-11-30T04:47:47Z |  Run large language models locally. |
-| [mudler/LocalAI](https://github.com/mudler/LocalAI) | 51k | 5k | 2026-11-30T03:57:13Z |  Open Source OpenAI alternative, self-host AI models. |
-| [tmc/langchaingo](https://github.com/tmc/langchaingo) | 10k | 1k | 2026-11-29T20:45:39Z |  LangChainGo is a framework for developing applications powered by language models. |
-| [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | 9k | 964 | 2026-11-29T13:26:27Z |  Go implementation of the Model Context Protocol for building MCP servers and clients in Go. |
-| [firebase/genkit](https://github.com/firebase/genkit) | 7k | 896 | 2026-11-29T22:03:56Z |  Framework created by Google for building AI-powered and agentic applications in idiomatic Go. |
-| [trpc-group/trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) | 2k | 339 | 2026-11-27T15:13:40Z |  Framework for building LLM-based multi-agent systems. |
-| [ENTERPILOT/GoModel](https://github.com/ENTERPILOT/GoModel) | 1k | 139 | 2026-11-30T02:43:53Z |  AI gateway exposing a unified OpenAI-compatible API across OpenAI, Anthropic, Gemini, Groq, xAI, Ollama and other providers, with routing, usage tracking, rate limits, and guardrails. |
+| [jmorganca/ollama](https://github.com/jmorganca/ollama) | 189k | 19k | 2026-12-01T12:30:29Z |  Run large language models locally. |
+| [mudler/LocalAI](https://github.com/mudler/LocalAI) | 51k | 5k | 2026-12-01T12:06:42Z |  Open Source OpenAI alternative, self-host AI models. |
+| [tmc/langchaingo](https://github.com/tmc/langchaingo) | 10k | 1k | 2026-12-01T11:41:15Z |  LangChainGo is a framework for developing applications powered by language models. |
+| [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | 9k | 965 | 2026-12-01T11:36:30Z |  Go implementation of the Model Context Protocol for building MCP servers and clients in Go. |
+| [firebase/genkit](https://github.com/firebase/genkit) | 7k | 898 | 2026-12-01T09:27:39Z |  Framework created by Google for building AI-powered and agentic applications in idiomatic Go. |
+| [trpc-group/trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) | 2k | 342 | 2026-12-01T02:05:13Z |  Framework for building LLM-based multi-agent systems. |
+| [ENTERPILOT/GoModel](https://github.com/ENTERPILOT/GoModel) | 1k | 141 | 2026-11-30T14:03:09Z |  AI gateway exposing a unified OpenAI-compatible API across OpenAI, Anthropic, Gemini, Groq, xAI, Ollama and other providers, with routing, usage tracking, rate limits, and guardrails. |
 | [philippgille/chromem-go](https://github.com/philippgille/chromem-go) | 1k | 80 | 2026-11-21T21:32:34Z |  Embeddable vector database for Go with Chroma-like interface and zero third-party dependencies. In-memory with optional persistence. |
-| [angelnicolasc/graymatter](https://github.com/angelnicolasc/graymatter) | 491 | 41 | 2026-11-29T15:47:50Z |  Local persistent memory layer and MCP server for AI agents with hybrid search, knowledge graph, and TUI. |
-| [edouard-claude/snip](https://github.com/edouard-claude/snip) | 487 | 51 | 2026-11-27T15:29:44Z |  CLI proxy that reduces LLM token usage by 60-90% with declarative YAML filters. Drop-in for Claude Code, Cursor, Copilot, and Gemini. rtk alternative in Go. |
+| [angelnicolasc/graymatter](https://github.com/angelnicolasc/graymatter) | 490 | 41 | 2026-11-30T12:54:05Z |  Local persistent memory layer and MCP server for AI agents with hybrid search, knowledge graph, and TUI. |
+| [edouard-claude/snip](https://github.com/edouard-claude/snip) | 488 | 50 | 2026-12-01T11:03:49Z |  CLI proxy that reduces LLM token usage by 60-90% with declarative YAML filters. Drop-in for Claude Code, Cursor, Copilot, and Gemini. rtk alternative in Go. |
 | [smallnest/langgraphgo](https://github.com/smallnest/langgraphgo) | 312 | 50 | 2026-11-22T09:34:08Z |  A Go library for building stateful, multi-actor applications with LLMs, built on the concept of LangGraph，with a lot of builtin Agent architectures. |
-| [ferro-labs/ai-gateway](https://github.com/ferro-labs/ai-gateway) | 302 | 39 | 2026-11-28T15:23:01Z |  OpenAI-compatible LLM gateway that routes requests across 30 providers with fallback, rate limiting, budgets, guardrails, and observability. |
-| [zendev-sh/goai](https://github.com/zendev-sh/goai) | 242 | 47 | 2026-11-29T06:47:17Z |  Go SDK for building AI applications. One SDK, 20+ providers. Inspired by Vercel AI SDK. |
+| [ferro-labs/ai-gateway](https://github.com/ferro-labs/ai-gateway) | 303 | 39 | 2026-11-30T14:58:53Z |  OpenAI-compatible LLM gateway that routes requests across 30 providers with fallback, rate limiting, budgets, guardrails, and observability. |
+| [zendev-sh/goai](https://github.com/zendev-sh/goai) | 243 | 47 | 2026-11-30T15:16:59Z |  Go SDK for building AI applications. One SDK, 20+ providers. Inspired by Vercel AI SDK. |
 | [cynative/cynative](https://github.com/cynative/cynative) | 236 | 31 | 2026-11-26T22:48:04Z |  Framework for building security engineering AI agents in Go. Read-only by construction, built-in sandbox, 45 agent blueprints for AWS, GCP, Azure, K8s, GitHub & GitLab deep research. |
 | [baalimago/clai](https://github.com/baalimago/clai) | 153 | 15 | 2026-11-12T07:53:02Z |  Agentic harness focused on terminal workflows, following UNIX principles. No external dependencies, ideal for scripting/prototyping agentic apps, engine is also exposed as a package. |
-| [gojargo/jargo](https://github.com/gojargo/jargo) | 116 | 11 | 2026-11-27T22:03:57Z |  Framework for building real-time voice AI agents over WebRTC, wiring speech-to-text, LLMs, and text-to-speech into a streaming pipeline. |
+| [gojargo/jargo](https://github.com/gojargo/jargo) | 116 | 12 | 2026-11-27T22:03:57Z |  Framework for building real-time voice AI agents over WebRTC, wiring speech-to-text, LLMs, and text-to-speech into a streaming pipeline. |
 | [presbrey/ollamafarm](https://github.com/presbrey/ollamafarm) | 103 | 3 | 2026-08-19T05:52:32Z |  Manage, load-balance, and failover packs of Ollamas. |
 | [mochow13/keen-code](https://github.com/mochow13/keen-code) | 95 | 13 | 2026-11-29T03:36:39Z |  A context-efficient terminal-based AI coding agent. Provider agnostic, supports MCPs, Agent Skills, Subagents, and more. Comes with a simple and straightforward TUI. |
 | [zoharbabin/web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) | 79 | 17 | 2026-11-16T09:14:48Z |  MCP server providing AI assistants with web search, content extraction, and multi-source research capabilities. Single binary, 5 search providers with circuit-breaker failover, 4-tier scraping pipeline. |
@@ -35,7 +35,7 @@ Libraries for building programs that leverage AI.
 | [tevfik/gleann](https://github.com/tevfik/gleann) | 48 | 4 | 2026-11-27T09:13:49Z |  Local vector search engine, codebase intelligence graph, and persistent memory with MCP support. |
 | [saivedant169/AegisFlow](https://github.com/saivedant169/AegisFlow) | 43 | 13 | 2026-11-29T20:10:09Z |  AI gateway for routing, securing, and monitoring LLM traffic across 10+ providers. OpenAI-compatible API, WASM policy plugins, canary rollouts, real-time dashboard. |
 | [olgasafonova/miro-mcp-server](https://github.com/olgasafonova/miro-mcp-server) | 33 | 12 | 2026-11-17T01:28:33Z |  MCP server that lets AI assistants read and edit Miro boards, including sticky notes, shapes, connectors, frames, and mind maps. |
-| [tphakala/agy-mcp](https://github.com/tphakala/agy-mcp) | 30 | 6 | 2026-11-28T16:51:43Z |  Model Context Protocol (MCP) server wrapping the Antigravity CLI to run prompts and peer reviews. |
+| [tphakala/agy-mcp](https://github.com/tphakala/agy-mcp) | 31 | 6 | 2026-11-30T05:26:14Z |  Model Context Protocol (MCP) server wrapping the Antigravity CLI to run prompts and peer reviews. |
 | [Ad3bay0c/routex](https://github.com/Ad3bay0c/routex) | 25 | 5 | 2026-10-11T11:46:33Z |  YAML-driven multi-agent AI runtime for Go with Erlang-style supervision, MCP tool server support, and a CLI. |
 | [pmenglund/codex-sdk-go](https://github.com/pmenglund/codex-sdk-go) | 25 | 3 | 2026-11-13T22:00:23Z |  Go SDK for the OpenAI Codex app-server with streaming, approval callbacks, and structured output. |
 | [Colin4k1024/Aetheris](https://github.com/Colin4k1024/Aetheris) | 23 | 2 | 2026-10-23T07:03:12Z |  AI Agent execution runtime with event sourcing, checkpoint recovery, and At-Most-Once execution guarantee. Written in Go. |
@@ -48,41 +48,41 @@ Libraries for building programs that leverage AI.
 | [Smeldr/core](https://github.com/Smeldr/core) | 10 | 0 | 2026-11-11T15:28:05Z |  AI-native content backend with typed lifecycle management, native MCP tools for every content type, and zero runtime dependencies. |
 | [abubakarsiddik31/golem](https://github.com/abubakarsiddik31/golem) | 9 | 0 | 2026-11-16T16:50:02Z |  Framework for building dependable AI agents with typed dependencies, zero external dependencies, and native MCP support. |
 | [dakera-ai/dakera-go](https://github.com/dakera-ai/dakera-go) | 7 | 0 | 2026-10-22T13:10:04Z |  Official Go client SDK for the Dakera self-hosted agent memory server, providing typed interfaces for memory store/recall, session management, namespace operations, and decay configuration. |
-| [jadmadi/thermal](https://github.com/jadmadi/thermal) | 2 | 0 | 2026-11-07T04:41:44Z |  Terminal contribution heatmap, streak tracker, and token leaderboard for AI coding assistants. |
+| [jadmadi/thermal](https://github.com/jadmadi/thermal) | 4 | 1 | 2026-11-30T20:57:41Z |  Terminal contribution heatmap, streak tracker, and token leaderboard for AI coding assistants. |
 
 ### Ranked by Forks
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [jmorganca/ollama](https://github.com/jmorganca/ollama) | 189k | 19k | 2026-11-30T04:47:47Z |  Run large language models locally. |
-| [mudler/LocalAI](https://github.com/mudler/LocalAI) | 51k | 5k | 2026-11-30T03:57:13Z |  Open Source OpenAI alternative, self-host AI models. |
-| [tmc/langchaingo](https://github.com/tmc/langchaingo) | 10k | 1k | 2026-11-29T20:45:39Z |  LangChainGo is a framework for developing applications powered by language models. |
-| [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | 9k | 964 | 2026-11-29T13:26:27Z |  Go implementation of the Model Context Protocol for building MCP servers and clients in Go. |
-| [firebase/genkit](https://github.com/firebase/genkit) | 7k | 896 | 2026-11-29T22:03:56Z |  Framework created by Google for building AI-powered and agentic applications in idiomatic Go. |
-| [trpc-group/trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) | 2k | 339 | 2026-11-27T15:13:40Z |  Framework for building LLM-based multi-agent systems. |
-| [ENTERPILOT/GoModel](https://github.com/ENTERPILOT/GoModel) | 1k | 139 | 2026-11-30T02:43:53Z |  AI gateway exposing a unified OpenAI-compatible API across OpenAI, Anthropic, Gemini, Groq, xAI, Ollama and other providers, with routing, usage tracking, rate limits, and guardrails. |
+| [jmorganca/ollama](https://github.com/jmorganca/ollama) | 189k | 19k | 2026-12-01T12:30:29Z |  Run large language models locally. |
+| [mudler/LocalAI](https://github.com/mudler/LocalAI) | 51k | 5k | 2026-12-01T12:06:42Z |  Open Source OpenAI alternative, self-host AI models. |
+| [tmc/langchaingo](https://github.com/tmc/langchaingo) | 10k | 1k | 2026-12-01T11:41:15Z |  LangChainGo is a framework for developing applications powered by language models. |
+| [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | 9k | 965 | 2026-12-01T11:36:30Z |  Go implementation of the Model Context Protocol for building MCP servers and clients in Go. |
+| [firebase/genkit](https://github.com/firebase/genkit) | 7k | 898 | 2026-12-01T09:27:39Z |  Framework created by Google for building AI-powered and agentic applications in idiomatic Go. |
+| [trpc-group/trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) | 2k | 342 | 2026-12-01T02:05:13Z |  Framework for building LLM-based multi-agent systems. |
+| [ENTERPILOT/GoModel](https://github.com/ENTERPILOT/GoModel) | 1k | 141 | 2026-11-30T14:03:09Z |  AI gateway exposing a unified OpenAI-compatible API across OpenAI, Anthropic, Gemini, Groq, xAI, Ollama and other providers, with routing, usage tracking, rate limits, and guardrails. |
 | [philippgille/chromem-go](https://github.com/philippgille/chromem-go) | 1k | 80 | 2026-11-21T21:32:34Z |  Embeddable vector database for Go with Chroma-like interface and zero third-party dependencies. In-memory with optional persistence. |
-| [edouard-claude/snip](https://github.com/edouard-claude/snip) | 487 | 51 | 2026-11-27T15:29:44Z |  CLI proxy that reduces LLM token usage by 60-90% with declarative YAML filters. Drop-in for Claude Code, Cursor, Copilot, and Gemini. rtk alternative in Go. |
 | [smallnest/langgraphgo](https://github.com/smallnest/langgraphgo) | 312 | 50 | 2026-11-22T09:34:08Z |  A Go library for building stateful, multi-actor applications with LLMs, built on the concept of LangGraph，with a lot of builtin Agent architectures. |
-| [zendev-sh/goai](https://github.com/zendev-sh/goai) | 242 | 47 | 2026-11-29T06:47:17Z |  Go SDK for building AI applications. One SDK, 20+ providers. Inspired by Vercel AI SDK. |
-| [angelnicolasc/graymatter](https://github.com/angelnicolasc/graymatter) | 491 | 41 | 2026-11-29T15:47:50Z |  Local persistent memory layer and MCP server for AI agents with hybrid search, knowledge graph, and TUI. |
-| [ferro-labs/ai-gateway](https://github.com/ferro-labs/ai-gateway) | 302 | 39 | 2026-11-28T15:23:01Z |  OpenAI-compatible LLM gateway that routes requests across 30 providers with fallback, rate limiting, budgets, guardrails, and observability. |
+| [edouard-claude/snip](https://github.com/edouard-claude/snip) | 488 | 50 | 2026-12-01T11:03:49Z |  CLI proxy that reduces LLM token usage by 60-90% with declarative YAML filters. Drop-in for Claude Code, Cursor, Copilot, and Gemini. rtk alternative in Go. |
+| [zendev-sh/goai](https://github.com/zendev-sh/goai) | 243 | 47 | 2026-11-30T15:16:59Z |  Go SDK for building AI applications. One SDK, 20+ providers. Inspired by Vercel AI SDK. |
+| [angelnicolasc/graymatter](https://github.com/angelnicolasc/graymatter) | 490 | 41 | 2026-11-30T12:54:05Z |  Local persistent memory layer and MCP server for AI agents with hybrid search, knowledge graph, and TUI. |
+| [ferro-labs/ai-gateway](https://github.com/ferro-labs/ai-gateway) | 303 | 39 | 2026-11-30T14:58:53Z |  OpenAI-compatible LLM gateway that routes requests across 30 providers with fallback, rate limiting, budgets, guardrails, and observability. |
 | [cynative/cynative](https://github.com/cynative/cynative) | 236 | 31 | 2026-11-26T22:48:04Z |  Framework for building security engineering AI agents in Go. Read-only by construction, built-in sandbox, 45 agent blueprints for AWS, GCP, Azure, K8s, GitHub & GitLab deep research. |
 | [oluwajubelo1/otellix](https://github.com/oluwajubelo1/otellix) | 56 | 28 | 2026-11-13T14:42:40Z |  OpenTelemetry-native LLM observability and budget guardrails for cost-constrained production environments. |
 | [hrygo/hotplex](https://github.com/hrygo/hotplex) | 53 | 18 | 2026-11-04T21:43:13Z |  AI Agent runtime engine with long-lived sessions for Claude Code, OpenCode, pi-mono and other CLI AI tools. Provides full-duplex streaming, multi-platform integrations, and secure sandbox. |
 | [zoharbabin/web-researcher-mcp](https://github.com/zoharbabin/web-researcher-mcp) | 79 | 17 | 2026-11-16T09:14:48Z |  MCP server providing AI assistants with web search, content extraction, and multi-source research capabilities. Single binary, 5 search providers with circuit-breaker failover, 4-tier scraping pipeline. |
 | [baalimago/clai](https://github.com/baalimago/clai) | 153 | 15 | 2026-11-12T07:53:02Z |  Agentic harness focused on terminal workflows, following UNIX principles. No external dependencies, ideal for scripting/prototyping agentic apps, engine is also exposed as a package. |
-| [saivedant169/AegisFlow](https://github.com/saivedant169/AegisFlow) | 43 | 13 | 2026-11-29T20:10:09Z |  AI gateway for routing, securing, and monitoring LLM traffic across 10+ providers. OpenAI-compatible API, WASM policy plugins, canary rollouts, real-time dashboard. |
 | [mochow13/keen-code](https://github.com/mochow13/keen-code) | 95 | 13 | 2026-11-29T03:36:39Z |  A context-efficient terminal-based AI coding agent. Provider agnostic, supports MCPs, Agent Skills, Subagents, and more. Comes with a simple and straightforward TUI. |
+| [saivedant169/AegisFlow](https://github.com/saivedant169/AegisFlow) | 43 | 13 | 2026-11-29T20:10:09Z |  AI gateway for routing, securing, and monitoring LLM traffic across 10+ providers. OpenAI-compatible API, WASM policy plugins, canary rollouts, real-time dashboard. |
 | [olgasafonova/miro-mcp-server](https://github.com/olgasafonova/miro-mcp-server) | 33 | 12 | 2026-11-17T01:28:33Z |  MCP server that lets AI assistants read and edit Miro boards, including sticky notes, shapes, connectors, frames, and mind maps. |
-| [gojargo/jargo](https://github.com/gojargo/jargo) | 116 | 11 | 2026-11-27T22:03:57Z |  Framework for building real-time voice AI agents over WebRTC, wiring speech-to-text, LLMs, and text-to-speech into a streaming pipeline. |
+| [gojargo/jargo](https://github.com/gojargo/jargo) | 116 | 12 | 2026-11-27T22:03:57Z |  Framework for building real-time voice AI agents over WebRTC, wiring speech-to-text, LLMs, and text-to-speech into a streaming pipeline. |
 | [joakimcarlsson/ai](https://github.com/joakimcarlsson/ai) | 51 | 10 | 2026-11-22T20:30:12Z |  A Go toolkit for building AI agents and applications across multiple providers with unified LLM, embeddings, tool calling, and MCP integration. |
 | [agenticenv/agent-sdk-go](https://github.com/agenticenv/agent-sdk-go) | 68 | 9 | 2026-11-20T14:12:49Z |  Framework for building stateful AI agents in Go. |
 | [lancekrogers/claude-code-go](https://github.com/lancekrogers/claude-code-go) | 59 | 8 | 2026-11-27T04:12:49Z |  Go library for driving the Claude Code CLI non-interactive prompt surface from Go programs. |
 | [thousandflowers/skillreaper](https://github.com/thousandflowers/skillreaper) | 69 | 8 | 2026-11-26T22:49:48Z |  CLI that scans AI agent session transcripts to identify and safely quarantine unused skills, MCP servers, and agents across Claude Code, Codex CLI, Hermes, OpenCode, Cursor, and OpenClaw. |
 | [zendev-sh/zenflow](https://github.com/zendev-sh/zenflow) | 59 | 8 | 2026-11-07T15:02:02Z |  Multi-agent orchestration & workflow engine. Declarative YAML workflows, LLM coordinator with hub-and-spoke mailboxes, race-safe delivery. One YAML file, one Go binary. Runs on any goai-supported provider. |
 | [KafClaw/KafClaw](https://github.com/KafClaw/KafClaw) | 21 | 7 | 2026-11-29T12:37:52Z |  Agent runtime that connects AI agents through Kafka topics, with groups, an orchestrator, shared memory and skill routing. |
-| [tphakala/agy-mcp](https://github.com/tphakala/agy-mcp) | 30 | 6 | 2026-11-28T16:51:43Z |  Model Context Protocol (MCP) server wrapping the Antigravity CLI to run prompts and peer reviews. |
+| [tphakala/agy-mcp](https://github.com/tphakala/agy-mcp) | 31 | 6 | 2026-11-30T05:26:14Z |  Model Context Protocol (MCP) server wrapping the Antigravity CLI to run prompts and peer reviews. |
 | [Ad3bay0c/routex](https://github.com/Ad3bay0c/routex) | 25 | 5 | 2026-10-11T11:46:33Z |  YAML-driven multi-agent AI runtime for Go with Erlang-style supervision, MCP tool server support, and a CLI. |
 | [GeiserX/genieacs-mcp](https://github.com/GeiserX/genieacs-mcp) | 19 | 4 | 2026-11-26T04:05:43Z |  MCP server that lets AI assistants search and manage TR-069 routers, ONTs and other CPE devices through GenieACS. |
 | [tevfik/gleann](https://github.com/tevfik/gleann) | 48 | 4 | 2026-11-27T09:13:49Z |  Local vector search engine, codebase intelligence graph, and persistent memory with MCP support. |
@@ -93,31 +93,32 @@ Libraries for building programs that leverage AI.
 | [alib8b8/llm-box](https://github.com/alib8b8/llm-box) | 16 | 2 | 2026-11-04T03:31:12Z |  Terminal-based AI workflow engine with YAML-driven pipelines, 20+ LLM providers (DeepSeek, Qwen, GLM, Mistral, etc.), and a TUI for workflow management. |
 | [harshaneel/localaik](https://github.com/harshaneel/localaik) | 16 | 1 | 2026-08-15T10:58:04Z |  LocalStack-style local emulation of OpenAI and Gemini APIs; single Docker container, llama.cpp + Gemma 3 backend. |
 | [DavidBelicza/semantic-search](https://github.com/DavidBelicza/semantic-search) | 11 | 1 | 2026-11-04T03:39:10Z |  Meaning-based search over PDF, Markdown, DOCX, source code, and other file types, using generative AI embedding models to vectorize files into a vector database. |
+| [jadmadi/thermal](https://github.com/jadmadi/thermal) | 4 | 1 | 2026-11-30T20:57:41Z |  Terminal contribution heatmap, streak tracker, and token leaderboard for AI coding assistants. |
 | [Smeldr/core](https://github.com/Smeldr/core) | 10 | 0 | 2026-11-11T15:28:05Z |  AI-native content backend with typed lifecycle management, native MCP tools for every content type, and zero runtime dependencies. |
 | [abubakarsiddik31/golem](https://github.com/abubakarsiddik31/golem) | 9 | 0 | 2026-11-16T16:50:02Z |  Framework for building dependable AI agents with typed dependencies, zero external dependencies, and native MCP support. |
 | [dakera-ai/dakera-go](https://github.com/dakera-ai/dakera-go) | 7 | 0 | 2026-10-22T13:10:04Z |  Official Go client SDK for the Dakera self-hosted agent memory server, providing typed interfaces for memory store/recall, session management, namespace operations, and decay configuration. |
-| [jadmadi/thermal](https://github.com/jadmadi/thermal) | 2 | 0 | 2026-11-07T04:41:44Z |  Terminal contribution heatmap, streak tracker, and token leaderboard for AI coding assistants. |
 
 ### Ranked by Last Updated
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [jmorganca/ollama](https://github.com/jmorganca/ollama) | 189k | 19k | 2026-11-30T04:47:47Z |  Run large language models locally. |
-| [mudler/LocalAI](https://github.com/mudler/LocalAI) | 51k | 5k | 2026-11-30T03:57:13Z |  Open Source OpenAI alternative, self-host AI models. |
-| [ENTERPILOT/GoModel](https://github.com/ENTERPILOT/GoModel) | 1k | 139 | 2026-11-30T02:43:53Z |  AI gateway exposing a unified OpenAI-compatible API across OpenAI, Anthropic, Gemini, Groq, xAI, Ollama and other providers, with routing, usage tracking, rate limits, and guardrails. |
-| [firebase/genkit](https://github.com/firebase/genkit) | 7k | 896 | 2026-11-29T22:03:56Z |  Framework created by Google for building AI-powered and agentic applications in idiomatic Go. |
-| [tmc/langchaingo](https://github.com/tmc/langchaingo) | 10k | 1k | 2026-11-29T20:45:39Z |  LangChainGo is a framework for developing applications powered by language models. |
+| [jmorganca/ollama](https://github.com/jmorganca/ollama) | 189k | 19k | 2026-12-01T12:30:29Z |  Run large language models locally. |
+| [mudler/LocalAI](https://github.com/mudler/LocalAI) | 51k | 5k | 2026-12-01T12:06:42Z |  Open Source OpenAI alternative, self-host AI models. |
+| [tmc/langchaingo](https://github.com/tmc/langchaingo) | 10k | 1k | 2026-12-01T11:41:15Z |  LangChainGo is a framework for developing applications powered by language models. |
+| [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | 9k | 965 | 2026-12-01T11:36:30Z |  Go implementation of the Model Context Protocol for building MCP servers and clients in Go. |
+| [edouard-claude/snip](https://github.com/edouard-claude/snip) | 488 | 50 | 2026-12-01T11:03:49Z |  CLI proxy that reduces LLM token usage by 60-90% with declarative YAML filters. Drop-in for Claude Code, Cursor, Copilot, and Gemini. rtk alternative in Go. |
+| [firebase/genkit](https://github.com/firebase/genkit) | 7k | 898 | 2026-12-01T09:27:39Z |  Framework created by Google for building AI-powered and agentic applications in idiomatic Go. |
+| [trpc-group/trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) | 2k | 342 | 2026-12-01T02:05:13Z |  Framework for building LLM-based multi-agent systems. |
+| [jadmadi/thermal](https://github.com/jadmadi/thermal) | 4 | 1 | 2026-11-30T20:57:41Z |  Terminal contribution heatmap, streak tracker, and token leaderboard for AI coding assistants. |
+| [zendev-sh/goai](https://github.com/zendev-sh/goai) | 243 | 47 | 2026-11-30T15:16:59Z |  Go SDK for building AI applications. One SDK, 20+ providers. Inspired by Vercel AI SDK. |
+| [ferro-labs/ai-gateway](https://github.com/ferro-labs/ai-gateway) | 303 | 39 | 2026-11-30T14:58:53Z |  OpenAI-compatible LLM gateway that routes requests across 30 providers with fallback, rate limiting, budgets, guardrails, and observability. |
+| [ENTERPILOT/GoModel](https://github.com/ENTERPILOT/GoModel) | 1k | 141 | 2026-11-30T14:03:09Z |  AI gateway exposing a unified OpenAI-compatible API across OpenAI, Anthropic, Gemini, Groq, xAI, Ollama and other providers, with routing, usage tracking, rate limits, and guardrails. |
+| [angelnicolasc/graymatter](https://github.com/angelnicolasc/graymatter) | 490 | 41 | 2026-11-30T12:54:05Z |  Local persistent memory layer and MCP server for AI agents with hybrid search, knowledge graph, and TUI. |
+| [tphakala/agy-mcp](https://github.com/tphakala/agy-mcp) | 31 | 6 | 2026-11-30T05:26:14Z |  Model Context Protocol (MCP) server wrapping the Antigravity CLI to run prompts and peer reviews. |
 | [saivedant169/AegisFlow](https://github.com/saivedant169/AegisFlow) | 43 | 13 | 2026-11-29T20:10:09Z |  AI gateway for routing, securing, and monitoring LLM traffic across 10+ providers. OpenAI-compatible API, WASM policy plugins, canary rollouts, real-time dashboard. |
-| [angelnicolasc/graymatter](https://github.com/angelnicolasc/graymatter) | 491 | 41 | 2026-11-29T15:47:50Z |  Local persistent memory layer and MCP server for AI agents with hybrid search, knowledge graph, and TUI. |
-| [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | 9k | 964 | 2026-11-29T13:26:27Z |  Go implementation of the Model Context Protocol for building MCP servers and clients in Go. |
 | [KafClaw/KafClaw](https://github.com/KafClaw/KafClaw) | 21 | 7 | 2026-11-29T12:37:52Z |  Agent runtime that connects AI agents through Kafka topics, with groups, an orchestrator, shared memory and skill routing. |
-| [zendev-sh/goai](https://github.com/zendev-sh/goai) | 242 | 47 | 2026-11-29T06:47:17Z |  Go SDK for building AI applications. One SDK, 20+ providers. Inspired by Vercel AI SDK. |
 | [mochow13/keen-code](https://github.com/mochow13/keen-code) | 95 | 13 | 2026-11-29T03:36:39Z |  A context-efficient terminal-based AI coding agent. Provider agnostic, supports MCPs, Agent Skills, Subagents, and more. Comes with a simple and straightforward TUI. |
-| [tphakala/agy-mcp](https://github.com/tphakala/agy-mcp) | 30 | 6 | 2026-11-28T16:51:43Z |  Model Context Protocol (MCP) server wrapping the Antigravity CLI to run prompts and peer reviews. |
-| [ferro-labs/ai-gateway](https://github.com/ferro-labs/ai-gateway) | 302 | 39 | 2026-11-28T15:23:01Z |  OpenAI-compatible LLM gateway that routes requests across 30 providers with fallback, rate limiting, budgets, guardrails, and observability. |
-| [gojargo/jargo](https://github.com/gojargo/jargo) | 116 | 11 | 2026-11-27T22:03:57Z |  Framework for building real-time voice AI agents over WebRTC, wiring speech-to-text, LLMs, and text-to-speech into a streaming pipeline. |
-| [edouard-claude/snip](https://github.com/edouard-claude/snip) | 487 | 51 | 2026-11-27T15:29:44Z |  CLI proxy that reduces LLM token usage by 60-90% with declarative YAML filters. Drop-in for Claude Code, Cursor, Copilot, and Gemini. rtk alternative in Go. |
-| [trpc-group/trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) | 2k | 339 | 2026-11-27T15:13:40Z |  Framework for building LLM-based multi-agent systems. |
+| [gojargo/jargo](https://github.com/gojargo/jargo) | 116 | 12 | 2026-11-27T22:03:57Z |  Framework for building real-time voice AI agents over WebRTC, wiring speech-to-text, LLMs, and text-to-speech into a streaming pipeline. |
 | [tevfik/gleann](https://github.com/tevfik/gleann) | 48 | 4 | 2026-11-27T09:13:49Z |  Local vector search engine, codebase intelligence graph, and persistent memory with MCP support. |
 | [lancekrogers/claude-code-go](https://github.com/lancekrogers/claude-code-go) | 59 | 8 | 2026-11-27T04:12:49Z |  Go library for driving the Claude Code CLI non-interactive prompt surface from Go programs. |
 | [thousandflowers/skillreaper](https://github.com/thousandflowers/skillreaper) | 69 | 8 | 2026-11-26T22:49:48Z |  CLI that scans AI agent session transcripts to identify and safely quarantine unused skills, MCP servers, and agents across Claude Code, Codex CLI, Hermes, OpenCode, Cursor, and OpenClaw. |
@@ -136,7 +137,6 @@ Libraries for building programs that leverage AI.
 | [Smeldr/core](https://github.com/Smeldr/core) | 10 | 0 | 2026-11-11T15:28:05Z |  AI-native content backend with typed lifecycle management, native MCP tools for every content type, and zero runtime dependencies. |
 | [rhgs/crewai-go](https://github.com/rhgs/crewai-go) | 16 | 2 | 2026-11-08T00:58:58Z |  Idiomatic Go port of CrewAI (multi-agent orchestration). Zero dependencies, stdlib only. |
 | [zendev-sh/zenflow](https://github.com/zendev-sh/zenflow) | 59 | 8 | 2026-11-07T15:02:02Z |  Multi-agent orchestration & workflow engine. Declarative YAML workflows, LLM coordinator with hub-and-spoke mailboxes, race-safe delivery. One YAML file, one Go binary. Runs on any goai-supported provider. |
-| [jadmadi/thermal](https://github.com/jadmadi/thermal) | 2 | 0 | 2026-11-07T04:41:44Z |  Terminal contribution heatmap, streak tracker, and token leaderboard for AI coding assistants. |
 | [hrygo/hotplex](https://github.com/hrygo/hotplex) | 53 | 18 | 2026-11-04T21:43:13Z |  AI Agent runtime engine with long-lived sessions for Claude Code, OpenCode, pi-mono and other CLI AI tools. Provides full-duplex streaming, multi-platform integrations, and secure sandbox. |
 | [DavidBelicza/semantic-search](https://github.com/DavidBelicza/semantic-search) | 11 | 1 | 2026-11-04T03:39:10Z |  Meaning-based search over PDF, Markdown, DOCX, source code, and other file types, using generative AI embedding models to vectorize files into a vector database. |
 | [alib8b8/llm-box](https://github.com/alib8b8/llm-box) | 16 | 2 | 2026-11-04T03:31:12Z |  Terminal-based AI workflow engine with YAML-driven pipelines, 20+ LLM providers (DeepSeek, Qwen, GLM, Mistral, etc.), and a TUI for workflow management. |
