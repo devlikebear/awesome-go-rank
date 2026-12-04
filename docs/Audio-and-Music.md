@@ -6,9 +6,9 @@ Libraries for manipulating audio and music.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [hajimehoshi/oto](https://github.com/hajimehoshi/oto) | 2k | 173 | 2026-12-03T06:56:39Z |  A low-level library to play sound on multiple platforms. |
+| [hajimehoshi/oto](https://github.com/hajimehoshi/oto) | 2k | 173 | 2026-12-04T08:43:01Z |  A low-level library to play sound on multiple platforms. |
 | [gordonklaus/portaudio](https://github.com/gordonklaus/portaudio) | 846 | 109 | 2026-12-03T13:22:59Z |  Go bindings for the PortAudio audio I/O library. |
-| [gopxl/beep](https://github.com/gopxl/beep) | 604 | 32 | 2026-11-21T18:42:12Z |  A simple library for playback and audio manipulation. |
+| [gopxl/beep](https://github.com/gopxl/beep) | 605 | 32 | 2026-12-04T07:18:18Z |  A simple library for playback and audio manipulation. |
 | [go-music-theory/music-theory](https://github.com/go-music-theory/music-theory) | 465 | 49 | 2026-11-13T02:26:10Z |  Music theory models in Go. |
 | [DylanMeeus/GoAudio](https://github.com/DylanMeeus/GoAudio) | 442 | 39 | 2026-11-30T21:20:45Z |  Native Go Audio Processing Library. |
 | [gen2brain/malgo](https://github.com/gen2brain/malgo) | 441 | 64 | 2026-11-30T15:52:43Z |  Mini audio library. |
@@ -31,14 +31,14 @@ Libraries for manipulating audio and music.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [hajimehoshi/oto](https://github.com/hajimehoshi/oto) | 2k | 173 | 2026-12-03T06:56:39Z |  A low-level library to play sound on multiple platforms. |
+| [hajimehoshi/oto](https://github.com/hajimehoshi/oto) | 2k | 173 | 2026-12-04T08:43:01Z |  A low-level library to play sound on multiple platforms. |
 | [gordonklaus/portaudio](https://github.com/gordonklaus/portaudio) | 846 | 109 | 2026-12-03T13:22:59Z |  Go bindings for the PortAudio audio I/O library. |
 | [gen2brain/malgo](https://github.com/gen2brain/malgo) | 441 | 64 | 2026-11-30T15:52:43Z |  Mini audio library. |
 | [bogem/id3v2](https://github.com/bogem/id3v2) | 369 | 62 | 2026-11-22T20:14:27Z |  ID3 decoding and encoding library for Go. |
 | [mewkiz/flac](https://github.com/mewkiz/flac) | 368 | 57 | 2026-11-28T21:10:40Z |  Native Go FLAC encoder/decoder with support for FLAC streams. |
 | [go-music-theory/music-theory](https://github.com/go-music-theory/music-theory) | 465 | 49 | 2026-11-13T02:26:10Z |  Music theory models in Go. |
 | [DylanMeeus/GoAudio](https://github.com/DylanMeeus/GoAudio) | 442 | 39 | 2026-11-30T21:20:45Z |  Native Go Audio Processing Library. |
-| [gopxl/beep](https://github.com/gopxl/beep) | 604 | 32 | 2026-11-21T18:42:12Z |  A simple library for playback and audio manipulation. |
+| [gopxl/beep](https://github.com/gopxl/beep) | 605 | 32 | 2026-12-04T07:18:18Z |  A simple library for playback and audio manipulation. |
 | [Comcast/gaad](https://github.com/Comcast/gaad) | 136 | 21 | 2026-11-14T15:52:40Z |  Native Go AAC bitstream parser. |
 | [tosone/minimp3](https://github.com/tosone/minimp3) | 135 | 20 | 2026-11-06T18:46:44Z |  Lightweight MP3 decoder library. |
 | [dh1tw/gosamplerate](https://github.com/dh1tw/gosamplerate) | 39 | 11 | 2026-07-15T14:45:37Z |  libsamplerate bindings for go. |
@@ -56,9 +56,10 @@ Libraries for manipulating audio and music.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [hajimehoshi/oto](https://github.com/hajimehoshi/oto) | 2k | 173 | 2026-12-04T08:43:01Z |  A low-level library to play sound on multiple platforms. |
+| [gopxl/beep](https://github.com/gopxl/beep) | 605 | 32 | 2026-12-04T07:18:18Z |  A simple library for playback and audio manipulation. |
 | [gordonklaus/portaudio](https://github.com/gordonklaus/portaudio) | 846 | 109 | 2026-12-03T13:22:59Z |  Go bindings for the PortAudio audio I/O library. |
 | [Voxray-AI/Voxray](https://github.com/Voxray-AI/Voxray) | 4 | 3 | 2026-12-03T12:28:01Z |  AI voice agents with a JSON configuration, STT → LLM → TTS pipelines over WebSocket and WebRTC. |
-| [hajimehoshi/oto](https://github.com/hajimehoshi/oto) | 2k | 173 | 2026-12-03T06:56:39Z |  A low-level library to play sound on multiple platforms. |
 | [DylanMeeus/GoAudio](https://github.com/DylanMeeus/GoAudio) | 442 | 39 | 2026-11-30T21:20:45Z |  Native Go Audio Processing Library. |
 | [gen2brain/malgo](https://github.com/gen2brain/malgo) | 441 | 64 | 2026-11-30T15:52:43Z |  Mini audio library. |
 | [mewkiz/flac](https://github.com/mewkiz/flac) | 368 | 57 | 2026-11-28T21:10:40Z |  Native Go FLAC encoder/decoder with support for FLAC streams. |
@@ -67,7 +68,6 @@ Libraries for manipulating audio and music.
 | [bogem/id3v2](https://github.com/bogem/id3v2) | 369 | 62 | 2026-11-22T20:14:27Z |  ID3 decoding and encoding library for Go. |
 | [tphakala/go-wav](https://github.com/tphakala/go-wav) | 5 | 2 | 2026-11-21T22:09:12Z |  Pure-Go WAV/RIFF reader and writer with RF64 and BW64 support for files larger than 4 GiB. |
 | [tphakala/go-flac](https://github.com/tphakala/go-flac) | 5 | 3 | 2026-11-21T22:08:27Z |  Native Go FLAC encoder and decoder with SIMD acceleration. |
-| [gopxl/beep](https://github.com/gopxl/beep) | 604 | 32 | 2026-11-21T18:42:12Z |  A simple library for playback and audio manipulation. |
 | [iSerganov/gocue](https://github.com/iSerganov/gocue) | 1 | 1 | 2026-11-20T16:02:23Z |  Audio analysis CLI that detects cue-in, cue-out, and overlay points and measures EBU R128 loudness, emitting JSON for Liquidsoap. |
 | [Comcast/gaad](https://github.com/Comcast/gaad) | 136 | 21 | 2026-11-14T15:52:40Z |  Native Go AAC bitstream parser. |
 | [go-music-theory/music-theory](https://github.com/go-music-theory/music-theory) | 465 | 49 | 2026-11-13T02:26:10Z |  Music theory models in Go. |

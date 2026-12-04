@@ -6,11 +6,11 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [cweill/gotests](https://github.com/cweill/gotests) | 5k | 355 | 2026-12-02T10:03:54Z |  Generate Go tests from your source code. |
-| [xuri/xgen](https://github.com/xuri/xgen) | 426 | 108 | 2026-11-22T02:33:09Z |  XSD (XML Schema Definition) parser and Go/C/Java/Rust/TypeScript code generator. |
+| [cweill/gotests](https://github.com/cweill/gotests) | 5k | 355 | 2026-12-04T09:26:35Z |  Generate Go tests from your source code. |
+| [xuri/xgen](https://github.com/xuri/xgen) | 426 | 109 | 2026-11-22T02:33:09Z |  XSD (XML Schema Definition) parser and Go/C/Java/Rust/TypeScript code generator. |
 | [DylanMeeus/hasgo](https://github.com/DylanMeeus/hasgo) | 144 | 11 | 2026-02-26T11:34:51Z |  Generate Haskell inspired functions for your slices. |
 | [Parquery/gocontracts](https://github.com/Parquery/gocontracts) | 119 | 12 | 2026-09-24T09:50:29Z |  brings design-by-contract to Go by synchronizing the code with the documentation. |
-| [bouk/gonerics](https://github.com/bouk/gonerics) | 112 | 8 | 2026-01-18T21:23:07Z |  Idiomatic Generics in Go. |
+| [bouk/gonerics](https://github.com/bouk/gonerics) | 111 | 8 | 2026-12-04T09:00:52Z |  Idiomatic Generics in Go. |
 | [kazhuravlev/options-gen](https://github.com/kazhuravlev/options-gen) | 111 | 13 | 2026-12-03T08:41:14Z |  Functional options described by Dave Cheney's post "Functional options for friendly APIs". |
 | [g4s8/envdoc](https://github.com/g4s8/envdoc) | 101 | 9 | 2026-11-20T10:16:29Z |  generate documentation for environment variables from Go source files. |
 | [hexdigest/gounit](https://github.com/hexdigest/gounit) | 87 | 11 | 2025-11-17T17:39:26Z |  Generate Go tests using your own templates. |
@@ -23,15 +23,15 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [cweill/gotests](https://github.com/cweill/gotests) | 5k | 355 | 2026-12-02T10:03:54Z |  Generate Go tests from your source code. |
-| [xuri/xgen](https://github.com/xuri/xgen) | 426 | 108 | 2026-11-22T02:33:09Z |  XSD (XML Schema Definition) parser and Go/C/Java/Rust/TypeScript code generator. |
+| [cweill/gotests](https://github.com/cweill/gotests) | 5k | 355 | 2026-12-04T09:26:35Z |  Generate Go tests from your source code. |
+| [xuri/xgen](https://github.com/xuri/xgen) | 426 | 109 | 2026-11-22T02:33:09Z |  XSD (XML Schema Definition) parser and Go/C/Java/Rust/TypeScript code generator. |
 | [kazhuravlev/options-gen](https://github.com/kazhuravlev/options-gen) | 111 | 13 | 2026-12-03T08:41:14Z |  Functional options described by Dave Cheney's post "Functional options for friendly APIs". |
 | [Parquery/gocontracts](https://github.com/Parquery/gocontracts) | 119 | 12 | 2026-09-24T09:50:29Z |  brings design-by-contract to Go by synchronizing the code with the documentation. |
 | [DylanMeeus/hasgo](https://github.com/DylanMeeus/hasgo) | 144 | 11 | 2026-02-26T11:34:51Z |  Generate Haskell inspired functions for your slices. |
 | [hexdigest/gounit](https://github.com/hexdigest/gounit) | 87 | 11 | 2025-11-17T17:39:26Z |  Generate Go tests using your own templates. |
 | [g4s8/envdoc](https://github.com/g4s8/envdoc) | 101 | 9 | 2026-11-20T10:16:29Z |  generate documentation for environment variables from Go source files. |
 | [anqiansong/sqlgen](https://github.com/anqiansong/sqlgen) | 87 | 9 | 2026-10-17T05:51:22Z |  Generate gorm, xorm, sqlx, bun, sql code from SQL file or DSN. |
-| [bouk/gonerics](https://github.com/bouk/gonerics) | 112 | 8 | 2026-01-18T21:23:07Z |  Idiomatic Generics in Go. |
+| [bouk/gonerics](https://github.com/bouk/gonerics) | 111 | 8 | 2026-12-04T09:00:52Z |  Idiomatic Generics in Go. |
 | [usk81/generic](https://github.com/usk81/generic) | 49 | 6 | 2025-02-18T11:15:25Z |  flexible data type for Go. |
 | [mafulong/godal](https://github.com/mafulong/godal) | 19 | 0 | 2026-10-31T03:12:01Z |  Generate orm models corresponding to golang by specifying sql ddl file, which can be used by gorm. |
 | [psyb0t/oapixconstgen](https://github.com/psyb0t/oapixconstgen) | 0 | 0 | 2026-11-10T09:36:51Z |  Generate typed Go constants from an OpenAPI spec's x-constants extension. |
@@ -40,16 +40,16 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [cweill/gotests](https://github.com/cweill/gotests) | 5k | 355 | 2026-12-04T09:26:35Z |  Generate Go tests from your source code. |
+| [bouk/gonerics](https://github.com/bouk/gonerics) | 111 | 8 | 2026-12-04T09:00:52Z |  Idiomatic Generics in Go. |
 | [kazhuravlev/options-gen](https://github.com/kazhuravlev/options-gen) | 111 | 13 | 2026-12-03T08:41:14Z |  Functional options described by Dave Cheney's post "Functional options for friendly APIs". |
-| [cweill/gotests](https://github.com/cweill/gotests) | 5k | 355 | 2026-12-02T10:03:54Z |  Generate Go tests from your source code. |
-| [xuri/xgen](https://github.com/xuri/xgen) | 426 | 108 | 2026-11-22T02:33:09Z |  XSD (XML Schema Definition) parser and Go/C/Java/Rust/TypeScript code generator. |
+| [xuri/xgen](https://github.com/xuri/xgen) | 426 | 109 | 2026-11-22T02:33:09Z |  XSD (XML Schema Definition) parser and Go/C/Java/Rust/TypeScript code generator. |
 | [g4s8/envdoc](https://github.com/g4s8/envdoc) | 101 | 9 | 2026-11-20T10:16:29Z |  generate documentation for environment variables from Go source files. |
 | [psyb0t/oapixconstgen](https://github.com/psyb0t/oapixconstgen) | 0 | 0 | 2026-11-10T09:36:51Z |  Generate typed Go constants from an OpenAPI spec's x-constants extension. |
 | [mafulong/godal](https://github.com/mafulong/godal) | 19 | 0 | 2026-10-31T03:12:01Z |  Generate orm models corresponding to golang by specifying sql ddl file, which can be used by gorm. |
 | [anqiansong/sqlgen](https://github.com/anqiansong/sqlgen) | 87 | 9 | 2026-10-17T05:51:22Z |  Generate gorm, xorm, sqlx, bun, sql code from SQL file or DSN. |
 | [Parquery/gocontracts](https://github.com/Parquery/gocontracts) | 119 | 12 | 2026-09-24T09:50:29Z |  brings design-by-contract to Go by synchronizing the code with the documentation. |
 | [DylanMeeus/hasgo](https://github.com/DylanMeeus/hasgo) | 144 | 11 | 2026-02-26T11:34:51Z |  Generate Haskell inspired functions for your slices. |
-| [bouk/gonerics](https://github.com/bouk/gonerics) | 112 | 8 | 2026-01-18T21:23:07Z |  Idiomatic Generics in Go. |
 | [hexdigest/gounit](https://github.com/hexdigest/gounit) | 87 | 11 | 2025-11-17T17:39:26Z |  Generate Go tests using your own templates. |
 | [usk81/generic](https://github.com/usk81/generic) | 49 | 6 | 2025-02-18T11:15:25Z |  flexible data type for Go. |
 

@@ -15,7 +15,7 @@
 | [SimonWaldherr/golang-benchmarks](https://github.com/SimonWaldherr/golang-benchmarks) | 144 | 19 | 2026-11-10T20:26:52Z |  a collection of golang benchmarks. |
 | [feyeleanor/GoSpeed](https://github.com/feyeleanor/GoSpeed) | 129 | 7 | 2026-12-03T16:12:12Z |  Go micro-benchmarks for calculating the speed of language constructs. |
 | [davecheney/autobench](https://github.com/davecheney/autobench) | 100 | 22 | 2026-10-24T17:51:08Z |  Framework to compare the performance between different Go versions. |
-| [goptics/vizb](https://github.com/goptics/vizb) | 91 | 11 | 2026-11-05T14:05:56Z |  A CLI tool to visualize Go benchmark data in 4D. |
+| [goptics/vizb](https://github.com/goptics/vizb) | 92 | 11 | 2026-12-04T09:30:35Z |  A CLI tool to visualize Go benchmark data in 4D. |
 | [PuerkitoBio/gocostmodel](https://github.com/PuerkitoBio/gocostmodel) | 63 | 4 | 2026-05-13T23:33:51Z |  Benchmarks of common basic operations for the Go language. |
 | [nikolaydubina/go-ml-benchmarks](https://github.com/nikolaydubina/go-ml-benchmarks) | 34 | 2 | 2026-08-21T13:45:56Z |  benchmarks for machine learning inference in Go. |
 | [jimrobinson/kvbench](https://github.com/jimrobinson/kvbench) | 27 | 2 | 2026-05-13T23:33:57Z |  Key/Value database benchmark. |
@@ -34,7 +34,7 @@
 | [davecheney/autobench](https://github.com/davecheney/autobench) | 100 | 22 | 2026-10-24T17:51:08Z |  Framework to compare the performance between different Go versions. |
 | [SimonWaldherr/golang-benchmarks](https://github.com/SimonWaldherr/golang-benchmarks) | 144 | 19 | 2026-11-10T20:26:52Z |  a collection of golang benchmarks. |
 | [fawick/speedtest-resize](https://github.com/fawick/speedtest-resize) | 242 | 17 | 2026-11-30T06:24:03Z |  Compare various Image resize algorithms for the Go language. |
-| [goptics/vizb](https://github.com/goptics/vizb) | 91 | 11 | 2026-11-05T14:05:56Z |  A CLI tool to visualize Go benchmark data in 4D. |
+| [goptics/vizb](https://github.com/goptics/vizb) | 92 | 11 | 2026-12-04T09:30:35Z |  A CLI tool to visualize Go benchmark data in 4D. |
 | [feyeleanor/GoSpeed](https://github.com/feyeleanor/GoSpeed) | 129 | 7 | 2026-12-03T16:12:12Z |  Go micro-benchmarks for calculating the speed of language constructs. |
 | [PuerkitoBio/gocostmodel](https://github.com/PuerkitoBio/gocostmodel) | 63 | 4 | 2026-05-13T23:33:51Z |  Benchmarks of common basic operations for the Go language. |
 | [mrLSD/go-benchmark-app](https://github.com/mrLSD/go-benchmark-app) | 27 | 3 | 2026-05-13T23:33:23Z |  Powerful HTTP-benchmark tool mixed with Аb, Wrk, Siege tools. Gathering statistics and various parameters for benchmarks and comparison results. |
@@ -46,6 +46,7 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [goptics/vizb](https://github.com/goptics/vizb) | 92 | 11 | 2026-12-04T09:30:35Z |  A CLI tool to visualize Go benchmark data in 4D. |
 | [feyeleanor/GoSpeed](https://github.com/feyeleanor/GoSpeed) | 129 | 7 | 2026-12-03T16:12:12Z |  Go micro-benchmarks for calculating the speed of language constructs. |
 | [alecthomas/go_serialization_benchmarks](https://github.com/alecthomas/go_serialization_benchmarks) | 2k | 160 | 2026-12-01T08:36:26Z |  Benchmarks of Go serialization methods. |
 | [fawick/speedtest-resize](https://github.com/fawick/speedtest-resize) | 242 | 17 | 2026-11-30T06:24:03Z |  Compare various Image resize algorithms for the Go language. |
@@ -53,7 +54,6 @@
 | [julienschmidt/go-http-routing-benchmark](https://github.com/julienschmidt/go-http-routing-benchmark) | 2k | 242 | 2026-11-19T19:07:21Z |  Go HTTP request router benchmark and comparison. |
 | [SimonWaldherr/golang-benchmarks](https://github.com/SimonWaldherr/golang-benchmarks) | 144 | 19 | 2026-11-10T20:26:52Z |  a collection of golang benchmarks. |
 | [atemerev/skynet](https://github.com/atemerev/skynet) | 1k | 119 | 2026-11-08T16:42:20Z |  Skynet 1M threads microbenchmark. |
-| [goptics/vizb](https://github.com/goptics/vizb) | 91 | 11 | 2026-11-05T14:05:56Z |  A CLI tool to visualize Go benchmark data in 4D. |
 | [davecheney/autobench](https://github.com/davecheney/autobench) | 100 | 22 | 2026-10-24T17:51:08Z |  Framework to compare the performance between different Go versions. |
 | [tylertreat/go-benchmarks](https://github.com/tylertreat/go-benchmarks) | 149 | 23 | 2026-10-24T13:58:56Z |  Few miscellaneous Go microbenchmarks. Compare some language features to alternative approaches. |
 | [nikolaydubina/go-ml-benchmarks](https://github.com/nikolaydubina/go-ml-benchmarks) | 34 | 2 | 2026-08-21T13:45:56Z |  benchmarks for machine learning inference in Go. |

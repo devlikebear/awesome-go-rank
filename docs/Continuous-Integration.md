@@ -6,14 +6,14 @@ Tools for help with continuous integration.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [drone/drone](https://github.com/drone/drone) | 39k | 3k | 2026-12-03T17:21:55Z |  Drone is a Continuous Integration platform built on Docker, written in Go. |
-| [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker) | 8k | 764 | 2026-12-03T21:09:16Z |  Woodpecker is a community fork of the Drone CI system. |
-| [ovh/cds](https://github.com/ovh/cds) | 5k | 459 | 2026-11-30T05:12:40Z |  Enterprise-Grade CI/CD and DevOps Automation Open Source Platform. |
-| [lycheeverse/lychee](https://github.com/lycheeverse/lychee#features) | 4k | 253 | 2026-12-03T20:26:07Z | . |
+| [drone/drone](https://github.com/drone/drone) | 39k | 3k | 2026-12-04T08:46:27Z |  Drone is a Continuous Integration platform built on Docker, written in Go. |
+| [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker) | 8k | 764 | 2026-12-04T09:04:18Z |  Woodpecker is a community fork of the Drone CI system. |
+| [ovh/cds](https://github.com/ovh/cds) | 5k | 459 | 2026-12-04T05:01:49Z |  Enterprise-Grade CI/CD and DevOps Automation Open Source Platform. |
+| [lycheeverse/lychee](https://github.com/lycheeverse/lychee#features) | 4k | 253 | 2026-12-04T09:27:17Z | . |
 | [bleenco/abstruse](https://github.com/bleenco/abstruse) | 963 | 103 | 2026-11-29T00:36:19Z |  Abstruse is a distributed CI platform. |
 | [mattn/goveralls](https://github.com/mattn/goveralls) | 796 | 135 | 2026-10-23T08:37:46Z |  Go integration for Coveralls.io continuous code coverage tracking system. |
 | [GoTestTools/gotestfmt](https://github.com/GoTestTools/gotestfmt) | 594 | 13 | 2026-11-19T22:12:22Z |  go test output for humans. |
-| [MustacheCase/zanadir](https://github.com/MustacheCase/zanadir) | 189 | 46 | 2026-12-03T21:41:29Z |  Reports which security and quality checks a repository's CI is missing, and which cannot fail the build. |
+| [MustacheCase/zanadir](https://github.com/MustacheCase/zanadir) | 189 | 49 | 2026-12-04T06:02:42Z |  Reports which security and quality checks a repository's CI is missing, and which cannot fail the build. |
 | [pikoci/pikoci](https://github.com/pikoci/pikoci) | 174 | 8 | 2026-12-02T01:52:58Z |  Self-hosted CI/CD inspired by Concourse. Single binary, any database, any queue. HCL pipelines, pluggable resource types and runners. |
 | [go-playground/overalls](https://github.com/go-playground/overalls) | 116 | 25 | 2026-08-01T21:33:01Z |  Multi-Package go project coverprofile for tools like goveralls. |
 | [nikogura/gomason](https://github.com/nikogura/gomason) | 70 | 9 | 2026-10-27T21:49:29Z |  Test, Build, Sign, and Publish your go binaries from a clean workspace. |
@@ -27,13 +27,13 @@ Tools for help with continuous integration.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [drone/drone](https://github.com/drone/drone) | 39k | 3k | 2026-12-03T17:21:55Z |  Drone is a Continuous Integration platform built on Docker, written in Go. |
-| [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker) | 8k | 764 | 2026-12-03T21:09:16Z |  Woodpecker is a community fork of the Drone CI system. |
-| [ovh/cds](https://github.com/ovh/cds) | 5k | 459 | 2026-11-30T05:12:40Z |  Enterprise-Grade CI/CD and DevOps Automation Open Source Platform. |
-| [lycheeverse/lychee](https://github.com/lycheeverse/lychee#features) | 4k | 253 | 2026-12-03T20:26:07Z | . |
+| [drone/drone](https://github.com/drone/drone) | 39k | 3k | 2026-12-04T08:46:27Z |  Drone is a Continuous Integration platform built on Docker, written in Go. |
+| [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker) | 8k | 764 | 2026-12-04T09:04:18Z |  Woodpecker is a community fork of the Drone CI system. |
+| [ovh/cds](https://github.com/ovh/cds) | 5k | 459 | 2026-12-04T05:01:49Z |  Enterprise-Grade CI/CD and DevOps Automation Open Source Platform. |
+| [lycheeverse/lychee](https://github.com/lycheeverse/lychee#features) | 4k | 253 | 2026-12-04T09:27:17Z | . |
 | [mattn/goveralls](https://github.com/mattn/goveralls) | 796 | 135 | 2026-10-23T08:37:46Z |  Go integration for Coveralls.io continuous code coverage tracking system. |
 | [bleenco/abstruse](https://github.com/bleenco/abstruse) | 963 | 103 | 2026-11-29T00:36:19Z |  Abstruse is a distributed CI platform. |
-| [MustacheCase/zanadir](https://github.com/MustacheCase/zanadir) | 189 | 46 | 2026-12-03T21:41:29Z |  Reports which security and quality checks a repository's CI is missing, and which cannot fail the build. |
+| [MustacheCase/zanadir](https://github.com/MustacheCase/zanadir) | 189 | 49 | 2026-12-04T06:02:42Z |  Reports which security and quality checks a repository's CI is missing, and which cannot fail the build. |
 | [go-playground/overalls](https://github.com/go-playground/overalls) | 116 | 25 | 2026-08-01T21:33:01Z |  Multi-Package go project coverprofile for tools like goveralls. |
 | [GoTestTools/gotestfmt](https://github.com/GoTestTools/gotestfmt) | 594 | 13 | 2026-11-19T22:12:22Z |  go test output for humans. |
 | [nikogura/gomason](https://github.com/nikogura/gomason) | 70 | 9 | 2026-10-27T21:49:29Z |  Test, Build, Sign, and Publish your go binaries from a clean workspace. |
@@ -48,12 +48,12 @@ Tools for help with continuous integration.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [MustacheCase/zanadir](https://github.com/MustacheCase/zanadir) | 189 | 46 | 2026-12-03T21:41:29Z |  Reports which security and quality checks a repository's CI is missing, and which cannot fail the build. |
-| [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker) | 8k | 764 | 2026-12-03T21:09:16Z |  Woodpecker is a community fork of the Drone CI system. |
-| [lycheeverse/lychee](https://github.com/lycheeverse/lychee#features) | 4k | 253 | 2026-12-03T20:26:07Z | . |
-| [drone/drone](https://github.com/drone/drone) | 39k | 3k | 2026-12-03T17:21:55Z |  Drone is a Continuous Integration platform built on Docker, written in Go. |
+| [lycheeverse/lychee](https://github.com/lycheeverse/lychee#features) | 4k | 253 | 2026-12-04T09:27:17Z | . |
+| [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker) | 8k | 764 | 2026-12-04T09:04:18Z |  Woodpecker is a community fork of the Drone CI system. |
+| [drone/drone](https://github.com/drone/drone) | 39k | 3k | 2026-12-04T08:46:27Z |  Drone is a Continuous Integration platform built on Docker, written in Go. |
+| [MustacheCase/zanadir](https://github.com/MustacheCase/zanadir) | 189 | 49 | 2026-12-04T06:02:42Z |  Reports which security and quality checks a repository's CI is missing, and which cannot fail the build. |
+| [ovh/cds](https://github.com/ovh/cds) | 5k | 459 | 2026-12-04T05:01:49Z |  Enterprise-Grade CI/CD and DevOps Automation Open Source Platform. |
 | [pikoci/pikoci](https://github.com/pikoci/pikoci) | 174 | 8 | 2026-12-02T01:52:58Z |  Self-hosted CI/CD inspired by Concourse. Single binary, any database, any queue. HCL pipelines, pluggable resource types and runners. |
-| [ovh/cds](https://github.com/ovh/cds) | 5k | 459 | 2026-11-30T05:12:40Z |  Enterprise-Grade CI/CD and DevOps Automation Open Source Platform. |
 | [bleenco/abstruse](https://github.com/bleenco/abstruse) | 963 | 103 | 2026-11-29T00:36:19Z |  Abstruse is a distributed CI platform. |
 | [s0ders/go-semver-release](https://github.com/s0ders/go-semver-release) | 27 | 4 | 2026-11-28T08:23:46Z |  Automate the semantic versioning of Git repositories. |
 | [gha-common/go-beautiful-html-coverage](https://github.com/gha-common/go-beautiful-html-coverage) | 26 | 3 | 2026-11-20T16:51:05Z |  A GitHub Action to track code coverage in your pull requests, with a beautiful HTML preview, for free. |
