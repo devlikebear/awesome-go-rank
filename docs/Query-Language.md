@@ -8,9 +8,9 @@
 |------------|-------|-------|--------------|-------------|
 | [99designs/gqlgen](https://github.com/99designs/gqlgen) | 11k | 1k | 2026-12-03T08:38:41Z |  go generate based graphql server library. |
 | [graphql-go/graphql](https://github.com/graphql-go/graphql) | 10k | 850 | 2026-12-01T17:33:39Z |  Implementation of GraphQL for Go. |
-| [tomwright/dasel](https://github.com/tomwright/dasel) | 8k | 193 | 2026-12-04T11:00:30Z |  Query and update data structures using selectors from the command line. Comparable to jq/yq but supports JSON, YAML, TOML and XML with zero runtime dependencies. |
+| [tomwright/dasel](https://github.com/tomwright/dasel) | 8k | 194 | 2026-12-05T01:47:40Z |  Query and update data structures using selectors from the command line. Comparable to jq/yq but supports JSON, YAML, TOML and XML with zero runtime dependencies. |
 | [neelance/graphql-go](https://github.com/neelance/graphql-go) | 5k | 504 | 2026-11-30T06:18:36Z |  GraphQL server with a focus on ease of use. |
-| [thedevsaddam/gojsonq](https://github.com/thedevsaddam/gojsonq) | 2k | 144 | 2026-11-22T16:41:57Z |  A simple Go package to Query over JSON Data. |
+| [thedevsaddam/gojsonq](https://github.com/thedevsaddam/gojsonq) | 2k | 144 | 2026-12-05T02:44:47Z |  A simple Go package to Query over JSON Data. |
 | [paololazzari/play](https://github.com/paololazzari/play) | 600 | 18 | 2026-11-30T04:28:51Z |  A TUI playground to experiment with your favorite programs, such as grep, sed, awk, jq and yq. |
 | [a8m/rql](https://github.com/a8m/rql) | 366 | 42 | 2026-11-03T16:52:19Z |  Resource Query Language for REST API. |
 | [elgs/jsonql](https://github.com/elgs/jsonql) | 280 | 38 | 2026-07-06T07:54:54Z |  JSON query expression library in Golang. |
@@ -32,8 +32,8 @@
 | [99designs/gqlgen](https://github.com/99designs/gqlgen) | 11k | 1k | 2026-12-03T08:38:41Z |  go generate based graphql server library. |
 | [graphql-go/graphql](https://github.com/graphql-go/graphql) | 10k | 850 | 2026-12-01T17:33:39Z |  Implementation of GraphQL for Go. |
 | [neelance/graphql-go](https://github.com/neelance/graphql-go) | 5k | 504 | 2026-11-30T06:18:36Z |  GraphQL server with a focus on ease of use. |
-| [tomwright/dasel](https://github.com/tomwright/dasel) | 8k | 193 | 2026-12-04T11:00:30Z |  Query and update data structures using selectors from the command line. Comparable to jq/yq but supports JSON, YAML, TOML and XML with zero runtime dependencies. |
-| [thedevsaddam/gojsonq](https://github.com/thedevsaddam/gojsonq) | 2k | 144 | 2026-11-22T16:41:57Z |  A simple Go package to Query over JSON Data. |
+| [tomwright/dasel](https://github.com/tomwright/dasel) | 8k | 194 | 2026-12-05T01:47:40Z |  Query and update data structures using selectors from the command line. Comparable to jq/yq but supports JSON, YAML, TOML and XML with zero runtime dependencies. |
+| [thedevsaddam/gojsonq](https://github.com/thedevsaddam/gojsonq) | 2k | 144 | 2026-12-05T02:44:47Z |  A simple Go package to Query over JSON Data. |
 | [a8m/rql](https://github.com/a8m/rql) | 366 | 42 | 2026-11-03T16:52:19Z |  Resource Query Language for REST API. |
 | [elgs/jsonql](https://github.com/elgs/jsonql) | 280 | 38 | 2026-07-06T07:54:54Z |  JSON query expression library in Golang. |
 | [timsolov/rest-query-parser](https://github.com/timsolov/rest-query-parser) | 91 | 21 | 2026-04-10T06:47:47Z |  Query Parser for REST API. Filtering, validations, both `AND`, `OR` operations are supported directly in the query. |
@@ -52,12 +52,12 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [tomwright/dasel](https://github.com/tomwright/dasel) | 8k | 193 | 2026-12-04T11:00:30Z |  Query and update data structures using selectors from the command line. Comparable to jq/yq but supports JSON, YAML, TOML and XML with zero runtime dependencies. |
+| [thedevsaddam/gojsonq](https://github.com/thedevsaddam/gojsonq) | 2k | 144 | 2026-12-05T02:44:47Z |  A simple Go package to Query over JSON Data. |
+| [tomwright/dasel](https://github.com/tomwright/dasel) | 8k | 194 | 2026-12-05T01:47:40Z |  Query and update data structures using selectors from the command line. Comparable to jq/yq but supports JSON, YAML, TOML and XML with zero runtime dependencies. |
 | [99designs/gqlgen](https://github.com/99designs/gqlgen) | 11k | 1k | 2026-12-03T08:38:41Z |  go generate based graphql server library. |
 | [graphql-go/graphql](https://github.com/graphql-go/graphql) | 10k | 850 | 2026-12-01T17:33:39Z |  Implementation of GraphQL for Go. |
 | [neelance/graphql-go](https://github.com/neelance/graphql-go) | 5k | 504 | 2026-11-30T06:18:36Z |  GraphQL server with a focus on ease of use. |
 | [paololazzari/play](https://github.com/paololazzari/play) | 600 | 18 | 2026-11-30T04:28:51Z |  A TUI playground to experiment with your favorite programs, such as grep, sed, awk, jq and yq. |
-| [thedevsaddam/gojsonq](https://github.com/thedevsaddam/gojsonq) | 2k | 144 | 2026-11-22T16:41:57Z |  A simple Go package to Query over JSON Data. |
 | [RecoLabs/gnata](https://github.com/RecoLabs/gnata) | 260 | 16 | 2026-11-20T11:15:25Z |  Pure-Go implementation of the JSONata 2.x query and transformation language. |
 | [a8m/rql](https://github.com/a8m/rql) | 366 | 42 | 2026-11-03T16:52:19Z |  Resource Query Language for REST API. |
 | [bhmj/jsonslice](https://github.com/bhmj/jsonslice) | 91 | 12 | 2026-09-19T19:29:32Z |  Jsonpath queries with advanced filters. |

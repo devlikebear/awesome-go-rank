@@ -12,10 +12,10 @@ Packages for accounting and finance.
 | [cinar/indicator](https://github.com/cinar/indicator) | 2k | 287 | 2026-12-04T06:05:54Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
 | [rhymond/go-money](https://github.com/rhymond/go-money) | 2k | 165 | 2026-11-24T13:12:31Z |  Implementation of Fowler's Money pattern. |
 | [c9s/bbgo](https://github.com/c9s/bbgo) | 2k | 386 | 2026-11-29T09:50:19Z |  A crypto trading bot framework written in Go. Including common crypto exchange API, standard indicators, back-testing and many built-in strategies. |
-| [formancehq/ledger](https://github.com/formancehq/ledger) | 1k | 232 | 2026-12-03T03:06:40Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
+| [formancehq/ledger](https://github.com/formancehq/ledger) | 2k | 232 | 2026-12-04T20:30:35Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
 | [leekchan/accounting](https://github.com/leekchan/accounting) | 909 | 76 | 2026-11-19T19:40:28Z |  money and currency formatting for golang. |
 | [sdcoffey/techan](https://github.com/sdcoffey/techan) | 905 | 155 | 2026-11-21T21:40:55Z |  Technical analysis library with advanced market analysis and trading strategies. |
-| [bojanz/currency](https://github.com/bojanz/currency) | 643 | 58 | 2026-11-19T21:47:03Z |  Handles currency amounts, provides currency information and formatting. |
+| [bojanz/currency](https://github.com/bojanz/currency) | 643 | 59 | 2026-11-19T21:47:03Z |  Handles currency amounts, provides currency information and formatting. |
 | [moov-io/ach](https://github.com/moov-io/ach) | 574 | 225 | 2026-12-01T11:24:32Z |  A reader, writer, and validator for Automated Clearing House (ACH) files. |
 | [i25959341/orderbook](https://github.com/i25959341/orderbook) | 557 | 166 | 2026-11-19T20:55:23Z |  Matching Engine for Limit Order Book in Golang. |
 | [invopop/gobl](https://github.com/invopop/gobl) | 324 | 92 | 2026-12-04T03:48:25Z |  Invoice and billing document framework. JSON Schema based. Automates tax calculations and validation, with tooling to convert into global formats. |
@@ -57,14 +57,14 @@ Packages for accounting and finance.
 | [c9s/bbgo](https://github.com/c9s/bbgo) | 2k | 386 | 2026-11-29T09:50:19Z |  A crypto trading bot framework written in Go. Including common crypto exchange API, standard indicators, back-testing and many built-in strategies. |
 | [achannarasappa/ticker](https://github.com/achannarasappa/ticker) | 6k | 346 | 2026-12-03T23:51:34Z |  Terminal stock watcher and stock position tracker. |
 | [cinar/indicator](https://github.com/cinar/indicator) | 2k | 287 | 2026-12-04T06:05:54Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
-| [formancehq/ledger](https://github.com/formancehq/ledger) | 1k | 232 | 2026-12-03T03:06:40Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
+| [formancehq/ledger](https://github.com/formancehq/ledger) | 2k | 232 | 2026-12-04T20:30:35Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
 | [moov-io/ach](https://github.com/moov-io/ach) | 574 | 225 | 2026-12-01T11:24:32Z |  A reader, writer, and validator for Automated Clearing House (ACH) files. |
 | [i25959341/orderbook](https://github.com/i25959341/orderbook) | 557 | 166 | 2026-11-19T20:55:23Z |  Matching Engine for Limit Order Book in Golang. |
 | [rhymond/go-money](https://github.com/rhymond/go-money) | 2k | 165 | 2026-11-24T13:12:31Z |  Implementation of Fowler's Money pattern. |
 | [sdcoffey/techan](https://github.com/sdcoffey/techan) | 905 | 155 | 2026-11-21T21:40:55Z |  Technical analysis library with advanced market analysis and trading strategies. |
 | [invopop/gobl](https://github.com/invopop/gobl) | 324 | 92 | 2026-12-04T03:48:25Z |  Invoice and billing document framework. JSON Schema based. Automates tax calculations and validation, with tooling to convert into global formats. |
 | [leekchan/accounting](https://github.com/leekchan/accounting) | 909 | 76 | 2026-11-19T19:40:28Z |  money and currency formatting for golang. |
-| [bojanz/currency](https://github.com/bojanz/currency) | 643 | 58 | 2026-11-19T21:47:03Z |  Handles currency amounts, provides currency information and formatting. |
+| [bojanz/currency](https://github.com/bojanz/currency) | 643 | 59 | 2026-11-19T21:47:03Z |  Handles currency amounts, provides currency information and formatting. |
 | [aclindsa/ofxgo](https://github.com/aclindsa/ofxgo) | 152 | 29 | 2026-07-27T10:35:42Z |  Query OFX servers and/or parse the responses (with example command-line client). |
 | [alpeb/go-finance](https://github.com/alpeb/go-finance) | 195 | 28 | 2026-11-05T14:49:06Z |  Library of financial functions for time value of money (annuities), cash flow, interest rate conversions, bonds and depreciation calculations. |
 | [govalues/decimal](https://github.com/govalues/decimal) | 251 | 25 | 2026-10-19T18:44:57Z |  Immutable decimal numbers with panic-free arithmetic. |
@@ -98,12 +98,12 @@ Packages for accounting and finance.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [formancehq/ledger](https://github.com/formancehq/ledger) | 2k | 232 | 2026-12-04T20:30:35Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
 | [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 701 | 2026-12-04T07:35:34Z |  Arbitrary-precision fixed-point decimal numbers. |
 | [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 701 | 2026-12-04T07:35:34Z | and int64, including Weight and Length. |
 | [cinar/indicator](https://github.com/cinar/indicator) | 2k | 287 | 2026-12-04T06:05:54Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
 | [invopop/gobl](https://github.com/invopop/gobl) | 324 | 92 | 2026-12-04T03:48:25Z |  Invoice and billing document framework. JSON Schema based. Automates tax calculations and validation, with tooling to convert into global formats. |
 | [achannarasappa/ticker](https://github.com/achannarasappa/ticker) | 6k | 346 | 2026-12-03T23:51:34Z |  Terminal stock watcher and stock position tracker. |
-| [formancehq/ledger](https://github.com/formancehq/ledger) | 1k | 232 | 2026-12-03T03:06:40Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
 | [tigusigalpa/bingx-go](https://github.com/tigusigalpa/bingx-go) | 41 | 2 | 2026-12-01T21:20:38Z |  Go client for BingX API v3 with 260+ methods, USDT-M/Coin-M futures, spot, TradFi, WebSocket streams, and copy trading. |
 | [quagmt/udecimal](https://github.com/quagmt/udecimal) | 203 | 20 | 2026-12-01T15:52:10Z |  High performance, high precision, zero allocation fixed-point decimal library for financial applications. |
 | [moov-io/ach](https://github.com/moov-io/ach) | 574 | 225 | 2026-12-01T11:24:32Z |  A reader, writer, and validator for Automated Clearing House (ACH) files. |
@@ -116,7 +116,7 @@ Packages for accounting and finance.
 | [tigusigalpa/telegram-wallet-go](https://github.com/tigusigalpa/telegram-wallet-go) | 26 | 0 | 2026-11-20T09:06:43Z |  Go client for Telegram Wallet Pay API with HMAC-SHA256 webhook verification, middleware for net/http, Gin, and Echo. |
 | [tigusigalpa/bitget-go](https://github.com/tigusigalpa/bitget-go) | 25 | 0 | 2026-11-20T09:06:31Z |  Go client for Bitget UTA API v3 with typed models, string-based prices, auto-reconnecting WebSocket, and demo trading. |
 | [tigusigalpa/bybit-go](https://github.com/tigusigalpa/bybit-go) | 36 | 1 | 2026-11-20T09:06:10Z |  Go client for Bybit V5 API with HMAC/RSA authentication, WebSocket streams, demo trading, and TradFi instruments. |
-| [bojanz/currency](https://github.com/bojanz/currency) | 643 | 58 | 2026-11-19T21:47:03Z |  Handles currency amounts, provides currency information and formatting. |
+| [bojanz/currency](https://github.com/bojanz/currency) | 643 | 59 | 2026-11-19T21:47:03Z |  Handles currency amounts, provides currency information and formatting. |
 | [i25959341/orderbook](https://github.com/i25959341/orderbook) | 557 | 166 | 2026-11-19T20:55:23Z |  Matching Engine for Limit Order Book in Golang. |
 | [leekchan/accounting](https://github.com/leekchan/accounting) | 909 | 76 | 2026-11-19T19:40:28Z |  money and currency formatting for golang. |
 | [osauer/canary](https://github.com/osauer/canary) | 12 | 2 | 2026-11-19T10:26:14Z |  Clean-room client for the Interactive Brokers TWS socket protocol, in pkg/ibkr. |
