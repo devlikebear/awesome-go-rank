@@ -6,42 +6,42 @@ Libraries for building and using SQL.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [prometheus/prometheus](https://github.com/prometheus/prometheus) | 68k | 11k | 2026-12-05T04:53:07Z |  Monitoring system and time series database. |
-| [milvus-io/milvus](https://github.com/milvus-io/milvus) | 47k | 4k | 2026-12-05T03:24:52Z |  Milvus is a vector database for embedding management, analytics and search. |
-| [pingcap/tidb](https://github.com/pingcap/tidb) | 41k | 6k | 2026-12-05T04:10:35Z |  TiDB is a distributed SQL database. Inspired by the design of Google F1. |
-| [google/leveldb](https://github.com/google/leveldb) | 40k | 8k | 2026-12-05T02:07:52Z | key/value database in Go. |
-| [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) | 33k | 4k | 2026-12-05T00:49:43Z |  Scalable, Geo-Replicated, Transactional Datastore. |
-| [influxdb/influxdb](https://github.com/influxdb/influxdb) | 32k | 4k | 2026-12-04T22:03:53Z |  Scalable datastore for metrics, events, and real-time analytics. |
-| [dolthub/dolt](https://github.com/dolthub/dolt) | 25k | 932 | 2026-12-05T04:09:38Z |  Dolt – It's Git for Data. |
-| [dgraph-io/dgraph](https://github.com/dgraph-io/dgraph) | 22k | 2k | 2026-12-04T19:08:13Z |  Scalable, Distributed, Low Latency, High Throughput Graph Database. |
-| [youtube/vitess](https://github.com/youtube/vitess) | 21k | 2k | 2026-12-05T00:05:18Z |  vitess provides servers and tools which facilitate scaling of MySQL databases for large scale web services. |
-| [golang-migrate/migrate](https://github.com/golang-migrate/migrate) | 19k | 2k | 2026-12-05T01:13:58Z |  Database migrations. CLI and Golang library. |
-| [kyleconroy/sqlc](https://github.com/kyleconroy/sqlc) | 19k | 1k | 2026-12-04T22:28:00Z |  Generate type-safe code from SQL. |
-| [VictoriaMetrics/VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | 18k | 2k | 2026-12-05T02:49:54Z |  fast, resource-effective and scalable open source time series database. May be used as long-term remote storage for Prometheus. Supports PromQL. |
-| [rqlite/rqlite](https://github.com/rqlite/rqlite) | 18k | 834 | 2026-12-05T01:45:35Z |  The lightweight, distributed, relational database built on SQLite. |
-| [dgraph-io/badger](https://github.com/dgraph-io/badger) | 16k | 1k | 2026-12-05T01:40:44Z |  Fast key-value store in Go. |
-| [bytebase/bytebase](https://github.com/bytebase/bytebase) | 15k | 1k | 2026-12-05T02:19:26Z |  Safe database schema change and version control for DevOps teams. |
+| [prometheus/prometheus](https://github.com/prometheus/prometheus) | 68k | 11k | 2026-12-06T01:22:31Z |  Monitoring system and time series database. |
+| [milvus-io/milvus](https://github.com/milvus-io/milvus) | 47k | 4k | 2026-12-06T02:41:02Z |  Milvus is a vector database for embedding management, analytics and search. |
+| [pingcap/tidb](https://github.com/pingcap/tidb) | 41k | 6k | 2026-12-06T04:12:13Z |  TiDB is a distributed SQL database. Inspired by the design of Google F1. |
+| [google/leveldb](https://github.com/google/leveldb) | 40k | 8k | 2026-12-06T04:21:48Z | key/value database in Go. |
+| [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) | 33k | 4k | 2026-12-06T04:12:17Z |  Scalable, Geo-Replicated, Transactional Datastore. |
+| [influxdb/influxdb](https://github.com/influxdb/influxdb) | 32k | 4k | 2026-12-06T04:28:40Z |  Scalable datastore for metrics, events, and real-time analytics. |
+| [dolthub/dolt](https://github.com/dolthub/dolt) | 25k | 932 | 2026-12-05T22:29:26Z |  Dolt – It's Git for Data. |
+| [dgraph-io/dgraph](https://github.com/dgraph-io/dgraph) | 22k | 2k | 2026-12-05T15:08:57Z |  Scalable, Distributed, Low Latency, High Throughput Graph Database. |
+| [youtube/vitess](https://github.com/youtube/vitess) | 21k | 2k | 2026-12-05T14:52:48Z |  vitess provides servers and tools which facilitate scaling of MySQL databases for large scale web services. |
+| [golang-migrate/migrate](https://github.com/golang-migrate/migrate) | 19k | 2k | 2026-12-06T00:50:16Z |  Database migrations. CLI and Golang library. |
+| [kyleconroy/sqlc](https://github.com/kyleconroy/sqlc) | 19k | 1k | 2026-12-06T02:15:39Z |  Generate type-safe code from SQL. |
+| [VictoriaMetrics/VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | 18k | 2k | 2026-12-06T02:30:02Z |  fast, resource-effective and scalable open source time series database. May be used as long-term remote storage for Prometheus. Supports PromQL. |
+| [rqlite/rqlite](https://github.com/rqlite/rqlite) | 18k | 835 | 2026-12-05T22:36:27Z |  The lightweight, distributed, relational database built on SQLite. |
+| [dgraph-io/badger](https://github.com/dgraph-io/badger) | 16k | 1k | 2026-12-06T00:03:15Z |  Fast key-value store in Go. |
+| [bytebase/bytebase](https://github.com/bytebase/bytebase) | 15k | 1k | 2026-12-05T21:56:41Z |  Safe database schema change and version control for DevOps teams. |
 | [golang/groupcache](https://github.com/golang/groupcache) | 13k | 1k | 2026-12-04T15:42:01Z |  Groupcache is a caching and cache-filling library, intended as a replacement for memcached in many cases. |
-| [pressly/goose](https://github.com/pressly/goose) | 12k | 868 | 2026-12-04T16:35:30Z |  Database migration tool. You can manage your database's evolution by creating incremental SQL or Go scripts. |
+| [pressly/goose](https://github.com/pressly/goose) | 12k | 868 | 2026-12-06T02:28:00Z |  Database migration tool. You can manage your database's evolution by creating incremental SQL or Go scripts. |
 | [DiceDB/dice](https://github.com/DiceDB/dice) | 11k | 1k | 2026-12-05T00:55:29Z |  An open-source, fast, reactive, in-memory database optimized for modern hardware. Higher throughput and lower median latencies, making it ideal for modern workloads. |
-| [etcd-io/bbolt](https://github.com/etcd-io/bbolt) | 10k | 798 | 2026-12-05T04:22:29Z |  An embedded key/value database for Go. |
+| [etcd-io/bbolt](https://github.com/etcd-io/bbolt) | 10k | 800 | 2026-12-05T23:36:03Z |  An embedded key/value database for Go. |
 | [sosedoff/pgweb](https://github.com/sosedoff/pgweb) | 10k | 878 | 2026-12-02T17:16:51Z |  Web-based PostgreSQL database browser. |
-| [codenotary/immudb](https://github.com/codenotary/immudb) | 9k | 385 | 2026-12-05T02:29:18Z |  immudb is a lightweight, high-speed immutable database for systems and applications written in Go. |
-| [ariga/atlas](https://github.com/ariga/atlas) | 9k | 388 | 2026-12-05T01:56:13Z |  A Database Toolkit. A CLI designed to help companies better work with their data. |
+| [codenotary/immudb](https://github.com/codenotary/immudb) | 9k | 385 | 2026-12-06T00:04:53Z |  immudb is a lightweight, high-speed immutable database for systems and applications written in Go. |
+| [ariga/atlas](https://github.com/ariga/atlas) | 9k | 388 | 2026-12-05T21:36:59Z |  A Database Toolkit. A CLI designed to help companies better work with their data. |
 | [allegro/bigcache](https://github.com/allegro/bigcache) | 8k | 624 | 2026-12-04T09:30:58Z |  Efficient key/value cache for gigabytes of data. |
 | [Masterminds/squirrel](https://github.com/Masterminds/squirrel) | 8k | 515 | 2026-12-03T09:23:43Z |  Go library that helps you build SQL queries. |
-| [amacneil/dbmate](https://github.com/amacneil/dbmate) | 8k | 394 | 2026-12-05T00:53:05Z |  A lightweight, framework-agnostic database migration tool. |
+| [amacneil/dbmate](https://github.com/amacneil/dbmate) | 8k | 394 | 2026-12-05T21:05:25Z |  A lightweight, framework-agnostic database migration tool. |
 | [dgraph-io/ristretto](https://github.com/dgraph-io/ristretto) | 7k | 472 | 2026-11-30T13:12:56Z |  A high performance memory-bound Go cache. |
-| [cockroachdb/pebble](https://github.com/cockroachdb/pebble) | 6k | 620 | 2026-12-05T03:40:50Z |  RocksDB/LevelDB inspired key-value database in Go. |
+| [cockroachdb/pebble](https://github.com/cockroachdb/pebble) | 6k | 620 | 2026-12-06T04:15:21Z |  RocksDB/LevelDB inspired key-value database in Go. |
 | [siddontang/go-mysql](https://github.com/siddontang/go-mysql) | 5k | 1k | 2026-12-04T15:41:05Z |  Go toolset to handle MySQL protocol and replication. |
 | [roseduan/rosedb](https://github.com/roseduan/rosedb) | 5k | 643 | 2026-12-04T15:42:34Z |  An embedded k-v database based on LSM+WAL, supports string, list, hash, set, zset. |
 | [tidwall/buntdb](https://github.com/tidwall/buntdb) | 5k | 324 | 2026-12-03T09:48:23Z |  Fast, embeddable, in-memory key/value database for Go with custom indexing and spatial support. |
-| [prest/prest](https://github.com/prest/prest) | 5k | 329 | 2026-12-02T20:14:06Z |  Simplify and accelerate development, ⚡ instant, realtime, high-performance on any Postgres application, existing or new. |
-| [nalgeon/redka](https://github.com/nalgeon/redka) | 5k | 137 | 2026-12-01T15:48:35Z |  Redis re-implemented with SQLite. |
+| [prest/prest](https://github.com/prest/prest) | 5k | 330 | 2026-12-02T20:14:06Z |  Simplify and accelerate development, ⚡ instant, realtime, high-performance on any Postgres application, existing or new. |
+| [nalgeon/redka](https://github.com/nalgeon/redka) | 5k | 137 | 2026-12-05T12:14:21Z |  Redis re-implemented with SQLite. |
 | [siddontang/ledisdb](https://github.com/siddontang/ledisdb) | 4k | 434 | 2026-12-03T06:01:49Z |  Ledisdb is a high performance NoSQL like Redis based on LevelDB. |
 | [knq/xo](https://github.com/knq/xo) | 4k | 339 | 2026-12-02T01:29:51Z |  Generate idiomatic Go code for databases based on existing schema definitions or custom queries supporting PostgreSQL, MySQL, SQLite, Oracle, and Microsoft SQL Server. |
 | [go-jet/jet](https://github.com/go-jet/jet) | 4k | 199 | 2026-11-30T17:35:14Z |  Framework for writing type-safe SQL queries in Go, with ability to easily convert database query result into desired arbitrary object structure. |
-| [hdt3213/godis](https://github.com/hdt3213/godis) | 4k | 597 | 2026-12-04T15:41:58Z |  A Golang implemented high-performance Redis server and cluster. |
+| [hdt3213/godis](https://github.com/hdt3213/godis) | 4k | 597 | 2026-12-05T10:19:18Z |  A Golang implemented high-performance Redis server and cluster. |
 | [xujiajun/nutsdb](https://github.com/xujiajun/nutsdb) | 4k | 356 | 2026-11-30T00:46:13Z |  Nutsdb is a simple, fast, embeddable, persistent key/value store written in pure Go. It supports fully serializable transactions and many data structures such as list, set, sorted set. |
 | [rubenv/sql-migrate](https://github.com/rubenv/sql-migrate) | 3k | 293 | 2026-12-04T21:08:07Z |  Database migration tool. Allows embedding migrations into the application using go-bindata. |
 | [lindb/lindb](https://github.com/lindb/lindb) | 3k | 287 | 2026-11-30T13:36:25Z |  LinDB is a scalable, high performance, high availability distributed time series database. |
@@ -49,7 +49,7 @@ Libraries for building and using SQL.
 | [bluele/gcache](https://github.com/bluele/gcache) | 3k | 287 | 2026-11-26T00:41:14Z |  Cache library with support for expirable Cache, LFU, LRU and ARC. |
 | [HouzuoGuo/tiedot](https://github.com/HouzuoGuo/tiedot) | 3k | 253 | 2026-11-25T03:22:32Z |  Your NoSQL database powered by Golang. |
 | [maypok86/otter](https://github.com/maypok86/otter) | 3k | 74 | 2026-12-04T14:27:53Z |  A high performance lockless cache for Go. Many times faster than Ristretto and friends. |
-| [doug-martin/goqu](https://github.com/doug-martin/goqu) | 3k | 227 | 2026-12-03T06:41:00Z |  Idiomatic SQL builder and query library. |
+| [doug-martin/goqu](https://github.com/doug-martin/goqu) | 3k | 226 | 2026-12-03T06:41:00Z |  Idiomatic SQL builder and query library. |
 | [VictoriaMetrics/fastcache](https://github.com/VictoriaMetrics/fastcache) | 2k | 197 | 2026-11-30T08:17:40Z |  fast thread-safe inmemory cache for big number of entries. Minimizes GC overhead. |
 | [flower-corp/lotusdb](https://github.com/flower-corp/lotusdb) | 2k | 187 | 2026-11-24T10:28:46Z |  Fast k/v database compatible with lsm and b+tree. |
 | [muesli/cache2go](https://github.com/muesli/cache2go) | 2k | 499 | 2026-12-04T21:24:13Z |  In-memory key:value cache which supports automatic invalidation based on timeouts. |
@@ -72,7 +72,7 @@ Libraries for building and using SQL.
 | [couchbase/moss](https://github.com/couchbase/moss) | 1k | 66 | 2026-11-19T19:52:48Z |  Moss is a simple LSM key-value storage engine written in 100% Go. |
 | [liweiyi88/onedump](https://github.com/liweiyi88/onedump) | 1k | 76 | 2026-11-30T12:34:40Z |  Database backup from different drivers to different destinations with one command and configuration. |
 | [orneryd/NornicDB](https://github.com/orneryd/NornicDB) | 936 | 57 | 2026-12-03T15:06:19Z |  High performance graph + vector database (Neo4j and qDrant compatible), focused on low latency graph-rag retreival for AI systems. |
-| [glebarez/go-sqlite](https://github.com/glebarez/go-sqlite) | 889 | 45 | 2026-12-02T17:59:49Z | – A Pure Golang implemented SQLite driver without CGO. |
+| [glebarez/go-sqlite](https://github.com/glebarez/go-sqlite) | 890 | 45 | 2026-12-05T20:17:38Z | – A Pure Golang implemented SQLite driver without CGO. |
 | [ostafen/clover](https://github.com/ostafen/clover) | 835 | 69 | 2026-12-04T10:04:22Z |  A lightweight document-oriented NoSQL database written in pure Golang. |
 | [gchaincl/dotsql](https://github.com/gchaincl/dotsql) | 739 | 49 | 2026-11-19T19:24:05Z |  Go library that helps you keep sql files in one place and use them with ease. |
 | [go-ozzo/ozzo-dbx](https://github.com/go-ozzo/ozzo-dbx) | 675 | 111 | 2026-11-30T14:53:13Z |  Powerful data retrieval methods as well as DB-agnostic query building capabilities. |
@@ -90,11 +90,11 @@ Libraries for building and using SQL.
 | [wesql/wescale](https://github.com/wesql/wescale) | 316 | 15 | 2026-11-04T20:31:08Z |  WeScale is a database proxy designed to enhance the scalability, performance, security, and resilience of your applications. |
 | [mgtv-tech/redis-GunYu](https://github.com/mgtv-tech/redis-GunYu) | 310 | 48 | 2026-12-05T00:46:52Z |  Redis data management tool for real-time synchronization, migration, backup, and RDB parsing/restore with cluster and bidirectional sync support. |
 | [lynxbase/lynxdb](https://github.com/lynxbase/lynxdb) | 303 | 15 | 2026-12-03T16:15:26Z |  Lightweight columnar log analytics database with a pipe-style query language inspired by SPL. |
-| [gatewayd-io/gatewayd](https://github.com/gatewayd-io/gatewayd) | 290 | 24 | 2026-11-27T06:53:29Z |  Cloud-native database gateway and framework for building data-driven applications. Like API gateways, for databases. |
+| [gatewayd-io/gatewayd](https://github.com/gatewayd-io/gatewayd) | 291 | 24 | 2026-12-06T01:31:58Z |  Cloud-native database gateway and framework for building data-driven applications. Like API gateways, for databases. |
 | [elgris/sqrl](https://github.com/elgris/sqrl) | 285 | 39 | 2026-10-25T03:23:30Z |  SQL query builder, fork of Squirrel with improved performance. |
 | [elastic/go-freelru](https://github.com/elastic/go-freelru) | 272 | 26 | 2026-11-10T14:07:57Z | A GC-less, fast and generic LRU hashmap library with optional locking, sharding, eviction and expiration. |
 | [chrislusf/vasto](https://github.com/chrislusf/vasto) | 262 | 30 | 2026-09-24T09:49:40Z |  A distributed high-performance key-value store. On Disk. Eventual consistent. HA. Able to grow or shrink without service interruption. |
-| [AfterShip/clickhouse-sql-parser](https://github.com/AfterShip/clickhouse-sql-parser) | 257 | 69 | 2026-11-30T21:01:57Z |  Parser for ClickHouse-dialect SQL that produces a typed AST, with traversal helpers, round-trip formatting, and a CLI. |
+| [AfterShip/clickhouse-sql-parser](https://github.com/AfterShip/clickhouse-sql-parser) | 257 | 70 | 2026-11-30T21:01:57Z |  Parser for ClickHouse-dialect SQL that produces a typed AST, with traversal helpers, round-trip formatting, and a CLI. |
 | [naughtygopher/pocache](https://github.com/naughtygopher/pocache) | 238 | 6 | 2026-11-13T18:33:28Z |  Pocache is a minimal cache package which focuses on a preemptive optimistic caching strategy. |
 | [fern4lvarez/piladb](https://github.com/fern4lvarez/piladb) | 206 | 23 | 2026-07-06T08:02:11Z |  Lightweight RESTful database engine based on stack data structures. |
 | [amit-davidson/LibraDB](https://github.com/amit-davidson/LibraDB) | 202 | 26 | 2026-11-21T22:22:54Z |  LibraDB is a simple database with less than 1000 lines of code for learning. |
@@ -122,7 +122,7 @@ Libraries for building and using SQL.
 | [jameycribbs/hare](https://github.com/jameycribbs/hare) | 97 | 11 | 2026-03-21T21:19:18Z |  A simple database management system that stores each table as a text file of line-delimited JSON. |
 | [bartventer/gorm-multitenancy](https://github.com/bartventer/gorm-multitenancy) | 89 | 9 | 2026-11-25T22:09:56Z |  Multi-tenancy support for GORM managed databases. |
 | [robinjoseph08/go-pg-migrations](https://github.com/robinjoseph08/go-pg-migrations) | 87 | 20 | 2026-07-06T09:46:33Z |  A Go package to help write migrations with go-pg/pg. |
-| [Balaji01-4D/pgxcli](https://github.com/Balaji01-4D/pgxcli) | 76 | 18 | 2026-11-23T05:25:21Z |  PostgreSQL CLI client written in Go, inspired by pgcli. |
+| [Balaji01-4D/pgxcli](https://github.com/Balaji01-4D/pgxcli) | 76 | 19 | 2026-11-23T05:25:21Z |  PostgreSQL CLI client written in Go, inspired by pgcli. |
 | [zekroTJA/timedmap](https://github.com/zekroTJA/timedmap) | 75 | 10 | 2026-05-13T22:32:03Z |  Map with expiring key-value pairs. |
 | [codingsince1985/couchcache](https://github.com/codingsince1985/couchcache) | 64 | 7 | 2026-09-24T09:46:32Z |  RESTful caching micro-service backed by Couchbase server. |
 | [xujiajun/godbal](https://github.com/xujiajun/godbal) | 60 | 20 | 2026-05-13T22:34:48Z |  Database Abstraction Layer (dbal) for go. Support SQL builder and get result easily. |
@@ -174,41 +174,41 @@ Libraries for building and using SQL.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [prometheus/prometheus](https://github.com/prometheus/prometheus) | 68k | 11k | 2026-12-05T04:53:07Z |  Monitoring system and time series database. |
-| [google/leveldb](https://github.com/google/leveldb) | 40k | 8k | 2026-12-05T02:07:52Z | key/value database in Go. |
-| [pingcap/tidb](https://github.com/pingcap/tidb) | 41k | 6k | 2026-12-05T04:10:35Z |  TiDB is a distributed SQL database. Inspired by the design of Google F1. |
-| [milvus-io/milvus](https://github.com/milvus-io/milvus) | 47k | 4k | 2026-12-05T03:24:52Z |  Milvus is a vector database for embedding management, analytics and search. |
-| [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) | 33k | 4k | 2026-12-05T00:49:43Z |  Scalable, Geo-Replicated, Transactional Datastore. |
-| [influxdb/influxdb](https://github.com/influxdb/influxdb) | 32k | 4k | 2026-12-04T22:03:53Z |  Scalable datastore for metrics, events, and real-time analytics. |
-| [youtube/vitess](https://github.com/youtube/vitess) | 21k | 2k | 2026-12-05T00:05:18Z |  vitess provides servers and tools which facilitate scaling of MySQL databases for large scale web services. |
-| [VictoriaMetrics/VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | 18k | 2k | 2026-12-05T02:49:54Z |  fast, resource-effective and scalable open source time series database. May be used as long-term remote storage for Prometheus. Supports PromQL. |
-| [golang-migrate/migrate](https://github.com/golang-migrate/migrate) | 19k | 2k | 2026-12-05T01:13:58Z |  Database migrations. CLI and Golang library. |
-| [dgraph-io/dgraph](https://github.com/dgraph-io/dgraph) | 22k | 2k | 2026-12-04T19:08:13Z |  Scalable, Distributed, Low Latency, High Throughput Graph Database. |
+| [prometheus/prometheus](https://github.com/prometheus/prometheus) | 68k | 11k | 2026-12-06T01:22:31Z |  Monitoring system and time series database. |
+| [google/leveldb](https://github.com/google/leveldb) | 40k | 8k | 2026-12-06T04:21:48Z | key/value database in Go. |
+| [pingcap/tidb](https://github.com/pingcap/tidb) | 41k | 6k | 2026-12-06T04:12:13Z |  TiDB is a distributed SQL database. Inspired by the design of Google F1. |
+| [milvus-io/milvus](https://github.com/milvus-io/milvus) | 47k | 4k | 2026-12-06T02:41:02Z |  Milvus is a vector database for embedding management, analytics and search. |
+| [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) | 33k | 4k | 2026-12-06T04:12:17Z |  Scalable, Geo-Replicated, Transactional Datastore. |
+| [influxdb/influxdb](https://github.com/influxdb/influxdb) | 32k | 4k | 2026-12-06T04:28:40Z |  Scalable datastore for metrics, events, and real-time analytics. |
+| [youtube/vitess](https://github.com/youtube/vitess) | 21k | 2k | 2026-12-05T14:52:48Z |  vitess provides servers and tools which facilitate scaling of MySQL databases for large scale web services. |
+| [VictoriaMetrics/VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | 18k | 2k | 2026-12-06T02:30:02Z |  fast, resource-effective and scalable open source time series database. May be used as long-term remote storage for Prometheus. Supports PromQL. |
+| [golang-migrate/migrate](https://github.com/golang-migrate/migrate) | 19k | 2k | 2026-12-06T00:50:16Z |  Database migrations. CLI and Golang library. |
+| [dgraph-io/dgraph](https://github.com/dgraph-io/dgraph) | 22k | 2k | 2026-12-05T15:08:57Z |  Scalable, Distributed, Low Latency, High Throughput Graph Database. |
 | [DiceDB/dice](https://github.com/DiceDB/dice) | 11k | 1k | 2026-12-05T00:55:29Z |  An open-source, fast, reactive, in-memory database optimized for modern hardware. Higher throughput and lower median latencies, making it ideal for modern workloads. |
 | [golang/groupcache](https://github.com/golang/groupcache) | 13k | 1k | 2026-12-04T15:42:01Z |  Groupcache is a caching and cache-filling library, intended as a replacement for memcached in many cases. |
-| [dgraph-io/badger](https://github.com/dgraph-io/badger) | 16k | 1k | 2026-12-05T01:40:44Z |  Fast key-value store in Go. |
-| [kyleconroy/sqlc](https://github.com/kyleconroy/sqlc) | 19k | 1k | 2026-12-04T22:28:00Z |  Generate type-safe code from SQL. |
+| [dgraph-io/badger](https://github.com/dgraph-io/badger) | 16k | 1k | 2026-12-06T00:03:15Z |  Fast key-value store in Go. |
+| [kyleconroy/sqlc](https://github.com/kyleconroy/sqlc) | 19k | 1k | 2026-12-06T02:15:39Z |  Generate type-safe code from SQL. |
 | [siddontang/go-mysql](https://github.com/siddontang/go-mysql) | 5k | 1k | 2026-12-04T15:41:05Z |  Go toolset to handle MySQL protocol and replication. |
-| [bytebase/bytebase](https://github.com/bytebase/bytebase) | 15k | 1k | 2026-12-05T02:19:26Z |  Safe database schema change and version control for DevOps teams. |
-| [dolthub/dolt](https://github.com/dolthub/dolt) | 25k | 932 | 2026-12-05T04:09:38Z |  Dolt – It's Git for Data. |
+| [bytebase/bytebase](https://github.com/bytebase/bytebase) | 15k | 1k | 2026-12-05T21:56:41Z |  Safe database schema change and version control for DevOps teams. |
+| [dolthub/dolt](https://github.com/dolthub/dolt) | 25k | 932 | 2026-12-05T22:29:26Z |  Dolt – It's Git for Data. |
 | [sosedoff/pgweb](https://github.com/sosedoff/pgweb) | 10k | 878 | 2026-12-02T17:16:51Z |  Web-based PostgreSQL database browser. |
-| [pressly/goose](https://github.com/pressly/goose) | 12k | 868 | 2026-12-04T16:35:30Z |  Database migration tool. You can manage your database's evolution by creating incremental SQL or Go scripts. |
-| [rqlite/rqlite](https://github.com/rqlite/rqlite) | 18k | 834 | 2026-12-05T01:45:35Z |  The lightweight, distributed, relational database built on SQLite. |
-| [etcd-io/bbolt](https://github.com/etcd-io/bbolt) | 10k | 798 | 2026-12-05T04:22:29Z |  An embedded key/value database for Go. |
+| [pressly/goose](https://github.com/pressly/goose) | 12k | 868 | 2026-12-06T02:28:00Z |  Database migration tool. You can manage your database's evolution by creating incremental SQL or Go scripts. |
+| [rqlite/rqlite](https://github.com/rqlite/rqlite) | 18k | 835 | 2026-12-05T22:36:27Z |  The lightweight, distributed, relational database built on SQLite. |
+| [etcd-io/bbolt](https://github.com/etcd-io/bbolt) | 10k | 800 | 2026-12-05T23:36:03Z |  An embedded key/value database for Go. |
 | [roseduan/rosedb](https://github.com/roseduan/rosedb) | 5k | 643 | 2026-12-04T15:42:34Z |  An embedded k-v database based on LSM+WAL, supports string, list, hash, set, zset. |
 | [allegro/bigcache](https://github.com/allegro/bigcache) | 8k | 624 | 2026-12-04T09:30:58Z |  Efficient key/value cache for gigabytes of data. |
-| [cockroachdb/pebble](https://github.com/cockroachdb/pebble) | 6k | 620 | 2026-12-05T03:40:50Z |  RocksDB/LevelDB inspired key-value database in Go. |
-| [hdt3213/godis](https://github.com/hdt3213/godis) | 4k | 597 | 2026-12-04T15:41:58Z |  A Golang implemented high-performance Redis server and cluster. |
+| [cockroachdb/pebble](https://github.com/cockroachdb/pebble) | 6k | 620 | 2026-12-06T04:15:21Z |  RocksDB/LevelDB inspired key-value database in Go. |
+| [hdt3213/godis](https://github.com/hdt3213/godis) | 4k | 597 | 2026-12-05T10:19:18Z |  A Golang implemented high-performance Redis server and cluster. |
 | [Masterminds/squirrel](https://github.com/Masterminds/squirrel) | 8k | 515 | 2026-12-03T09:23:43Z |  Go library that helps you build SQL queries. |
 | [muesli/cache2go](https://github.com/muesli/cache2go) | 2k | 499 | 2026-12-04T21:24:13Z |  In-memory key:value cache which supports automatic invalidation based on timeouts. |
 | [dgraph-io/ristretto](https://github.com/dgraph-io/ristretto) | 7k | 472 | 2026-11-30T13:12:56Z |  A high performance memory-bound Go cache. |
 | [siddontang/ledisdb](https://github.com/siddontang/ledisdb) | 4k | 434 | 2026-12-03T06:01:49Z |  Ledisdb is a high performance NoSQL like Redis based on LevelDB. |
-| [amacneil/dbmate](https://github.com/amacneil/dbmate) | 8k | 394 | 2026-12-05T00:53:05Z |  A lightweight, framework-agnostic database migration tool. |
-| [ariga/atlas](https://github.com/ariga/atlas) | 9k | 388 | 2026-12-05T01:56:13Z |  A Database Toolkit. A CLI designed to help companies better work with their data. |
-| [codenotary/immudb](https://github.com/codenotary/immudb) | 9k | 385 | 2026-12-05T02:29:18Z |  immudb is a lightweight, high-speed immutable database for systems and applications written in Go. |
+| [amacneil/dbmate](https://github.com/amacneil/dbmate) | 8k | 394 | 2026-12-05T21:05:25Z |  A lightweight, framework-agnostic database migration tool. |
+| [ariga/atlas](https://github.com/ariga/atlas) | 9k | 388 | 2026-12-05T21:36:59Z |  A Database Toolkit. A CLI designed to help companies better work with their data. |
+| [codenotary/immudb](https://github.com/codenotary/immudb) | 9k | 385 | 2026-12-06T00:04:53Z |  immudb is a lightweight, high-speed immutable database for systems and applications written in Go. |
 | [xujiajun/nutsdb](https://github.com/xujiajun/nutsdb) | 4k | 356 | 2026-11-30T00:46:13Z |  Nutsdb is a simple, fast, embeddable, persistent key/value store written in pure Go. It supports fully serializable transactions and many data structures such as list, set, sorted set. |
 | [knq/xo](https://github.com/knq/xo) | 4k | 339 | 2026-12-02T01:29:51Z |  Generate idiomatic Go code for databases based on existing schema definitions or custom queries supporting PostgreSQL, MySQL, SQLite, Oracle, and Microsoft SQL Server. |
-| [prest/prest](https://github.com/prest/prest) | 5k | 329 | 2026-12-02T20:14:06Z |  Simplify and accelerate development, ⚡ instant, realtime, high-performance on any Postgres application, existing or new. |
+| [prest/prest](https://github.com/prest/prest) | 5k | 330 | 2026-12-02T20:14:06Z |  Simplify and accelerate development, ⚡ instant, realtime, high-performance on any Postgres application, existing or new. |
 | [tidwall/buntdb](https://github.com/tidwall/buntdb) | 5k | 324 | 2026-12-03T09:48:23Z |  Fast, embeddable, in-memory key/value database for Go with custom indexing and spatial support. |
 | [rubenv/sql-migrate](https://github.com/rubenv/sql-migrate) | 3k | 293 | 2026-12-04T21:08:07Z |  Database migration tool. Allows embedding migrations into the application using go-bindata. |
 | [lindb/lindb](https://github.com/lindb/lindb) | 3k | 287 | 2026-11-30T13:36:25Z |  LinDB is a scalable, high performance, high availability distributed time series database. |
@@ -217,7 +217,7 @@ Libraries for building and using SQL.
 | [HouzuoGuo/tiedot](https://github.com/HouzuoGuo/tiedot) | 3k | 253 | 2026-11-25T03:22:32Z |  Your NoSQL database powered by Golang. |
 | [gobuffalo/pop](https://github.com/gobuffalo/pop/tree/master/soda) | 2k | 249 | 2026-12-05T02:41:58Z |  Database migration, creation, ORM, etc... for MySQL, PostgreSQL, and SQLite. |
 | [linkedin/goavro](https://github.com/linkedin/goavro) | 1k | 235 | 2026-12-02T12:30:07Z |  A Go package that encodes and decodes Avro data. |
-| [doug-martin/goqu](https://github.com/doug-martin/goqu) | 3k | 227 | 2026-12-03T06:41:00Z |  Idiomatic SQL builder and query library. |
+| [doug-martin/goqu](https://github.com/doug-martin/goqu) | 3k | 226 | 2026-12-03T06:41:00Z |  Idiomatic SQL builder and query library. |
 | [eko/gocache](https://github.com/eko/gocache) | 3k | 223 | 2026-12-04T09:36:35Z |  A complete Go cache library with multiple stores (memory, memcache, redis, ...), chainable, loadable, metrics cache and more. |
 | [go-jet/jet](https://github.com/go-jet/jet) | 4k | 199 | 2026-11-30T17:35:14Z |  Framework for writing type-safe SQL queries in Go, with ability to easily convert database query result into desired arbitrary object structure. |
 | [VictoriaMetrics/fastcache](https://github.com/VictoriaMetrics/fastcache) | 2k | 197 | 2026-11-30T08:17:40Z |  fast thread-safe inmemory cache for big number of entries. Minimizes GC overhead. |
@@ -226,7 +226,7 @@ Libraries for building and using SQL.
 | [jellydator/ttlcache](https://github.com/jellydator/ttlcache) | 1k | 157 | 2026-12-04T11:11:24Z |  An in-memory cache with item expiration and generics. |
 | [HDT3213/rdb](https://github.com/HDT3213/rdb) | 634 | 149 | 2026-11-19T22:23:19Z |  Redis RDB file parser for secondary development and memory analysis. |
 | [CovenantSQL/CovenantSQL](https://github.com/CovenantSQL/CovenantSQL) | 2k | 146 | 2026-12-04T15:29:27Z |  CovenantSQL is a SQL database on blockchain. |
-| [nalgeon/redka](https://github.com/nalgeon/redka) | 5k | 137 | 2026-12-01T15:48:35Z |  Redis re-implemented with SQLite. |
+| [nalgeon/redka](https://github.com/nalgeon/redka) | 5k | 137 | 2026-12-05T12:14:21Z |  Redis re-implemented with SQLite. |
 | [peterbourgon/diskv](https://github.com/peterbourgon/diskv) | 1k | 115 | 2026-11-26T13:40:33Z |  Home-grown disk-backed key-value store. |
 | [go-ozzo/ozzo-dbx](https://github.com/go-ozzo/ozzo-dbx) | 675 | 111 | 2026-11-30T14:53:13Z |  Powerful data retrieval methods as well as DB-agnostic query building capabilities. |
 | [skeema/skeema](https://github.com/skeema/skeema) | 1k | 105 | 2026-12-02T11:32:33Z |  Pure-SQL schema management system for MySQL, with support for sharding and external online schema change tools. |
@@ -239,38 +239,38 @@ Libraries for building and using SQL.
 | [liweiyi88/onedump](https://github.com/liweiyi88/onedump) | 1k | 76 | 2026-11-30T12:34:40Z |  Database backup from different drivers to different destinations with one command and configuration. |
 | [maypok86/otter](https://github.com/maypok86/otter) | 3k | 74 | 2026-12-04T14:27:53Z |  A high performance lockless cache for Go. Many times faster than Ristretto and friends. |
 | [kelindar/column](https://github.com/kelindar/column) | 2k | 71 | 2026-12-05T02:49:56Z |  High-performance, columnar, embeddable in-memory store with bitmap indexing and transactions. |
+| [AfterShip/clickhouse-sql-parser](https://github.com/AfterShip/clickhouse-sql-parser) | 257 | 70 | 2026-11-30T21:01:57Z |  Parser for ClickHouse-dialect SQL that produces a typed AST, with traversal helpers, round-trip formatting, and a CLI. |
 | [ostafen/clover](https://github.com/ostafen/clover) | 835 | 69 | 2026-12-04T10:04:22Z |  A lightweight document-oriented NoSQL database written in pure Golang. |
-| [AfterShip/clickhouse-sql-parser](https://github.com/AfterShip/clickhouse-sql-parser) | 257 | 69 | 2026-11-30T21:01:57Z |  Parser for ClickHouse-dialect SQL that produces a typed AST, with traversal helpers, round-trip formatting, and a CLI. |
 | [couchbase/moss](https://github.com/couchbase/moss) | 1k | 66 | 2026-11-19T19:52:48Z |  Moss is a simple LSM key-value storage engine written in 100% Go. |
 | [orneryd/NornicDB](https://github.com/orneryd/NornicDB) | 936 | 57 | 2026-12-03T15:06:19Z |  High performance graph + vector database (Neo4j and qDrant compatible), focused on low latency graph-rag retreival for AI systems. |
 | [objectbox/objectbox-go](https://github.com/objectbox/objectbox-go) | 1k | 51 | 2026-12-04T12:02:11Z |  High-performance embedded Object Database (NoSQL) with Go API. |
-| [gchaincl/dotsql](https://github.com/gchaincl/dotsql) | 739 | 49 | 2026-11-19T19:24:05Z |  Go library that helps you keep sql files in one place and use them with ease. |
 | [krotik/eliasdb](https://github.com/krotik/eliasdb) | 1k | 49 | 2026-11-30T16:04:17Z |  Dependency-free, transactional graph database with REST API, phrase search and SQL-like query language. |
+| [gchaincl/dotsql](https://github.com/gchaincl/dotsql) | 739 | 49 | 2026-11-19T19:24:05Z |  Go library that helps you keep sql files in one place and use them with ease. |
 | [mgtv-tech/redis-GunYu](https://github.com/mgtv-tech/redis-GunYu) | 310 | 48 | 2026-12-05T00:46:52Z |  Redis data management tool for real-time synchronization, migration, backup, and RDB parsing/restore with cluster and bidirectional sync support. |
 | [EchoVault/EchoVault](https://github.com/EchoVault/EchoVault) | 538 | 47 | 2026-11-28T05:14:24Z |  Embeddable Distributed in-memory data store compatible with Redis clients. |
-| [glebarez/go-sqlite](https://github.com/glebarez/go-sqlite) | 889 | 45 | 2026-12-02T17:59:49Z | – A Pure Golang implemented SQLite driver without CGO. |
+| [glebarez/go-sqlite](https://github.com/glebarez/go-sqlite) | 890 | 45 | 2026-12-05T20:17:38Z | – A Pure Golang implemented SQLite driver without CGO. |
 | [elgris/sqrl](https://github.com/elgris/sqrl) | 285 | 39 | 2026-10-25T03:23:30Z |  SQL query builder, fork of Squirrel with improved performance. |
 | [recoilme/pudge](https://github.com/recoilme/pudge) | 368 | 36 | 2026-11-29T14:09:33Z |  Fast and simple key/value store written using Go's standard library. |
 | [viccon/sturdyc](https://github.com/viccon/sturdyc) | 1k | 35 | 2026-12-04T09:35:54Z |  A caching library with advanced concurrency features designed to make I/O heavy applications robust and highly performant. |
-| [GuiaBolso/darwin](https://github.com/GuiaBolso/darwin) | 151 | 34 | 2026-11-14T00:50:10Z |  Database schema evolution library for Go. |
 | [mgtv-tech/jetcache-go](https://github.com/mgtv-tech/jetcache-go) | 498 | 34 | 2026-12-03T13:13:58Z |  Unified Go cache library supporting multi-level caching. |
+| [GuiaBolso/darwin](https://github.com/GuiaBolso/darwin) | 151 | 34 | 2026-11-14T00:50:10Z |  Database schema evolution library for Go. |
 | [knocknote/octillery](https://github.com/knocknote/octillery) | 201 | 31 | 2026-10-14T22:16:36Z |  Go package for sharding databases ( Supports every ORM or raw SQL ). |
 | [chrislusf/vasto](https://github.com/chrislusf/vasto) | 262 | 30 | 2026-09-24T09:49:40Z |  A distributed high-performance key-value store. On Disk. Eventual consistent. HA. Able to grow or shrink without service interruption. |
 | [Yiling-J/theine-go](https://github.com/Yiling-J/theine-go) | 381 | 26 | 2026-11-13T04:06:26Z |  High performance, near optimal in-memory cache with proactive TTL expiration and generics. |
 | [amit-davidson/LibraDB](https://github.com/amit-davidson/LibraDB) | 202 | 26 | 2026-11-21T22:22:54Z |  LibraDB is a simple database with less than 1000 lines of code for learning. |
 | [elastic/go-freelru](https://github.com/elastic/go-freelru) | 272 | 26 | 2026-11-10T14:07:57Z | A GC-less, fast and generic LRU hashmap library with optional locking, sharding, eviction and expiration. |
 | [lqs/sqlingo](https://github.com/lqs/sqlingo) | 456 | 25 | 2026-11-19T21:10:36Z |  A lightweight DSL to build SQL in Go. |
-| [gatewayd-io/gatewayd](https://github.com/gatewayd-io/gatewayd) | 290 | 24 | 2026-11-27T06:53:29Z |  Cloud-native database gateway and framework for building data-driven applications. Like API gateways, for databases. |
+| [gatewayd-io/gatewayd](https://github.com/gatewayd-io/gatewayd) | 291 | 24 | 2026-12-06T01:31:58Z |  Cloud-native database gateway and framework for building data-driven applications. Like API gateways, for databases. |
 | [fern4lvarez/piladb](https://github.com/fern4lvarez/piladb) | 206 | 23 | 2026-07-06T08:02:11Z |  Lightweight RESTful database engine based on stack data structures. |
 | [faabiosr/cachego](https://github.com/faabiosr/cachego) | 369 | 22 | 2026-11-19T20:10:19Z |  Golang Cache component for multiple drivers. |
 | [rocketlaunchr/dbq](https://github.com/rocketlaunchr/dbq) | 417 | 20 | 2026-12-05T02:53:03Z |  Zero boilerplate database operations for Go. |
 | [xujiajun/godbal](https://github.com/xujiajun/godbal) | 60 | 20 | 2026-05-13T22:34:48Z |  Database Abstraction Layer (dbal) for go. Support SQL builder and get result easily. |
 | [iwanbk/bcache](https://github.com/iwanbk/bcache) | 163 | 20 | 2026-10-28T18:56:22Z |  Eventually consistent distributed in-memory cache Go library. |
 | [robinjoseph08/go-pg-migrations](https://github.com/robinjoseph08/go-pg-migrations) | 87 | 20 | 2026-07-06T09:46:33Z |  A Go package to help write migrations with go-pg/pg. |
+| [Balaji01-4D/pgxcli](https://github.com/Balaji01-4D/pgxcli) | 76 | 19 | 2026-11-23T05:25:21Z |  PostgreSQL CLI client written in Go, inspired by pgcli. |
 | [OrlovEvgeny/go-mcache](https://github.com/OrlovEvgeny/go-mcache) | 107 | 19 | 2026-10-06T11:19:34Z |  Fast in-memory key:value store/cache library. Pointer caches. |
 | [sj14/dbbench](https://github.com/sj14/dbbench) | 117 | 19 | 2026-12-05T02:41:54Z |  Database benchmarking tool with support for several databases and scripts. |
 | [lopezator/migrator](https://github.com/lopezator/migrator) | 179 | 18 | 2026-10-13T01:32:23Z |  Dead simple Go database migration library. |
-| [Balaji01-4D/pgxcli](https://github.com/Balaji01-4D/pgxcli) | 76 | 18 | 2026-11-23T05:25:21Z |  PostgreSQL CLI client written in Go, inspired by pgcli. |
 | [leporo/sqlf](https://github.com/leporo/sqlf) | 189 | 17 | 2026-06-18T08:31:48Z |  Fast SQL query builder. |
 | [arthurkushman/buildsqlx](https://github.com/arthurkushman/buildsqlx) | 185 | 17 | 2026-11-03T15:33:55Z |  Go database query builder library for PostgreSQL. |
 | [ajitpratap0/GoSQLX](https://github.com/ajitpratap0/GoSQLX) | 127 | 16 | 2026-11-15T20:09:32Z |  High-performance SQL parser, formatter, linter, and security scanner with multi-dialect support and WASM playground. |
@@ -342,41 +342,44 @@ Libraries for building and using SQL.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [prometheus/prometheus](https://github.com/prometheus/prometheus) | 68k | 11k | 2026-12-05T04:53:07Z |  Monitoring system and time series database. |
-| [etcd-io/bbolt](https://github.com/etcd-io/bbolt) | 10k | 798 | 2026-12-05T04:22:29Z |  An embedded key/value database for Go. |
-| [pingcap/tidb](https://github.com/pingcap/tidb) | 41k | 6k | 2026-12-05T04:10:35Z |  TiDB is a distributed SQL database. Inspired by the design of Google F1. |
-| [dolthub/dolt](https://github.com/dolthub/dolt) | 25k | 932 | 2026-12-05T04:09:38Z |  Dolt – It's Git for Data. |
-| [cockroachdb/pebble](https://github.com/cockroachdb/pebble) | 6k | 620 | 2026-12-05T03:40:50Z |  RocksDB/LevelDB inspired key-value database in Go. |
-| [milvus-io/milvus](https://github.com/milvus-io/milvus) | 47k | 4k | 2026-12-05T03:24:52Z |  Milvus is a vector database for embedding management, analytics and search. |
+| [influxdb/influxdb](https://github.com/influxdb/influxdb) | 32k | 4k | 2026-12-06T04:28:40Z |  Scalable datastore for metrics, events, and real-time analytics. |
+| [google/leveldb](https://github.com/google/leveldb) | 40k | 8k | 2026-12-06T04:21:48Z | key/value database in Go. |
+| [cockroachdb/pebble](https://github.com/cockroachdb/pebble) | 6k | 620 | 2026-12-06T04:15:21Z |  RocksDB/LevelDB inspired key-value database in Go. |
+| [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) | 33k | 4k | 2026-12-06T04:12:17Z |  Scalable, Geo-Replicated, Transactional Datastore. |
+| [pingcap/tidb](https://github.com/pingcap/tidb) | 41k | 6k | 2026-12-06T04:12:13Z |  TiDB is a distributed SQL database. Inspired by the design of Google F1. |
+| [milvus-io/milvus](https://github.com/milvus-io/milvus) | 47k | 4k | 2026-12-06T02:41:02Z |  Milvus is a vector database for embedding management, analytics and search. |
+| [VictoriaMetrics/VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | 18k | 2k | 2026-12-06T02:30:02Z |  fast, resource-effective and scalable open source time series database. May be used as long-term remote storage for Prometheus. Supports PromQL. |
+| [pressly/goose](https://github.com/pressly/goose) | 12k | 868 | 2026-12-06T02:28:00Z |  Database migration tool. You can manage your database's evolution by creating incremental SQL or Go scripts. |
+| [kyleconroy/sqlc](https://github.com/kyleconroy/sqlc) | 19k | 1k | 2026-12-06T02:15:39Z |  Generate type-safe code from SQL. |
+| [gatewayd-io/gatewayd](https://github.com/gatewayd-io/gatewayd) | 291 | 24 | 2026-12-06T01:31:58Z |  Cloud-native database gateway and framework for building data-driven applications. Like API gateways, for databases. |
+| [prometheus/prometheus](https://github.com/prometheus/prometheus) | 68k | 11k | 2026-12-06T01:22:31Z |  Monitoring system and time series database. |
+| [golang-migrate/migrate](https://github.com/golang-migrate/migrate) | 19k | 2k | 2026-12-06T00:50:16Z |  Database migrations. CLI and Golang library. |
+| [codenotary/immudb](https://github.com/codenotary/immudb) | 9k | 385 | 2026-12-06T00:04:53Z |  immudb is a lightweight, high-speed immutable database for systems and applications written in Go. |
+| [dgraph-io/badger](https://github.com/dgraph-io/badger) | 16k | 1k | 2026-12-06T00:03:15Z |  Fast key-value store in Go. |
+| [etcd-io/bbolt](https://github.com/etcd-io/bbolt) | 10k | 800 | 2026-12-05T23:36:03Z |  An embedded key/value database for Go. |
+| [rqlite/rqlite](https://github.com/rqlite/rqlite) | 18k | 835 | 2026-12-05T22:36:27Z |  The lightweight, distributed, relational database built on SQLite. |
+| [dolthub/dolt](https://github.com/dolthub/dolt) | 25k | 932 | 2026-12-05T22:29:26Z |  Dolt – It's Git for Data. |
+| [bytebase/bytebase](https://github.com/bytebase/bytebase) | 15k | 1k | 2026-12-05T21:56:41Z |  Safe database schema change and version control for DevOps teams. |
+| [ariga/atlas](https://github.com/ariga/atlas) | 9k | 388 | 2026-12-05T21:36:59Z |  A Database Toolkit. A CLI designed to help companies better work with their data. |
+| [amacneil/dbmate](https://github.com/amacneil/dbmate) | 8k | 394 | 2026-12-05T21:05:25Z |  A lightweight, framework-agnostic database migration tool. |
+| [glebarez/go-sqlite](https://github.com/glebarez/go-sqlite) | 890 | 45 | 2026-12-05T20:17:38Z | – A Pure Golang implemented SQLite driver without CGO. |
+| [dgraph-io/dgraph](https://github.com/dgraph-io/dgraph) | 22k | 2k | 2026-12-05T15:08:57Z |  Scalable, Distributed, Low Latency, High Throughput Graph Database. |
+| [youtube/vitess](https://github.com/youtube/vitess) | 21k | 2k | 2026-12-05T14:52:48Z |  vitess provides servers and tools which facilitate scaling of MySQL databases for large scale web services. |
+| [nalgeon/redka](https://github.com/nalgeon/redka) | 5k | 137 | 2026-12-05T12:14:21Z |  Redis re-implemented with SQLite. |
+| [hdt3213/godis](https://github.com/hdt3213/godis) | 4k | 597 | 2026-12-05T10:19:18Z |  A Golang implemented high-performance Redis server and cluster. |
 | [rocketlaunchr/dbq](https://github.com/rocketlaunchr/dbq) | 417 | 20 | 2026-12-05T02:53:03Z |  Zero boilerplate database operations for Go. |
 | [kelindar/column](https://github.com/kelindar/column) | 2k | 71 | 2026-12-05T02:49:56Z |  High-performance, columnar, embeddable in-memory store with bitmap indexing and transactions. |
-| [VictoriaMetrics/VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | 18k | 2k | 2026-12-05T02:49:54Z |  fast, resource-effective and scalable open source time series database. May be used as long-term remote storage for Prometheus. Supports PromQL. |
 | [cybertec-postgresql/pg_timetable](https://github.com/cybertec-postgresql/pg_timetable) | 1k | 77 | 2026-12-05T02:44:22Z |  Advanced scheduling for PostgreSQL. |
 | [gobuffalo/pop](https://github.com/gobuffalo/pop/tree/master/soda) | 2k | 249 | 2026-12-05T02:41:58Z |  Database migration, creation, ORM, etc... for MySQL, PostgreSQL, and SQLite. |
 | [sj14/dbbench](https://github.com/sj14/dbbench) | 117 | 19 | 2026-12-05T02:41:54Z |  Database benchmarking tool with support for several databases and scripts. |
-| [codenotary/immudb](https://github.com/codenotary/immudb) | 9k | 385 | 2026-12-05T02:29:18Z |  immudb is a lightweight, high-speed immutable database for systems and applications written in Go. |
-| [bytebase/bytebase](https://github.com/bytebase/bytebase) | 15k | 1k | 2026-12-05T02:19:26Z |  Safe database schema change and version control for DevOps teams. |
 | [paranoidguy/databunker](https://github.com/paranoidguy/databunker) | 1k | 104 | 2026-12-05T02:09:12Z |  Personally identifiable information (PII) storage service built to comply with GDPR and CCPA. |
-| [google/leveldb](https://github.com/google/leveldb) | 40k | 8k | 2026-12-05T02:07:52Z | key/value database in Go. |
-| [ariga/atlas](https://github.com/ariga/atlas) | 9k | 388 | 2026-12-05T01:56:13Z |  A Database Toolkit. A CLI designed to help companies better work with their data. |
-| [rqlite/rqlite](https://github.com/rqlite/rqlite) | 18k | 834 | 2026-12-05T01:45:35Z |  The lightweight, distributed, relational database built on SQLite. |
-| [dgraph-io/badger](https://github.com/dgraph-io/badger) | 16k | 1k | 2026-12-05T01:40:44Z |  Fast key-value store in Go. |
-| [golang-migrate/migrate](https://github.com/golang-migrate/migrate) | 19k | 2k | 2026-12-05T01:13:58Z |  Database migrations. CLI and Golang library. |
 | [DiceDB/dice](https://github.com/DiceDB/dice) | 11k | 1k | 2026-12-05T00:55:29Z |  An open-source, fast, reactive, in-memory database optimized for modern hardware. Higher throughput and lower median latencies, making it ideal for modern workloads. |
-| [amacneil/dbmate](https://github.com/amacneil/dbmate) | 8k | 394 | 2026-12-05T00:53:05Z |  A lightweight, framework-agnostic database migration tool. |
-| [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) | 33k | 4k | 2026-12-05T00:49:43Z |  Scalable, Geo-Replicated, Transactional Datastore. |
 | [mgtv-tech/redis-GunYu](https://github.com/mgtv-tech/redis-GunYu) | 310 | 48 | 2026-12-05T00:46:52Z |  Redis data management tool for real-time synchronization, migration, backup, and RDB parsing/restore with cluster and bidirectional sync support. |
 | [pgrwl/pgrwl](https://github.com/pgrwl/pgrwl) | 186 | 11 | 2026-12-05T00:35:50Z |  Cloud-native continuous backup for PostgreSQL. |
-| [youtube/vitess](https://github.com/youtube/vitess) | 21k | 2k | 2026-12-05T00:05:18Z |  vitess provides servers and tools which facilitate scaling of MySQL databases for large scale web services. |
-| [kyleconroy/sqlc](https://github.com/kyleconroy/sqlc) | 19k | 1k | 2026-12-04T22:28:00Z |  Generate type-safe code from SQL. |
-| [influxdb/influxdb](https://github.com/influxdb/influxdb) | 32k | 4k | 2026-12-04T22:03:53Z |  Scalable datastore for metrics, events, and real-time analytics. |
 | [muesli/cache2go](https://github.com/muesli/cache2go) | 2k | 499 | 2026-12-04T21:24:13Z |  In-memory key:value cache which supports automatic invalidation based on timeouts. |
 | [rubenv/sql-migrate](https://github.com/rubenv/sql-migrate) | 3k | 293 | 2026-12-04T21:08:07Z |  Database migration tool. Allows embedding migrations into the application using go-bindata. |
-| [dgraph-io/dgraph](https://github.com/dgraph-io/dgraph) | 22k | 2k | 2026-12-04T19:08:13Z |  Scalable, Distributed, Low Latency, High Throughput Graph Database. |
-| [pressly/goose](https://github.com/pressly/goose) | 12k | 868 | 2026-12-04T16:35:30Z |  Database migration tool. You can manage your database's evolution by creating incremental SQL or Go scripts. |
 | [roseduan/rosedb](https://github.com/roseduan/rosedb) | 5k | 643 | 2026-12-04T15:42:34Z |  An embedded k-v database based on LSM+WAL, supports string, list, hash, set, zset. |
 | [golang/groupcache](https://github.com/golang/groupcache) | 13k | 1k | 2026-12-04T15:42:01Z |  Groupcache is a caching and cache-filling library, intended as a replacement for memcached in many cases. |
-| [hdt3213/godis](https://github.com/hdt3213/godis) | 4k | 597 | 2026-12-04T15:41:58Z |  A Golang implemented high-performance Redis server and cluster. |
 | [siddontang/go-mysql](https://github.com/siddontang/go-mysql) | 5k | 1k | 2026-12-04T15:41:05Z |  Go toolset to handle MySQL protocol and replication. |
 | [CovenantSQL/CovenantSQL](https://github.com/CovenantSQL/CovenantSQL) | 2k | 146 | 2026-12-04T15:29:27Z |  CovenantSQL is a SQL database on blockchain. |
 | [maypok86/otter](https://github.com/maypok86/otter) | 3k | 74 | 2026-12-04T14:27:53Z |  A high performance lockless cache for Go. Many times faster than Ristretto and friends. |
@@ -395,17 +398,15 @@ Libraries for building and using SQL.
 | [tidwall/buntdb](https://github.com/tidwall/buntdb) | 5k | 324 | 2026-12-03T09:48:23Z |  Fast, embeddable, in-memory key/value database for Go with custom indexing and spatial support. |
 | [Masterminds/squirrel](https://github.com/Masterminds/squirrel) | 8k | 515 | 2026-12-03T09:23:43Z |  Go library that helps you build SQL queries. |
 | [kazhuravlev/database-gateway](https://github.com/kazhuravlev/database-gateway) | 40 | 2 | 2026-12-03T08:58:20Z |  Running SQL in production with ACLs, logs, and shared links. |
-| [doug-martin/goqu](https://github.com/doug-martin/goqu) | 3k | 227 | 2026-12-03T06:41:00Z |  Idiomatic SQL builder and query library. |
+| [doug-martin/goqu](https://github.com/doug-martin/goqu) | 3k | 226 | 2026-12-03T06:41:00Z |  Idiomatic SQL builder and query library. |
 | [siddontang/ledisdb](https://github.com/siddontang/ledisdb) | 4k | 434 | 2026-12-03T06:01:49Z |  Ledisdb is a high performance NoSQL like Redis based on LevelDB. |
 | [qyiun666/MemHop](https://github.com/qyiun666/MemHop) | 28 | 6 | 2026-12-03T02:21:47Z |  Embedded cognitive memory database for AI agents. Six-layer architecture (L0-L5), Dream consolidation pipeline, three-channel RRF retrieval (BM25 + f16 vector + entity), single .meh file, pure Go, zero infrastructure. |
-| [prest/prest](https://github.com/prest/prest) | 5k | 329 | 2026-12-02T20:14:06Z |  Simplify and accelerate development, ⚡ instant, realtime, high-performance on any Postgres application, existing or new. |
-| [glebarez/go-sqlite](https://github.com/glebarez/go-sqlite) | 889 | 45 | 2026-12-02T17:59:49Z | – A Pure Golang implemented SQLite driver without CGO. |
+| [prest/prest](https://github.com/prest/prest) | 5k | 330 | 2026-12-02T20:14:06Z |  Simplify and accelerate development, ⚡ instant, realtime, high-performance on any Postgres application, existing or new. |
 | [sosedoff/pgweb](https://github.com/sosedoff/pgweb) | 10k | 878 | 2026-12-02T17:16:51Z |  Web-based PostgreSQL database browser. |
 | [linkedin/goavro](https://github.com/linkedin/goavro) | 1k | 235 | 2026-12-02T12:30:07Z |  A Go package that encodes and decodes Avro data. |
 | [skeema/skeema](https://github.com/skeema/skeema) | 1k | 105 | 2026-12-02T11:32:33Z |  Pure-SQL schema management system for MySQL, with support for sharding and external online schema change tools. |
 | [knq/xo](https://github.com/knq/xo) | 4k | 339 | 2026-12-02T01:29:51Z |  Generate idiomatic Go code for databases based on existing schema definitions or custom queries supporting PostgreSQL, MySQL, SQLite, Oracle, and Microsoft SQL Server. |
-| [nalgeon/redka](https://github.com/nalgeon/redka) | 5k | 137 | 2026-12-01T15:48:35Z |  Redis re-implemented with SQLite. |
-| [AfterShip/clickhouse-sql-parser](https://github.com/AfterShip/clickhouse-sql-parser) | 257 | 69 | 2026-11-30T21:01:57Z |  Parser for ClickHouse-dialect SQL that produces a typed AST, with traversal helpers, round-trip formatting, and a CLI. |
+| [AfterShip/clickhouse-sql-parser](https://github.com/AfterShip/clickhouse-sql-parser) | 257 | 70 | 2026-11-30T21:01:57Z |  Parser for ClickHouse-dialect SQL that produces a typed AST, with traversal helpers, round-trip formatting, and a CLI. |
 | [go-jet/jet](https://github.com/go-jet/jet) | 4k | 199 | 2026-11-30T17:35:14Z |  Framework for writing type-safe SQL queries in Go, with ability to easily convert database query result into desired arbitrary object structure. |
 | [krotik/eliasdb](https://github.com/krotik/eliasdb) | 1k | 49 | 2026-11-30T16:04:17Z |  Dependency-free, transactional graph database with REST API, phrase search and SQL-like query language. |
 | [go-ozzo/ozzo-dbx](https://github.com/go-ozzo/ozzo-dbx) | 675 | 111 | 2026-11-30T14:53:13Z |  Powerful data retrieval methods as well as DB-agnostic query building capabilities. |
@@ -418,14 +419,13 @@ Libraries for building and using SQL.
 | [recoilme/pudge](https://github.com/recoilme/pudge) | 368 | 36 | 2026-11-29T14:09:33Z |  Fast and simple key/value store written using Go's standard library. |
 | [go-gormigrate/gormigrate](https://github.com/go-gormigrate/gormigrate) | 1k | 101 | 2026-11-28T13:59:43Z |  Database schema migration helper for Gorm ORM. |
 | [EchoVault/EchoVault](https://github.com/EchoVault/EchoVault) | 538 | 47 | 2026-11-28T05:14:24Z |  Embeddable Distributed in-memory data store compatible with Redis clients. |
-| [gatewayd-io/gatewayd](https://github.com/gatewayd-io/gatewayd) | 290 | 24 | 2026-11-27T06:53:29Z |  Cloud-native database gateway and framework for building data-driven applications. Like API gateways, for databases. |
 | [peterbourgon/diskv](https://github.com/peterbourgon/diskv) | 1k | 115 | 2026-11-26T13:40:33Z |  Home-grown disk-backed key-value store. |
 | [bluele/gcache](https://github.com/bluele/gcache) | 3k | 287 | 2026-11-26T00:41:14Z |  Cache library with support for expirable Cache, LFU, LRU and ARC. |
 | [bartventer/gorm-multitenancy](https://github.com/bartventer/gorm-multitenancy) | 89 | 9 | 2026-11-25T22:09:56Z |  Multi-tenancy support for GORM managed databases. |
 | [HouzuoGuo/tiedot](https://github.com/HouzuoGuo/tiedot) | 3k | 253 | 2026-11-25T03:22:32Z |  Your NoSQL database powered by Golang. |
 | [flower-corp/lotusdb](https://github.com/flower-corp/lotusdb) | 2k | 187 | 2026-11-24T10:28:46Z |  Fast k/v database compatible with lsm and b+tree. |
 | [nullism/bqb](https://github.com/nullism/bqb) | 196 | 12 | 2026-11-23T19:44:30Z |  Lightweight and easy to learn query builder. |
-| [Balaji01-4D/pgxcli](https://github.com/Balaji01-4D/pgxcli) | 76 | 18 | 2026-11-23T05:25:21Z |  PostgreSQL CLI client written in Go, inspired by pgcli. |
+| [Balaji01-4D/pgxcli](https://github.com/Balaji01-4D/pgxcli) | 76 | 19 | 2026-11-23T05:25:21Z |  PostgreSQL CLI client written in Go, inspired by pgcli. |
 | [Vertamedia/chproxy](https://github.com/Vertamedia/chproxy) | 1k | 285 | 2026-11-21T22:26:50Z |  HTTP proxy for ClickHouse database. |
 | [amit-davidson/LibraDB](https://github.com/amit-davidson/LibraDB) | 202 | 26 | 2026-11-21T22:22:54Z |  LibraDB is a simple database with less than 1000 lines of code for learning. |
 | [oracle/coherence-go-client](https://github.com/oracle/coherence-go-client) | 14 | 7 | 2026-11-21T15:10:20Z |  Full implementation of Oracle Coherence cache API for Go applications using gRPC as network transport. |

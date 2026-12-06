@@ -6,9 +6,9 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [MariaLetta/free-gophers-pack](https://github.com/MariaLetta/free-gophers-pack) | 4k | 224 | 2026-12-04T13:18:01Z |  Gopher graphics pack by Maria Letta with illustrations and emotional characters in vector and raster. |
-| [egonelbre/gophers](https://github.com/egonelbre/gophers) | 4k | 181 | 2026-12-05T03:25:56Z |  Free gophers. |
-| [ashleymcnamara/gophers](https://github.com/ashleymcnamara/gophers) | 3k | 141 | 2026-11-30T16:27:26Z |  Gopher artworks by Ashley McNamara. |
+| [MariaLetta/free-gophers-pack](https://github.com/MariaLetta/free-gophers-pack) | 4k | 224 | 2026-12-05T10:41:29Z |  Gopher graphics pack by Maria Letta with illustrations and emotional characters in vector and raster. |
+| [egonelbre/gophers](https://github.com/egonelbre/gophers) | 4k | 181 | 2026-12-05T17:03:46Z |  Free gophers. |
+| [ashleymcnamara/gophers](https://github.com/ashleymcnamara/gophers) | 3k | 141 | 2026-12-05T09:22:15Z |  Gopher artworks by Ashley McNamara. |
 | [matryer/gopherize.me](https://github.com/matryer/gopherize.me) | 759 | 57 | 2026-11-19T20:18:59Z |  Gopherize yourself. |
 | [shalakhin/gophericons](https://github.com/shalakhin/gophericons) | 628 | 29 | 2026-11-19T19:41:24Z |  |
 | [tenntenn/gopher-stickers](https://github.com/tenntenn/gopher-stickers) | 605 | 32 | 2026-12-03T11:01:08Z |  |
@@ -22,9 +22,9 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [MariaLetta/free-gophers-pack](https://github.com/MariaLetta/free-gophers-pack) | 4k | 224 | 2026-12-04T13:18:01Z |  Gopher graphics pack by Maria Letta with illustrations and emotional characters in vector and raster. |
-| [egonelbre/gophers](https://github.com/egonelbre/gophers) | 4k | 181 | 2026-12-05T03:25:56Z |  Free gophers. |
-| [ashleymcnamara/gophers](https://github.com/ashleymcnamara/gophers) | 3k | 141 | 2026-11-30T16:27:26Z |  Gopher artworks by Ashley McNamara. |
+| [MariaLetta/free-gophers-pack](https://github.com/MariaLetta/free-gophers-pack) | 4k | 224 | 2026-12-05T10:41:29Z |  Gopher graphics pack by Maria Letta with illustrations and emotional characters in vector and raster. |
+| [egonelbre/gophers](https://github.com/egonelbre/gophers) | 4k | 181 | 2026-12-05T17:03:46Z |  Free gophers. |
+| [ashleymcnamara/gophers](https://github.com/ashleymcnamara/gophers) | 3k | 141 | 2026-12-05T09:22:15Z |  Gopher artworks by Ashley McNamara. |
 | [matryer/gopherize.me](https://github.com/matryer/gopherize.me) | 759 | 57 | 2026-11-19T20:18:59Z |  Gopherize yourself. |
 | [tenntenn/gopher-stickers](https://github.com/tenntenn/gopher-stickers) | 605 | 32 | 2026-12-03T11:01:08Z |  |
 | [shalakhin/gophericons](https://github.com/shalakhin/gophericons) | 628 | 29 | 2026-11-19T19:41:24Z |  |
@@ -38,10 +38,10 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [egonelbre/gophers](https://github.com/egonelbre/gophers) | 4k | 181 | 2026-12-05T03:25:56Z |  Free gophers. |
-| [MariaLetta/free-gophers-pack](https://github.com/MariaLetta/free-gophers-pack) | 4k | 224 | 2026-12-04T13:18:01Z |  Gopher graphics pack by Maria Letta with illustrations and emotional characters in vector and raster. |
+| [egonelbre/gophers](https://github.com/egonelbre/gophers) | 4k | 181 | 2026-12-05T17:03:46Z |  Free gophers. |
+| [MariaLetta/free-gophers-pack](https://github.com/MariaLetta/free-gophers-pack) | 4k | 224 | 2026-12-05T10:41:29Z |  Gopher graphics pack by Maria Letta with illustrations and emotional characters in vector and raster. |
+| [ashleymcnamara/gophers](https://github.com/ashleymcnamara/gophers) | 3k | 141 | 2026-12-05T09:22:15Z |  Gopher artworks by Ashley McNamara. |
 | [tenntenn/gopher-stickers](https://github.com/tenntenn/gopher-stickers) | 605 | 32 | 2026-12-03T11:01:08Z |  |
-| [ashleymcnamara/gophers](https://github.com/ashleymcnamara/gophers) | 3k | 141 | 2026-11-30T16:27:26Z |  Gopher artworks by Ashley McNamara. |
 | [matryer/gopherize.me](https://github.com/matryer/gopherize.me) | 759 | 57 | 2026-11-19T20:18:59Z |  Gopherize yourself. |
 | [shalakhin/gophericons](https://github.com/shalakhin/gophericons) | 628 | 29 | 2026-11-19T19:41:24Z |  |
 | [GolangUA/gopher-logos](https://github.com/GolangUA/gopher-logos) | 142 | 13 | 2026-10-05T04:54:53Z |  adorable gopher logos. |

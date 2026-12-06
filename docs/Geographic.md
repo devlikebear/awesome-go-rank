@@ -7,7 +7,7 @@ Geographic tools and servers
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
 | [tidwall/tile38](https://github.com/tidwall/tile38) | 10k | 627 | 2026-12-05T03:34:13Z |  Geolocation DB with spatial index and realtime geofencing. |
-| [golang/geo](https://github.com/golang/geo) | 2k | 203 | 2026-11-10T03:37:07Z |  S2 geometry library in Go. |
+| [golang/geo](https://github.com/golang/geo) | 2k | 203 | 2026-12-05T07:52:31Z |  S2 geometry library in Go. |
 | [consbio/mbtileserver](https://github.com/consbio/mbtileserver) | 796 | 121 | 2026-11-30T05:42:12Z |  A simple Go-based server for map tiles stored in mbtiles format. |
 | [spatial-go/geoos](https://github.com/spatial-go/geoos) | 532 | 108 | 2026-11-19T22:10:10Z |  A library provides spatial data and geometric algorithms. |
 | [paulmach/osm](https://github.com/paulmach/osm) | 471 | 58 | 2026-11-26T02:03:50Z |  Library for reading, writing and working with OpenStreetMap data and APIs. |
@@ -30,7 +30,7 @@ Geographic tools and servers
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
 | [tidwall/tile38](https://github.com/tidwall/tile38) | 10k | 627 | 2026-12-05T03:34:13Z |  Geolocation DB with spatial index and realtime geofencing. |
-| [golang/geo](https://github.com/golang/geo) | 2k | 203 | 2026-11-10T03:37:07Z |  S2 geometry library in Go. |
+| [golang/geo](https://github.com/golang/geo) | 2k | 203 | 2026-12-05T07:52:31Z |  S2 geometry library in Go. |
 | [consbio/mbtileserver](https://github.com/consbio/mbtileserver) | 796 | 121 | 2026-11-30T05:42:12Z |  A simple Go-based server for map tiles stored in mbtiles format. |
 | [spatial-go/geoos](https://github.com/spatial-go/geoos) | 532 | 108 | 2026-11-19T22:10:10Z |  A library provides spatial data and geometric algorithms. |
 | [uber/h3-go](https://github.com/uber/h3-go) | 462 | 75 | 2026-12-02T07:01:33Z |  Go bindings for H3, a hierarchical hexagonal geospatial indexing system. |
@@ -52,6 +52,7 @@ Geographic tools and servers
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [golang/geo](https://github.com/golang/geo) | 2k | 203 | 2026-12-05T07:52:31Z |  S2 geometry library in Go. |
 | [tidwall/tile38](https://github.com/tidwall/tile38) | 10k | 627 | 2026-12-05T03:34:13Z |  Geolocation DB with spatial index and realtime geofencing. |
 | [wroge/wgs84](https://github.com/wroge/wgs84) | 142 | 21 | 2026-12-04T06:24:17Z |  Library for Coordinate Conversion and Transformation (ETRS89, OSGB36, NAD83, RGF93, Web Mercator, UTM). |
 | [uber/h3-go](https://github.com/uber/h3-go) | 462 | 75 | 2026-12-02T07:01:33Z |  Go bindings for H3, a hierarchical hexagonal geospatial indexing system. |
@@ -61,7 +62,6 @@ Geographic tools and servers
 | [paulmach/osm](https://github.com/paulmach/osm) | 471 | 58 | 2026-11-26T02:03:50Z |  Library for reading, writing and working with OpenStreetMap data and APIs. |
 | [spatial-go/geoos](https://github.com/spatial-go/geoos) | 532 | 108 | 2026-11-19T22:10:10Z |  A library provides spatial data and geometric algorithms. |
 | [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) | 176 | 33 | 2026-11-13T05:46:38Z |  simplesfeatures is a 2D geometry library that provides Go types that model geometries, as well as algorithms that operate on them. |
-| [golang/geo](https://github.com/golang/geo) | 2k | 203 | 2026-11-10T03:37:07Z |  S2 geometry library in Go. |
 | [AlexG695/geo-engine-go](https://github.com/AlexG695/geo-engine-go) | 0 | 0 | 2026-10-11T22:05:33Z |  Official Go SDK for GeoEngine, offering high-performance geospatial data ingestion with single-digit millisecond latency. |
 | [hishamkaram/gismanager](https://github.com/hishamkaram/gismanager) | 54 | 10 | 2026-08-04T09:24:28Z |  Publish Your GIS Data(Vector Data) to PostGIS and Geoserver. |
 | [hishamkaram/geoserver](https://github.com/hishamkaram/geoserver) | 94 | 22 | 2026-07-27T06:00:10Z |  geoserver Is a Go Package For Manipulating a GeoServer Instance via the GeoServer REST API. |
