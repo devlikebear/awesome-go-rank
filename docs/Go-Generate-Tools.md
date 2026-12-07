@@ -6,7 +6,7 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [cweill/gotests](https://github.com/cweill/gotests) | 5k | 355 | 2026-12-05T15:23:21Z |  Generate Go tests from your source code. |
+| [cweill/gotests](https://github.com/cweill/gotests) | 5k | 355 | 2026-12-07T03:00:24Z |  Generate Go tests from your source code. |
 | [xuri/xgen](https://github.com/xuri/xgen) | 426 | 109 | 2026-11-22T02:33:09Z |  XSD (XML Schema Definition) parser and Go/C/Java/Rust/TypeScript code generator. |
 | [DylanMeeus/hasgo](https://github.com/DylanMeeus/hasgo) | 144 | 11 | 2026-02-26T11:34:51Z |  Generate Haskell inspired functions for your slices. |
 | [Parquery/gocontracts](https://github.com/Parquery/gocontracts) | 119 | 12 | 2026-09-24T09:50:29Z |  brings design-by-contract to Go by synchronizing the code with the documentation. |
@@ -23,7 +23,7 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [cweill/gotests](https://github.com/cweill/gotests) | 5k | 355 | 2026-12-05T15:23:21Z |  Generate Go tests from your source code. |
+| [cweill/gotests](https://github.com/cweill/gotests) | 5k | 355 | 2026-12-07T03:00:24Z |  Generate Go tests from your source code. |
 | [xuri/xgen](https://github.com/xuri/xgen) | 426 | 109 | 2026-11-22T02:33:09Z |  XSD (XML Schema Definition) parser and Go/C/Java/Rust/TypeScript code generator. |
 | [kazhuravlev/options-gen](https://github.com/kazhuravlev/options-gen) | 111 | 13 | 2026-12-03T08:41:14Z |  Functional options described by Dave Cheney's post "Functional options for friendly APIs". |
 | [Parquery/gocontracts](https://github.com/Parquery/gocontracts) | 119 | 12 | 2026-09-24T09:50:29Z |  brings design-by-contract to Go by synchronizing the code with the documentation. |
@@ -40,7 +40,7 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [cweill/gotests](https://github.com/cweill/gotests) | 5k | 355 | 2026-12-05T15:23:21Z |  Generate Go tests from your source code. |
+| [cweill/gotests](https://github.com/cweill/gotests) | 5k | 355 | 2026-12-07T03:00:24Z |  Generate Go tests from your source code. |
 | [bouk/gonerics](https://github.com/bouk/gonerics) | 111 | 8 | 2026-12-04T09:00:52Z |  Idiomatic Generics in Go. |
 | [kazhuravlev/options-gen](https://github.com/kazhuravlev/options-gen) | 111 | 13 | 2026-12-03T08:41:14Z |  Functional options described by Dave Cheney's post "Functional options for friendly APIs". |
 | [xuri/xgen](https://github.com/xuri/xgen) | 426 | 109 | 2026-11-22T02:33:09Z |  XSD (XML Schema Definition) parser and Go/C/Java/Rust/TypeScript code generator. |
