@@ -6,14 +6,14 @@ Libraries for working with human languages.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [fxsjy/jieba](https://github.com/fxsjy/jieba) | 35k | 7k | 2026-12-06T17:58:18Z | which a Chinese word splitting algorithm. |
+| [fxsjy/jieba](https://github.com/fxsjy/jieba) | 35k | 7k | 2026-12-08T08:18:45Z | which a Chinese word splitting algorithm. |
 | [cjhutto/vaderSentiment](https://github.com/cjhutto/vaderSentiment) | 5k | 1k | 2026-12-05T23:10:26Z | . |
-| [nicksnyder/go-i18n](https://github.com/nicksnyder/go-i18n/) | 4k | 286 | 2026-12-03T05:25:02Z |  Package and an accompanying tool to work with localized text. |
-| [go-ego/gse](https://github.com/go-ego/gse) | 3k | 233 | 2026-12-05T06:38:05Z |  Go efficient text segmentation; support english, chinese, japanese and other. |
+| [nicksnyder/go-i18n](https://github.com/nicksnyder/go-i18n/) | 4k | 286 | 2026-12-07T15:24:02Z |  Package and an accompanying tool to work with localized text. |
+| [go-ego/gse](https://github.com/go-ego/gse) | 3k | 233 | 2026-12-08T05:59:57Z |  Go efficient text segmentation; support english, chinese, japanese and other. |
 | [nlpodyssey/spago](https://github.com/nlpodyssey/spago) | 2k | 88 | 2026-11-23T05:46:46Z |  Self-contained Machine Learning and Natural Language Processing library in Go. |
 | [mozillazg/go-pinyin](https://github.com/mozillazg/go-pinyin) | 2k | 208 | 2026-12-07T04:35:33Z |  CN Hanzi to Hanyu Pinyin converter. |
 | [pemistahl/lingua-go](https://github.com/pemistahl/lingua-go) | 1k | 81 | 2026-11-29T19:18:16Z |  An accurate natural language detection library, suitable for long and short text alike. Supports detecting multiple languages in mixed-language text. |
-| [gosimple/slug](https://github.com/gosimple/slug) | 1k | 116 | 2026-11-19T02:06:50Z |  URL-friendly slugify with multiple languages support. |
+| [gosimple/slug](https://github.com/gosimple/slug) | 1k | 116 | 2026-12-07T19:04:24Z |  URL-friendly slugify with multiple languages support. |
 | [ikawaha/kagome](https://github.com/ikawaha/kagome) | 990 | 61 | 2026-12-04T23:22:20Z |  JP morphological analyzer written in pure Go. |
 | [abadojack/whatlanggo](https://github.com/abadojack/whatlanggo) | 698 | 66 | 2026-11-26T07:06:53Z |  Natural language detection package for Go. Supports 84 languages and 24 scripts (writing systems e.g. Latin, Cyrillic, etc). |
 | [leonelquinteros/gotext](https://github.com/leonelquinteros/gotext) | 515 | 70 | 2026-12-01T06:35:43Z |  GNU gettext utilities for Go. |
@@ -59,12 +59,12 @@ Libraries for working with human languages.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [fxsjy/jieba](https://github.com/fxsjy/jieba) | 35k | 7k | 2026-12-06T17:58:18Z | which a Chinese word splitting algorithm. |
+| [fxsjy/jieba](https://github.com/fxsjy/jieba) | 35k | 7k | 2026-12-08T08:18:45Z | which a Chinese word splitting algorithm. |
 | [cjhutto/vaderSentiment](https://github.com/cjhutto/vaderSentiment) | 5k | 1k | 2026-12-05T23:10:26Z | . |
-| [nicksnyder/go-i18n](https://github.com/nicksnyder/go-i18n/) | 4k | 286 | 2026-12-03T05:25:02Z |  Package and an accompanying tool to work with localized text. |
-| [go-ego/gse](https://github.com/go-ego/gse) | 3k | 233 | 2026-12-05T06:38:05Z |  Go efficient text segmentation; support english, chinese, japanese and other. |
+| [nicksnyder/go-i18n](https://github.com/nicksnyder/go-i18n/) | 4k | 286 | 2026-12-07T15:24:02Z |  Package and an accompanying tool to work with localized text. |
+| [go-ego/gse](https://github.com/go-ego/gse) | 3k | 233 | 2026-12-08T05:59:57Z |  Go efficient text segmentation; support english, chinese, japanese and other. |
 | [mozillazg/go-pinyin](https://github.com/mozillazg/go-pinyin) | 2k | 208 | 2026-12-07T04:35:33Z |  CN Hanzi to Hanyu Pinyin converter. |
-| [gosimple/slug](https://github.com/gosimple/slug) | 1k | 116 | 2026-11-19T02:06:50Z |  URL-friendly slugify with multiple languages support. |
+| [gosimple/slug](https://github.com/gosimple/slug) | 1k | 116 | 2026-12-07T19:04:24Z |  URL-friendly slugify with multiple languages support. |
 | [nlpodyssey/spago](https://github.com/nlpodyssey/spago) | 2k | 88 | 2026-11-23T05:46:46Z |  Self-contained Machine Learning and Natural Language Processing library in Go. |
 | [pemistahl/lingua-go](https://github.com/pemistahl/lingua-go) | 1k | 81 | 2026-11-29T19:18:16Z |  An accurate natural language detection library, suitable for long and short text alike. Supports detecting multiple languages in mixed-language text. |
 | [leonelquinteros/gotext](https://github.com/leonelquinteros/gotext) | 515 | 70 | 2026-12-01T06:35:43Z |  GNU gettext utilities for Go. |
@@ -112,11 +112,13 @@ Libraries for working with human languages.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [fxsjy/jieba](https://github.com/fxsjy/jieba) | 35k | 7k | 2026-12-08T08:18:45Z | which a Chinese word splitting algorithm. |
+| [go-ego/gse](https://github.com/go-ego/gse) | 3k | 233 | 2026-12-08T05:59:57Z |  Go efficient text segmentation; support english, chinese, japanese and other. |
+| [gosimple/slug](https://github.com/gosimple/slug) | 1k | 116 | 2026-12-07T19:04:24Z |  URL-friendly slugify with multiple languages support. |
+| [nicksnyder/go-i18n](https://github.com/nicksnyder/go-i18n/) | 4k | 286 | 2026-12-07T15:24:02Z |  Package and an accompanying tool to work with localized text. |
 | [mozillazg/go-pinyin](https://github.com/mozillazg/go-pinyin) | 2k | 208 | 2026-12-07T04:35:33Z |  CN Hanzi to Hanyu Pinyin converter. |
 | [blevesearch/segment](https://github.com/blevesearch/segment) | 92 | 17 | 2026-12-06T18:36:32Z |  Go library for performing Unicode Text Segmentation as described in [Unicode Standard Annex #29](https://www.unicode.org/reports/tr29/) |
-| [fxsjy/jieba](https://github.com/fxsjy/jieba) | 35k | 7k | 2026-12-06T17:58:18Z | which a Chinese word splitting algorithm. |
 | [cjhutto/vaderSentiment](https://github.com/cjhutto/vaderSentiment) | 5k | 1k | 2026-12-05T23:10:26Z | . |
-| [go-ego/gse](https://github.com/go-ego/gse) | 3k | 233 | 2026-12-05T06:38:05Z |  Go efficient text segmentation; support english, chinese, japanese and other. |
 | [ikawaha/kagome](https://github.com/ikawaha/kagome) | 990 | 61 | 2026-12-04T23:22:20Z |  JP morphological analyzer written in pure Go. |
 | [agonopol/go-stem](https://github.com/agonopol/go-stem) | 82 | 16 | 2026-12-03T07:40:40Z |  Implementation of the porter stemming algorithm. |
 | [danieldk/go2vec](https://github.com/danieldk/go2vec) | 58 | 6 | 2026-12-03T07:40:37Z |  Reader and utility functions for word2vec embeddings. |
@@ -124,7 +126,6 @@ Libraries for working with human languages.
 | [zhenjl/porter2](https://github.com/zhenjl/porter2) | 49 | 6 | 2026-12-03T07:40:31Z |  Really fast Porter 2 stemmer. |
 | [rookii/paicehusk](https://github.com/rookii/paicehusk) | 30 | 7 | 2026-12-03T07:40:28Z |  Golang implementation of the Paice/Husk Stemming Algorithm. |
 | [neurosnap/sentences](https://github.com/neurosnap/sentences) | 473 | 43 | 2026-12-03T07:40:24Z |  Sentence tokenizer: converts text into a list of sentences. |
-| [nicksnyder/go-i18n](https://github.com/nicksnyder/go-i18n/) | 4k | 286 | 2026-12-03T05:25:02Z |  Package and an accompanying tool to work with localized text. |
 | [leonelquinteros/gotext](https://github.com/leonelquinteros/gotext) | 515 | 70 | 2026-12-01T06:35:43Z |  GNU gettext utilities for Go. |
 | [vorlif/spreak](https://github.com/vorlif/spreak) | 95 | 4 | 2026-11-30T12:34:14Z |  Flexible translation and humanization library for Go, based on the concepts behind gettext. |
 | [pemistahl/lingua-go](https://github.com/pemistahl/lingua-go) | 1k | 81 | 2026-11-29T19:18:16Z |  An accurate natural language detection library, suitable for long and short text alike. Supports detecting multiple languages in mixed-language text. |
@@ -133,7 +134,6 @@ Libraries for working with human languages.
 | [jonreiter/govader](https://github.com/jonreiter/govader) | 55 | 7 | 2026-11-23T08:08:16Z | . |
 | [nlpodyssey/spago](https://github.com/nlpodyssey/spago) | 2k | 88 | 2026-11-23T05:46:46Z |  Self-contained Machine Learning and Natural Language Processing library in Go. |
 | [james-bowman/nlp](https://github.com/james-bowman/nlp) | 477 | 46 | 2026-11-19T20:22:59Z |  Go Natural Language Processing library supporting LSA (Latent Semantic Analysis). |
-| [gosimple/slug](https://github.com/gosimple/slug) | 1k | 116 | 2026-11-19T02:06:50Z |  URL-friendly slugify with multiple languages support. |
 | [mozillazg/go-slugify](https://github.com/mozillazg/go-slugify) | 95 | 9 | 2026-11-13T08:14:16Z |  Make pretty slug with multiple languages support. |
 | [invopop/ctxi18n](https://github.com/invopop/ctxi18n/) | 96 | 8 | 2026-11-08T00:09:38Z |  Context aware i18n with a short and consise API, pluralization, interpolation, and `fs.FS` support. YAML locale definitions are based on [Rails i18n](https://guides.rubyonrails.org/i18n.html). |
 | [youthlin/t](https://github.com/youthlin/t/blob/main/cmd/xtemplate) | 21 | 5 | 2026-11-06T13:43:19Z | , which can extract messages as a pot file from text/html template. |
