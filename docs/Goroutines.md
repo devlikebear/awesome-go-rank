@@ -6,7 +6,7 @@ Tools for managing and working with Goroutines.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [panjf2000/ants](https://github.com/panjf2000/ants) | 15k | 1k | 2026-12-08T01:32:37Z |  A high-performance and low-cost goroutine pool in Go. |
+| [panjf2000/ants](https://github.com/panjf2000/ants) | 15k | 1k | 2026-12-09T00:26:09Z |  A high-performance and low-cost goroutine pool in Go. |
 | [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 367 | 2026-12-04T09:39:28Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
 | [Jeffail/tunny](https://github.com/Jeffail/tunny) | 4k | 305 | 2026-12-07T23:53:02Z |  Goroutine pool for golang. |
 | [benmanns/goworker](https://github.com/benmanns/goworker) | 3k | 242 | 2026-12-06T03:20:41Z |  goworker is a Go-based background worker. |
@@ -18,8 +18,8 @@ Tools for managing and working with Goroutines.
 | [xxjwxc/gowp](https://github.com/xxjwxc/gowp) | 515 | 66 | 2026-11-25T02:15:15Z |  gowp is concurrency limiting goroutine pool. |
 | [carlmjohnson/flowmatic](https://github.com/carlmjohnson/flowmatic) | 407 | 9 | 2026-12-04T22:26:55Z |  Structured concurrency made easy. |
 | [Yiming1997/agilePool](https://github.com/Yiming1997/agilePool) | 329 | 53 | 2026-12-04T07:54:10Z |  Goroutine pool with adaptive worker scaling, bounded concurrency, and overflow task buffering. |
-| [reugn/async](https://github.com/reugn/async) | 315 | 15 | 2026-12-06T07:53:59Z |  An alternative sync library for Go (Future, Promise, Locks). |
-| [vladopajic/go-actor](https://github.com/vladopajic/go-actor) | 313 | 19 | 2026-11-29T18:58:57Z |  A tiny library for writing concurrent programs using actor model. |
+| [reugn/async](https://github.com/reugn/async) | 316 | 15 | 2026-12-09T03:22:45Z |  An alternative sync library for Go (Future, Promise, Locks). |
+| [vladopajic/go-actor](https://github.com/vladopajic/go-actor) | 314 | 19 | 2026-12-09T06:11:01Z |  A tiny library for writing concurrent programs using actor model. |
 | [timandy/routine](https://github.com/timandy/routine) | 292 | 30 | 2026-11-14T13:54:34Z |  `routine` is a `ThreadLocal` for go library. It encapsulates and provides some easy-to-use, non-competitive, high-performance `goroutine` context access interfaces, which can help you access coroutine context information more gracefully. |
 | [workanator/go-floc](https://github.com/workanator/go-floc) | 268 | 17 | 2026-10-02T19:55:45Z |  Orchestrate goroutines with ease. |
 | [kamildrazkiewicz/go-flow](https://github.com/kamildrazkiewicz/go-flow) | 221 | 27 | 2026-06-15T06:07:08Z |  Control goroutines execution order. |
@@ -65,7 +65,7 @@ Tools for managing and working with Goroutines.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [panjf2000/ants](https://github.com/panjf2000/ants) | 15k | 1k | 2026-12-08T01:32:37Z |  A high-performance and low-cost goroutine pool in Go. |
+| [panjf2000/ants](https://github.com/panjf2000/ants) | 15k | 1k | 2026-12-09T00:26:09Z |  A high-performance and low-cost goroutine pool in Go. |
 | [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 367 | 2026-12-04T09:39:28Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
 | [Jeffail/tunny](https://github.com/Jeffail/tunny) | 4k | 305 | 2026-12-07T23:53:02Z |  Goroutine pool for golang. |
 | [benmanns/goworker](https://github.com/benmanns/goworker) | 3k | 242 | 2026-12-06T03:20:41Z |  goworker is a Go-based background worker. |
@@ -79,11 +79,11 @@ Tools for managing and working with Goroutines.
 | [timandy/routine](https://github.com/timandy/routine) | 292 | 30 | 2026-11-14T13:54:34Z |  `routine` is a `ThreadLocal` for go library. It encapsulates and provides some easy-to-use, non-competitive, high-performance `goroutine` context access interfaces, which can help you access coroutine context information more gracefully. |
 | [kamildrazkiewicz/go-flow](https://github.com/kamildrazkiewicz/go-flow) | 221 | 27 | 2026-06-15T06:07:08Z |  Control goroutines execution order. |
 | [marusama/cyclicbarrier](https://github.com/marusama/cyclicbarrier) | 158 | 19 | 2026-05-23T10:49:11Z |  CyclicBarrier for golang. |
-| [vladopajic/go-actor](https://github.com/vladopajic/go-actor) | 313 | 19 | 2026-11-29T18:58:57Z |  A tiny library for writing concurrent programs using actor model. |
+| [vladopajic/go-actor](https://github.com/vladopajic/go-actor) | 314 | 19 | 2026-12-09T06:11:01Z |  A tiny library for writing concurrent programs using actor model. |
 | [shettyh/threadpool](https://github.com/shettyh/threadpool) | 103 | 19 | 2025-10-22T18:59:44Z |  Golang threadpool implementation. |
 | [studiosol/async](https://github.com/studiosol/async) | 138 | 19 | 2026-10-02T15:14:47Z |  A safe way to execute functions asynchronously, recovering them in case of panic. |
 | [workanator/go-floc](https://github.com/workanator/go-floc) | 268 | 17 | 2026-10-02T19:55:45Z |  Orchestrate goroutines with ease. |
-| [reugn/async](https://github.com/reugn/async) | 315 | 15 | 2026-12-06T07:53:59Z |  An alternative sync library for Go (Future, Promise, Locks). |
+| [reugn/async](https://github.com/reugn/async) | 316 | 15 | 2026-12-09T03:22:45Z |  An alternative sync library for Go (Future, Promise, Locks). |
 | [borderstech/artifex](https://github.com/borderstech/artifex) | 215 | 15 | 2026-12-06T07:46:06Z |  Simple in-memory job queue for Golang using worker-based dispatching. |
 | [vardius/worker-pool](https://github.com/vardius/worker-pool) | 93 | 13 | 2026-10-24T22:40:38Z |  goworker is a Go simple async worker pool. |
 | [vardius/gollback](https://github.com/vardius/gollback) | 123 | 13 | 2026-12-04T09:34:40Z |  asynchronous simple function utilities, for managing execution of closures and callbacks. |
@@ -124,9 +124,10 @@ Tools for managing and working with Goroutines.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [panjf2000/ants](https://github.com/panjf2000/ants) | 15k | 1k | 2026-12-08T01:32:37Z |  A high-performance and low-cost goroutine pool in Go. |
+| [vladopajic/go-actor](https://github.com/vladopajic/go-actor) | 314 | 19 | 2026-12-09T06:11:01Z |  A tiny library for writing concurrent programs using actor model. |
+| [reugn/async](https://github.com/reugn/async) | 316 | 15 | 2026-12-09T03:22:45Z |  An alternative sync library for Go (Future, Promise, Locks). |
+| [panjf2000/ants](https://github.com/panjf2000/ants) | 15k | 1k | 2026-12-09T00:26:09Z |  A high-performance and low-cost goroutine pool in Go. |
 | [Jeffail/tunny](https://github.com/Jeffail/tunny) | 4k | 305 | 2026-12-07T23:53:02Z |  Goroutine pool for golang. |
-| [reugn/async](https://github.com/reugn/async) | 315 | 15 | 2026-12-06T07:53:59Z |  An alternative sync library for Go (Future, Promise, Locks). |
 | [borderstech/artifex](https://github.com/borderstech/artifex) | 215 | 15 | 2026-12-06T07:46:06Z |  Simple in-memory job queue for Golang using worker-based dispatching. |
 | [Sherifabdlnaby/gpool](https://github.com/Sherifabdlnaby/gpool) | 90 | 5 | 2026-12-06T07:40:35Z |  manages a resizeable pool of context-aware goroutines to bound concurrency. |
 | [benmanns/goworker](https://github.com/benmanns/goworker) | 3k | 242 | 2026-12-06T03:20:41Z |  goworker is a Go-based background worker. |
@@ -137,7 +138,6 @@ Tools for managing and working with Goroutines.
 | [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 367 | 2026-12-04T09:39:28Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
 | [vardius/gollback](https://github.com/vardius/gollback) | 123 | 13 | 2026-12-04T09:34:40Z |  asynchronous simple function utilities, for managing execution of closures and callbacks. |
 | [Yiming1997/agilePool](https://github.com/Yiming1997/agilePool) | 329 | 53 | 2026-12-04T07:54:10Z |  Goroutine pool with adaptive worker scaling, bounded concurrency, and overflow task buffering. |
-| [vladopajic/go-actor](https://github.com/vladopajic/go-actor) | 313 | 19 | 2026-11-29T18:58:57Z |  A tiny library for writing concurrent programs using actor model. |
 | [zenthangplus/goccm](https://github.com/zenthangplus/goccm) | 73 | 13 | 2026-11-27T11:42:00Z |  Go Concurrency Manager package limits the number of goroutines that allowed to run concurrently. |
 | [xxjwxc/gowp](https://github.com/xxjwxc/gowp) | 515 | 66 | 2026-11-25T02:15:15Z |  gowp is concurrency limiting goroutine pool. |
 | [ognick/goscade](https://github.com/ognick/goscade) | 23 | 1 | 2026-11-20T16:45:37Z |  Minimalistic lifecycle orchestrator for Go components with dependency graphs, startup sequencing, readiness coordination, and graceful shutdown. |

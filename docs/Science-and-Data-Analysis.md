@@ -6,10 +6,10 @@ Libraries for scientific computing and data analyzing.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [gonum/gonum](https://github.com/gonum/gonum) | 8k | 596 | 2026-12-08T01:09:30Z |  Gonum is a set of numeric libraries for the Go programming language. It contains libraries for matrices, statistics, optimization, and more. |
-| [montanaflynn/stats](https://github.com/montanaflynn/stats) | 3k | 183 | 2026-12-08T07:28:23Z |  Statistics package with common functions missing from the Golang standard library. |
+| [gonum/gonum](https://github.com/gonum/gonum) | 8k | 598 | 2026-12-09T01:42:15Z |  Gonum is a set of numeric libraries for the Go programming language. It contains libraries for matrices, statistics, optimization, and more. |
+| [montanaflynn/stats](https://github.com/montanaflynn/stats) | 3k | 185 | 2026-12-08T07:28:23Z |  Statistics package with common functions missing from the Golang standard library. |
 | [gonum/plot](https://github.com/gonum/plot) | 3k | 207 | 2026-12-04T21:23:16Z |  gonum/plot provides an API for building and drawing plots in Go. |
-| [cpmech/gosl](https://github.com/cpmech/gosl) | 2k | 148 | 2026-11-30T03:18:55Z |  Go scientific library for linear algebra, FFT, geometry, NURBS, numerical methods, probabilities, optimisation, differential equations, and more. |
+| [cpmech/gosl](https://github.com/cpmech/gosl) | 2k | 148 | 2026-12-08T13:20:43Z |  Go scientific library for linear algebra, FFT, geometry, NURBS, numerical methods, probabilities, optimisation, differential equations, and more. |
 | [nytlabs/streamtools](https://github.com/nytlabs/streamtools) | 1k | 103 | 2026-11-09T12:01:42Z |  general purpose, graphical tool for dealing with streams of data. |
 | [rocketlaunchr/dataframe-go](https://github.com/rocketlaunchr/dataframe-go) | 1k | 99 | 2026-12-04T11:31:19Z |  Dataframes for machine-learning and statistics (similar to pandas). |
 | [paulmach/orb](https://github.com/paulmach/orb) | 1k | 141 | 2026-12-03T18:56:55Z |  2D geometry types with clipping, GeoJSON and Mapbox Vector Tile support. |
@@ -24,7 +24,7 @@ Libraries for scientific computing and data analyzing.
 | [go-hep/hep](https://github.com/go-hep/hep) | 254 | 39 | 2026-09-30T13:22:54Z |  A set of libraries and tools for performing High Energy Physics analyses with ease. |
 | [DavidBelicza/TextRank](https://github.com/DavidBelicza/TextRank) | 225 | 25 | 2026-11-29T04:21:16Z |  TextRank implementation in Golang with extendable features (summarization, weighting, phrase extraction) and multithreading (goroutine) support. |
 | [james-bowman/sparse](https://github.com/james-bowman/sparse) | 170 | 24 | 2026-10-03T16:02:57Z |  Go Sparse matrix formats for linear algebra supporting scientific and machine learning applications, compatible with gonum matrix libraries. |
-| [hmdsefi/gograph](https://github.com/hmdsefi/gograph) | 151 | 32 | 2026-12-01T13:55:12Z |  A golang generic graph library that provides mathematical graph-theory and algorithms. |
+| [hmdsefi/gograph](https://github.com/hmdsefi/gograph) | 152 | 32 | 2026-12-09T00:56:21Z |  A golang generic graph library that provides mathematical graph-theory and algorithms. |
 | [milosgajdos/go-estimate](https://github.com/milosgajdos/go-estimate) | 123 | 10 | 2026-10-18T13:51:03Z |  State estimation and filtering algorithms in Go. |
 | [alixaxel/pagerank](https://github.com/alixaxel/pagerank) | 88 | 20 | 2026-12-03T07:40:48Z |  Weighted PageRank algorithm implemented in Go. |
 | [nikolaydubina/jsonl-graph](https://github.com/nikolaydubina/jsonl-graph) | 79 | 4 | 2026-12-05T02:10:03Z |  Tool to manipulate JSONL graphs with graphviz support. |
@@ -35,8 +35,8 @@ Libraries for scientific computing and data analyzing.
 | [tchayen/triangolatte](https://github.com/tchayen/triangolatte) | 38 | 4 | 2026-10-05T15:39:11Z |  2D triangulation library. Allows translating lines and polygons (both based on points) to the language of GPUs. |
 | [kzahedi/goent](https://github.com/kzahedi/goent) | 37 | 4 | 2026-12-03T07:27:33Z |  GO Implementation of Entropy Measures. |
 | [scigolib/hdf5](https://github.com/scigolib/hdf5) | 33 | 10 | 2026-11-20T08:22:57Z |  Pure Go implementation of the HDF5 file format for scientific data storage and exchange. |
+| [tphakala/simd](https://github.com/tphakala/simd) | 28 | 5 | 2026-12-08T10:28:30Z |  Native Go vector and SIMD operations on slices with multi-architecture assembly acceleration. |
 | [sgreben/piecewiselinear](https://github.com/sgreben/piecewiselinear) | 28 | 4 | 2026-09-27T23:17:04Z |  Tiny linear interpolation library. |
-| [tphakala/simd](https://github.com/tphakala/simd) | 27 | 5 | 2026-12-02T10:00:50Z |  Native Go vector and SIMD operations on slices with multi-architecture assembly acceleration. |
 | [soypat/godesim](https://github.com/soypat/godesim) | 23 | 1 | 2024-01-05T15:41:16Z |  Extended/multivariable ODE solver framework for event-based simulations with simple API. |
 | [ChristopherRabotin/ode](https://github.com/ChristopherRabotin/ode) | 22 | 2 | 2023-11-18T05:45:28Z |  Ordinary differential equation (ODE) solver which supports extended states and channel-based iteration stop conditions. |
 | [OGFris/GoStats](https://github.com/OGFris/GoStats) | 22 | 3 | 2024-10-22T01:08:13Z |  GoStats is an Open Source GoLang library for math statistics mostly used in Machine Learning domains, it covers most of the Statistical measures functions. |
@@ -54,10 +54,10 @@ Libraries for scientific computing and data analyzing.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [gonum/gonum](https://github.com/gonum/gonum) | 8k | 596 | 2026-12-08T01:09:30Z |  Gonum is a set of numeric libraries for the Go programming language. It contains libraries for matrices, statistics, optimization, and more. |
+| [gonum/gonum](https://github.com/gonum/gonum) | 8k | 598 | 2026-12-09T01:42:15Z |  Gonum is a set of numeric libraries for the Go programming language. It contains libraries for matrices, statistics, optimization, and more. |
 | [gonum/plot](https://github.com/gonum/plot) | 3k | 207 | 2026-12-04T21:23:16Z |  gonum/plot provides an API for building and drawing plots in Go. |
-| [montanaflynn/stats](https://github.com/montanaflynn/stats) | 3k | 183 | 2026-12-08T07:28:23Z |  Statistics package with common functions missing from the Golang standard library. |
-| [cpmech/gosl](https://github.com/cpmech/gosl) | 2k | 148 | 2026-11-30T03:18:55Z |  Go scientific library for linear algebra, FFT, geometry, NURBS, numerical methods, probabilities, optimisation, differential equations, and more. |
+| [montanaflynn/stats](https://github.com/montanaflynn/stats) | 3k | 185 | 2026-12-08T07:28:23Z |  Statistics package with common functions missing from the Golang standard library. |
+| [cpmech/gosl](https://github.com/cpmech/gosl) | 2k | 148 | 2026-12-08T13:20:43Z |  Go scientific library for linear algebra, FFT, geometry, NURBS, numerical methods, probabilities, optimisation, differential equations, and more. |
 | [paulmach/orb](https://github.com/paulmach/orb) | 1k | 141 | 2026-12-03T18:56:55Z |  2D geometry types with clipping, GeoJSON and Mapbox Vector Tile support. |
 | [vdobler/chart](https://github.com/vdobler/chart) | 774 | 106 | 2026-11-01T03:23:51Z |  Simple Chart Plotting library for Go. Supports many graphs types. |
 | [nytlabs/streamtools](https://github.com/nytlabs/streamtools) | 1k | 103 | 2026-11-09T12:01:42Z |  general purpose, graphical tool for dealing with streams of data. |
@@ -68,7 +68,7 @@ Libraries for scientific computing and data analyzing.
 | [yourbasic/graph](https://github.com/yourbasic/graph) | 751 | 59 | 2026-11-28T16:00:26Z |  Library of basic graph algorithms. |
 | [go-hep/hep](https://github.com/go-hep/hep) | 254 | 39 | 2026-09-30T13:22:54Z |  A set of libraries and tools for performing High Energy Physics analyses with ease. |
 | [VividCortex/ewma](https://github.com/VividCortex/ewma) | 447 | 37 | 2026-09-17T17:45:09Z |  Exponentially-weighted moving averages. |
-| [hmdsefi/gograph](https://github.com/hmdsefi/gograph) | 151 | 32 | 2026-12-01T13:55:12Z |  A golang generic graph library that provides mathematical graph-theory and algorithms. |
+| [hmdsefi/gograph](https://github.com/hmdsefi/gograph) | 152 | 32 | 2026-12-09T00:56:21Z |  A golang generic graph library that provides mathematical graph-theory and algorithms. |
 | [shenwei356/taxonkit](https://github.com/shenwei356/taxonkit) | 486 | 31 | 2026-11-24T10:54:04Z |  A practical and efficient NCBI taxonomy toolkit; supports querying lineage, reformatting, filtering, and creating custom taxdump files. |
 | [DavidBelicza/TextRank](https://github.com/DavidBelicza/TextRank) | 225 | 25 | 2026-11-29T04:21:16Z |  TextRank implementation in Golang with extendable features (summarization, weighting, phrase extraction) and multithreading (goroutine) support. |
 | [james-bowman/sparse](https://github.com/james-bowman/sparse) | 170 | 24 | 2026-10-03T16:02:57Z |  Go Sparse matrix formats for linear algebra supporting scientific and machine learning applications, compatible with gonum matrix libraries. |
@@ -78,7 +78,7 @@ Libraries for scientific computing and data analyzing.
 | [soniah/evaler](https://github.com/soniah/evaler) | 50 | 16 | 2025-10-04T17:33:26Z |  Simple floating point arithmetic expression evaluator. |
 | [scigolib/hdf5](https://github.com/scigolib/hdf5) | 33 | 10 | 2026-11-20T08:22:57Z |  Pure Go implementation of the HDF5 file format for scientific data storage and exchange. |
 | [milosgajdos/go-estimate](https://github.com/milosgajdos/go-estimate) | 123 | 10 | 2026-10-18T13:51:03Z |  State estimation and filtering algorithms in Go. |
-| [tphakala/simd](https://github.com/tphakala/simd) | 27 | 5 | 2026-12-02T10:00:50Z |  Native Go vector and SIMD operations on slices with multi-architecture assembly acceleration. |
+| [tphakala/simd](https://github.com/tphakala/simd) | 28 | 5 | 2026-12-08T10:28:30Z |  Native Go vector and SIMD operations on slices with multi-architecture assembly acceleration. |
 | [HazelnutParadise/insyra](https://github.com/HazelnutParadise/insyra) | 58 | 4 | 2026-11-04T13:57:09Z |  Data analysis library with statistics, visualization, Parquet support, and Python integration. |
 | [tchayen/triangolatte](https://github.com/tchayen/triangolatte) | 38 | 4 | 2026-10-05T15:39:11Z |  2D triangulation library. Allows translating lines and polygons (both based on points) to the language of GPUs. |
 | [kzahedi/goent](https://github.com/kzahedi/goent) | 37 | 4 | 2026-12-03T07:27:33Z |  GO Implementation of Entropy Measures. |
@@ -102,8 +102,11 @@ Libraries for scientific computing and data analyzing.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [montanaflynn/stats](https://github.com/montanaflynn/stats) | 3k | 183 | 2026-12-08T07:28:23Z |  Statistics package with common functions missing from the Golang standard library. |
-| [gonum/gonum](https://github.com/gonum/gonum) | 8k | 596 | 2026-12-08T01:09:30Z |  Gonum is a set of numeric libraries for the Go programming language. It contains libraries for matrices, statistics, optimization, and more. |
+| [gonum/gonum](https://github.com/gonum/gonum) | 8k | 598 | 2026-12-09T01:42:15Z |  Gonum is a set of numeric libraries for the Go programming language. It contains libraries for matrices, statistics, optimization, and more. |
+| [hmdsefi/gograph](https://github.com/hmdsefi/gograph) | 152 | 32 | 2026-12-09T00:56:21Z |  A golang generic graph library that provides mathematical graph-theory and algorithms. |
+| [cpmech/gosl](https://github.com/cpmech/gosl) | 2k | 148 | 2026-12-08T13:20:43Z |  Go scientific library for linear algebra, FFT, geometry, NURBS, numerical methods, probabilities, optimisation, differential equations, and more. |
+| [tphakala/simd](https://github.com/tphakala/simd) | 28 | 5 | 2026-12-08T10:28:30Z |  Native Go vector and SIMD operations on slices with multi-architecture assembly acceleration. |
+| [montanaflynn/stats](https://github.com/montanaflynn/stats) | 3k | 185 | 2026-12-08T07:28:23Z |  Statistics package with common functions missing from the Golang standard library. |
 | [nikolaydubina/jsonl-graph](https://github.com/nikolaydubina/jsonl-graph) | 79 | 4 | 2026-12-05T02:10:03Z |  Tool to manipulate JSONL graphs with graphviz support. |
 | [bebop/poly](https://github.com/bebop/poly) | 740 | 71 | 2026-12-05T01:29:32Z |  A Go package for engineering organisms. |
 | [gonum/plot](https://github.com/gonum/plot) | 3k | 207 | 2026-12-04T21:23:16Z |  gonum/plot provides an API for building and drawing plots in Go. |
@@ -111,9 +114,6 @@ Libraries for scientific computing and data analyzing.
 | [paulmach/orb](https://github.com/paulmach/orb) | 1k | 141 | 2026-12-03T18:56:55Z |  2D geometry types with clipping, GeoJSON and Mapbox Vector Tile support. |
 | [alixaxel/pagerank](https://github.com/alixaxel/pagerank) | 88 | 20 | 2026-12-03T07:40:48Z |  Weighted PageRank algorithm implemented in Go. |
 | [kzahedi/goent](https://github.com/kzahedi/goent) | 37 | 4 | 2026-12-03T07:27:33Z |  GO Implementation of Entropy Measures. |
-| [tphakala/simd](https://github.com/tphakala/simd) | 27 | 5 | 2026-12-02T10:00:50Z |  Native Go vector and SIMD operations on slices with multi-architecture assembly acceleration. |
-| [hmdsefi/gograph](https://github.com/hmdsefi/gograph) | 151 | 32 | 2026-12-01T13:55:12Z |  A golang generic graph library that provides mathematical graph-theory and algorithms. |
-| [cpmech/gosl](https://github.com/cpmech/gosl) | 2k | 148 | 2026-11-30T03:18:55Z |  Go scientific library for linear algebra, FFT, geometry, NURBS, numerical methods, probabilities, optimisation, differential equations, and more. |
 | [DavidBelicza/TextRank](https://github.com/DavidBelicza/TextRank) | 225 | 25 | 2026-11-29T04:21:16Z |  TextRank implementation in Golang with extendable features (summarization, weighting, phrase extraction) and multithreading (goroutine) support. |
 | [yourbasic/graph](https://github.com/yourbasic/graph) | 751 | 59 | 2026-11-28T16:00:26Z |  Library of basic graph algorithms. |
 | [ThePaw/go-gt](https://github.com/ThePaw/go-gt) | 10 | 2 | 2026-11-24T11:39:01Z |  Graph theory algorithms written in "Go" language. |

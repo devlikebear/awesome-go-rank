@@ -6,19 +6,19 @@ Libraries and tools that implement email creation and sending.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [mailhog/MailHog](https://github.com/mailhog/MailHog) | 16k | 1k | 2026-12-07T20:26:14Z |  Email and SMTP testing with web and API interface. |
-| [axllent/mailpit](https://github.com/axllent/mailpit) | 11k | 398 | 2026-12-08T05:44:24Z |  Email and SMTP testing tool for developers. |
-| [foxcpp/maddy](https://github.com/foxcpp/maddy) | 6k | 348 | 2026-12-05T22:37:46Z |  All-in-one (SMTP, IMAP, DKIM, DMARC, MTA-STS, DANE) email server |
-| [mjl-/mox](https://github.com/mjl-/mox) | 6k | 255 | 2026-12-08T08:18:16Z |  Modern full-featured secure mail server for low-maintenance, self-hosted email. |
-| [matcornic/hermes](https://github.com/matcornic/hermes) | 3k | 250 | 2026-12-01T22:51:06Z |  Golang package that generates clean, responsive HTML e-mails. |
+| [mailhog/MailHog](https://github.com/mailhog/MailHog) | 16k | 1k | 2026-12-08T19:36:22Z |  Email and SMTP testing with web and API interface. |
+| [axllent/mailpit](https://github.com/axllent/mailpit) | 11k | 401 | 2026-12-09T02:37:44Z |  Email and SMTP testing tool for developers. |
+| [foxcpp/maddy](https://github.com/foxcpp/maddy) | 6k | 348 | 2026-12-08T13:52:09Z |  All-in-one (SMTP, IMAP, DKIM, DMARC, MTA-STS, DANE) email server |
+| [mjl-/mox](https://github.com/mjl-/mox) | 6k | 256 | 2026-12-08T08:18:16Z |  Modern full-featured secure mail server for low-maintenance, self-hosted email. |
+| [matcornic/hermes](https://github.com/matcornic/hermes) | 3k | 251 | 2026-12-01T22:51:06Z |  Golang package that generates clean, responsive HTML e-mails. |
 | [jordan-wright/email](https://github.com/jordan-wright/email) | 3k | 336 | 2026-12-05T12:46:31Z |  A robust and flexible email library for Go. |
 | [emersion/go-imap](https://github.com/emersion/go-imap) | 2k | 398 | 2026-12-06T22:40:00Z |  IMAP library for clients and servers. |
-| [AfterShip/email-verifier](https://github.com/AfterShip/email-verifier) | 2k | 242 | 2026-12-07T00:30:11Z |  A Go library for email verification without sending any emails. |
-| [wneessen/go-mail](https://github.com/wneessen/go-mail) | 2k | 121 | 2026-12-08T02:37:02Z |  A simple Go library for sending mails in Go. |
+| [AfterShip/email-verifier](https://github.com/AfterShip/email-verifier) | 2k | 243 | 2026-12-07T00:30:11Z |  A Go library for email verification without sending any emails. |
+| [wneessen/go-mail](https://github.com/wneessen/go-mail) | 2k | 121 | 2026-12-08T13:28:40Z |  A simple Go library for sending mails in Go. |
 | [sendgrid/sendgrid-go](https://github.com/sendgrid/sendgrid-go) | 1k | 262 | 2026-11-30T06:34:16Z |  SendGrid's Go library for sending email. |
 | [mailgun/mailgun-go](https://github.com/mailgun/mailgun-go) | 743 | 145 | 2026-11-11T17:53:39Z |  Go library for sending mail with the Mailgun API. |
 | [xhit/go-simple-mail](https://github.com/xhit/go-simple-mail) | 699 | 110 | 2026-11-19T21:32:10Z |  Very simple package to send emails with SMTP Keep Alive and two timeouts: Connect and Send. |
-| [emersion/go-message](https://github.com/emersion/go-message) | 461 | 134 | 2026-11-30T18:44:13Z |  Streaming library for the Internet Message Format and mail messages. |
+| [emersion/go-message](https://github.com/emersion/go-message) | 461 | 135 | 2026-11-30T18:44:13Z |  Streaming library for the Internet Message Format and mail messages. |
 | [aymerick/douceur](https://github.com/aymerick/douceur) | 263 | 49 | 2026-11-13T17:30:04Z |  CSS inliner for your HTML emails. |
 | [hectane/hectane](https://github.com/hectane/hectane) | 226 | 25 | 2026-04-16T12:55:45Z |  Lightweight SMTP client providing an HTTP API. |
 | [vanng822/go-premailer](https://github.com/vanng822/go-premailer) | 209 | 22 | 2026-11-11T01:32:54Z |  Inline styling for HTML mail in Go. |
@@ -37,18 +37,18 @@ Libraries and tools that implement email creation and sending.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [mailhog/MailHog](https://github.com/mailhog/MailHog) | 16k | 1k | 2026-12-07T20:26:14Z |  Email and SMTP testing with web and API interface. |
-| [axllent/mailpit](https://github.com/axllent/mailpit) | 11k | 398 | 2026-12-08T05:44:24Z |  Email and SMTP testing tool for developers. |
+| [mailhog/MailHog](https://github.com/mailhog/MailHog) | 16k | 1k | 2026-12-08T19:36:22Z |  Email and SMTP testing with web and API interface. |
+| [axllent/mailpit](https://github.com/axllent/mailpit) | 11k | 401 | 2026-12-09T02:37:44Z |  Email and SMTP testing tool for developers. |
 | [emersion/go-imap](https://github.com/emersion/go-imap) | 2k | 398 | 2026-12-06T22:40:00Z |  IMAP library for clients and servers. |
-| [foxcpp/maddy](https://github.com/foxcpp/maddy) | 6k | 348 | 2026-12-05T22:37:46Z |  All-in-one (SMTP, IMAP, DKIM, DMARC, MTA-STS, DANE) email server |
+| [foxcpp/maddy](https://github.com/foxcpp/maddy) | 6k | 348 | 2026-12-08T13:52:09Z |  All-in-one (SMTP, IMAP, DKIM, DMARC, MTA-STS, DANE) email server |
 | [jordan-wright/email](https://github.com/jordan-wright/email) | 3k | 336 | 2026-12-05T12:46:31Z |  A robust and flexible email library for Go. |
 | [sendgrid/sendgrid-go](https://github.com/sendgrid/sendgrid-go) | 1k | 262 | 2026-11-30T06:34:16Z |  SendGrid's Go library for sending email. |
-| [mjl-/mox](https://github.com/mjl-/mox) | 6k | 255 | 2026-12-08T08:18:16Z |  Modern full-featured secure mail server for low-maintenance, self-hosted email. |
-| [matcornic/hermes](https://github.com/matcornic/hermes) | 3k | 250 | 2026-12-01T22:51:06Z |  Golang package that generates clean, responsive HTML e-mails. |
-| [AfterShip/email-verifier](https://github.com/AfterShip/email-verifier) | 2k | 242 | 2026-12-07T00:30:11Z |  A Go library for email verification without sending any emails. |
+| [mjl-/mox](https://github.com/mjl-/mox) | 6k | 256 | 2026-12-08T08:18:16Z |  Modern full-featured secure mail server for low-maintenance, self-hosted email. |
+| [matcornic/hermes](https://github.com/matcornic/hermes) | 3k | 251 | 2026-12-01T22:51:06Z |  Golang package that generates clean, responsive HTML e-mails. |
+| [AfterShip/email-verifier](https://github.com/AfterShip/email-verifier) | 2k | 243 | 2026-12-07T00:30:11Z |  A Go library for email verification without sending any emails. |
 | [mailgun/mailgun-go](https://github.com/mailgun/mailgun-go) | 743 | 145 | 2026-11-11T17:53:39Z |  Go library for sending mail with the Mailgun API. |
-| [emersion/go-message](https://github.com/emersion/go-message) | 461 | 134 | 2026-11-30T18:44:13Z |  Streaming library for the Internet Message Format and mail messages. |
-| [wneessen/go-mail](https://github.com/wneessen/go-mail) | 2k | 121 | 2026-12-08T02:37:02Z |  A simple Go library for sending mails in Go. |
+| [emersion/go-message](https://github.com/emersion/go-message) | 461 | 135 | 2026-11-30T18:44:13Z |  Streaming library for the Internet Message Format and mail messages. |
+| [wneessen/go-mail](https://github.com/wneessen/go-mail) | 2k | 121 | 2026-12-08T13:28:40Z |  A simple Go library for sending mails in Go. |
 | [xhit/go-simple-mail](https://github.com/xhit/go-simple-mail) | 699 | 110 | 2026-11-19T21:32:10Z |  Very simple package to send emails with SMTP Keep Alive and two timeouts: Connect and Send. |
 | [aymerick/douceur](https://github.com/aymerick/douceur) | 263 | 49 | 2026-11-13T17:30:04Z |  CSS inliner for your HTML emails. |
 | [mailchain/mailchain](https://github.com/mailchain/mailchain) | 139 | 48 | 2026-12-02T09:26:40Z |  Send encrypted emails to blockchain addresses written in Go. |
@@ -68,18 +68,18 @@ Libraries and tools that implement email creation and sending.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [mjl-/mox](https://github.com/mjl-/mox) | 6k | 255 | 2026-12-08T08:18:16Z |  Modern full-featured secure mail server for low-maintenance, self-hosted email. |
-| [axllent/mailpit](https://github.com/axllent/mailpit) | 11k | 398 | 2026-12-08T05:44:24Z |  Email and SMTP testing tool for developers. |
-| [wneessen/go-mail](https://github.com/wneessen/go-mail) | 2k | 121 | 2026-12-08T02:37:02Z |  A simple Go library for sending mails in Go. |
-| [mailhog/MailHog](https://github.com/mailhog/MailHog) | 16k | 1k | 2026-12-07T20:26:14Z |  Email and SMTP testing with web and API interface. |
-| [AfterShip/email-verifier](https://github.com/AfterShip/email-verifier) | 2k | 242 | 2026-12-07T00:30:11Z |  A Go library for email verification without sending any emails. |
+| [axllent/mailpit](https://github.com/axllent/mailpit) | 11k | 401 | 2026-12-09T02:37:44Z |  Email and SMTP testing tool for developers. |
+| [mailhog/MailHog](https://github.com/mailhog/MailHog) | 16k | 1k | 2026-12-08T19:36:22Z |  Email and SMTP testing with web and API interface. |
+| [foxcpp/maddy](https://github.com/foxcpp/maddy) | 6k | 348 | 2026-12-08T13:52:09Z |  All-in-one (SMTP, IMAP, DKIM, DMARC, MTA-STS, DANE) email server |
+| [wneessen/go-mail](https://github.com/wneessen/go-mail) | 2k | 121 | 2026-12-08T13:28:40Z |  A simple Go library for sending mails in Go. |
+| [mjl-/mox](https://github.com/mjl-/mox) | 6k | 256 | 2026-12-08T08:18:16Z |  Modern full-featured secure mail server for low-maintenance, self-hosted email. |
+| [AfterShip/email-verifier](https://github.com/AfterShip/email-verifier) | 2k | 243 | 2026-12-07T00:30:11Z |  A Go library for email verification without sending any emails. |
 | [emersion/go-imap](https://github.com/emersion/go-imap) | 2k | 398 | 2026-12-06T22:40:00Z |  IMAP library for clients and servers. |
-| [foxcpp/maddy](https://github.com/foxcpp/maddy) | 6k | 348 | 2026-12-05T22:37:46Z |  All-in-one (SMTP, IMAP, DKIM, DMARC, MTA-STS, DANE) email server |
 | [jordan-wright/email](https://github.com/jordan-wright/email) | 3k | 336 | 2026-12-05T12:46:31Z |  A robust and flexible email library for Go. |
 | [mailchain/mailchain](https://github.com/mailchain/mailchain) | 139 | 48 | 2026-12-02T09:26:40Z |  Send encrypted emails to blockchain addresses written in Go. |
-| [matcornic/hermes](https://github.com/matcornic/hermes) | 3k | 250 | 2026-12-01T22:51:06Z |  Golang package that generates clean, responsive HTML e-mails. |
+| [matcornic/hermes](https://github.com/matcornic/hermes) | 3k | 251 | 2026-12-01T22:51:06Z |  Golang package that generates clean, responsive HTML e-mails. |
 | [truemail-rb/truemail-go](https://github.com/truemail-rb/truemail-go) | 136 | 22 | 2026-12-01T19:09:53Z |  Configurable Golang email validator/verifier. Verify email via Regex, DNS, SMTP and even more. |
-| [emersion/go-message](https://github.com/emersion/go-message) | 461 | 134 | 2026-11-30T18:44:13Z |  Streaming library for the Internet Message Format and mail messages. |
+| [emersion/go-message](https://github.com/emersion/go-message) | 461 | 135 | 2026-11-30T18:44:13Z |  Streaming library for the Internet Message Format and mail messages. |
 | [sendgrid/sendgrid-go](https://github.com/sendgrid/sendgrid-go) | 1k | 262 | 2026-11-30T06:34:16Z |  SendGrid's Go library for sending email. |
 | [xhit/go-simple-mail](https://github.com/xhit/go-simple-mail) | 699 | 110 | 2026-11-19T21:32:10Z |  Very simple package to send emails with SMTP Keep Alive and two timeouts: Connect and Send. |
 | [aymerick/douceur](https://github.com/aymerick/douceur) | 263 | 49 | 2026-11-13T17:30:04Z |  CSS inliner for your HTML emails. |
