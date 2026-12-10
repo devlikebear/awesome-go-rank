@@ -6,16 +6,16 @@ Libraries for building and working with bots.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [go-telegram-bot-api/telegram-bot-api](https://github.com/go-telegram-bot-api/telegram-bot-api) | 6k | 991 | 2026-12-06T23:42:31Z |  Simple and clean Telegram bot client. |
-| [tucnak/telebot](https://github.com/tucnak/telebot) | 5k | 525 | 2026-12-08T00:21:43Z |  Telegram bot framework is written in Go. |
-| [wabarc/wayback](https://github.com/wabarc/wayback) | 2k | 89 | 2026-12-07T20:55:39Z |  A bot for Telegram, Mastodon, Slack, and other messaging platforms archives webpages. |
-| [go-telegram/bot](https://github.com/go-telegram/bot) | 2k | 172 | 2026-12-09T08:04:36Z |  Zero-dependencies Telegram Bot library with additional UI components. |
-| [mymmrac/telego](https://github.com/mymmrac/telego) | 1k | 71 | 2026-12-07T22:37:04Z |  Telegram Bot API library for Golang with full one-to-one API implementation. |
-| [diamondburned/arikawa](https://github.com/diamondburned/arikawa) | 610 | 67 | 2026-12-04T09:37:11Z |  A library and framework for the Discord API. |
+| [go-telegram-bot-api/telegram-bot-api](https://github.com/go-telegram-bot-api/telegram-bot-api) | 6k | 990 | 2026-12-06T23:42:31Z |  Simple and clean Telegram bot client. |
+| [tucnak/telebot](https://github.com/tucnak/telebot) | 5k | 525 | 2026-12-09T08:51:48Z |  Telegram bot framework is written in Go. |
+| [wabarc/wayback](https://github.com/wabarc/wayback) | 2k | 89 | 2026-12-09T12:57:29Z |  A bot for Telegram, Mastodon, Slack, and other messaging platforms archives webpages. |
+| [go-telegram/bot](https://github.com/go-telegram/bot) | 2k | 172 | 2026-12-10T07:56:10Z |  Zero-dependencies Telegram Bot library with additional UI components. |
+| [mymmrac/telego](https://github.com/mymmrac/telego) | 1k | 72 | 2026-12-10T07:56:09Z |  Telegram Bot API library for Golang with full one-to-one API implementation. |
+| [diamondburned/arikawa](https://github.com/diamondburned/arikawa) | 611 | 67 | 2026-12-09T15:42:02Z |  A library and framework for the Discord API. |
 | [NicoNex/echotron](https://github.com/NicoNex/echotron) | 447 | 26 | 2026-11-22T18:46:13Z |  An elegant and concurrent library for Telegram Bots in Go. |
 | [gempir/go-twitch-irc](https://github.com/gempir/go-twitch-irc) | 405 | 58 | 2026-11-19T20:23:42Z |  Library to write bots for twitch.tv chat |
 | [oklahomer/go-sarah](https://github.com/oklahomer/go-sarah) | 273 | 17 | 2026-12-06T03:12:09Z |  Framework to build a bot for desired chat services including LINE, Slack, Gitter, and more. |
-| [innogames/slack-bot](https://github.com/innogames/slack-bot) | 211 | 48 | 2026-11-10T05:43:38Z |  Ready to use Slack Bot for lazy developers: Custom commands, Jenkins, Jira, Bitbucket, Github... |
+| [innogames/slack-bot](https://github.com/innogames/slack-bot) | 210 | 48 | 2026-12-10T04:24:28Z |  Ready to use Slack Bot for lazy developers: Custom commands, Jenkins, Jira, Bitbucket, Github... |
 | [mr-linch/go-tg](https://github.com/mr-linch/go-tg) | 138 | 10 | 2026-12-07T06:31:44Z |  Generated from official docs Go client library for accessing Telegram Bot API, with batteries for building complex bots included. |
 | [slack-io/slacker](https://github.com/slack-io/slacker) | 63 | 18 | 2026-11-08T08:43:48Z |  Easy to use framework to create Slack bots. |
 | [onrik/micha](https://github.com/onrik/micha) | 35 | 6 | 2026-10-24T13:24:15Z |  Go Library for Telegram bot api. |
@@ -27,14 +27,14 @@ Libraries for building and working with bots.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [go-telegram-bot-api/telegram-bot-api](https://github.com/go-telegram-bot-api/telegram-bot-api) | 6k | 991 | 2026-12-06T23:42:31Z |  Simple and clean Telegram bot client. |
-| [tucnak/telebot](https://github.com/tucnak/telebot) | 5k | 525 | 2026-12-08T00:21:43Z |  Telegram bot framework is written in Go. |
-| [go-telegram/bot](https://github.com/go-telegram/bot) | 2k | 172 | 2026-12-09T08:04:36Z |  Zero-dependencies Telegram Bot library with additional UI components. |
-| [wabarc/wayback](https://github.com/wabarc/wayback) | 2k | 89 | 2026-12-07T20:55:39Z |  A bot for Telegram, Mastodon, Slack, and other messaging platforms archives webpages. |
-| [mymmrac/telego](https://github.com/mymmrac/telego) | 1k | 71 | 2026-12-07T22:37:04Z |  Telegram Bot API library for Golang with full one-to-one API implementation. |
-| [diamondburned/arikawa](https://github.com/diamondburned/arikawa) | 610 | 67 | 2026-12-04T09:37:11Z |  A library and framework for the Discord API. |
+| [go-telegram-bot-api/telegram-bot-api](https://github.com/go-telegram-bot-api/telegram-bot-api) | 6k | 990 | 2026-12-06T23:42:31Z |  Simple and clean Telegram bot client. |
+| [tucnak/telebot](https://github.com/tucnak/telebot) | 5k | 525 | 2026-12-09T08:51:48Z |  Telegram bot framework is written in Go. |
+| [go-telegram/bot](https://github.com/go-telegram/bot) | 2k | 172 | 2026-12-10T07:56:10Z |  Zero-dependencies Telegram Bot library with additional UI components. |
+| [wabarc/wayback](https://github.com/wabarc/wayback) | 2k | 89 | 2026-12-09T12:57:29Z |  A bot for Telegram, Mastodon, Slack, and other messaging platforms archives webpages. |
+| [mymmrac/telego](https://github.com/mymmrac/telego) | 1k | 72 | 2026-12-10T07:56:09Z |  Telegram Bot API library for Golang with full one-to-one API implementation. |
+| [diamondburned/arikawa](https://github.com/diamondburned/arikawa) | 611 | 67 | 2026-12-09T15:42:02Z |  A library and framework for the Discord API. |
 | [gempir/go-twitch-irc](https://github.com/gempir/go-twitch-irc) | 405 | 58 | 2026-11-19T20:23:42Z |  Library to write bots for twitch.tv chat |
-| [innogames/slack-bot](https://github.com/innogames/slack-bot) | 211 | 48 | 2026-11-10T05:43:38Z |  Ready to use Slack Bot for lazy developers: Custom commands, Jenkins, Jira, Bitbucket, Github... |
+| [innogames/slack-bot](https://github.com/innogames/slack-bot) | 210 | 48 | 2026-12-10T04:24:28Z |  Ready to use Slack Bot for lazy developers: Custom commands, Jenkins, Jira, Bitbucket, Github... |
 | [NicoNex/echotron](https://github.com/NicoNex/echotron) | 447 | 26 | 2026-11-22T18:46:13Z |  An elegant and concurrent library for Telegram Bots in Go. |
 | [slack-io/slacker](https://github.com/slack-io/slacker) | 63 | 18 | 2026-11-08T08:43:48Z |  Easy to use framework to create Slack bots. |
 | [oklahomer/go-sarah](https://github.com/oklahomer/go-sarah) | 273 | 17 | 2026-12-06T03:12:09Z |  Framework to build a bot for desired chat services including LINE, Slack, Gitter, and more. |
@@ -48,18 +48,18 @@ Libraries for building and working with bots.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [go-telegram/bot](https://github.com/go-telegram/bot) | 2k | 172 | 2026-12-09T08:04:36Z |  Zero-dependencies Telegram Bot library with additional UI components. |
-| [tucnak/telebot](https://github.com/tucnak/telebot) | 5k | 525 | 2026-12-08T00:21:43Z |  Telegram bot framework is written in Go. |
-| [mymmrac/telego](https://github.com/mymmrac/telego) | 1k | 71 | 2026-12-07T22:37:04Z |  Telegram Bot API library for Golang with full one-to-one API implementation. |
-| [wabarc/wayback](https://github.com/wabarc/wayback) | 2k | 89 | 2026-12-07T20:55:39Z |  A bot for Telegram, Mastodon, Slack, and other messaging platforms archives webpages. |
+| [go-telegram/bot](https://github.com/go-telegram/bot) | 2k | 172 | 2026-12-10T07:56:10Z |  Zero-dependencies Telegram Bot library with additional UI components. |
+| [mymmrac/telego](https://github.com/mymmrac/telego) | 1k | 72 | 2026-12-10T07:56:09Z |  Telegram Bot API library for Golang with full one-to-one API implementation. |
+| [innogames/slack-bot](https://github.com/innogames/slack-bot) | 210 | 48 | 2026-12-10T04:24:28Z |  Ready to use Slack Bot for lazy developers: Custom commands, Jenkins, Jira, Bitbucket, Github... |
+| [diamondburned/arikawa](https://github.com/diamondburned/arikawa) | 611 | 67 | 2026-12-09T15:42:02Z |  A library and framework for the Discord API. |
+| [wabarc/wayback](https://github.com/wabarc/wayback) | 2k | 89 | 2026-12-09T12:57:29Z |  A bot for Telegram, Mastodon, Slack, and other messaging platforms archives webpages. |
+| [tucnak/telebot](https://github.com/tucnak/telebot) | 5k | 525 | 2026-12-09T08:51:48Z |  Telegram bot framework is written in Go. |
 | [mr-linch/go-tg](https://github.com/mr-linch/go-tg) | 138 | 10 | 2026-12-07T06:31:44Z |  Generated from official docs Go client library for accessing Telegram Bot API, with batteries for building complex bots included. |
-| [go-telegram-bot-api/telegram-bot-api](https://github.com/go-telegram-bot-api/telegram-bot-api) | 6k | 991 | 2026-12-06T23:42:31Z |  Simple and clean Telegram bot client. |
+| [go-telegram-bot-api/telegram-bot-api](https://github.com/go-telegram-bot-api/telegram-bot-api) | 6k | 990 | 2026-12-06T23:42:31Z |  Simple and clean Telegram bot client. |
 | [oklahomer/go-sarah](https://github.com/oklahomer/go-sarah) | 273 | 17 | 2026-12-06T03:12:09Z |  Framework to build a bot for desired chat services including LINE, Slack, Gitter, and more. |
 | [kslamph/teleflow](https://github.com/kslamph/teleflow) | 6 | 1 | 2026-12-05T14:47:43Z |  Simple, type-safe Telegram bot framework with fluent flows and automatic state management. |
-| [diamondburned/arikawa](https://github.com/diamondburned/arikawa) | 610 | 67 | 2026-12-04T09:37:11Z |  A library and framework for the Discord API. |
 | [NicoNex/echotron](https://github.com/NicoNex/echotron) | 447 | 26 | 2026-11-22T18:46:13Z |  An elegant and concurrent library for Telegram Bots in Go. |
 | [gempir/go-twitch-irc](https://github.com/gempir/go-twitch-irc) | 405 | 58 | 2026-11-19T20:23:42Z |  Library to write bots for twitch.tv chat |
-| [innogames/slack-bot](https://github.com/innogames/slack-bot) | 211 | 48 | 2026-11-10T05:43:38Z |  Ready to use Slack Bot for lazy developers: Custom commands, Jenkins, Jira, Bitbucket, Github... |
 | [slack-io/slacker](https://github.com/slack-io/slacker) | 63 | 18 | 2026-11-08T08:43:48Z |  Easy to use framework to create Slack bots. |
 | [wisp-trading/wisp](https://github.com/wisp-trading/wisp) | 14 | 1 | 2026-11-02T13:40:20Z |  Event-driven trading framework for Go. Spot, perpetual futures, prediction markets. Multi-exchange (Bybit, Hyperliquid, Polymarket). |
 | [rekurt/ymsdk](https://github.com/rekurt/ymsdk) | 6 | 0 | 2026-10-30T13:41:32Z |  Go SDK for Yandex Messenger Bot API with type-safe models, automatic retry, and rate-limit handling. |

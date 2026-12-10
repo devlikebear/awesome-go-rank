@@ -6,30 +6,30 @@ Libraries for testing codebases and generating test data.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [stretchr/testify](https://github.com/stretchr/testify) | 26k | 2k | 2026-12-09T07:22:19Z |  Sacred extension to the standard go testing package. |
-| [keploy/keploy](https://github.com/keploy/keploy) | 20k | 2k | 2026-12-09T08:04:08Z |  Generate Testcase and Data Mocks from API calls automatically. |
-| [jackc/pgx](https://github.com/jackc/pgx/) | 15k | 1k | 2026-12-09T07:07:31Z | . |
-| [knq/chromedp](https://github.com/knq/chromedp) | 13k | 891 | 2026-12-09T08:13:38Z |  a way to drive/test Chrome, Safari, Edge, Android Webviews, and other browsers supporting the Chrome Debugging Protocol. |
-| [smartystreets/goconvey](https://github.com/smartystreets/goconvey/) | 8k | 556 | 2026-12-05T12:44:23Z |  BDD-style framework with web UI and live reload. |
-| [vektra/mockery](https://github.com/vektra/mockery) | 7k | 474 | 2026-12-08T14:28:42Z |  Tool to generate Go interfaces. |
-| [go-rod/rod](https://github.com/go-rod/rod) | 7k | 489 | 2026-12-07T13:45:31Z |  A Devtools driver to make web automation and scraping easy. |
-| [DATA-DOG/go-sqlmock](https://github.com/DATA-DOG/go-sqlmock) | 7k | 425 | 2026-12-06T13:20:28Z |  Mock SQL driver for testing database interactions. |
-| [testcontainers/testcontainers-go](https://github.com/testcontainers/testcontainers-go) | 5k | 665 | 2026-12-08T18:53:37Z |  A Go package that makes it simple to create and clean up container-based dependencies for automated integration/smoke tests. The clean, easy-to-use API enables developers to programmatically define containers that should be run as part of a test and clean up those resources when the test is done. |
+| [stretchr/testify](https://github.com/stretchr/testify) | 26k | 2k | 2026-12-10T05:35:32Z |  Sacred extension to the standard go testing package. |
+| [keploy/keploy](https://github.com/keploy/keploy) | 20k | 3k | 2026-12-10T09:22:59Z |  Generate Testcase and Data Mocks from API calls automatically. |
+| [jackc/pgx](https://github.com/jackc/pgx/) | 15k | 1k | 2026-12-10T11:18:13Z | . |
+| [knq/chromedp](https://github.com/knq/chromedp) | 13k | 891 | 2026-12-10T07:58:48Z |  a way to drive/test Chrome, Safari, Edge, Android Webviews, and other browsers supporting the Chrome Debugging Protocol. |
+| [smartystreets/goconvey](https://github.com/smartystreets/goconvey/) | 8k | 556 | 2026-12-10T06:45:39Z |  BDD-style framework with web UI and live reload. |
+| [vektra/mockery](https://github.com/vektra/mockery) | 7k | 474 | 2026-12-10T10:36:54Z |  Tool to generate Go interfaces. |
+| [go-rod/rod](https://github.com/go-rod/rod) | 7k | 490 | 2026-12-10T07:44:42Z |  A Devtools driver to make web automation and scraping easy. |
+| [DATA-DOG/go-sqlmock](https://github.com/DATA-DOG/go-sqlmock) | 7k | 425 | 2026-12-09T08:51:45Z |  Mock SQL driver for testing database interactions. |
+| [testcontainers/testcontainers-go](https://github.com/testcontainers/testcontainers-go) | 5k | 666 | 2026-12-09T18:32:17Z |  A Go package that makes it simple to create and clean up container-based dependencies for automated integration/smoke tests. The clean, easy-to-use API enables developers to programmatically define containers that should be run as part of a test and clean up those resources when the test is done. |
 | [dvyukov/go-fuzz](https://github.com/dvyukov/go-fuzz) | 5k | 275 | 2026-11-24T11:30:38Z |  Randomized testing system. |
 | [google/go-cmp](https://github.com/google/go-cmp) | 5k | 258 | 2026-12-07T19:49:11Z |  Package for comparing Go values in tests. |
-| [mxschmitt/playwright-go](https://github.com/mxschmitt/playwright-go) | 4k | 251 | 2026-12-09T03:14:20Z |  browser automation library to control Chromium, Firefox and WebKit with a single API. |
-| [uber-go/mock](https://github.com/uber-go/mock) | 3k | 187 | 2026-12-07T03:10:24Z |  Mocking framework for the Go programming language. |
-| [gavv/httpexpect](https://github.com/gavv/httpexpect) | 3k | 241 | 2026-11-19T10:17:49Z |  Concise, declarative, and easy to use end-to-end HTTP and REST API testing. |
-| [cucumber/godog](https://github.com/cucumber/godog) | 3k | 286 | 2026-12-04T02:20:25Z |  Cucumber BDD framework for Go. |
-| [SpectoLabs/hoverfly](https://github.com/SpectoLabs/hoverfly) | 3k | 230 | 2026-11-30T08:16:59Z |  HTTP(S) proxy for recording and simulating REST/SOAP APIs with extensible middleware and easy-to-use CLI. |
-| [matryer/moq](https://github.com/matryer/moq) | 2k | 140 | 2026-12-05T18:16:31Z |  Utility that generates a struct from any interface. The struct can be used in test code as a mock of the interface. |
-| [jarcoal/httpmock](https://github.com/jarcoal/httpmock) | 2k | 109 | 2026-11-25T05:54:58Z |  Easy mocking of HTTP responses from external resources. |
+| [mxschmitt/playwright-go](https://github.com/mxschmitt/playwright-go) | 4k | 251 | 2026-12-10T01:31:53Z |  browser automation library to control Chromium, Firefox and WebKit with a single API. |
+| [uber-go/mock](https://github.com/uber-go/mock) | 3k | 187 | 2026-12-09T22:27:53Z |  Mocking framework for the Go programming language. |
+| [gavv/httpexpect](https://github.com/gavv/httpexpect) | 3k | 241 | 2026-12-10T10:17:35Z |  Concise, declarative, and easy to use end-to-end HTTP and REST API testing. |
+| [cucumber/godog](https://github.com/cucumber/godog) | 3k | 286 | 2026-12-10T09:24:59Z |  Cucumber BDD framework for Go. |
+| [SpectoLabs/hoverfly](https://github.com/SpectoLabs/hoverfly) | 3k | 230 | 2026-12-09T13:42:35Z |  HTTP(S) proxy for recording and simulating REST/SOAP APIs with extensible middleware and easy-to-use CLI. |
+| [matryer/moq](https://github.com/matryer/moq) | 2k | 140 | 2026-12-09T08:51:42Z |  Utility that generates a struct from any interface. The struct can be used in test code as a mock of the interface. |
+| [jarcoal/httpmock](https://github.com/jarcoal/httpmock) | 2k | 109 | 2026-12-09T20:31:41Z |  Easy mocking of HTTP responses from external resources. |
 | [matryer/is](https://github.com/matryer/is) | 2k | 74 | 2026-12-02T16:45:19Z |  Professional lightweight testing mini-framework for Go. |
 | [orlangure/gnomock](https://github.com/orlangure/gnomock) | 1k | 81 | 2026-11-29T05:43:35Z |  integration testing with real dependencies (database, cache, even Kubernetes or AWS) running in Docker, without mocks. |
 | [dnaeon/go-vcr](https://github.com/dnaeon/go-vcr) | 1k | 86 | 2026-12-04T03:49:29Z |  Record and replay your HTTP interactions for fast, deterministic and accurate tests. |
 | [fergusstrange/embedded-postgres](https://github.com/fergusstrange/embedded-postgres) | 1k | 108 | 2026-12-06T17:59:38Z |  Run a real Postgres database locally on Linux, OSX or Windows as part of another Go application or test. |
 | [mfridman/tparse](https://github.com/mfridman/tparse) | 1k | 42 | 2026-11-30T06:20:34Z |  CLI tool for summarizing go test output. Pipe friendly. Compatible with go test flags. |
-| [go-testfixtures/testfixtures](https://github.com/go-testfixtures/testfixtures) | 1k | 95 | 2026-12-06T03:15:37Z |  A helper for Rails' like test fixtures to test database applications. |
+| [go-testfixtures/testfixtures](https://github.com/go-testfixtures/testfixtures) | 1k | 95 | 2026-12-09T08:50:05Z |  A helper for Rails' like test fixtures to test database applications. |
 | [maxbrunsfeld/counterfeiter](https://github.com/maxbrunsfeld/counterfeiter) | 1k | 105 | 2026-11-29T14:10:44Z |  Tool for generating self-contained mock objects. |
 | [pingcap/failpoint](https://github.com/pingcap/failpoint) | 899 | 69 | 2026-12-07T08:20:03Z |  An implementation of [failpoints](https://www.freebsd.org/cgi/man.cgi?query=fail) for Golang. |
 | [mccutchen/go-httpbin](https://github.com/mccutchen/go-httpbin) | 899 | 186 | 2026-12-06T11:22:23Z |  HTTP testing and debugging tool with various endpoints for client testing. |
@@ -40,7 +40,7 @@ Libraries for testing codebases and generating test data.
 | [gojuno/minimock](https://github.com/gojuno/minimock) | 753 | 49 | 2026-12-05T18:22:10Z |  Mock generator for Go interfaces. |
 | [DATA-DOG/go-txdb](https://github.com/DATA-DOG/go-txdb) | 749 | 47 | 2026-11-19T19:38:27Z |  Single transaction based database driver mainly for testing purposes. |
 | [gotestyourself/gotest.tools](https://github.com/gotestyourself/gotest.tools) | 577 | 58 | 2026-12-02T20:22:57Z |  A collection of packages to augment the go testing package and support common patterns. |
-| [maxatome/go-testdeep](https://github.com/maxatome/go-testdeep) | 465 | 18 | 2026-12-01T06:31:22Z |  Extremely flexible golang deep comparison, extends the go testing package. |
+| [maxatome/go-testdeep](https://github.com/maxatome/go-testdeep) | 466 | 18 | 2026-12-09T20:43:07Z |  Extremely flexible golang deep comparison, extends the go testing package. |
 | [appleboy/gofight](https://github.com/appleboy/gofight) | 445 | 41 | 2026-11-19T19:56:27Z |  API Handler Testing for Golang Router framework. |
 | [xhd2015/xgo](https://github.com/xhd2015/xgo) | 431 | 31 | 2026-11-19T23:13:18Z |  A general pureposed function mocking library. |
 | [MarvinJWendt/testza](https://github.com/MarvinJWendt/testza) | 415 | 19 | 2026-11-28T13:40:11Z |  Full-featured test framework with nice colorized output. |
@@ -50,14 +50,14 @@ Libraries for testing codebases and generating test data.
 | [viant/endly](https://github.com/viant/endly) | 268 | 39 | 2026-12-04T08:23:33Z |  Declarative end to end functional testing. |
 | [ysmood/got](https://github.com/ysmood/got) | 265 | 14 | 2026-10-17T21:18:34Z |  An enjoyable golang test framework. |
 | [Eun/go-hit](https://github.com/Eun/go-hit) | 253 | 9 | 2026-12-07T08:19:01Z |  Hit is an http integration test framework written in golang. |
-| [msoap/go-carpet](https://github.com/msoap/go-carpet) | 250 | 11 | 2026-10-17T21:17:59Z |  Tool for viewing test coverage in terminal. |
+| [msoap/go-carpet](https://github.com/msoap/go-carpet) | 249 | 11 | 2026-12-10T09:44:03Z |  Tool for viewing test coverage in terminal. |
 | [zimmski/tavor](https://github.com/zimmski/tavor) | 248 | 10 | 2026-07-30T06:19:43Z |  Generic fuzzing and delta-debugging framework. |
 | [vladopajic/go-test-coverage](https://github.com/vladopajic/go-test-coverage) | 244 | 37 | 2026-11-24T17:42:16Z |  Tool that reports coverage of files below set threshold. |
 | [SimonBaeumer/commander](https://github.com/SimonBaeumer/commander) | 232 | 19 | 2026-08-07T12:07:03Z |  Tool for testing cli applications on windows, linux and osx. |
 | [percolate/charlatan](https://github.com/percolate/charlatan) | 205 | 8 | 2026-11-18T00:55:55Z |  Tool to generate fake interface implementations for tests. |
 | [seborama/govcr](https://github.com/seborama/govcr) | 200 | 18 | 2026-10-24T17:58:31Z |  HTTP mock for Golang: record and replay HTTP interactions for offline testing. |
 | [ozontech/testo](https://github.com/ozontech/testo) | 194 | 8 | 2026-12-03T09:49:23Z |  Plugin-based testing framework with suites, parallel tests, hooks and parametrization. Inspired by Pytest. |
-| [khaiql/dbcleaner](https://github.com/khaiql/dbcleaner) | 163 | 13 | 2026-02-01T11:38:01Z |  Clean database for testing purpose, inspired by `database_cleaner` in Ruby. |
+| [khaiql/dbcleaner](https://github.com/khaiql/dbcleaner) | 164 | 13 | 2026-12-10T07:26:46Z |  Clean database for testing purpose, inspired by `database_cleaner` in Ruby. |
 | [kinbiko/jsonassert](https://github.com/kinbiko/jsonassert) | 145 | 17 | 2026-10-26T13:23:41Z |  Package for verifying that your JSON payloads are serialized correctly. |
 | [carlmjohnson/be](https://github.com/carlmjohnson/be) | 134 | 1 | 2026-11-18T15:46:28Z |  The minimalist generic test assertion library. |
 | [adamluzsi/testcase](https://github.com/adamluzsi/testcase) | 131 | 10 | 2026-12-03T12:05:08Z |  Idiomatic testing framework for Behavior Driven Development. |
@@ -110,29 +110,29 @@ Libraries for testing codebases and generating test data.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [keploy/keploy](https://github.com/keploy/keploy) | 20k | 2k | 2026-12-09T08:04:08Z |  Generate Testcase and Data Mocks from API calls automatically. |
-| [stretchr/testify](https://github.com/stretchr/testify) | 26k | 2k | 2026-12-09T07:22:19Z |  Sacred extension to the standard go testing package. |
-| [jackc/pgx](https://github.com/jackc/pgx/) | 15k | 1k | 2026-12-09T07:07:31Z | . |
-| [knq/chromedp](https://github.com/knq/chromedp) | 13k | 891 | 2026-12-09T08:13:38Z |  a way to drive/test Chrome, Safari, Edge, Android Webviews, and other browsers supporting the Chrome Debugging Protocol. |
-| [testcontainers/testcontainers-go](https://github.com/testcontainers/testcontainers-go) | 5k | 665 | 2026-12-08T18:53:37Z |  A Go package that makes it simple to create and clean up container-based dependencies for automated integration/smoke tests. The clean, easy-to-use API enables developers to programmatically define containers that should be run as part of a test and clean up those resources when the test is done. |
-| [smartystreets/goconvey](https://github.com/smartystreets/goconvey/) | 8k | 556 | 2026-12-05T12:44:23Z |  BDD-style framework with web UI and live reload. |
-| [go-rod/rod](https://github.com/go-rod/rod) | 7k | 489 | 2026-12-07T13:45:31Z |  A Devtools driver to make web automation and scraping easy. |
-| [vektra/mockery](https://github.com/vektra/mockery) | 7k | 474 | 2026-12-08T14:28:42Z |  Tool to generate Go interfaces. |
-| [DATA-DOG/go-sqlmock](https://github.com/DATA-DOG/go-sqlmock) | 7k | 425 | 2026-12-06T13:20:28Z |  Mock SQL driver for testing database interactions. |
-| [cucumber/godog](https://github.com/cucumber/godog) | 3k | 286 | 2026-12-04T02:20:25Z |  Cucumber BDD framework for Go. |
+| [keploy/keploy](https://github.com/keploy/keploy) | 20k | 3k | 2026-12-10T09:22:59Z |  Generate Testcase and Data Mocks from API calls automatically. |
+| [stretchr/testify](https://github.com/stretchr/testify) | 26k | 2k | 2026-12-10T05:35:32Z |  Sacred extension to the standard go testing package. |
+| [jackc/pgx](https://github.com/jackc/pgx/) | 15k | 1k | 2026-12-10T11:18:13Z | . |
+| [knq/chromedp](https://github.com/knq/chromedp) | 13k | 891 | 2026-12-10T07:58:48Z |  a way to drive/test Chrome, Safari, Edge, Android Webviews, and other browsers supporting the Chrome Debugging Protocol. |
+| [testcontainers/testcontainers-go](https://github.com/testcontainers/testcontainers-go) | 5k | 666 | 2026-12-09T18:32:17Z |  A Go package that makes it simple to create and clean up container-based dependencies for automated integration/smoke tests. The clean, easy-to-use API enables developers to programmatically define containers that should be run as part of a test and clean up those resources when the test is done. |
+| [smartystreets/goconvey](https://github.com/smartystreets/goconvey/) | 8k | 556 | 2026-12-10T06:45:39Z |  BDD-style framework with web UI and live reload. |
+| [go-rod/rod](https://github.com/go-rod/rod) | 7k | 490 | 2026-12-10T07:44:42Z |  A Devtools driver to make web automation and scraping easy. |
+| [vektra/mockery](https://github.com/vektra/mockery) | 7k | 474 | 2026-12-10T10:36:54Z |  Tool to generate Go interfaces. |
+| [DATA-DOG/go-sqlmock](https://github.com/DATA-DOG/go-sqlmock) | 7k | 425 | 2026-12-09T08:51:45Z |  Mock SQL driver for testing database interactions. |
+| [cucumber/godog](https://github.com/cucumber/godog) | 3k | 286 | 2026-12-10T09:24:59Z |  Cucumber BDD framework for Go. |
 | [dvyukov/go-fuzz](https://github.com/dvyukov/go-fuzz) | 5k | 275 | 2026-11-24T11:30:38Z |  Randomized testing system. |
 | [google/go-cmp](https://github.com/google/go-cmp) | 5k | 258 | 2026-12-07T19:49:11Z |  Package for comparing Go values in tests. |
-| [mxschmitt/playwright-go](https://github.com/mxschmitt/playwright-go) | 4k | 251 | 2026-12-09T03:14:20Z |  browser automation library to control Chromium, Firefox and WebKit with a single API. |
-| [gavv/httpexpect](https://github.com/gavv/httpexpect) | 3k | 241 | 2026-11-19T10:17:49Z |  Concise, declarative, and easy to use end-to-end HTTP and REST API testing. |
-| [SpectoLabs/hoverfly](https://github.com/SpectoLabs/hoverfly) | 3k | 230 | 2026-11-30T08:16:59Z |  HTTP(S) proxy for recording and simulating REST/SOAP APIs with extensible middleware and easy-to-use CLI. |
-| [uber-go/mock](https://github.com/uber-go/mock) | 3k | 187 | 2026-12-07T03:10:24Z |  Mocking framework for the Go programming language. |
+| [mxschmitt/playwright-go](https://github.com/mxschmitt/playwright-go) | 4k | 251 | 2026-12-10T01:31:53Z |  browser automation library to control Chromium, Firefox and WebKit with a single API. |
+| [gavv/httpexpect](https://github.com/gavv/httpexpect) | 3k | 241 | 2026-12-10T10:17:35Z |  Concise, declarative, and easy to use end-to-end HTTP and REST API testing. |
+| [SpectoLabs/hoverfly](https://github.com/SpectoLabs/hoverfly) | 3k | 230 | 2026-12-09T13:42:35Z |  HTTP(S) proxy for recording and simulating REST/SOAP APIs with extensible middleware and easy-to-use CLI. |
+| [uber-go/mock](https://github.com/uber-go/mock) | 3k | 187 | 2026-12-09T22:27:53Z |  Mocking framework for the Go programming language. |
 | [mccutchen/go-httpbin](https://github.com/mccutchen/go-httpbin) | 899 | 186 | 2026-12-06T11:22:23Z |  HTTP testing and debugging tool with various endpoints for client testing. |
-| [matryer/moq](https://github.com/matryer/moq) | 2k | 140 | 2026-12-05T18:16:31Z |  Utility that generates a struct from any interface. The struct can be used in test code as a mock of the interface. |
+| [matryer/moq](https://github.com/matryer/moq) | 2k | 140 | 2026-12-09T08:51:42Z |  Utility that generates a struct from any interface. The struct can be used in test code as a mock of the interface. |
 | [qiniu/goc](https://github.com/qiniu/goc) | 871 | 138 | 2026-11-28T15:22:16Z |  Goc is a comprehensive coverage testing system for The Go Programming Language. |
-| [jarcoal/httpmock](https://github.com/jarcoal/httpmock) | 2k | 109 | 2026-11-25T05:54:58Z |  Easy mocking of HTTP responses from external resources. |
+| [jarcoal/httpmock](https://github.com/jarcoal/httpmock) | 2k | 109 | 2026-12-09T20:31:41Z |  Easy mocking of HTTP responses from external resources. |
 | [fergusstrange/embedded-postgres](https://github.com/fergusstrange/embedded-postgres) | 1k | 108 | 2026-12-06T17:59:38Z |  Run a real Postgres database locally on Linux, OSX or Windows as part of another Go application or test. |
 | [maxbrunsfeld/counterfeiter](https://github.com/maxbrunsfeld/counterfeiter) | 1k | 105 | 2026-11-29T14:10:44Z |  Tool for generating self-contained mock objects. |
-| [go-testfixtures/testfixtures](https://github.com/go-testfixtures/testfixtures) | 1k | 95 | 2026-12-06T03:15:37Z |  A helper for Rails' like test fixtures to test database applications. |
+| [go-testfixtures/testfixtures](https://github.com/go-testfixtures/testfixtures) | 1k | 95 | 2026-12-09T08:50:05Z |  A helper for Rails' like test fixtures to test database applications. |
 | [dnaeon/go-vcr](https://github.com/dnaeon/go-vcr) | 1k | 86 | 2026-12-04T03:49:29Z |  Record and replay your HTTP interactions for fast, deterministic and accurate tests. |
 | [orlangure/gnomock](https://github.com/orlangure/gnomock) | 1k | 81 | 2026-11-29T05:43:35Z |  integration testing with real dependencies (database, cache, even Kubernetes or AWS) running in Docker, without mocks. |
 | [franela/goblin](https://github.com/franela/goblin) | 884 | 75 | 2026-11-23T23:50:48Z |  Mocha like testing framework of Go. |
@@ -156,13 +156,13 @@ Libraries for testing codebases and generating test data.
 | [elgohr/go-localstack](https://github.com/elgohr/go-localstack) | 89 | 19 | 2026-12-05T00:44:20Z |  Tool for using localstack in AWS testing. |
 | [SimonBaeumer/commander](https://github.com/SimonBaeumer/commander) | 232 | 19 | 2026-08-07T12:07:03Z |  Tool for testing cli applications on windows, linux and osx. |
 | [seborama/govcr](https://github.com/seborama/govcr) | 200 | 18 | 2026-10-24T17:58:31Z |  HTTP mock for Golang: record and replay HTTP interactions for offline testing. |
-| [maxatome/go-testdeep](https://github.com/maxatome/go-testdeep) | 465 | 18 | 2026-12-01T06:31:22Z |  Extremely flexible golang deep comparison, extends the go testing package. |
+| [maxatome/go-testdeep](https://github.com/maxatome/go-testdeep) | 466 | 18 | 2026-12-09T20:43:07Z |  Extremely flexible golang deep comparison, extends the go testing package. |
 | [posener/wstest](https://github.com/posener/wstest) | 102 | 17 | 2025-06-14T23:12:55Z |  Websocket client for unit-testing a websocket http.Handler. |
 | [kinbiko/jsonassert](https://github.com/kinbiko/jsonassert) | 145 | 17 | 2026-10-26T13:23:41Z |  Package for verifying that your JSON payloads are serialized correctly. |
 | [go-playground/assert](https://github.com/go-playground/assert) | 67 | 17 | 2026-07-28T13:08:43Z |  Basic Assertion Library used along side native go testing, with building blocks for custom assertions. |
 | [ysmood/got](https://github.com/ysmood/got) | 265 | 14 | 2026-10-17T21:18:34Z |  An enjoyable golang test framework. |
-| [khaiql/dbcleaner](https://github.com/khaiql/dbcleaner) | 163 | 13 | 2026-02-01T11:38:01Z |  Clean database for testing purpose, inspired by `database_cleaner` in Ruby. |
-| [msoap/go-carpet](https://github.com/msoap/go-carpet) | 250 | 11 | 2026-10-17T21:17:59Z |  Tool for viewing test coverage in terminal. |
+| [khaiql/dbcleaner](https://github.com/khaiql/dbcleaner) | 164 | 13 | 2026-12-10T07:26:46Z |  Clean database for testing purpose, inspired by `database_cleaner` in Ruby. |
+| [msoap/go-carpet](https://github.com/msoap/go-carpet) | 249 | 11 | 2026-12-10T09:44:03Z |  Tool for viewing test coverage in terminal. |
 | [madflojo/testcerts](https://github.com/madflojo/testcerts) | 84 | 11 | 2026-11-02T14:06:23Z |  Dynamically generate self-signed certificates and certificate authorities within your test functions. |
 | [Kairum-Labs/should](https://github.com/Kairum-Labs/should) | 47 | 11 | 2026-11-22T12:19:59Z |  Testing library with zero dependencies, detailed struct diffs and human-readable error messages. |
 | [adamluzsi/testcase](https://github.com/adamluzsi/testcase) | 131 | 10 | 2026-12-03T12:05:08Z |  Idiomatic testing framework for Behavior Driven Development. |
@@ -214,45 +214,48 @@ Libraries for testing codebases and generating test data.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [knq/chromedp](https://github.com/knq/chromedp) | 13k | 891 | 2026-12-09T08:13:38Z |  a way to drive/test Chrome, Safari, Edge, Android Webviews, and other browsers supporting the Chrome Debugging Protocol. |
-| [keploy/keploy](https://github.com/keploy/keploy) | 20k | 2k | 2026-12-09T08:04:08Z |  Generate Testcase and Data Mocks from API calls automatically. |
-| [stretchr/testify](https://github.com/stretchr/testify) | 26k | 2k | 2026-12-09T07:22:19Z |  Sacred extension to the standard go testing package. |
-| [jackc/pgx](https://github.com/jackc/pgx/) | 15k | 1k | 2026-12-09T07:07:31Z | . |
-| [mxschmitt/playwright-go](https://github.com/mxschmitt/playwright-go) | 4k | 251 | 2026-12-09T03:14:20Z |  browser automation library to control Chromium, Firefox and WebKit with a single API. |
-| [testcontainers/testcontainers-go](https://github.com/testcontainers/testcontainers-go) | 5k | 665 | 2026-12-08T18:53:37Z |  A Go package that makes it simple to create and clean up container-based dependencies for automated integration/smoke tests. The clean, easy-to-use API enables developers to programmatically define containers that should be run as part of a test and clean up those resources when the test is done. |
-| [vektra/mockery](https://github.com/vektra/mockery) | 7k | 474 | 2026-12-08T14:28:42Z |  Tool to generate Go interfaces. |
+| [jackc/pgx](https://github.com/jackc/pgx/) | 15k | 1k | 2026-12-10T11:18:13Z | . |
+| [vektra/mockery](https://github.com/vektra/mockery) | 7k | 474 | 2026-12-10T10:36:54Z |  Tool to generate Go interfaces. |
+| [gavv/httpexpect](https://github.com/gavv/httpexpect) | 3k | 241 | 2026-12-10T10:17:35Z |  Concise, declarative, and easy to use end-to-end HTTP and REST API testing. |
+| [msoap/go-carpet](https://github.com/msoap/go-carpet) | 249 | 11 | 2026-12-10T09:44:03Z |  Tool for viewing test coverage in terminal. |
+| [cucumber/godog](https://github.com/cucumber/godog) | 3k | 286 | 2026-12-10T09:24:59Z |  Cucumber BDD framework for Go. |
+| [keploy/keploy](https://github.com/keploy/keploy) | 20k | 3k | 2026-12-10T09:22:59Z |  Generate Testcase and Data Mocks from API calls automatically. |
+| [knq/chromedp](https://github.com/knq/chromedp) | 13k | 891 | 2026-12-10T07:58:48Z |  a way to drive/test Chrome, Safari, Edge, Android Webviews, and other browsers supporting the Chrome Debugging Protocol. |
+| [go-rod/rod](https://github.com/go-rod/rod) | 7k | 490 | 2026-12-10T07:44:42Z |  A Devtools driver to make web automation and scraping easy. |
+| [khaiql/dbcleaner](https://github.com/khaiql/dbcleaner) | 164 | 13 | 2026-12-10T07:26:46Z |  Clean database for testing purpose, inspired by `database_cleaner` in Ruby. |
+| [smartystreets/goconvey](https://github.com/smartystreets/goconvey/) | 8k | 556 | 2026-12-10T06:45:39Z |  BDD-style framework with web UI and live reload. |
+| [stretchr/testify](https://github.com/stretchr/testify) | 26k | 2k | 2026-12-10T05:35:32Z |  Sacred extension to the standard go testing package. |
+| [mxschmitt/playwright-go](https://github.com/mxschmitt/playwright-go) | 4k | 251 | 2026-12-10T01:31:53Z |  browser automation library to control Chromium, Firefox and WebKit with a single API. |
+| [uber-go/mock](https://github.com/uber-go/mock) | 3k | 187 | 2026-12-09T22:27:53Z |  Mocking framework for the Go programming language. |
+| [maxatome/go-testdeep](https://github.com/maxatome/go-testdeep) | 466 | 18 | 2026-12-09T20:43:07Z |  Extremely flexible golang deep comparison, extends the go testing package. |
+| [jarcoal/httpmock](https://github.com/jarcoal/httpmock) | 2k | 109 | 2026-12-09T20:31:41Z |  Easy mocking of HTTP responses from external resources. |
+| [testcontainers/testcontainers-go](https://github.com/testcontainers/testcontainers-go) | 5k | 666 | 2026-12-09T18:32:17Z |  A Go package that makes it simple to create and clean up container-based dependencies for automated integration/smoke tests. The clean, easy-to-use API enables developers to programmatically define containers that should be run as part of a test and clean up those resources when the test is done. |
+| [SpectoLabs/hoverfly](https://github.com/SpectoLabs/hoverfly) | 3k | 230 | 2026-12-09T13:42:35Z |  HTTP(S) proxy for recording and simulating REST/SOAP APIs with extensible middleware and easy-to-use CLI. |
+| [DATA-DOG/go-sqlmock](https://github.com/DATA-DOG/go-sqlmock) | 7k | 425 | 2026-12-09T08:51:45Z |  Mock SQL driver for testing database interactions. |
+| [matryer/moq](https://github.com/matryer/moq) | 2k | 140 | 2026-12-09T08:51:42Z |  Utility that generates a struct from any interface. The struct can be used in test code as a mock of the interface. |
+| [go-testfixtures/testfixtures](https://github.com/go-testfixtures/testfixtures) | 1k | 95 | 2026-12-09T08:50:05Z |  A helper for Rails' like test fixtures to test database applications. |
 | [google/go-cmp](https://github.com/google/go-cmp) | 5k | 258 | 2026-12-07T19:49:11Z |  Package for comparing Go values in tests. |
-| [go-rod/rod](https://github.com/go-rod/rod) | 7k | 489 | 2026-12-07T13:45:31Z |  A Devtools driver to make web automation and scraping easy. |
 | [pingcap/failpoint](https://github.com/pingcap/failpoint) | 899 | 69 | 2026-12-07T08:20:03Z |  An implementation of [failpoints](https://www.freebsd.org/cgi/man.cgi?query=fail) for Golang. |
 | [Eun/go-hit](https://github.com/Eun/go-hit) | 253 | 9 | 2026-12-07T08:19:01Z |  Hit is an http integration test framework written in golang. |
 | [arch-go/arch-go](https://github.com/arch-go/arch-go) | 287 | 24 | 2026-12-07T07:53:12Z |  Architecture testing tool for Go projects. |
-| [uber-go/mock](https://github.com/uber-go/mock) | 3k | 187 | 2026-12-07T03:10:24Z |  Mocking framework for the Go programming language. |
 | [fergusstrange/embedded-postgres](https://github.com/fergusstrange/embedded-postgres) | 1k | 108 | 2026-12-06T17:59:38Z |  Run a real Postgres database locally on Linux, OSX or Windows as part of another Go application or test. |
-| [DATA-DOG/go-sqlmock](https://github.com/DATA-DOG/go-sqlmock) | 7k | 425 | 2026-12-06T13:20:28Z |  Mock SQL driver for testing database interactions. |
 | [mccutchen/go-httpbin](https://github.com/mccutchen/go-httpbin) | 899 | 186 | 2026-12-06T11:22:23Z |  HTTP testing and debugging tool with various endpoints for client testing. |
-| [go-testfixtures/testfixtures](https://github.com/go-testfixtures/testfixtures) | 1k | 95 | 2026-12-06T03:15:37Z |  A helper for Rails' like test fixtures to test database applications. |
 | [gojuno/minimock](https://github.com/gojuno/minimock) | 753 | 49 | 2026-12-05T18:22:10Z |  Mock generator for Go interfaces. |
-| [matryer/moq](https://github.com/matryer/moq) | 2k | 140 | 2026-12-05T18:16:31Z |  Utility that generates a struct from any interface. The struct can be used in test code as a mock of the interface. |
-| [smartystreets/goconvey](https://github.com/smartystreets/goconvey/) | 8k | 556 | 2026-12-05T12:44:23Z |  BDD-style framework with web UI and live reload. |
 | [elgohr/go-localstack](https://github.com/elgohr/go-localstack) | 89 | 19 | 2026-12-05T00:44:20Z |  Tool for using localstack in AWS testing. |
 | [joakimcarlsson/bonk](https://github.com/joakimcarlsson/bonk) | 16 | 2 | 2026-12-04T09:36:05Z |  Fast, stealth-first browser automation library using Chrome DevTools Protocol over WebSocket with no external dependencies. |
 | [mafredri/cdp](https://github.com/mafredri/cdp) | 794 | 49 | 2026-12-04T08:48:38Z |  Type-safe bindings for the Chrome Debugging Protocol that can be used with browsers or other debug targets that implement it. |
 | [viant/endly](https://github.com/viant/endly) | 268 | 39 | 2026-12-04T08:23:33Z |  Declarative end to end functional testing. |
 | [dnaeon/go-vcr](https://github.com/dnaeon/go-vcr) | 1k | 86 | 2026-12-04T03:49:29Z |  Record and replay your HTTP interactions for fast, deterministic and accurate tests. |
-| [cucumber/godog](https://github.com/cucumber/godog) | 3k | 286 | 2026-12-04T02:20:25Z |  Cucumber BDD framework for Go. |
 | [adamluzsi/testcase](https://github.com/adamluzsi/testcase) | 131 | 10 | 2026-12-03T12:05:08Z |  Idiomatic testing framework for Behavior Driven Development. |
 | [ozontech/testo](https://github.com/ozontech/testo) | 194 | 8 | 2026-12-03T09:49:23Z |  Plugin-based testing framework with suites, parallel tests, hooks and parametrization. Inspired by Pytest. |
 | [gotestyourself/gotest.tools](https://github.com/gotestyourself/gotest.tools) | 577 | 58 | 2026-12-02T20:22:57Z |  A collection of packages to augment the go testing package and support common patterns. |
 | [matryer/is](https://github.com/matryer/is) | 2k | 74 | 2026-12-02T16:45:19Z |  Professional lightweight testing mini-framework for Go. |
-| [maxatome/go-testdeep](https://github.com/maxatome/go-testdeep) | 465 | 18 | 2026-12-01T06:31:22Z |  Extremely flexible golang deep comparison, extends the go testing package. |
-| [SpectoLabs/hoverfly](https://github.com/SpectoLabs/hoverfly) | 3k | 230 | 2026-11-30T08:16:59Z |  HTTP(S) proxy for recording and simulating REST/SOAP APIs with extensible middleware and easy-to-use CLI. |
 | [mfridman/tparse](https://github.com/mfridman/tparse) | 1k | 42 | 2026-11-30T06:20:34Z |  CLI tool for summarizing go test output. Pipe friendly. Compatible with go test flags. |
 | [maxbrunsfeld/counterfeiter](https://github.com/maxbrunsfeld/counterfeiter) | 1k | 105 | 2026-11-29T14:10:44Z |  Tool for generating self-contained mock objects. |
 | [orlangure/gnomock](https://github.com/orlangure/gnomock) | 1k | 81 | 2026-11-29T05:43:35Z |  integration testing with real dependencies (database, cache, even Kubernetes or AWS) running in Docker, without mocks. |
 | [qiniu/goc](https://github.com/qiniu/goc) | 871 | 138 | 2026-11-28T15:22:16Z |  Goc is a comprehensive coverage testing system for The Go Programming Language. |
 | [MarvinJWendt/testza](https://github.com/MarvinJWendt/testza) | 415 | 19 | 2026-11-28T13:40:11Z |  Full-featured test framework with nice colorized output. |
 | [alcounit/selenosis](https://github.com/alcounit/selenosis) | 99 | 32 | 2026-11-27T11:43:27Z |  Stateless Kubernetes-native hub that routes Selenium, Playwright, and MCP sessions to on-demand browser pods via custom resources. |
-| [jarcoal/httpmock](https://github.com/jarcoal/httpmock) | 2k | 109 | 2026-11-25T05:54:58Z |  Easy mocking of HTTP responses from external resources. |
 | [vladopajic/go-test-coverage](https://github.com/vladopajic/go-test-coverage) | 244 | 37 | 2026-11-24T17:42:16Z |  Tool that reports coverage of files below set threshold. |
 | [dvyukov/go-fuzz](https://github.com/dvyukov/go-fuzz) | 5k | 275 | 2026-11-24T11:30:38Z |  Randomized testing system. |
 | [franela/goblin](https://github.com/franela/goblin) | 884 | 75 | 2026-11-23T23:50:48Z |  Mocha like testing framework of Go. |
@@ -262,7 +265,6 @@ Libraries for testing codebases and generating test data.
 | [h2non/baloo](https://github.com/h2non/baloo) | 776 | 29 | 2026-11-19T20:00:51Z |  Expressive and versatile end-to-end HTTP API testing made easy. |
 | [appleboy/gofight](https://github.com/appleboy/gofight) | 445 | 41 | 2026-11-19T19:56:27Z |  API Handler Testing for Golang Router framework. |
 | [DATA-DOG/go-txdb](https://github.com/DATA-DOG/go-txdb) | 749 | 47 | 2026-11-19T19:38:27Z |  Single transaction based database driver mainly for testing purposes. |
-| [gavv/httpexpect](https://github.com/gavv/httpexpect) | 3k | 241 | 2026-11-19T10:17:49Z |  Concise, declarative, and easy to use end-to-end HTTP and REST API testing. |
 | [carlmjohnson/be](https://github.com/carlmjohnson/be) | 134 | 1 | 2026-11-18T15:46:28Z |  The minimalist generic test assertion library. |
 | [percolate/charlatan](https://github.com/percolate/charlatan) | 205 | 8 | 2026-11-18T00:55:55Z |  Tool to generate fake interface implementations for tests. |
 | [sergiught/auth0-mock](https://github.com/sergiught/auth0-mock) | 9 | 0 | 2026-11-12T20:52:45Z |  Mock Auth0 server for tests and local development, with signed JWTs, OIDC login flows and the Management API. |
@@ -279,7 +281,6 @@ Libraries for testing codebases and generating test data.
 | [kinbiko/jsonassert](https://github.com/kinbiko/jsonassert) | 145 | 17 | 2026-10-26T13:23:41Z |  Package for verifying that your JSON payloads are serialized correctly. |
 | [seborama/govcr](https://github.com/seborama/govcr) | 200 | 18 | 2026-10-24T17:58:31Z |  HTTP mock for Golang: record and replay HTTP interactions for offline testing. |
 | [ysmood/got](https://github.com/ysmood/got) | 265 | 14 | 2026-10-17T21:18:34Z |  An enjoyable golang test framework. |
-| [msoap/go-carpet](https://github.com/msoap/go-carpet) | 250 | 11 | 2026-10-17T21:17:59Z |  Tool for viewing test coverage in terminal. |
 | [corbym/gocrest](https://github.com/corbym/gocrest) | 107 | 7 | 2026-10-16T10:33:03Z |  Composable hamcrest-like matchers for Go assertions. |
 | [cabify/timex](https://github.com/cabify/timex) | 72 | 5 | 2026-10-15T09:09:03Z |  A test-friendly replacement for the native `time` package. |
 | [viant/dsunit](https://github.com/viant/dsunit) | 47 | 9 | 2026-10-13T19:11:59Z |  Datastore testing for SQL, NoSQL, structured files. |
@@ -300,7 +301,6 @@ Libraries for testing codebases and generating test data.
 | [corbym/gogiven](https://github.com/corbym/gogiven) | 17 | 3 | 2026-07-06T07:38:56Z |  YATSPEC-like BDD testing framework for Go. |
 | [jfilipczyk/gomatch](https://github.com/jfilipczyk/gomatch) | 47 | 3 | 2026-03-18T03:37:08Z |  library created for testing JSON against patterns. |
 | [jgroeneveld/schema](https://github.com/jgroeneveld/schema) | 20 | 1 | 2026-02-23T14:37:03Z |  Quick and easy expression matching for JSON schemas used in requests and responses. |
-| [khaiql/dbcleaner](https://github.com/khaiql/dbcleaner) | 163 | 13 | 2026-02-01T11:38:01Z |  Clean database for testing purpose, inspired by `database_cleaner` in Ruby. |
 | [stesla/gospecify](https://github.com/stesla/gospecify) | 52 | 6 | 2026-01-17T04:38:25Z |  This provides a BDD syntax for testing your Go code. It should be familiar to anybody who has used libraries such as rspec. |
 | [abecodes/dft](https://github.com/abecodes/dft) | 19 | 0 | 2025-12-10T17:32:30Z |  Lightweight, zero dependency docker containers for testing (or more). |
 | [GuilhermeCaruso/mooncake](https://github.com/GuilhermeCaruso/mooncake) | 18 | 0 | 2025-10-09T17:25:23Z |  A simple way to generate mocks for multiple purposes. |

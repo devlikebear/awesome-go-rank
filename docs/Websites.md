@@ -6,17 +6,17 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) | 55k | 5k | 2026-12-09T08:09:07Z |  Curated list of awesome remote jobs. A lot of them are looking for Go hackers. |
-| [astaxie/build-web-application-with-golang](https://github.com/astaxie/build-web-application-with-golang) | 44k | 10k | 2026-12-09T03:24:15Z |  Golang ebook intro how to build a web app with golang. |
-| [bayandin/awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) | 34k | 4k | 2026-12-09T03:13:13Z |  List of other amazingly awesome lists. |
-| [tmrts/go-patterns](https://github.com/tmrts/go-patterns) | 28k | 2k | 2026-12-09T07:00:23Z |  Curated list of Go design patterns, recipes and idioms. |
-| [quii/learn-go-with-tests](https://github.com/quii/learn-go-with-tests) | 24k | 3k | 2026-12-08T12:44:28Z |  Learn Go with test-driven development. |
-| [inancgumus/learngo](https://github.com/inancgumus/learngo) | 20k | 3k | 2026-12-08T18:23:34Z |  Learn Go with thousands of examples, exercises, and quizzes. |
-| [a8m/go-lang-cheat-sheet](https://github.com/a8m/go-lang-cheat-sheet) | 9k | 1k | 2026-12-09T01:01:10Z |  Go's reference card. |
-| [evrone/go-clean-template](https://github.com/evrone/go-clean-template) | 8k | 670 | 2026-12-09T01:48:17Z |  Clean Architecture template for Golang services. |
-| [miguelmota/golang-for-nodejs-developers](https://github.com/miguelmota/golang-for-nodejs-developers) | 5k | 525 | 2026-12-05T12:30:43Z |  Examples of Golang compared to Node.js for learning. |
+| [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) | 55k | 5k | 2026-12-10T11:41:02Z |  Curated list of awesome remote jobs. A lot of them are looking for Go hackers. |
+| [astaxie/build-web-application-with-golang](https://github.com/astaxie/build-web-application-with-golang) | 44k | 10k | 2026-12-10T01:59:46Z |  Golang ebook intro how to build a web app with golang. |
+| [bayandin/awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) | 34k | 4k | 2026-12-10T03:11:28Z |  List of other amazingly awesome lists. |
+| [tmrts/go-patterns](https://github.com/tmrts/go-patterns) | 28k | 2k | 2026-12-10T09:10:45Z |  Curated list of Go design patterns, recipes and idioms. |
+| [quii/learn-go-with-tests](https://github.com/quii/learn-go-with-tests) | 24k | 3k | 2026-12-10T10:41:04Z |  Learn Go with test-driven development. |
+| [inancgumus/learngo](https://github.com/inancgumus/learngo) | 20k | 3k | 2026-12-10T06:23:46Z |  Learn Go with thousands of examples, exercises, and quizzes. |
+| [a8m/go-lang-cheat-sheet](https://github.com/a8m/go-lang-cheat-sheet) | 9k | 1k | 2026-12-09T20:47:51Z |  Go's reference card. |
+| [evrone/go-clean-template](https://github.com/evrone/go-clean-template) | 8k | 670 | 2026-12-10T10:19:43Z |  Clean Architecture template for Golang services. |
+| [miguelmota/golang-for-nodejs-developers](https://github.com/miguelmota/golang-for-nodejs-developers) | 5k | 525 | 2026-12-09T22:52:52Z |  Examples of Golang compared to Node.js for learning. |
 | [RezaSi/go-interview-practice](https://github.com/RezaSi/go-interview-practice) | 3k | 1k | 2026-12-08T11:58:00Z |  A GitHub repository offering coding challenges for Go technical interview preparation. |
-| [readytotouch/readytotouch](https://github.com/readytotouch/readytotouch) | 2k | 26 | 2026-12-09T00:38:57Z |  Open-source list of [companies](https://readytotouch.com/golang/companies) and [jobs](https://readytotouch.com/golang/jobs) using Go in production. |
+| [readytotouch/readytotouch](https://github.com/readytotouch/readytotouch) | 2k | 26 | 2026-12-10T11:12:11Z |  Open-source list of [companies](https://readytotouch.com/golang/companies) and [jobs](https://readytotouch.com/golang/jobs) using Go in production. |
 | [SimonWaldherr/golang-examples](https://github.com/SimonWaldherr/golang-examples) | 2k | 459 | 2026-12-01T09:21:20Z |  Many examples to learn Golang. |
 | [amit-davidson/awesome-golang-workshops](https://github.com/amit-davidson/awesome-golang-workshops) | 524 | 29 | 2026-11-23T14:54:05Z |  A curated list of awesome golang workshops. |
 | [harrytran103/7_days_of_go](https://github.com/harrytran103/7_days_of_go) | 170 | 9 | 2026-11-05T18:41:24Z |  Learn everything about Go in 7 days (from a Nodejs developer). |
@@ -29,19 +29,19 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [astaxie/build-web-application-with-golang](https://github.com/astaxie/build-web-application-with-golang) | 44k | 10k | 2026-12-09T03:24:15Z |  Golang ebook intro how to build a web app with golang. |
-| [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) | 55k | 5k | 2026-12-09T08:09:07Z |  Curated list of awesome remote jobs. A lot of them are looking for Go hackers. |
-| [bayandin/awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) | 34k | 4k | 2026-12-09T03:13:13Z |  List of other amazingly awesome lists. |
-| [quii/learn-go-with-tests](https://github.com/quii/learn-go-with-tests) | 24k | 3k | 2026-12-08T12:44:28Z |  Learn Go with test-driven development. |
-| [inancgumus/learngo](https://github.com/inancgumus/learngo) | 20k | 3k | 2026-12-08T18:23:34Z |  Learn Go with thousands of examples, exercises, and quizzes. |
-| [tmrts/go-patterns](https://github.com/tmrts/go-patterns) | 28k | 2k | 2026-12-09T07:00:23Z |  Curated list of Go design patterns, recipes and idioms. |
+| [astaxie/build-web-application-with-golang](https://github.com/astaxie/build-web-application-with-golang) | 44k | 10k | 2026-12-10T01:59:46Z |  Golang ebook intro how to build a web app with golang. |
+| [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) | 55k | 5k | 2026-12-10T11:41:02Z |  Curated list of awesome remote jobs. A lot of them are looking for Go hackers. |
+| [bayandin/awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) | 34k | 4k | 2026-12-10T03:11:28Z |  List of other amazingly awesome lists. |
+| [quii/learn-go-with-tests](https://github.com/quii/learn-go-with-tests) | 24k | 3k | 2026-12-10T10:41:04Z |  Learn Go with test-driven development. |
+| [inancgumus/learngo](https://github.com/inancgumus/learngo) | 20k | 3k | 2026-12-10T06:23:46Z |  Learn Go with thousands of examples, exercises, and quizzes. |
+| [tmrts/go-patterns](https://github.com/tmrts/go-patterns) | 28k | 2k | 2026-12-10T09:10:45Z |  Curated list of Go design patterns, recipes and idioms. |
 | [RezaSi/go-interview-practice](https://github.com/RezaSi/go-interview-practice) | 3k | 1k | 2026-12-08T11:58:00Z |  A GitHub repository offering coding challenges for Go technical interview preparation. |
-| [a8m/go-lang-cheat-sheet](https://github.com/a8m/go-lang-cheat-sheet) | 9k | 1k | 2026-12-09T01:01:10Z |  Go's reference card. |
-| [evrone/go-clean-template](https://github.com/evrone/go-clean-template) | 8k | 670 | 2026-12-09T01:48:17Z |  Clean Architecture template for Golang services. |
-| [miguelmota/golang-for-nodejs-developers](https://github.com/miguelmota/golang-for-nodejs-developers) | 5k | 525 | 2026-12-05T12:30:43Z |  Examples of Golang compared to Node.js for learning. |
+| [a8m/go-lang-cheat-sheet](https://github.com/a8m/go-lang-cheat-sheet) | 9k | 1k | 2026-12-09T20:47:51Z |  Go's reference card. |
+| [evrone/go-clean-template](https://github.com/evrone/go-clean-template) | 8k | 670 | 2026-12-10T10:19:43Z |  Clean Architecture template for Golang services. |
+| [miguelmota/golang-for-nodejs-developers](https://github.com/miguelmota/golang-for-nodejs-developers) | 5k | 525 | 2026-12-09T22:52:52Z |  Examples of Golang compared to Node.js for learning. |
 | [SimonWaldherr/golang-examples](https://github.com/SimonWaldherr/golang-examples) | 2k | 459 | 2026-12-01T09:21:20Z |  Many examples to learn Golang. |
 | [amit-davidson/awesome-golang-workshops](https://github.com/amit-davidson/awesome-golang-workshops) | 524 | 29 | 2026-11-23T14:54:05Z |  A curated list of awesome golang workshops. |
-| [readytotouch/readytotouch](https://github.com/readytotouch/readytotouch) | 2k | 26 | 2026-12-09T00:38:57Z |  Open-source list of [companies](https://readytotouch.com/golang/companies) and [jobs](https://readytotouch.com/golang/jobs) using Go in production. |
+| [readytotouch/readytotouch](https://github.com/readytotouch/readytotouch) | 2k | 26 | 2026-12-10T11:12:11Z |  Open-source list of [companies](https://readytotouch.com/golang/companies) and [jobs](https://readytotouch.com/golang/jobs) using Go in production. |
 | [Haraj-backend/hex-monscape](https://github.com/Haraj-backend/hex-monscape) | 83 | 13 | 2026-11-11T13:37:02Z |  Getting started guidelines in writing maintainable code using Hexagonal Architecture. |
 | [harrytran103/7_days_of_go](https://github.com/harrytran103/7_days_of_go) | 170 | 9 | 2026-11-05T18:41:24Z |  Learn everything about Go in 7 days (from a Nodejs developer). |
 | [shubhamzanwar/design-patterns](https://github.com/shubhamzanwar/design-patterns) | 130 | 9 | 2026-12-04T08:43:38Z |  Collection of programming design patterns implemented in Go. |
@@ -52,17 +52,17 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) | 55k | 5k | 2026-12-09T08:09:07Z |  Curated list of awesome remote jobs. A lot of them are looking for Go hackers. |
-| [tmrts/go-patterns](https://github.com/tmrts/go-patterns) | 28k | 2k | 2026-12-09T07:00:23Z |  Curated list of Go design patterns, recipes and idioms. |
-| [astaxie/build-web-application-with-golang](https://github.com/astaxie/build-web-application-with-golang) | 44k | 10k | 2026-12-09T03:24:15Z |  Golang ebook intro how to build a web app with golang. |
-| [bayandin/awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) | 34k | 4k | 2026-12-09T03:13:13Z |  List of other amazingly awesome lists. |
-| [evrone/go-clean-template](https://github.com/evrone/go-clean-template) | 8k | 670 | 2026-12-09T01:48:17Z |  Clean Architecture template for Golang services. |
-| [a8m/go-lang-cheat-sheet](https://github.com/a8m/go-lang-cheat-sheet) | 9k | 1k | 2026-12-09T01:01:10Z |  Go's reference card. |
-| [readytotouch/readytotouch](https://github.com/readytotouch/readytotouch) | 2k | 26 | 2026-12-09T00:38:57Z |  Open-source list of [companies](https://readytotouch.com/golang/companies) and [jobs](https://readytotouch.com/golang/jobs) using Go in production. |
-| [inancgumus/learngo](https://github.com/inancgumus/learngo) | 20k | 3k | 2026-12-08T18:23:34Z |  Learn Go with thousands of examples, exercises, and quizzes. |
-| [quii/learn-go-with-tests](https://github.com/quii/learn-go-with-tests) | 24k | 3k | 2026-12-08T12:44:28Z |  Learn Go with test-driven development. |
+| [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) | 55k | 5k | 2026-12-10T11:41:02Z |  Curated list of awesome remote jobs. A lot of them are looking for Go hackers. |
+| [readytotouch/readytotouch](https://github.com/readytotouch/readytotouch) | 2k | 26 | 2026-12-10T11:12:11Z |  Open-source list of [companies](https://readytotouch.com/golang/companies) and [jobs](https://readytotouch.com/golang/jobs) using Go in production. |
+| [quii/learn-go-with-tests](https://github.com/quii/learn-go-with-tests) | 24k | 3k | 2026-12-10T10:41:04Z |  Learn Go with test-driven development. |
+| [evrone/go-clean-template](https://github.com/evrone/go-clean-template) | 8k | 670 | 2026-12-10T10:19:43Z |  Clean Architecture template for Golang services. |
+| [tmrts/go-patterns](https://github.com/tmrts/go-patterns) | 28k | 2k | 2026-12-10T09:10:45Z |  Curated list of Go design patterns, recipes and idioms. |
+| [inancgumus/learngo](https://github.com/inancgumus/learngo) | 20k | 3k | 2026-12-10T06:23:46Z |  Learn Go with thousands of examples, exercises, and quizzes. |
+| [bayandin/awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) | 34k | 4k | 2026-12-10T03:11:28Z |  List of other amazingly awesome lists. |
+| [astaxie/build-web-application-with-golang](https://github.com/astaxie/build-web-application-with-golang) | 44k | 10k | 2026-12-10T01:59:46Z |  Golang ebook intro how to build a web app with golang. |
+| [miguelmota/golang-for-nodejs-developers](https://github.com/miguelmota/golang-for-nodejs-developers) | 5k | 525 | 2026-12-09T22:52:52Z |  Examples of Golang compared to Node.js for learning. |
+| [a8m/go-lang-cheat-sheet](https://github.com/a8m/go-lang-cheat-sheet) | 9k | 1k | 2026-12-09T20:47:51Z |  Go's reference card. |
 | [RezaSi/go-interview-practice](https://github.com/RezaSi/go-interview-practice) | 3k | 1k | 2026-12-08T11:58:00Z |  A GitHub repository offering coding challenges for Go technical interview preparation. |
-| [miguelmota/golang-for-nodejs-developers](https://github.com/miguelmota/golang-for-nodejs-developers) | 5k | 525 | 2026-12-05T12:30:43Z |  Examples of Golang compared to Node.js for learning. |
 | [shubhamzanwar/design-patterns](https://github.com/shubhamzanwar/design-patterns) | 130 | 9 | 2026-12-04T08:43:38Z |  Collection of programming design patterns implemented in Go. |
 | [SimonWaldherr/golang-examples](https://github.com/SimonWaldherr/golang-examples) | 2k | 459 | 2026-12-01T09:21:20Z |  Many examples to learn Golang. |
 | [amit-davidson/awesome-golang-workshops](https://github.com/amit-davidson/awesome-golang-workshops) | 524 | 29 | 2026-11-23T14:54:05Z |  A curated list of awesome golang workshops. |

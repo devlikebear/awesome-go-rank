@@ -8,10 +8,10 @@ Libraries for working with JSON.
 |------------|-------|-------|--------------|-------------|
 | [tidwall/gjson](https://github.com/tidwall/gjson) | 16k | 2k | 2026-12-08T05:44:53Z |  Get a JSON value with one line of code. |
 | [Jeffail/gabs](https://github.com/Jeffail/gabs) | 4k | 204 | 2026-11-28T13:36:38Z |  For parsing, creating and editing unknown or dynamic JSON in Go. |
-| [tidwall/sjson](https://github.com/tidwall/sjson) | 3k | 293 | 2026-12-05T22:09:47Z |  Set a JSON value with one line of code. |
+| [tidwall/sjson](https://github.com/tidwall/sjson) | 3k | 291 | 2026-12-05T22:09:47Z |  Set a JSON value with one line of code. |
 | [ChimeraCoder/gojson](https://github.com/ChimeraCoder/gojson) | 3k | 205 | 2026-11-27T10:51:37Z |  Automatically generate Go (golang) struct definitions from example JSON. |
 | [valyala/fastjson](https://github.com/valyala/fastjson) | 2k | 175 | 2026-12-06T07:52:32Z |  Fast JSON parser and validator for Go. No custom structs, no code generation, no reflection. |
-| [ohler55/ojg](https://github.com/ohler55/ojg) | 956 | 72 | 2026-12-06T10:17:36Z |  Optimized JSON for Go is a high performance parser with a variety of additional JSON tools including JSONPath. |
+| [ohler55/ojg](https://github.com/ohler55/ojg) | 956 | 73 | 2026-12-06T10:17:36Z |  Optimized JSON for Go is a high performance parser with a variety of additional JSON tools including JSONPath. |
 | [wI2L/jsondiff](https://github.com/wI2L/jsondiff) | 632 | 50 | 2026-11-30T13:37:19Z |  JSON diff library for Go based on RFC6902 (JSON Patch). |
 | [spyzhov/ajson](https://github.com/spyzhov/ajson) | 295 | 30 | 2026-10-21T20:50:42Z |  Abstract JSON for golang with JSONPath support. |
 | [Qntfy/kazaam](https://github.com/Qntfy/kazaam) | 295 | 52 | 2026-11-30T08:59:19Z |  API for arbitrary transformation of JSON documents. |
@@ -53,11 +53,11 @@ Libraries for working with JSON.
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
 | [tidwall/gjson](https://github.com/tidwall/gjson) | 16k | 2k | 2026-12-08T05:44:53Z |  Get a JSON value with one line of code. |
-| [tidwall/sjson](https://github.com/tidwall/sjson) | 3k | 293 | 2026-12-05T22:09:47Z |  Set a JSON value with one line of code. |
+| [tidwall/sjson](https://github.com/tidwall/sjson) | 3k | 291 | 2026-12-05T22:09:47Z |  Set a JSON value with one line of code. |
 | [ChimeraCoder/gojson](https://github.com/ChimeraCoder/gojson) | 3k | 205 | 2026-11-27T10:51:37Z |  Automatically generate Go (golang) struct definitions from example JSON. |
 | [Jeffail/gabs](https://github.com/Jeffail/gabs) | 4k | 204 | 2026-11-28T13:36:38Z |  For parsing, creating and editing unknown or dynamic JSON in Go. |
 | [valyala/fastjson](https://github.com/valyala/fastjson) | 2k | 175 | 2026-12-06T07:52:32Z |  Fast JSON parser and validator for Go. No custom structs, no code generation, no reflection. |
-| [ohler55/ojg](https://github.com/ohler55/ojg) | 956 | 72 | 2026-12-06T10:17:36Z |  Optimized JSON for Go is a high performance parser with a variety of additional JSON tools including JSONPath. |
+| [ohler55/ojg](https://github.com/ohler55/ojg) | 956 | 73 | 2026-12-06T10:17:36Z |  Optimized JSON for Go is a high performance parser with a variety of additional JSON tools including JSONPath. |
 | [Qntfy/kazaam](https://github.com/Qntfy/kazaam) | 295 | 52 | 2026-11-30T08:59:19Z |  API for arbitrary transformation of JSON documents. |
 | [wI2L/jsondiff](https://github.com/wI2L/jsondiff) | 632 | 50 | 2026-11-30T13:37:19Z |  JSON diff library for Go based on RFC6902 (JSON Patch). |
 | [spyzhov/ajson](https://github.com/spyzhov/ajson) | 295 | 30 | 2026-10-21T20:50:42Z |  Abstract JSON for golang with JSONPath support. |
@@ -101,9 +101,9 @@ Libraries for working with JSON.
 | [tidwall/gjson](https://github.com/tidwall/gjson) | 16k | 2k | 2026-12-08T05:44:53Z |  Get a JSON value with one line of code. |
 | [m-zajac/json2go](https://github.com/m-zajac/json2go) | 143 | 20 | 2026-12-07T22:35:45Z |  Advanced JSON to Go struct conversion. Provides package that can parse multiple JSON documents and create struct to fit them all. |
 | [miladibra10/vjson](https://github.com/miladibra10/vjson) | 42 | 4 | 2026-12-06T12:58:14Z |  Go package for validating JSON objects with declaring a JSON schema with fluent API. |
-| [ohler55/ojg](https://github.com/ohler55/ojg) | 956 | 72 | 2026-12-06T10:17:36Z |  Optimized JSON for Go is a high performance parser with a variety of additional JSON tools including JSONPath. |
+| [ohler55/ojg](https://github.com/ohler55/ojg) | 956 | 73 | 2026-12-06T10:17:36Z |  Optimized JSON for Go is a high performance parser with a variety of additional JSON tools including JSONPath. |
 | [valyala/fastjson](https://github.com/valyala/fastjson) | 2k | 175 | 2026-12-06T07:52:32Z |  Fast JSON parser and validator for Go. No custom structs, no code generation, no reflection. |
-| [tidwall/sjson](https://github.com/tidwall/sjson) | 3k | 293 | 2026-12-05T22:09:47Z |  Set a JSON value with one line of code. |
+| [tidwall/sjson](https://github.com/tidwall/sjson) | 3k | 291 | 2026-12-05T22:09:47Z |  Set a JSON value with one line of code. |
 | [elgs/gojq](https://github.com/elgs/gojq) | 189 | 22 | 2026-12-02T12:35:18Z |  JSON query in Golang. |
 | [qdxiao/llmjsonrepair](https://github.com/qdxiao/llmjsonrepair) | 14 | 0 | 2026-12-01T15:43:09Z |  Repairs malformed or truncated JSON from large language models. |
 | [wI2L/jsondiff](https://github.com/wI2L/jsondiff) | 632 | 50 | 2026-11-30T13:37:19Z |  JSON diff library for Go based on RFC6902 (JSON Patch). |

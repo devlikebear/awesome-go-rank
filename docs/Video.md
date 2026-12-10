@@ -7,7 +7,7 @@ Libraries for manipulating video.
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
 | [giorgisio/goav](https://github.com/giorgisio/goav) | 2k | 357 | 2026-12-08T11:45:38Z |  Comprehensive Go bindings for FFmpeg. |
-| [aler9/gortsplib](https://github.com/aler9/gortsplib) | 952 | 305 | 2026-12-09T03:46:09Z |  Pure Go RTSP server and client library. |
+| [aler9/gortsplib](https://github.com/aler9/gortsplib) | 951 | 304 | 2026-12-09T09:18:12Z |  Pure Go RTSP server and client library. |
 | [3d0c/gmf](https://github.com/3d0c/gmf) | 929 | 169 | 2026-11-10T03:58:32Z |  Go bindings for FFmpeg av\* libraries. |
 | [asticode/go-astiav](https://github.com/asticode/go-astiav) | 752 | 82 | 2026-12-03T21:45:05Z |  Better C bindings for ffmpeg in GO. |
 | [asticode/go-astisub](https://github.com/asticode/go-astisub) | 728 | 144 | 2026-11-26T10:31:29Z |  Manipulate subtitles in GO (.srt, .stl, .ttml, .webvtt, .ssa/.ass, teletext, .smi, etc.). |
@@ -29,7 +29,7 @@ Libraries for manipulating video.
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
 | [giorgisio/goav](https://github.com/giorgisio/goav) | 2k | 357 | 2026-12-08T11:45:38Z |  Comprehensive Go bindings for FFmpeg. |
-| [aler9/gortsplib](https://github.com/aler9/gortsplib) | 952 | 305 | 2026-12-09T03:46:09Z |  Pure Go RTSP server and client library. |
+| [aler9/gortsplib](https://github.com/aler9/gortsplib) | 951 | 304 | 2026-12-09T09:18:12Z |  Pure Go RTSP server and client library. |
 | [3d0c/gmf](https://github.com/3d0c/gmf) | 929 | 169 | 2026-11-10T03:58:32Z |  Go bindings for FFmpeg av\* libraries. |
 | [asticode/go-astisub](https://github.com/asticode/go-astisub) | 728 | 144 | 2026-11-26T10:31:29Z |  Manipulate subtitles in GO (.srt, .stl, .ttml, .webvtt, .ssa/.ass, teletext, .smi, etc.). |
 | [Eyevinn/mp4ff](https://github.com/Eyevinn/mp4ff) | 671 | 138 | 2026-12-08T15:50:37Z |  Library and tools for working with MP4 files containing video, audio, subtitles, or metadata. |
@@ -50,7 +50,7 @@ Libraries for manipulating video.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [aler9/gortsplib](https://github.com/aler9/gortsplib) | 952 | 305 | 2026-12-09T03:46:09Z |  Pure Go RTSP server and client library. |
+| [aler9/gortsplib](https://github.com/aler9/gortsplib) | 951 | 304 | 2026-12-09T09:18:12Z |  Pure Go RTSP server and client library. |
 | [0x524a/onvif-go](https://github.com/0x524a/onvif-go) | 47 | 26 | 2026-12-08T23:40:30Z |  ONVIF client, WS-Discovery and virtual camera server for IP cameras. |
 | [Eyevinn/mp4ff](https://github.com/Eyevinn/mp4ff) | 671 | 138 | 2026-12-08T15:50:37Z |  Library and tools for working with MP4 files containing video, audio, subtitles, or metadata. |
 | [giorgisio/goav](https://github.com/giorgisio/goav) | 2k | 357 | 2026-12-08T11:45:38Z |  Comprehensive Go bindings for FFmpeg. |
