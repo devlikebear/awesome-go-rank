@@ -7,7 +7,7 @@ Tools for managing and working with Goroutines.
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
 | [panjf2000/ants](https://github.com/panjf2000/ants) | 15k | 1k | 2026-12-09T14:26:41Z |  A high-performance and low-cost goroutine pool in Go. |
-| [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 367 | 2026-12-09T08:49:39Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
+| [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 367 | 2026-12-10T11:59:25Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
 | [Jeffail/tunny](https://github.com/Jeffail/tunny) | 4k | 305 | 2026-12-07T23:53:02Z |  Goroutine pool for golang. |
 | [benmanns/goworker](https://github.com/benmanns/goworker) | 3k | 242 | 2026-12-06T03:20:41Z |  goworker is a Go-based background worker. |
 | [alitto/pond](https://github.com/alitto/pond) | 2k | 96 | 2026-12-09T12:49:40Z |  Minimalistic and High-performance goroutine worker pool written in Go. |
@@ -66,7 +66,7 @@ Tools for managing and working with Goroutines.
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
 | [panjf2000/ants](https://github.com/panjf2000/ants) | 15k | 1k | 2026-12-09T14:26:41Z |  A high-performance and low-cost goroutine pool in Go. |
-| [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 367 | 2026-12-09T08:49:39Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
+| [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 367 | 2026-12-10T11:59:25Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
 | [Jeffail/tunny](https://github.com/Jeffail/tunny) | 4k | 305 | 2026-12-07T23:53:02Z |  Goroutine pool for golang. |
 | [benmanns/goworker](https://github.com/benmanns/goworker) | 3k | 242 | 2026-12-06T03:20:41Z |  goworker is a Go-based background worker. |
 | [gammazero/workerpool](https://github.com/gammazero/workerpool) | 1k | 153 | 2026-12-06T03:15:40Z |  Goroutine pool that limits the concurrency of task execution, not the number of tasks queued. |
@@ -124,12 +124,12 @@ Tools for managing and working with Goroutines.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 367 | 2026-12-10T11:59:25Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
 | [Yiming1997/agilePool](https://github.com/Yiming1997/agilePool) | 330 | 53 | 2026-12-10T11:43:07Z |  Goroutine pool with adaptive worker scaling, bounded concurrency, and overflow task buffering. |
 | [x-mod/routine](https://github.com/x-mod/routine) | 62 | 8 | 2026-12-10T06:43:11Z |  go routine control with context, support: Main, Go, Pool and some useful Executors. |
 | [vladopajic/go-actor](https://github.com/vladopajic/go-actor) | 315 | 19 | 2026-12-09T23:44:15Z |  A tiny library for writing concurrent programs using actor model. |
 | [panjf2000/ants](https://github.com/panjf2000/ants) | 15k | 1k | 2026-12-09T14:26:41Z |  A high-performance and low-cost goroutine pool in Go. |
 | [alitto/pond](https://github.com/alitto/pond) | 2k | 96 | 2026-12-09T12:49:40Z |  Minimalistic and High-performance goroutine worker pool written in Go. |
-| [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 367 | 2026-12-09T08:49:39Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
 | [reugn/async](https://github.com/reugn/async) | 316 | 15 | 2026-12-09T03:22:45Z |  An alternative sync library for Go (Future, Promise, Locks). |
 | [Jeffail/tunny](https://github.com/Jeffail/tunny) | 4k | 305 | 2026-12-07T23:53:02Z |  Goroutine pool for golang. |
 | [borderstech/artifex](https://github.com/borderstech/artifex) | 215 | 15 | 2026-12-06T07:46:06Z |  Simple in-memory job queue for Golang using worker-based dispatching. |

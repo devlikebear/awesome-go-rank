@@ -14,7 +14,7 @@ Libraries for working with forms.
 | [monoculum/formam](https://github.com/monoculum/formam) | 191 | 19 | 2026-09-17T07:16:40Z |  decode form's values into a struct. |
 | [albrow/forms](https://github.com/albrow/forms) | 141 | 25 | 2026-09-24T09:45:46Z |  Framework-agnostic library for parsing and validating form/JSON data which supports multipart forms and files. |
 | [sonh/qs](https://github.com/sonh/qs) | 81 | 8 | 2026-12-09T11:51:18Z |  Go module for encoding structs into URL query parameters. |
-| [donseba/go-form](https://github.com/donseba/go-form) | 47 | 3 | 2026-12-07T22:28:55Z |  Render HTML forms from Go structs with struct tags, bind and validate submissions. |
+| [donseba/go-form](https://github.com/donseba/go-form) | 47 | 3 | 2026-12-10T15:49:59Z |  Render HTML forms from Go structs with struct tags, bind and validate submissions. |
 | [robfig/bind](https://github.com/robfig/bind) | 32 | 5 | 2025-02-19T08:08:43Z |  Bind form data to any Go values. |
 | [tomwright/queryparam](https://github.com/tomwright/queryparam) | 18 | 5 | 2026-11-19T04:33:55Z |  Decode `url.Values` into usable struct values of standard or custom types. |
 | [bdjimmy/gbind](https://github.com/bdjimmy/gbind) | 10 | 1 | 2024-11-15T02:53:56Z |  Bind data to any Go value. Can use built-in and custom expression binding capabilities; supports data validation |
@@ -34,7 +34,7 @@ Libraries for working with forms.
 | [sonh/qs](https://github.com/sonh/qs) | 81 | 8 | 2026-12-09T11:51:18Z |  Go module for encoding structs into URL query parameters. |
 | [robfig/bind](https://github.com/robfig/bind) | 32 | 5 | 2025-02-19T08:08:43Z |  Bind form data to any Go values. |
 | [tomwright/queryparam](https://github.com/tomwright/queryparam) | 18 | 5 | 2026-11-19T04:33:55Z |  Decode `url.Values` into usable struct values of standard or custom types. |
-| [donseba/go-form](https://github.com/donseba/go-form) | 47 | 3 | 2026-12-07T22:28:55Z |  Render HTML forms from Go structs with struct tags, bind and validate submissions. |
+| [donseba/go-form](https://github.com/donseba/go-form) | 47 | 3 | 2026-12-10T15:49:59Z |  Render HTML forms from Go structs with struct tags, bind and validate submissions. |
 | [bdjimmy/gbind](https://github.com/bdjimmy/gbind) | 10 | 1 | 2024-11-15T02:53:56Z |  Bind data to any Go value. Can use built-in and custom expression binding capabilities; supports data validation |
 | [slipros/roamer](https://github.com/slipros/roamer) | 6 | 0 | 2026-09-17T12:21:20Z |  Eliminates boilerplate code for parsing HTTP requests by binding cookies, headers, query params, path params, body to structs and more by using simple tags. |
 
@@ -42,9 +42,9 @@ Libraries for working with forms.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [donseba/go-form](https://github.com/donseba/go-form) | 47 | 3 | 2026-12-10T15:49:59Z |  Render HTML forms from Go structs with struct tags, bind and validate submissions. |
 | [gorilla/csrf](https://github.com/gorilla/csrf) | 1k | 179 | 2026-12-09T19:06:45Z |  CSRF protection for Go web applications & services. |
 | [sonh/qs](https://github.com/sonh/qs) | 81 | 8 | 2026-12-09T11:51:18Z |  Go module for encoding structs into URL query parameters. |
-| [donseba/go-form](https://github.com/donseba/go-form) | 47 | 3 | 2026-12-07T22:28:55Z |  Render HTML forms from Go structs with struct tags, bind and validate submissions. |
 | [go-playground/form](https://github.com/go-playground/form) | 940 | 59 | 2026-12-07T22:23:32Z |  Decodes url.Values into Go value(s) and Encodes Go value(s) into url.Values. Dual Array and Full map support. |
 | [justinas/nosurf](https://github.com/justinas/nosurf) | 2k | 134 | 2026-12-07T07:00:11Z |  CSRF protection middleware for Go. |
 | [leebenson/conform](https://github.com/leebenson/conform) | 323 | 38 | 2026-11-19T19:50:19Z |  Keeps user input in check. Trims, sanitizes & scrubs data based on struct tags. |

@@ -6,13 +6,13 @@ Packages for accounting and finance.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 702 | 2026-12-10T00:22:36Z |  Arbitrary-precision fixed-point decimal numbers. |
-| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 702 | 2026-12-10T00:22:36Z | and int64, including Weight and Length. |
-| [achannarasappa/ticker](https://github.com/achannarasappa/ticker) | 6k | 346 | 2026-12-09T07:35:22Z |  Terminal stock watcher and stock position tracker. |
-| [cinar/indicator](https://github.com/cinar/indicator) | 2k | 293 | 2026-12-10T08:02:33Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
-| [rhymond/go-money](https://github.com/rhymond/go-money) | 2k | 166 | 2026-12-09T14:53:53Z |  Implementation of Fowler's Money pattern. |
+| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 701 | 2026-12-10T17:52:58Z |  Arbitrary-precision fixed-point decimal numbers. |
+| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 701 | 2026-12-10T17:52:58Z | and int64, including Weight and Length. |
+| [achannarasappa/ticker](https://github.com/achannarasappa/ticker) | 6k | 346 | 2026-12-11T10:12:15Z |  Terminal stock watcher and stock position tracker. |
+| [cinar/indicator](https://github.com/cinar/indicator) | 2k | 294 | 2026-12-11T12:25:15Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
+| [rhymond/go-money](https://github.com/rhymond/go-money) | 2k | 166 | 2026-12-11T02:27:51Z |  Implementation of Fowler's Money pattern. |
 | [c9s/bbgo](https://github.com/c9s/bbgo) | 2k | 388 | 2026-12-10T09:32:18Z |  A crypto trading bot framework written in Go. Including common crypto exchange API, standard indicators, back-testing and many built-in strategies. |
-| [formancehq/ledger](https://github.com/formancehq/ledger) | 2k | 236 | 2026-12-09T08:30:55Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
+| [formancehq/ledger](https://github.com/formancehq/ledger) | 2k | 235 | 2026-12-09T08:30:55Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
 | [leekchan/accounting](https://github.com/leekchan/accounting) | 909 | 76 | 2026-11-19T19:40:28Z |  money and currency formatting for golang. |
 | [sdcoffey/techan](https://github.com/sdcoffey/techan) | 906 | 155 | 2026-12-06T03:30:32Z |  Technical analysis library with advanced market analysis and trading strategies. |
 | [bojanz/currency](https://github.com/bojanz/currency) | 644 | 59 | 2026-12-07T22:22:06Z |  Handles currency amounts, provides currency information and formatting. |
@@ -52,14 +52,14 @@ Packages for accounting and finance.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 702 | 2026-12-10T00:22:36Z | and int64, including Weight and Length. |
-| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 702 | 2026-12-10T00:22:36Z |  Arbitrary-precision fixed-point decimal numbers. |
+| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 701 | 2026-12-10T17:52:58Z | and int64, including Weight and Length. |
+| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 701 | 2026-12-10T17:52:58Z |  Arbitrary-precision fixed-point decimal numbers. |
 | [c9s/bbgo](https://github.com/c9s/bbgo) | 2k | 388 | 2026-12-10T09:32:18Z |  A crypto trading bot framework written in Go. Including common crypto exchange API, standard indicators, back-testing and many built-in strategies. |
-| [achannarasappa/ticker](https://github.com/achannarasappa/ticker) | 6k | 346 | 2026-12-09T07:35:22Z |  Terminal stock watcher and stock position tracker. |
-| [cinar/indicator](https://github.com/cinar/indicator) | 2k | 293 | 2026-12-10T08:02:33Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
-| [formancehq/ledger](https://github.com/formancehq/ledger) | 2k | 236 | 2026-12-09T08:30:55Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
+| [achannarasappa/ticker](https://github.com/achannarasappa/ticker) | 6k | 346 | 2026-12-11T10:12:15Z |  Terminal stock watcher and stock position tracker. |
+| [cinar/indicator](https://github.com/cinar/indicator) | 2k | 294 | 2026-12-11T12:25:15Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
+| [formancehq/ledger](https://github.com/formancehq/ledger) | 2k | 235 | 2026-12-09T08:30:55Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
 | [moov-io/ach](https://github.com/moov-io/ach) | 575 | 227 | 2026-12-05T05:35:31Z |  A reader, writer, and validator for Automated Clearing House (ACH) files. |
-| [rhymond/go-money](https://github.com/rhymond/go-money) | 2k | 166 | 2026-12-09T14:53:53Z |  Implementation of Fowler's Money pattern. |
+| [rhymond/go-money](https://github.com/rhymond/go-money) | 2k | 166 | 2026-12-11T02:27:51Z |  Implementation of Fowler's Money pattern. |
 | [i25959341/orderbook](https://github.com/i25959341/orderbook) | 557 | 166 | 2026-11-19T20:55:23Z |  Matching Engine for Limit Order Book in Golang. |
 | [sdcoffey/techan](https://github.com/sdcoffey/techan) | 906 | 155 | 2026-12-06T03:30:32Z |  Technical analysis library with advanced market analysis and trading strategies. |
 | [invopop/gobl](https://github.com/invopop/gobl) | 324 | 92 | 2026-12-04T03:48:25Z |  Invoice and billing document framework. JSON Schema based. Automates tax calculations and validation, with tooling to convert into global formats. |
@@ -98,14 +98,14 @@ Packages for accounting and finance.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [cinar/indicator](https://github.com/cinar/indicator) | 2k | 294 | 2026-12-11T12:25:15Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
+| [achannarasappa/ticker](https://github.com/achannarasappa/ticker) | 6k | 346 | 2026-12-11T10:12:15Z |  Terminal stock watcher and stock position tracker. |
+| [rhymond/go-money](https://github.com/rhymond/go-money) | 2k | 166 | 2026-12-11T02:27:51Z |  Implementation of Fowler's Money pattern. |
+| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 701 | 2026-12-10T17:52:58Z |  Arbitrary-precision fixed-point decimal numbers. |
+| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 701 | 2026-12-10T17:52:58Z | and int64, including Weight and Length. |
 | [c9s/bbgo](https://github.com/c9s/bbgo) | 2k | 388 | 2026-12-10T09:32:18Z |  A crypto trading bot framework written in Go. Including common crypto exchange API, standard indicators, back-testing and many built-in strategies. |
-| [cinar/indicator](https://github.com/cinar/indicator) | 2k | 293 | 2026-12-10T08:02:33Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
-| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 702 | 2026-12-10T00:22:36Z |  Arbitrary-precision fixed-point decimal numbers. |
-| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 702 | 2026-12-10T00:22:36Z | and int64, including Weight and Length. |
-| [rhymond/go-money](https://github.com/rhymond/go-money) | 2k | 166 | 2026-12-09T14:53:53Z |  Implementation of Fowler's Money pattern. |
 | [alpeb/go-finance](https://github.com/alpeb/go-finance) | 194 | 28 | 2026-12-09T14:53:46Z |  Library of financial functions for time value of money (annuities), cash flow, interest rate conversions, bonds and depreciation calculations. |
-| [formancehq/ledger](https://github.com/formancehq/ledger) | 2k | 236 | 2026-12-09T08:30:55Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
-| [achannarasappa/ticker](https://github.com/achannarasappa/ticker) | 6k | 346 | 2026-12-09T07:35:22Z |  Terminal stock watcher and stock position tracker. |
+| [formancehq/ledger](https://github.com/formancehq/ledger) | 2k | 235 | 2026-12-09T08:30:55Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
 | [claygod/transaction](https://github.com/claygod/transaction) | 137 | 16 | 2026-12-07T22:28:26Z |  Embedded transactional database of accounts, running in multithreaded mode. |
 | [naughtygopher/currency](https://github.com/naughtygopher/currency) | 63 | 9 | 2026-12-07T22:23:29Z |  High performant & accurate currency computation package. |
 | [bojanz/currency](https://github.com/bojanz/currency) | 644 | 59 | 2026-12-07T22:22:06Z |  Handles currency amounts, provides currency information and formatting. |

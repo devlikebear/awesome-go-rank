@@ -14,10 +14,10 @@ Libraries for scheduling jobs.
 | [fieldryand/goflow](https://github.com/fieldryand/goflow) | 484 | 37 | 2026-11-19T21:44:54Z |  A simple but powerful DAG scheduler and dashboard. |
 | [carlescere/scheduler](https://github.com/carlescere/scheduler) | 465 | 51 | 2026-12-01T16:12:44Z |  Cronjobs scheduling made easy. |
 | [madflojo/tasks](https://github.com/madflojo/tasks) | 335 | 26 | 2026-12-04T09:29:27Z |  An easy to use in-process scheduler for recurring tasks in Go. |
-| [rk/go-cron](https://github.com/rk/go-cron) | 240 | 11 | 2026-11-30T12:03:31Z |  Simple Cron library for go that can execute closures or functions at varying intervals, from once a second to once a year on a specific date and time. Primarily for web applications and long running daemons. |
+| [rk/go-cron](https://github.com/rk/go-cron) | 240 | 10 | 2026-11-30T12:03:31Z |  Simple Cron library for go that can execute closures or functions at varying intervals, from once a second to once a year on a specific date and time. Primarily for web applications and long running daemons. |
 | [bart6114/cheek](https://github.com/bart6114/cheek) | 202 | 16 | 2026-12-05T04:08:07Z |  A simple crontab like scheduler that aims to offer a KISS approach to job scheduling. |
 | [onatm/clockwerk](https://github.com/onatm/clockwerk) | 183 | 15 | 2026-09-20T00:36:00Z |  Go package to schedule periodic jobs using a simple, fluent syntax. |
-| [runwisp/runwisp](https://github.com/runwisp/runwisp) | 117 | 10 | 2026-12-08T11:55:22Z |  Single-binary replacement for cron and supervisord that keeps the exit code and output of every run, with a web UI and a TUI. |
+| [runwisp/runwisp](https://github.com/runwisp/runwisp) | 119 | 10 | 2026-12-11T06:43:40Z |  Single-binary replacement for cron and supervisord that keeps the exit code and output of every run, with a web UI and a TUI. |
 | [kilgaloon/leprechaun](https://github.com/kilgaloon/leprechaun) | 106 | 14 | 2026-06-29T20:48:39Z |  Job scheduler that supports webhooks, crons and classic scheduling. |
 | [netresearch/ofelia](https://github.com/netresearch/ofelia) | 74 | 9 | 2026-11-30T00:06:31Z |  Docker job scheduler (crontab for Docker); fork of mcuadros/ofelia that adds a web UI, job dependencies, retries, and job persistence. |
 | [netresearch/go-cron](https://github.com/netresearch/go-cron) | 67 | 9 | 2026-12-08T18:52:39Z |  Cron job scheduler with runtime schedule updates, per-entry context, resilience middleware (retry, circuit breaker, rate limiting), and observability hooks; successor to robfig/cron. |
@@ -47,8 +47,8 @@ Libraries for scheduling jobs.
 | [onatm/clockwerk](https://github.com/onatm/clockwerk) | 183 | 15 | 2026-09-20T00:36:00Z |  Go package to schedule periodic jobs using a simple, fluent syntax. |
 | [kilgaloon/leprechaun](https://github.com/kilgaloon/leprechaun) | 106 | 14 | 2026-06-29T20:48:39Z |  Job scheduler that supports webhooks, crons and classic scheduling. |
 | [deepaksinghvi/cdule](https://github.com/deepaksinghvi/cdule) | 61 | 12 | 2026-04-05T04:53:43Z |  Job scheduler library with database support |
-| [rk/go-cron](https://github.com/rk/go-cron) | 240 | 11 | 2026-11-30T12:03:31Z |  Simple Cron library for go that can execute closures or functions at varying intervals, from once a second to once a year on a specific date and time. Primarily for web applications and long running daemons. |
-| [runwisp/runwisp](https://github.com/runwisp/runwisp) | 117 | 10 | 2026-12-08T11:55:22Z |  Single-binary replacement for cron and supervisord that keeps the exit code and output of every run, with a web UI and a TUI. |
+| [rk/go-cron](https://github.com/rk/go-cron) | 240 | 10 | 2026-11-30T12:03:31Z |  Simple Cron library for go that can execute closures or functions at varying intervals, from once a second to once a year on a specific date and time. Primarily for web applications and long running daemons. |
+| [runwisp/runwisp](https://github.com/runwisp/runwisp) | 119 | 10 | 2026-12-11T06:43:40Z |  Single-binary replacement for cron and supervisord that keeps the exit code and output of every run, with a web UI and a TUI. |
 | [netresearch/ofelia](https://github.com/netresearch/ofelia) | 74 | 9 | 2026-11-30T00:06:31Z |  Docker job scheduler (crontab for Docker); fork of mcuadros/ofelia that adds a web UI, job dependencies, retries, and job persistence. |
 | [netresearch/go-cron](https://github.com/netresearch/go-cron) | 67 | 9 | 2026-12-08T18:52:39Z |  Cron job scheduler with runtime schedule updates, per-entry context, resilience middleware (retry, circuit breaker, rate limiting), and observability hooks; successor to robfig/cron. |
 | [pardnchiu/go-scheduler](https://github.com/pardnchiu/go-scheduler) | 37 | 6 | 2026-11-22T16:25:12Z |  Job scheduler supporting standard cron expressions, custom descriptors, intervals, and task dependencies. |
@@ -64,14 +64,14 @@ Libraries for scheduling jobs.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [runwisp/runwisp](https://github.com/runwisp/runwisp) | 119 | 10 | 2026-12-11T06:43:40Z |  Single-binary replacement for cron and supervisord that keeps the exit code and output of every run, with a web UI and a TUI. |
 | [reugn/go-quartz](https://github.com/reugn/go-quartz) | 2k | 104 | 2026-12-09T12:49:05Z |  Simple, zero-dependency scheduling library for Go. |
 | [netresearch/go-cron](https://github.com/netresearch/go-cron) | 67 | 9 | 2026-12-08T18:52:39Z |  Cron job scheduler with runtime schedule updates, per-entry context, resilience middleware (retry, circuit breaker, rate limiting), and observability hooks; successor to robfig/cron. |
-| [runwisp/runwisp](https://github.com/runwisp/runwisp) | 117 | 10 | 2026-12-08T11:55:22Z |  Single-binary replacement for cron and supervisord that keeps the exit code and output of every run, with a web UI and a TUI. |
 | [adhocore/gronx](https://github.com/adhocore/gronx) | 515 | 49 | 2026-12-06T08:05:57Z |  Cron expression parser, task runner and daemon consuming crontab like task list. |
 | [bart6114/cheek](https://github.com/bart6114/cheek) | 202 | 16 | 2026-12-05T04:08:07Z |  A simple crontab like scheduler that aims to offer a KISS approach to job scheduling. |
 | [madflojo/tasks](https://github.com/madflojo/tasks) | 335 | 26 | 2026-12-04T09:29:27Z |  An easy to use in-process scheduler for recurring tasks in Go. |
 | [carlescere/scheduler](https://github.com/carlescere/scheduler) | 465 | 51 | 2026-12-01T16:12:44Z |  Cronjobs scheduling made easy. |
-| [rk/go-cron](https://github.com/rk/go-cron) | 240 | 11 | 2026-11-30T12:03:31Z |  Simple Cron library for go that can execute closures or functions at varying intervals, from once a second to once a year on a specific date and time. Primarily for web applications and long running daemons. |
+| [rk/go-cron](https://github.com/rk/go-cron) | 240 | 10 | 2026-11-30T12:03:31Z |  Simple Cron library for go that can execute closures or functions at varying intervals, from once a second to once a year on a specific date and time. Primarily for web applications and long running daemons. |
 | [netresearch/ofelia](https://github.com/netresearch/ofelia) | 74 | 9 | 2026-11-30T00:06:31Z |  Docker job scheduler (crontab for Docker); fork of mcuadros/ofelia that adds a web UI, job dependencies, retries, and job persistence. |
 | [jasonlvhit/gocron](https://github.com/jasonlvhit/gocron) | 3k | 337 | 2026-11-28T14:46:24Z | . |
 | [pardnchiu/go-scheduler](https://github.com/pardnchiu/go-scheduler) | 37 | 6 | 2026-11-22T16:25:12Z |  Job scheduler supporting standard cron expressions, custom descriptors, intervals, and task dependencies. |
