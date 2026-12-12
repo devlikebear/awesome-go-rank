@@ -6,7 +6,7 @@ Libraries for working with forms.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [justinas/nosurf](https://github.com/justinas/nosurf) | 2k | 134 | 2026-12-07T07:00:11Z |  CSRF protection middleware for Go. |
+| [justinas/nosurf](https://github.com/justinas/nosurf) | 2k | 134 | 2026-12-12T11:08:47Z |  CSRF protection middleware for Go. |
 | [gorilla/csrf](https://github.com/gorilla/csrf) | 1k | 179 | 2026-12-09T19:06:45Z |  CSRF protection for Go web applications & services. |
 | [go-playground/form](https://github.com/go-playground/form) | 940 | 59 | 2026-12-07T22:23:32Z |  Decodes url.Values into Go value(s) and Encodes Go value(s) into url.Values. Dual Array and Full map support. |
 | [ggicci/httpin](https://github.com/ggicci/httpin) | 391 | 28 | 2026-11-05T01:19:51Z |  Decode an HTTP request into a custom struct, including querystring, forms, HTTP headers, etc. |
@@ -25,7 +25,7 @@ Libraries for working with forms.
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
 | [gorilla/csrf](https://github.com/gorilla/csrf) | 1k | 179 | 2026-12-09T19:06:45Z |  CSRF protection for Go web applications & services. |
-| [justinas/nosurf](https://github.com/justinas/nosurf) | 2k | 134 | 2026-12-07T07:00:11Z |  CSRF protection middleware for Go. |
+| [justinas/nosurf](https://github.com/justinas/nosurf) | 2k | 134 | 2026-12-12T11:08:47Z |  CSRF protection middleware for Go. |
 | [go-playground/form](https://github.com/go-playground/form) | 940 | 59 | 2026-12-07T22:23:32Z |  Decodes url.Values into Go value(s) and Encodes Go value(s) into url.Values. Dual Array and Full map support. |
 | [leebenson/conform](https://github.com/leebenson/conform) | 323 | 38 | 2026-11-19T19:50:19Z |  Keeps user input in check. Trims, sanitizes & scrubs data based on struct tags. |
 | [ggicci/httpin](https://github.com/ggicci/httpin) | 391 | 28 | 2026-11-05T01:19:51Z |  Decode an HTTP request into a custom struct, including querystring, forms, HTTP headers, etc. |
@@ -42,11 +42,11 @@ Libraries for working with forms.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [justinas/nosurf](https://github.com/justinas/nosurf) | 2k | 134 | 2026-12-12T11:08:47Z |  CSRF protection middleware for Go. |
 | [donseba/go-form](https://github.com/donseba/go-form) | 47 | 3 | 2026-12-10T15:49:59Z |  Render HTML forms from Go structs with struct tags, bind and validate submissions. |
 | [gorilla/csrf](https://github.com/gorilla/csrf) | 1k | 179 | 2026-12-09T19:06:45Z |  CSRF protection for Go web applications & services. |
 | [sonh/qs](https://github.com/sonh/qs) | 81 | 8 | 2026-12-09T11:51:18Z |  Go module for encoding structs into URL query parameters. |
 | [go-playground/form](https://github.com/go-playground/form) | 940 | 59 | 2026-12-07T22:23:32Z |  Decodes url.Values into Go value(s) and Encodes Go value(s) into url.Values. Dual Array and Full map support. |
-| [justinas/nosurf](https://github.com/justinas/nosurf) | 2k | 134 | 2026-12-07T07:00:11Z |  CSRF protection middleware for Go. |
 | [leebenson/conform](https://github.com/leebenson/conform) | 323 | 38 | 2026-11-19T19:50:19Z |  Keeps user input in check. Trims, sanitizes & scrubs data based on struct tags. |
 | [tomwright/queryparam](https://github.com/tomwright/queryparam) | 18 | 5 | 2026-11-19T04:33:55Z |  Decode `url.Values` into usable struct values of standard or custom types. |
 | [ggicci/httpin](https://github.com/ggicci/httpin) | 391 | 28 | 2026-11-05T01:19:51Z |  Decode an HTTP request into a custom struct, including querystring, forms, HTTP headers, etc. |
