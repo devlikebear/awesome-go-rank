@@ -6,24 +6,24 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [caddyserver/caddy](https://github.com/caddyserver/caddy) | 80k | 5k | 2026-12-12T11:58:40Z |  Caddy is an alternative, HTTP/2 web server that's easy to configure and use. |
-| [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) | 62k | 4k | 2026-12-12T07:03:00Z |  PocketBase is a realtime backend in 1 file consisting of embedded database (SQLite) with realtime subscriptions, built-in auth management and much more. |
-| [etcd-io/etcd](https://github.com/etcd-io/etcd) | 53k | 11k | 2026-12-12T08:30:56Z |  Highly-available key value store for shared configuration and service discovery. |
-| [casdoor/casdoor](https://github.com/casdoor/casdoor) | 15k | 2k | 2026-12-12T08:18:02Z |  Identity and access management (IAM) and single sign-on (SSO) server with a web UI, supporting OAuth 2.0, OIDC, SAML, CAS and LDAP. |
-| [drakkan/sftpgo](https://github.com/drakkan/sftpgo) | 13k | 1k | 2026-12-12T07:19:19Z |  Fully featured and highly configurable SFTP server with optional FTP/S and WebDAV support. It can serve local filesystem and Cloud Storage backends such as S3 and Google Cloud Storage. |
+| [caddyserver/caddy](https://github.com/caddyserver/caddy) | 80k | 5k | 2026-12-13T10:32:27Z |  Caddy is an alternative, HTTP/2 web server that's easy to configure and use. |
+| [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) | 62k | 4k | 2026-12-13T09:21:59Z |  PocketBase is a realtime backend in 1 file consisting of embedded database (SQLite) with realtime subscriptions, built-in auth management and much more. |
+| [etcd-io/etcd](https://github.com/etcd-io/etcd) | 53k | 11k | 2026-12-13T06:20:52Z |  Highly-available key value store for shared configuration and service discovery. |
+| [casdoor/casdoor](https://github.com/casdoor/casdoor) | 15k | 2k | 2026-12-13T10:00:39Z |  Identity and access management (IAM) and single sign-on (SSO) server with a web UI, supporting OAuth 2.0, OIDC, SAML, CAS and LDAP. |
+| [drakkan/sftpgo](https://github.com/drakkan/sftpgo) | 13k | 1k | 2026-12-13T09:04:07Z |  Fully featured and highly configurable SFTP server with optional FTP/S and WebDAV support. It can serve local filesystem and Cloud Storage backends such as S3 and Google Cloud Storage. |
 | [spiral/roadrunner](https://github.com/spiral/roadrunner) | 9k | 424 | 2026-12-11T20:38:31Z |  High-performance PHP application server, load-balancer and process manager. |
 | [megaease/easegress](https://github.com/megaease/easegress) | 6k | 497 | 2026-12-05T08:08:46Z |  A cloud native high availability/performance traffic orchestration system with observability and extensibility. |
-| [charmbracelet/wish](https://github.com/charmbracelet/wish) | 6k | 130 | 2026-12-07T09:17:03Z |  Make SSH apps, just like that! |
-| [pgsty/minio](https://github.com/pgsty/minio) | 5k | 309 | 2026-12-12T12:10:56Z |  Community Maintained Fork of minio (Object Storage Service). |
-| [markphelps/flipt](https://github.com/markphelps/flipt) | 5k | 328 | 2026-12-11T08:17:31Z |  A self contained feature flag solution written in Go and Vue.js |
-| [getfider/fider](https://github.com/getfider/fider) | 5k | 882 | 2026-12-11T18:56:58Z |  Fider is an open platform to collect and organize customer feedback. |
-| [cortesi/devd](https://github.com/cortesi/devd) | 3k | 147 | 2026-12-06T17:56:05Z |  Local webserver for developers. |
+| [charmbracelet/wish](https://github.com/charmbracelet/wish) | 6k | 130 | 2026-12-12T17:23:40Z |  Make SSH apps, just like that! |
+| [pgsty/minio](https://github.com/pgsty/minio) | 5k | 308 | 2026-12-13T03:03:48Z |  Community Maintained Fork of minio (Object Storage Service). |
+| [markphelps/flipt](https://github.com/markphelps/flipt) | 5k | 329 | 2026-12-11T08:17:31Z |  A self contained feature flag solution written in Go and Vue.js |
+| [getfider/fider](https://github.com/getfider/fider) | 5k | 883 | 2026-12-13T08:38:40Z |  Fider is an open platform to collect and organize customer feedback. |
+| [cortesi/devd](https://github.com/cortesi/devd) | 3k | 146 | 2026-12-06T17:56:05Z |  Local webserver for developers. |
 | [xyproto/algernon](https://github.com/xyproto/algernon) | 3k | 150 | 2026-12-09T01:58:54Z |  HTTP/2 web server with built-in support for Lua, Markdown, GCSS and Amber. |
 | [checkr/flagr](https://github.com/checkr/flagr) | 3k | 209 | 2026-12-10T07:01:08Z |  Flagr is an open-source feature flagging and A/B testing service. |
-| [thomaspoignant/go-feature-flag](https://github.com/thomaspoignant/go-feature-flag) | 2k | 239 | 2026-12-12T12:36:36Z |  A simple, complete and lightweight self-hosted feature flag solution 100% Open Source. |
+| [thomaspoignant/go-feature-flag](https://github.com/thomaspoignant/go-feature-flag) | 2k | 239 | 2026-12-13T03:54:03Z |  A simple, complete and lightweight self-hosted feature flag solution 100% Open Source. |
 | [tricksterproxy/trickster](https://github.com/tricksterproxy/trickster) | 2k | 189 | 2026-12-11T07:58:22Z |  HTTP reverse proxy cache and time series accelerator. |
 | [Bilibili/discovery](https://github.com/Bilibili/discovery) | 2k | 394 | 2026-12-01T13:14:06Z |  A registry for resilient mid-tier load balancing and failover. |
-| [patrickhener/goshs](https://github.com/patrickhener/goshs) | 1k | 59 | 2026-12-10T08:24:52Z |  SimpleHTTPServer replacement with file upload/download, WebDAV, SFTP, SMB, TLS, authentication, and share links. |
+| [patrickhener/goshs](https://github.com/patrickhener/goshs) | 1k | 59 | 2026-12-12T19:07:31Z |  SimpleHTTPServer replacement with file upload/download, WebDAV, SFTP, SMB, TLS, authentication, and share links. |
 | [openrundev/openrun](https://github.com/openrundev/openrun) | 1k | 35 | 2026-12-09T18:04:24Z |  Open-source alternative to Google Cloud Run and AWS App Runner. Easily deploy internal tools across a team. |
 | [ironsmile/euterpe](https://github.com/ironsmile/euterpe) | 573 | 49 | 2026-11-19T07:58:47Z |  Self-hosted music streaming server with built-in web UI and REST API. |
 | [fabiocicerchia/go-proxy-cache](https://github.com/fabiocicerchia/go-proxy-cache) | 154 | 21 | 2026-11-10T22:01:16Z |  Simple Reverse Proxy with Caching, written in Go, using Redis. |
@@ -49,25 +49,25 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [etcd-io/etcd](https://github.com/etcd-io/etcd) | 53k | 11k | 2026-12-12T08:30:56Z |  Highly-available key value store for shared configuration and service discovery. |
-| [caddyserver/caddy](https://github.com/caddyserver/caddy) | 80k | 5k | 2026-12-12T11:58:40Z |  Caddy is an alternative, HTTP/2 web server that's easy to configure and use. |
-| [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) | 62k | 4k | 2026-12-12T07:03:00Z |  PocketBase is a realtime backend in 1 file consisting of embedded database (SQLite) with realtime subscriptions, built-in auth management and much more. |
-| [casdoor/casdoor](https://github.com/casdoor/casdoor) | 15k | 2k | 2026-12-12T08:18:02Z |  Identity and access management (IAM) and single sign-on (SSO) server with a web UI, supporting OAuth 2.0, OIDC, SAML, CAS and LDAP. |
-| [drakkan/sftpgo](https://github.com/drakkan/sftpgo) | 13k | 1k | 2026-12-12T07:19:19Z |  Fully featured and highly configurable SFTP server with optional FTP/S and WebDAV support. It can serve local filesystem and Cloud Storage backends such as S3 and Google Cloud Storage. |
-| [getfider/fider](https://github.com/getfider/fider) | 5k | 882 | 2026-12-11T18:56:58Z |  Fider is an open platform to collect and organize customer feedback. |
+| [etcd-io/etcd](https://github.com/etcd-io/etcd) | 53k | 11k | 2026-12-13T06:20:52Z |  Highly-available key value store for shared configuration and service discovery. |
+| [caddyserver/caddy](https://github.com/caddyserver/caddy) | 80k | 5k | 2026-12-13T10:32:27Z |  Caddy is an alternative, HTTP/2 web server that's easy to configure and use. |
+| [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) | 62k | 4k | 2026-12-13T09:21:59Z |  PocketBase is a realtime backend in 1 file consisting of embedded database (SQLite) with realtime subscriptions, built-in auth management and much more. |
+| [casdoor/casdoor](https://github.com/casdoor/casdoor) | 15k | 2k | 2026-12-13T10:00:39Z |  Identity and access management (IAM) and single sign-on (SSO) server with a web UI, supporting OAuth 2.0, OIDC, SAML, CAS and LDAP. |
+| [drakkan/sftpgo](https://github.com/drakkan/sftpgo) | 13k | 1k | 2026-12-13T09:04:07Z |  Fully featured and highly configurable SFTP server with optional FTP/S and WebDAV support. It can serve local filesystem and Cloud Storage backends such as S3 and Google Cloud Storage. |
+| [getfider/fider](https://github.com/getfider/fider) | 5k | 883 | 2026-12-13T08:38:40Z |  Fider is an open platform to collect and organize customer feedback. |
 | [megaease/easegress](https://github.com/megaease/easegress) | 6k | 497 | 2026-12-05T08:08:46Z |  A cloud native high availability/performance traffic orchestration system with observability and extensibility. |
 | [spiral/roadrunner](https://github.com/spiral/roadrunner) | 9k | 424 | 2026-12-11T20:38:31Z |  High-performance PHP application server, load-balancer and process manager. |
 | [Bilibili/discovery](https://github.com/Bilibili/discovery) | 2k | 394 | 2026-12-01T13:14:06Z |  A registry for resilient mid-tier load balancing and failover. |
-| [markphelps/flipt](https://github.com/markphelps/flipt) | 5k | 328 | 2026-12-11T08:17:31Z |  A self contained feature flag solution written in Go and Vue.js |
-| [pgsty/minio](https://github.com/pgsty/minio) | 5k | 309 | 2026-12-12T12:10:56Z |  Community Maintained Fork of minio (Object Storage Service). |
-| [thomaspoignant/go-feature-flag](https://github.com/thomaspoignant/go-feature-flag) | 2k | 239 | 2026-12-12T12:36:36Z |  A simple, complete and lightweight self-hosted feature flag solution 100% Open Source. |
+| [markphelps/flipt](https://github.com/markphelps/flipt) | 5k | 329 | 2026-12-11T08:17:31Z |  A self contained feature flag solution written in Go and Vue.js |
+| [pgsty/minio](https://github.com/pgsty/minio) | 5k | 308 | 2026-12-13T03:03:48Z |  Community Maintained Fork of minio (Object Storage Service). |
+| [thomaspoignant/go-feature-flag](https://github.com/thomaspoignant/go-feature-flag) | 2k | 239 | 2026-12-13T03:54:03Z |  A simple, complete and lightweight self-hosted feature flag solution 100% Open Source. |
 | [checkr/flagr](https://github.com/checkr/flagr) | 3k | 209 | 2026-12-10T07:01:08Z |  Flagr is an open-source feature flagging and A/B testing service. |
 | [tricksterproxy/trickster](https://github.com/tricksterproxy/trickster) | 2k | 189 | 2026-12-11T07:58:22Z |  HTTP reverse proxy cache and time series accelerator. |
 | [xyproto/algernon](https://github.com/xyproto/algernon) | 3k | 150 | 2026-12-09T01:58:54Z |  HTTP/2 web server with built-in support for Lua, Markdown, GCSS and Amber. |
-| [cortesi/devd](https://github.com/cortesi/devd) | 3k | 147 | 2026-12-06T17:56:05Z |  Local webserver for developers. |
-| [charmbracelet/wish](https://github.com/charmbracelet/wish) | 6k | 130 | 2026-12-07T09:17:03Z |  Make SSH apps, just like that! |
+| [cortesi/devd](https://github.com/cortesi/devd) | 3k | 146 | 2026-12-06T17:56:05Z |  Local webserver for developers. |
+| [charmbracelet/wish](https://github.com/charmbracelet/wish) | 6k | 130 | 2026-12-12T17:23:40Z |  Make SSH apps, just like that! |
 | [blind-oracle/cortex-tenant](https://github.com/blind-oracle/cortex-tenant) | 143 | 73 | 2026-12-06T07:47:02Z |  Prometheus remote write proxy that adds add Cortex tenant ID header based on metric labels. |
-| [patrickhener/goshs](https://github.com/patrickhener/goshs) | 1k | 59 | 2026-12-10T08:24:52Z |  SimpleHTTPServer replacement with file upload/download, WebDAV, SFTP, SMB, TLS, authentication, and share links. |
+| [patrickhener/goshs](https://github.com/patrickhener/goshs) | 1k | 59 | 2026-12-12T19:07:31Z |  SimpleHTTPServer replacement with file upload/download, WebDAV, SFTP, SMB, TLS, authentication, and share links. |
 | [ironsmile/euterpe](https://github.com/ironsmile/euterpe) | 573 | 49 | 2026-11-19T07:58:47Z |  Self-hosted music streaming server with built-in web UI and REST API. |
 | [openrundev/openrun](https://github.com/openrundev/openrun) | 1k | 35 | 2026-12-09T18:04:24Z |  Open-source alternative to Google Cloud Run and AWS App Runner. Easily deploy internal tools across a team. |
 | [fabiocicerchia/go-proxy-cache](https://github.com/fabiocicerchia/go-proxy-cache) | 154 | 21 | 2026-11-10T22:01:16Z |  Simple Reverse Proxy with Caching, written in Go, using Redis. |
@@ -92,26 +92,26 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [thomaspoignant/go-feature-flag](https://github.com/thomaspoignant/go-feature-flag) | 2k | 239 | 2026-12-12T12:36:36Z |  A simple, complete and lightweight self-hosted feature flag solution 100% Open Source. |
-| [pgsty/minio](https://github.com/pgsty/minio) | 5k | 309 | 2026-12-12T12:10:56Z |  Community Maintained Fork of minio (Object Storage Service). |
-| [caddyserver/caddy](https://github.com/caddyserver/caddy) | 80k | 5k | 2026-12-12T11:58:40Z |  Caddy is an alternative, HTTP/2 web server that's easy to configure and use. |
-| [etcd-io/etcd](https://github.com/etcd-io/etcd) | 53k | 11k | 2026-12-12T08:30:56Z |  Highly-available key value store for shared configuration and service discovery. |
-| [casdoor/casdoor](https://github.com/casdoor/casdoor) | 15k | 2k | 2026-12-12T08:18:02Z |  Identity and access management (IAM) and single sign-on (SSO) server with a web UI, supporting OAuth 2.0, OIDC, SAML, CAS and LDAP. |
-| [drakkan/sftpgo](https://github.com/drakkan/sftpgo) | 13k | 1k | 2026-12-12T07:19:19Z |  Fully featured and highly configurable SFTP server with optional FTP/S and WebDAV support. It can serve local filesystem and Cloud Storage backends such as S3 and Google Cloud Storage. |
-| [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) | 62k | 4k | 2026-12-12T07:03:00Z |  PocketBase is a realtime backend in 1 file consisting of embedded database (SQLite) with realtime subscriptions, built-in auth management and much more. |
+| [caddyserver/caddy](https://github.com/caddyserver/caddy) | 80k | 5k | 2026-12-13T10:32:27Z |  Caddy is an alternative, HTTP/2 web server that's easy to configure and use. |
+| [casdoor/casdoor](https://github.com/casdoor/casdoor) | 15k | 2k | 2026-12-13T10:00:39Z |  Identity and access management (IAM) and single sign-on (SSO) server with a web UI, supporting OAuth 2.0, OIDC, SAML, CAS and LDAP. |
+| [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) | 62k | 4k | 2026-12-13T09:21:59Z |  PocketBase is a realtime backend in 1 file consisting of embedded database (SQLite) with realtime subscriptions, built-in auth management and much more. |
+| [drakkan/sftpgo](https://github.com/drakkan/sftpgo) | 13k | 1k | 2026-12-13T09:04:07Z |  Fully featured and highly configurable SFTP server with optional FTP/S and WebDAV support. It can serve local filesystem and Cloud Storage backends such as S3 and Google Cloud Storage. |
+| [getfider/fider](https://github.com/getfider/fider) | 5k | 883 | 2026-12-13T08:38:40Z |  Fider is an open platform to collect and organize customer feedback. |
+| [etcd-io/etcd](https://github.com/etcd-io/etcd) | 53k | 11k | 2026-12-13T06:20:52Z |  Highly-available key value store for shared configuration and service discovery. |
+| [thomaspoignant/go-feature-flag](https://github.com/thomaspoignant/go-feature-flag) | 2k | 239 | 2026-12-13T03:54:03Z |  A simple, complete and lightweight self-hosted feature flag solution 100% Open Source. |
+| [pgsty/minio](https://github.com/pgsty/minio) | 5k | 308 | 2026-12-13T03:03:48Z |  Community Maintained Fork of minio (Object Storage Service). |
+| [patrickhener/goshs](https://github.com/patrickhener/goshs) | 1k | 59 | 2026-12-12T19:07:31Z |  SimpleHTTPServer replacement with file upload/download, WebDAV, SFTP, SMB, TLS, authentication, and share links. |
+| [charmbracelet/wish](https://github.com/charmbracelet/wish) | 6k | 130 | 2026-12-12T17:23:40Z |  Make SSH apps, just like that! |
 | [spiral/roadrunner](https://github.com/spiral/roadrunner) | 9k | 424 | 2026-12-11T20:38:31Z |  High-performance PHP application server, load-balancer and process manager. |
-| [getfider/fider](https://github.com/getfider/fider) | 5k | 882 | 2026-12-11T18:56:58Z |  Fider is an open platform to collect and organize customer feedback. |
-| [markphelps/flipt](https://github.com/markphelps/flipt) | 5k | 328 | 2026-12-11T08:17:31Z |  A self contained feature flag solution written in Go and Vue.js |
+| [markphelps/flipt](https://github.com/markphelps/flipt) | 5k | 329 | 2026-12-11T08:17:31Z |  A self contained feature flag solution written in Go and Vue.js |
 | [tricksterproxy/trickster](https://github.com/tricksterproxy/trickster) | 2k | 189 | 2026-12-11T07:58:22Z |  HTTP reverse proxy cache and time series accelerator. |
 | [afreidah/s3-orchestrator](https://github.com/afreidah/s3-orchestrator) | 89 | 10 | 2026-12-10T12:17:04Z |  Storage orchestration layer that places, replicates and moves data across S3-compatible providers behind one S3 endpoint, with read failover, per-provider quotas, and optional compression and encryption. |
 | [capricont/aastro](https://github.com/capricont/aastro) | 26 | 3 | 2026-12-10T09:25:07Z |  Lightweight extendable API Gateway with parallel fan-out, flexible aggregation, and zero configuration magic. |
-| [patrickhener/goshs](https://github.com/patrickhener/goshs) | 1k | 59 | 2026-12-10T08:24:52Z |  SimpleHTTPServer replacement with file upload/download, WebDAV, SFTP, SMB, TLS, authentication, and share links. |
 | [checkr/flagr](https://github.com/checkr/flagr) | 3k | 209 | 2026-12-10T07:01:08Z |  Flagr is an open-source feature flagging and A/B testing service. |
 | [KincaidYang/whois](https://github.com/KincaidYang/whois) | 67 | 18 | 2026-12-10T01:23:50Z |  Self-hosted WHOIS/RDAP query service and MCP server for domains, IPv4/IPv6 addresses, CIDRs and ASNs. |
 | [openrundev/openrun](https://github.com/openrundev/openrun) | 1k | 35 | 2026-12-09T18:04:24Z |  Open-source alternative to Google Cloud Run and AWS App Runner. Easily deploy internal tools across a team. |
 | [xyproto/algernon](https://github.com/xyproto/algernon) | 3k | 150 | 2026-12-09T01:58:54Z |  HTTP/2 web server with built-in support for Lua, Markdown, GCSS and Amber. |
-| [charmbracelet/wish](https://github.com/charmbracelet/wish) | 6k | 130 | 2026-12-07T09:17:03Z |  Make SSH apps, just like that! |
-| [cortesi/devd](https://github.com/cortesi/devd) | 3k | 147 | 2026-12-06T17:56:05Z |  Local webserver for developers. |
+| [cortesi/devd](https://github.com/cortesi/devd) | 3k | 146 | 2026-12-06T17:56:05Z |  Local webserver for developers. |
 | [blind-oracle/cortex-tenant](https://github.com/blind-oracle/cortex-tenant) | 143 | 73 | 2026-12-06T07:47:02Z |  Prometheus remote write proxy that adds add Cortex tenant ID header based on metric labels. |
 | [megaease/easegress](https://github.com/megaease/easegress) | 6k | 497 | 2026-12-05T08:08:46Z |  A cloud native high availability/performance traffic orchestration system with observability and extensibility. |
 | [krotik/dudeldu](https://github.com/krotik/dudeldu) | 148 | 16 | 2026-12-04T08:17:40Z |  A simple SHOUTcast server. |

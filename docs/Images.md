@@ -6,15 +6,15 @@ Libraries for manipulating images.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [hybridgroup/gocv](https://github.com/hybridgroup/gocv) | 8k | 896 | 2026-12-11T15:27:19Z |  Go package for computer vision using OpenCV 3.3+. |
-| [h2non/imaginary](https://github.com/h2non/imaginary) | 6k | 505 | 2026-12-09T12:57:23Z |  Fast and simple HTTP microservice for image resizing. |
+| [hybridgroup/gocv](https://github.com/hybridgroup/gocv) | 8k | 897 | 2026-12-11T15:27:19Z |  Go package for computer vision using OpenCV 3.3+. |
+| [h2non/imaginary](https://github.com/h2non/imaginary) | 6k | 505 | 2026-12-13T00:57:25Z |  Fast and simple HTTP microservice for image resizing. |
 | [disintegration/imaging](https://github.com/disintegration/imaging) | 6k | 487 | 2026-12-09T21:27:39Z |  Simple Go image processing package. |
-| [fogleman/gg](https://github.com/fogleman/gg) | 5k | 390 | 2026-12-11T10:46:05Z |  2D rendering in pure Go. |
-| [sensepost/gowitness](https://github.com/sensepost/gowitness) | 5k | 461 | 2026-12-11T08:16:49Z |  Screenshoting webpages using go and headless chrome on command line. |
+| [fogleman/gg](https://github.com/fogleman/gg) | 5k | 390 | 2026-12-13T01:37:57Z |  2D rendering in pure Go. |
+| [sensepost/gowitness](https://github.com/sensepost/gowitness) | 5k | 461 | 2026-12-13T08:08:05Z |  Screenshoting webpages using go and headless chrome on command line. |
 | [anthonynsimon/bild](https://github.com/anthonynsimon/bild) | 4k | 228 | 2026-12-06T17:50:19Z |  Collection of image processing algorithms in pure Go. |
-| [cshum/imagor](https://github.com/cshum/imagor) | 4k | 183 | 2026-12-12T08:06:12Z |  Fast, secure image processing server and Go library, using libvips. |
-| [fogleman/ln](https://github.com/fogleman/ln) | 4k | 146 | 2026-12-11T15:57:43Z |  3D line art rendering in Go. |
-| [h2non/bimg](https://github.com/h2non/bimg) | 3k | 345 | 2026-12-11T21:59:06Z |  Small package for fast and efficient image processing using libvips. |
+| [cshum/imagor](https://github.com/cshum/imagor) | 4k | 183 | 2026-12-13T00:57:35Z |  Fast, secure image processing server and Go library, using libvips. |
+| [fogleman/ln](https://github.com/fogleman/ln) | 4k | 146 | 2026-12-13T00:41:17Z |  3D line art rendering in Go. |
+| [h2non/bimg](https://github.com/h2non/bimg) | 3k | 345 | 2026-12-13T00:57:39Z |  Small package for fast and efficient image processing using libvips. |
 | [thoas/picfit](https://github.com/thoas/picfit) | 2k | 188 | 2026-12-10T08:26:02Z |  An image resizing server written in Go. |
 | [ajstarks/svgo](https://github.com/ajstarks/svgo) | 2k | 173 | 2026-12-02T01:07:40Z |  Go Language Library for SVG generation. |
 | [fogleman/pt](https://github.com/fogleman/pt) | 2k | 111 | 2026-12-12T01:51:06Z |  Path tracing engine written in Go. |
@@ -24,8 +24,8 @@ Libraries for manipulating images.
 | [disintegration/gift](https://github.com/disintegration/gift) | 2k | 126 | 2026-11-20T22:24:05Z |  Package of image processing filters. |
 | [davidbyttow/govips](https://github.com/davidbyttow/govips) | 2k | 224 | 2026-12-12T00:20:13Z |  A lightning fast image processing and resizing library for Go. |
 | [pravj/geopattern](https://github.com/pravj/geopattern) | 1k | 64 | 2026-12-03T07:32:27Z |  Create beautiful generative image patterns from a string. |
-| [DimitarPetrov/stegify](https://github.com/DimitarPetrov/stegify) | 1k | 120 | 2026-12-02T19:23:41Z |  Go tool for LSB steganography, capable of hiding any file within an image. |
-| [qeesung/image2ascii](https://github.com/qeesung/image2ascii) | 980 | 85 | 2026-12-10T18:38:09Z |  Convert image to ASCII. |
+| [DimitarPetrov/stegify](https://github.com/DimitarPetrov/stegify) | 1k | 120 | 2026-12-12T16:44:52Z |  Go tool for LSB steganography, capable of hiding any file within an image. |
+| [qeesung/image2ascii](https://github.com/qeesung/image2ascii) | 981 | 85 | 2026-12-13T02:08:40Z |  Convert image to ASCII. |
 | [yeqown/go-qrcode](https://github.com/yeqown/go-qrcode) | 869 | 120 | 2026-12-10T14:34:54Z |  Generate QR codes with personalized styles, allowing adjustments to color, block size, shape, and icons. |
 | [corona10/goimagehash](https://github.com/corona10/goimagehash) | 841 | 79 | 2026-11-19T20:34:14Z |  Go Perceptual image hashing package. |
 | [o1egl/govatar](https://github.com/o1egl/govatar) | 607 | 48 | 2026-11-19T19:51:12Z |  Library and CMD tool for generating funny avatars. |
@@ -55,26 +55,26 @@ Libraries for manipulating images.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [hybridgroup/gocv](https://github.com/hybridgroup/gocv) | 8k | 896 | 2026-12-11T15:27:19Z |  Go package for computer vision using OpenCV 3.3+. |
-| [h2non/imaginary](https://github.com/h2non/imaginary) | 6k | 505 | 2026-12-09T12:57:23Z |  Fast and simple HTTP microservice for image resizing. |
+| [hybridgroup/gocv](https://github.com/hybridgroup/gocv) | 8k | 897 | 2026-12-11T15:27:19Z |  Go package for computer vision using OpenCV 3.3+. |
+| [h2non/imaginary](https://github.com/h2non/imaginary) | 6k | 505 | 2026-12-13T00:57:25Z |  Fast and simple HTTP microservice for image resizing. |
 | [disintegration/imaging](https://github.com/disintegration/imaging) | 6k | 487 | 2026-12-09T21:27:39Z |  Simple Go image processing package. |
-| [sensepost/gowitness](https://github.com/sensepost/gowitness) | 5k | 461 | 2026-12-11T08:16:49Z |  Screenshoting webpages using go and headless chrome on command line. |
-| [fogleman/gg](https://github.com/fogleman/gg) | 5k | 390 | 2026-12-11T10:46:05Z |  2D rendering in pure Go. |
-| [h2non/bimg](https://github.com/h2non/bimg) | 3k | 345 | 2026-12-11T21:59:06Z |  Small package for fast and efficient image processing using libvips. |
+| [sensepost/gowitness](https://github.com/sensepost/gowitness) | 5k | 461 | 2026-12-13T08:08:05Z |  Screenshoting webpages using go and headless chrome on command line. |
+| [fogleman/gg](https://github.com/fogleman/gg) | 5k | 390 | 2026-12-13T01:37:57Z |  2D rendering in pure Go. |
+| [h2non/bimg](https://github.com/h2non/bimg) | 3k | 345 | 2026-12-13T00:57:39Z |  Small package for fast and efficient image processing using libvips. |
 | [anthonynsimon/bild](https://github.com/anthonynsimon/bild) | 4k | 228 | 2026-12-06T17:50:19Z |  Collection of image processing algorithms in pure Go. |
 | [davidbyttow/govips](https://github.com/davidbyttow/govips) | 2k | 224 | 2026-12-12T00:20:13Z |  A lightning fast image processing and resizing library for Go. |
 | [gographics/imagick](https://github.com/gographics/imagick) | 2k | 189 | 2026-12-04T08:31:47Z |  Go binding to ImageMagick's MagickWand C API. |
 | [thoas/picfit](https://github.com/thoas/picfit) | 2k | 188 | 2026-12-10T08:26:02Z |  An image resizing server written in Go. |
-| [cshum/imagor](https://github.com/cshum/imagor) | 4k | 183 | 2026-12-12T08:06:12Z |  Fast, secure image processing server and Go library, using libvips. |
+| [cshum/imagor](https://github.com/cshum/imagor) | 4k | 183 | 2026-12-13T00:57:35Z |  Fast, secure image processing server and Go library, using libvips. |
 | [ajstarks/svgo](https://github.com/ajstarks/svgo) | 2k | 173 | 2026-12-02T01:07:40Z |  Go Language Library for SVG generation. |
-| [fogleman/ln](https://github.com/fogleman/ln) | 4k | 146 | 2026-12-11T15:57:43Z |  3D line art rendering in Go. |
+| [fogleman/ln](https://github.com/fogleman/ln) | 4k | 146 | 2026-12-13T00:41:17Z |  3D line art rendering in Go. |
 | [tdewolff/canvas](https://github.com/tdewolff/canvas) | 2k | 131 | 2026-12-06T07:44:40Z |  Vector graphics to PDF, SVG or rasterized image. |
 | [disintegration/gift](https://github.com/disintegration/gift) | 2k | 126 | 2026-11-20T22:24:05Z |  Package of image processing filters. |
 | [muesli/smartcrop](https://github.com/muesli/smartcrop) | 2k | 120 | 2026-11-19T19:12:36Z |  Finds good crops for arbitrary images and crop sizes. |
-| [DimitarPetrov/stegify](https://github.com/DimitarPetrov/stegify) | 1k | 120 | 2026-12-02T19:23:41Z |  Go tool for LSB steganography, capable of hiding any file within an image. |
+| [DimitarPetrov/stegify](https://github.com/DimitarPetrov/stegify) | 1k | 120 | 2026-12-12T16:44:52Z |  Go tool for LSB steganography, capable of hiding any file within an image. |
 | [yeqown/go-qrcode](https://github.com/yeqown/go-qrcode) | 869 | 120 | 2026-12-10T14:34:54Z |  Generate QR codes with personalized styles, allowing adjustments to color, block size, shape, and icons. |
 | [fogleman/pt](https://github.com/fogleman/pt) | 2k | 111 | 2026-12-12T01:51:06Z |  Path tracing engine written in Go. |
-| [qeesung/image2ascii](https://github.com/qeesung/image2ascii) | 980 | 85 | 2026-12-10T18:38:09Z |  Convert image to ASCII. |
+| [qeesung/image2ascii](https://github.com/qeesung/image2ascii) | 981 | 85 | 2026-12-13T02:08:40Z |  Convert image to ASCII. |
 | [corona10/goimagehash](https://github.com/corona10/goimagehash) | 841 | 79 | 2026-11-19T20:34:14Z |  Go Perceptual image hashing package. |
 | [pravj/geopattern](https://github.com/pravj/geopattern) | 1k | 64 | 2026-12-03T07:32:27Z |  Create beautiful generative image patterns from a string. |
 | [koyachi/go-nude](https://github.com/koyachi/go-nude) | 422 | 49 | 2026-11-27T11:54:17Z |  Nudity detection with Go. |
@@ -104,27 +104,27 @@ Libraries for manipulating images.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [cshum/imagor](https://github.com/cshum/imagor) | 4k | 183 | 2026-12-12T08:06:12Z |  Fast, secure image processing server and Go library, using libvips. |
+| [sensepost/gowitness](https://github.com/sensepost/gowitness) | 5k | 461 | 2026-12-13T08:08:05Z |  Screenshoting webpages using go and headless chrome on command line. |
+| [qeesung/image2ascii](https://github.com/qeesung/image2ascii) | 981 | 85 | 2026-12-13T02:08:40Z |  Convert image to ASCII. |
+| [fogleman/gg](https://github.com/fogleman/gg) | 5k | 390 | 2026-12-13T01:37:57Z |  2D rendering in pure Go. |
+| [h2non/bimg](https://github.com/h2non/bimg) | 3k | 345 | 2026-12-13T00:57:39Z |  Small package for fast and efficient image processing using libvips. |
+| [cshum/imagor](https://github.com/cshum/imagor) | 4k | 183 | 2026-12-13T00:57:35Z |  Fast, secure image processing server and Go library, using libvips. |
+| [h2non/imaginary](https://github.com/h2non/imaginary) | 6k | 505 | 2026-12-13T00:57:25Z |  Fast and simple HTTP microservice for image resizing. |
+| [fogleman/ln](https://github.com/fogleman/ln) | 4k | 146 | 2026-12-13T00:41:17Z |  3D line art rendering in Go. |
+| [DimitarPetrov/stegify](https://github.com/DimitarPetrov/stegify) | 1k | 120 | 2026-12-12T16:44:52Z |  Go tool for LSB steganography, capable of hiding any file within an image. |
 | [mehdipourfar/webp-server](https://github.com/mehdipourfar/webp-server) | 82 | 18 | 2026-12-12T05:26:32Z |  Simple and minimal image server capable of storing, resizing, converting and caching images. |
 | [fogleman/pt](https://github.com/fogleman/pt) | 2k | 111 | 2026-12-12T01:51:06Z |  Path tracing engine written in Go. |
 | [davidbyttow/govips](https://github.com/davidbyttow/govips) | 2k | 224 | 2026-12-12T00:20:13Z |  A lightning fast image processing and resizing library for Go. |
 | [kolesa-team/go-webp](https://github.com/kolesa-team/go-webp) | 324 | 37 | 2026-12-11T22:56:40Z |  Pure Go WebP encoder and decoder (lossy, lossless, alpha) with SIMD for amd64 and arm64. |
-| [h2non/bimg](https://github.com/h2non/bimg) | 3k | 345 | 2026-12-11T21:59:06Z |  Small package for fast and efficient image processing using libvips. |
-| [fogleman/ln](https://github.com/fogleman/ln) | 4k | 146 | 2026-12-11T15:57:43Z |  3D line art rendering in Go. |
-| [hybridgroup/gocv](https://github.com/hybridgroup/gocv) | 8k | 896 | 2026-12-11T15:27:19Z |  Go package for computer vision using OpenCV 3.3+. |
-| [fogleman/gg](https://github.com/fogleman/gg) | 5k | 390 | 2026-12-11T10:46:05Z |  2D rendering in pure Go. |
-| [sensepost/gowitness](https://github.com/sensepost/gowitness) | 5k | 461 | 2026-12-11T08:16:49Z |  Screenshoting webpages using go and headless chrome on command line. |
-| [qeesung/image2ascii](https://github.com/qeesung/image2ascii) | 980 | 85 | 2026-12-10T18:38:09Z |  Convert image to ASCII. |
+| [hybridgroup/gocv](https://github.com/hybridgroup/gocv) | 8k | 897 | 2026-12-11T15:27:19Z |  Go package for computer vision using OpenCV 3.3+. |
 | [yeqown/go-qrcode](https://github.com/yeqown/go-qrcode) | 869 | 120 | 2026-12-10T14:34:54Z |  Generate QR codes with personalized styles, allowing adjustments to color, block size, shape, and icons. |
 | [thoas/picfit](https://github.com/thoas/picfit) | 2k | 188 | 2026-12-10T08:26:02Z |  An image resizing server written in Go. |
 | [disintegration/imaging](https://github.com/disintegration/imaging) | 6k | 487 | 2026-12-09T21:27:39Z |  Simple Go image processing package. |
 | [auyer/steganography](https://github.com/auyer/steganography) | 354 | 48 | 2026-12-09T17:51:25Z |  Pure Go Library for LSB steganography. |
-| [h2non/imaginary](https://github.com/h2non/imaginary) | 6k | 505 | 2026-12-09T12:57:23Z |  Fast and simple HTTP microservice for image resizing. |
 | [anthonynsimon/bild](https://github.com/anthonynsimon/bild) | 4k | 228 | 2026-12-06T17:50:19Z |  Collection of image processing algorithms in pure Go. |
 | [tdewolff/canvas](https://github.com/tdewolff/canvas) | 2k | 131 | 2026-12-06T07:44:40Z |  Vector graphics to PDF, SVG or rasterized image. |
 | [gographics/imagick](https://github.com/gographics/imagick) | 2k | 189 | 2026-12-04T08:31:47Z |  Go binding to ImageMagick's MagickWand C API. |
 | [pravj/geopattern](https://github.com/pravj/geopattern) | 1k | 64 | 2026-12-03T07:32:27Z |  Create beautiful generative image patterns from a string. |
-| [DimitarPetrov/stegify](https://github.com/DimitarPetrov/stegify) | 1k | 120 | 2026-12-02T19:23:41Z |  Go tool for LSB steganography, capable of hiding any file within an image. |
 | [ajstarks/svgo](https://github.com/ajstarks/svgo) | 2k | 173 | 2026-12-02T01:07:40Z |  Go Language Library for SVG generation. |
 | [koyachi/go-nude](https://github.com/koyachi/go-nude) | 422 | 49 | 2026-11-27T11:54:17Z |  Nudity detection with Go. |
 | [disintegration/gift](https://github.com/disintegration/gift) | 2k | 126 | 2026-11-20T22:24:05Z |  Package of image processing filters. |
