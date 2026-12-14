@@ -6,29 +6,29 @@ Libraries for building actor-based programs.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [asynkron/protoactor-go](https://github.com/asynkron/protoactor-go) | 6k | 568 | 2026-12-12T13:27:34Z |  Distributed actors for Go, C#, and Java/Kotlin. |
-| [ergo-services/ergo](https://github.com/ergo-services/ergo) | 5k | 199 | 2026-12-12T23:13:17Z |  An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. |
+| [asynkron/protoactor-go](https://github.com/asynkron/protoactor-go) | 6k | 568 | 2026-12-13T13:55:08Z |  Distributed actors for Go, C#, and Java/Kotlin. |
+| [ergo-services/ergo](https://github.com/ergo-services/ergo) | 5k | 200 | 2026-12-14T06:39:10Z |  An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. |
 | [anthdm/hollywood](https://github.com/anthdm/hollywood) | 2k | 182 | 2026-12-11T17:25:39Z |  Blazingly fast and light-weight Actor engine written in Golang. |
 | [Tochemey/goakt](https://github.com/Tochemey/goakt) | 398 | 47 | 2026-12-08T03:42:26Z |  Fast and Distributed Actor framework using protocol buffers as message for Golang. |
-| [pancsta/asyncmachine-go](https://github.com/pancsta/asyncmachine-go/tree/main/pkg/machine) | 196 | 19 | 2026-12-09T09:33:52Z |  Graph control flow library (AOP, actor, state-machine). |
+| [pancsta/asyncmachine-go](https://github.com/pancsta/asyncmachine-go/tree/main/pkg/machine) | 198 | 19 | 2026-12-14T04:50:10Z |  Graph control flow library (AOP, actor, state-machine). |
 
 ### Ranked by Forks
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [asynkron/protoactor-go](https://github.com/asynkron/protoactor-go) | 6k | 568 | 2026-12-12T13:27:34Z |  Distributed actors for Go, C#, and Java/Kotlin. |
-| [ergo-services/ergo](https://github.com/ergo-services/ergo) | 5k | 199 | 2026-12-12T23:13:17Z |  An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. |
+| [asynkron/protoactor-go](https://github.com/asynkron/protoactor-go) | 6k | 568 | 2026-12-13T13:55:08Z |  Distributed actors for Go, C#, and Java/Kotlin. |
+| [ergo-services/ergo](https://github.com/ergo-services/ergo) | 5k | 200 | 2026-12-14T06:39:10Z |  An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. |
 | [anthdm/hollywood](https://github.com/anthdm/hollywood) | 2k | 182 | 2026-12-11T17:25:39Z |  Blazingly fast and light-weight Actor engine written in Golang. |
 | [Tochemey/goakt](https://github.com/Tochemey/goakt) | 398 | 47 | 2026-12-08T03:42:26Z |  Fast and Distributed Actor framework using protocol buffers as message for Golang. |
-| [pancsta/asyncmachine-go](https://github.com/pancsta/asyncmachine-go/tree/main/pkg/machine) | 196 | 19 | 2026-12-09T09:33:52Z |  Graph control flow library (AOP, actor, state-machine). |
+| [pancsta/asyncmachine-go](https://github.com/pancsta/asyncmachine-go/tree/main/pkg/machine) | 198 | 19 | 2026-12-14T04:50:10Z |  Graph control flow library (AOP, actor, state-machine). |
 
 ### Ranked by Last Updated
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [ergo-services/ergo](https://github.com/ergo-services/ergo) | 5k | 199 | 2026-12-12T23:13:17Z |  An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. |
-| [asynkron/protoactor-go](https://github.com/asynkron/protoactor-go) | 6k | 568 | 2026-12-12T13:27:34Z |  Distributed actors for Go, C#, and Java/Kotlin. |
+| [ergo-services/ergo](https://github.com/ergo-services/ergo) | 5k | 200 | 2026-12-14T06:39:10Z |  An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. |
+| [pancsta/asyncmachine-go](https://github.com/pancsta/asyncmachine-go/tree/main/pkg/machine) | 198 | 19 | 2026-12-14T04:50:10Z |  Graph control flow library (AOP, actor, state-machine). |
+| [asynkron/protoactor-go](https://github.com/asynkron/protoactor-go) | 6k | 568 | 2026-12-13T13:55:08Z |  Distributed actors for Go, C#, and Java/Kotlin. |
 | [anthdm/hollywood](https://github.com/anthdm/hollywood) | 2k | 182 | 2026-12-11T17:25:39Z |  Blazingly fast and light-weight Actor engine written in Golang. |
-| [pancsta/asyncmachine-go](https://github.com/pancsta/asyncmachine-go/tree/main/pkg/machine) | 196 | 19 | 2026-12-09T09:33:52Z |  Graph control flow library (AOP, actor, state-machine). |
 | [Tochemey/goakt](https://github.com/Tochemey/goakt) | 398 | 47 | 2026-12-08T03:42:26Z |  Fast and Distributed Actor framework using protocol buffers as message for Golang. |
 

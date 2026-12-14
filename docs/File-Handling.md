@@ -6,10 +6,10 @@ Libraries for handling files and file systems.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-13T08:21:23Z | ). |
-| [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu) | 9k | 661 | 2026-12-13T08:38:05Z |  PDF processor. |
-| [spf13/afero](https://github.com/spf13/afero) | 7k | 615 | 2026-12-12T16:00:32Z |  FileSystem Abstraction System for Go. |
-| [dundee/gdu](https://github.com/dundee/gdu) | 6k | 282 | 2026-12-13T05:47:37Z |  Disk usage analyzer with console interface. |
+| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-14T09:49:23Z | ). |
+| [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu) | 9k | 661 | 2026-12-13T16:44:41Z |  PDF processor. |
+| [spf13/afero](https://github.com/spf13/afero) | 7k | 617 | 2026-12-12T16:00:32Z |  FileSystem Abstraction System for Go. |
+| [dundee/gdu](https://github.com/dundee/gdu) | 6k | 283 | 2026-12-14T09:21:19Z |  Disk usage analyzer with console interface. |
 | [todotxt/todo.txt](https://github.com/todotxt/todo.txt) | 3k | 136 | 2026-12-11T20:58:11Z | . |
 | [SebastiaanKlippert/go-wkhtmltopdf](https://github.com/SebastiaanKlippert/go-wkhtmltopdf) | 1k | 160 | 2026-11-19T19:47:32Z |  A package to convert an HTML template to a PDF file. |
 | [rjeczalik/notify](https://github.com/rjeczalik/notify) | 937 | 145 | 2026-11-19T19:20:12Z |  File system event notification library with simple API, similar to os/signal. |
@@ -42,10 +42,10 @@ Libraries for handling files and file systems.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-13T08:21:23Z | ). |
-| [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu) | 9k | 661 | 2026-12-13T08:38:05Z |  PDF processor. |
-| [spf13/afero](https://github.com/spf13/afero) | 7k | 615 | 2026-12-12T16:00:32Z |  FileSystem Abstraction System for Go. |
-| [dundee/gdu](https://github.com/dundee/gdu) | 6k | 282 | 2026-12-13T05:47:37Z |  Disk usage analyzer with console interface. |
+| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-14T09:49:23Z | ). |
+| [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu) | 9k | 661 | 2026-12-13T16:44:41Z |  PDF processor. |
+| [spf13/afero](https://github.com/spf13/afero) | 7k | 617 | 2026-12-12T16:00:32Z |  FileSystem Abstraction System for Go. |
+| [dundee/gdu](https://github.com/dundee/gdu) | 6k | 283 | 2026-12-14T09:21:19Z |  Disk usage analyzer with console interface. |
 | [SebastiaanKlippert/go-wkhtmltopdf](https://github.com/SebastiaanKlippert/go-wkhtmltopdf) | 1k | 160 | 2026-11-19T19:47:32Z |  A package to convert an HTML template to a PDF file. |
 | [rjeczalik/notify](https://github.com/rjeczalik/notify) | 937 | 145 | 2026-11-19T19:20:12Z |  File system event notification library with simple API, similar to os/signal. |
 | [todotxt/todo.txt](https://github.com/todotxt/todo.txt) | 3k | 136 | 2026-12-11T20:58:11Z | . |
@@ -78,11 +78,11 @@ Libraries for handling files and file systems.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu) | 9k | 661 | 2026-12-13T08:38:05Z |  PDF processor. |
-| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-13T08:21:23Z | ). |
-| [dundee/gdu](https://github.com/dundee/gdu) | 6k | 282 | 2026-12-13T05:47:37Z |  Disk usage analyzer with console interface. |
+| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-14T09:49:23Z | ). |
+| [dundee/gdu](https://github.com/dundee/gdu) | 6k | 283 | 2026-12-14T09:21:19Z |  Disk usage analyzer with console interface. |
+| [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu) | 9k | 661 | 2026-12-13T16:44:41Z |  PDF processor. |
 | [voidrab/gopdfrab](https://github.com/voidrab/gopdfrab) | 2 | 0 | 2026-12-12T22:26:15Z |  PDF/A processing for Go. |
-| [spf13/afero](https://github.com/spf13/afero) | 7k | 615 | 2026-12-12T16:00:32Z |  FileSystem Abstraction System for Go. |
+| [spf13/afero](https://github.com/spf13/afero) | 7k | 617 | 2026-12-12T16:00:32Z |  FileSystem Abstraction System for Go. |
 | [C2FO/vfs](https://github.com/C2FO/vfs) | 372 | 34 | 2026-12-11T21:38:06Z |  A pluggable, extensible, and opinionated set of filesystem functionality for Go across a number of filesystem types such as os, S3, and GCS. |
 | [todotxt/todo.txt](https://github.com/todotxt/todo.txt) | 3k | 136 | 2026-12-11T20:58:11Z | . |
 | [viant/afs](https://github.com/viant/afs) | 420 | 41 | 2026-12-10T21:24:06Z |  Abstract File Storage (mem, scp, zip, tar, cloud: s3, gs) for Go. |
