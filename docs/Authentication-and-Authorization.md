@@ -6,25 +6,25 @@ Libraries for implementing authentication and authorization.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [hsluoyz/casbin](https://github.com/hsluoyz/casbin) | 21k | 2k | 2026-12-14T07:02:15Z |  Authorization library that supports access control models like ACL, RBAC, and ABAC. |
-| [golang-jwt/jwt](https://github.com/golang-jwt/jwt) | 9k | 475 | 2026-12-11T12:15:12Z |  A full featured implementation of JSON Web Tokens (JWT). This library supports the parsing and verification as well as the generation and signing of JWTs. |
-| [authzed/spicedb](https://github.com/authzed/spicedb) | 7k | 477 | 2026-12-14T06:13:12Z |  A Zanzibar-inspired database that enables fine-grained authorization. |
-| [markbates/goth](https://github.com/markbates/goth) | 7k | 632 | 2026-12-12T00:06:47Z |  provides a simple, clean, and idiomatic way to use OAuth and OAuth2. Handles multiple providers out of the box. |
-| [openfga/openfga](https://github.com/openfga/openfga) | 6k | 603 | 2026-12-14T07:23:24Z |  Implementation of fine-grained authorization based on the "Zanzibar: Google's Consistent, Global Authorization System" paper. Backed by [CNCF](https://www.cncf.io/). |
+| [hsluoyz/casbin](https://github.com/hsluoyz/casbin) | 21k | 2k | 2026-12-15T13:28:50Z |  Authorization library that supports access control models like ACL, RBAC, and ABAC. |
+| [golang-jwt/jwt](https://github.com/golang-jwt/jwt) | 9k | 474 | 2026-12-15T15:14:34Z |  A full featured implementation of JSON Web Tokens (JWT). This library supports the parsing and verification as well as the generation and signing of JWTs. |
+| [authzed/spicedb](https://github.com/authzed/spicedb) | 7k | 478 | 2026-12-15T14:58:00Z |  A Zanzibar-inspired database that enables fine-grained authorization. |
+| [markbates/goth](https://github.com/markbates/goth) | 7k | 631 | 2026-12-12T00:06:47Z |  provides a simple, clean, and idiomatic way to use OAuth and OAuth2. Handles multiple providers out of the box. |
+| [openfga/openfga](https://github.com/openfga/openfga) | 6k | 604 | 2026-12-15T13:57:51Z |  Implementation of fine-grained authorization based on the "Zanzibar: Google's Consistent, Global Authorization System" paper. Backed by [CNCF](https://www.cncf.io/). |
 | [golang/oauth2](https://github.com/golang/oauth2) | 6k | 1k | 2026-12-12T12:16:58Z |  Successor of goauth2. Generic OAuth 2.0 package that comes with JWT, Google APIs, Compute Engine, and App Engine support. |
-| [ory/keto](https://github.com/ory/keto) | 5k | 401 | 2026-12-13T03:05:39Z |  Open Source (Go) implementation of "Zanzibar: Google's Consistent, Global Authorization System". Ships gRPC, REST APIs, newSQL, and an easy and granular permission language. Supports ACL, RBAC, and other access models. |
-| [volatiletech/authboss](https://github.com/volatiletech/authboss) | 4k | 223 | 2026-12-02T07:11:09Z |  Modular authentication system for the web. It tries to remove as much boilerplate and "hard things" as possible so that each time you start a new web project in Go, you can plug it in, configure it, and start building your app without having to build an authentication system each time. |
+| [ory/keto](https://github.com/ory/keto) | 5k | 401 | 2026-12-14T15:22:12Z |  Open Source (Go) implementation of "Zanzibar: Google's Consistent, Global Authorization System". Ships gRPC, REST APIs, newSQL, and an easy and granular permission language. Supports ACL, RBAC, and other access models. |
+| [volatiletech/authboss](https://github.com/volatiletech/authboss) | 4k | 223 | 2026-12-15T12:34:13Z |  Modular authentication system for the web. It tries to remove as much boilerplate and "hard things" as possible so that each time you start a new web project in Go, you can plug it in, configure it, and start building your app without having to build an authentication system each time. |
 | [alexedwards/scs](https://github.com/alexedwards/scs) | 3k | 210 | 2026-12-11T23:57:43Z |  Session Manager for HTTP servers. |
 | [lestrrat-go/jwx](https://github.com/lestrrat-go/jwx) | 2k | 198 | 2026-12-13T04:15:23Z |  Go module implementing various JWx (JWA/JWE/JWK/JWS/JWT, otherwise known as JOSE) technologies. |
-| [dghubble/gologin](https://github.com/dghubble/gologin) | 2k | 148 | 2026-12-12T00:27:31Z |  chainable handlers for login with OAuth1 and OAuth2 authentication providers. |
-| [openshift/osin](https://github.com/openshift/osin) | 2k | 396 | 2026-12-12T12:26:05Z |  Golang OAuth2 server library. |
-| [zitadel/oidc](https://github.com/zitadel/oidc) | 2k | 249 | 2026-12-11T16:48:15Z |  Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation. |
+| [dghubble/gologin](https://github.com/dghubble/gologin) | 2k | 148 | 2026-12-15T04:25:31Z |  chainable handlers for login with OAuth1 and OAuth2 authentication providers. |
+| [openshift/osin](https://github.com/openshift/osin) | 2k | 396 | 2026-12-15T12:26:58Z |  Golang OAuth2 server library. |
+| [zitadel/oidc](https://github.com/zitadel/oidc) | 2k | 250 | 2026-12-14T16:27:21Z |  Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation. |
 | [tarent/loginsrv](https://github.com/tarent/loginsrv) | 2k | 147 | 2026-12-13T16:59:06Z |  JWT login microservice with pluggable backends such as OAuth2 (Github), htpasswd, osiam. |
-| [mikespook/gorbac](https://github.com/mikespook/gorbac) | 2k | 183 | 2026-12-06T07:39:37Z |  provides a lightweight role-based access control (RBAC) implementation in Golang. |
+| [mikespook/gorbac](https://github.com/mikespook/gorbac) | 2k | 184 | 2026-12-06T07:39:37Z |  provides a lightweight role-based access control (RBAC) implementation in Golang. |
 | [o1egl/paseto](https://github.com/o1egl/paseto) | 940 | 41 | 2026-11-29T03:37:48Z |  Golang implementation of Platform-Agnostic Security Tokens (PASETO). |
 | [cristalhq/jwt](https://github.com/cristalhq/jwt) | 687 | 46 | 2026-11-19T21:28:23Z |  Safe, simple, and fast JSON Web Tokens for Go. |
 | [shaj13/go-guardian](https://github.com/shaj13/go-guardian) | 613 | 61 | 2026-12-06T22:15:00Z |  Go-Guardian is a golang library that provides a simple, clean, and idiomatic way to create powerful modern API and web authentication that supports LDAP, Basic, Bearer token, and Certificate based authentication. |
-| [go-jose/go-jose](https://github.com/go-jose/go-jose) | 557 | 182 | 2026-12-14T06:34:33Z |  Fairly complete implementation of the JOSE working group's JSON Web Token, JSON Web Signatures, and JSON Web Encryption specs. |
+| [go-jose/go-jose](https://github.com/go-jose/go-jose) | 560 | 183 | 2026-12-15T09:36:03Z |  Fairly complete implementation of the JOSE working group's JSON Web Token, JSON Web Signatures, and JSON Web Encryption specs. |
 | [pascaldekloe/jwt](https://github.com/pascaldekloe/jwt) | 360 | 24 | 2026-10-03T17:07:18Z |  Lightweight JSON Web Token (JWT) library. |
 | [Authula/authula](https://github.com/Authula/authula) | 284 | 29 | 2026-12-11T07:25:13Z |  Authentication library and standalone auth server that can be embedded in a Go app or run as a service. |
 | [Kwynto/gosession](https://github.com/Kwynto/gosession) | 279 | 18 | 2026-12-13T15:54:30Z |  This is quick session for net/http in GoLang. This package is perhaps the best implementation of the session mechanism, or at least it tries to become one. |
@@ -53,21 +53,21 @@ Libraries for implementing authentication and authorization.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [hsluoyz/casbin](https://github.com/hsluoyz/casbin) | 21k | 2k | 2026-12-14T07:02:15Z |  Authorization library that supports access control models like ACL, RBAC, and ABAC. |
+| [hsluoyz/casbin](https://github.com/hsluoyz/casbin) | 21k | 2k | 2026-12-15T13:28:50Z |  Authorization library that supports access control models like ACL, RBAC, and ABAC. |
 | [golang/oauth2](https://github.com/golang/oauth2) | 6k | 1k | 2026-12-12T12:16:58Z |  Successor of goauth2. Generic OAuth 2.0 package that comes with JWT, Google APIs, Compute Engine, and App Engine support. |
-| [markbates/goth](https://github.com/markbates/goth) | 7k | 632 | 2026-12-12T00:06:47Z |  provides a simple, clean, and idiomatic way to use OAuth and OAuth2. Handles multiple providers out of the box. |
-| [openfga/openfga](https://github.com/openfga/openfga) | 6k | 603 | 2026-12-14T07:23:24Z |  Implementation of fine-grained authorization based on the "Zanzibar: Google's Consistent, Global Authorization System" paper. Backed by [CNCF](https://www.cncf.io/). |
-| [authzed/spicedb](https://github.com/authzed/spicedb) | 7k | 477 | 2026-12-14T06:13:12Z |  A Zanzibar-inspired database that enables fine-grained authorization. |
-| [golang-jwt/jwt](https://github.com/golang-jwt/jwt) | 9k | 475 | 2026-12-11T12:15:12Z |  A full featured implementation of JSON Web Tokens (JWT). This library supports the parsing and verification as well as the generation and signing of JWTs. |
-| [ory/keto](https://github.com/ory/keto) | 5k | 401 | 2026-12-13T03:05:39Z |  Open Source (Go) implementation of "Zanzibar: Google's Consistent, Global Authorization System". Ships gRPC, REST APIs, newSQL, and an easy and granular permission language. Supports ACL, RBAC, and other access models. |
-| [openshift/osin](https://github.com/openshift/osin) | 2k | 396 | 2026-12-12T12:26:05Z |  Golang OAuth2 server library. |
-| [zitadel/oidc](https://github.com/zitadel/oidc) | 2k | 249 | 2026-12-11T16:48:15Z |  Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation. |
-| [volatiletech/authboss](https://github.com/volatiletech/authboss) | 4k | 223 | 2026-12-02T07:11:09Z |  Modular authentication system for the web. It tries to remove as much boilerplate and "hard things" as possible so that each time you start a new web project in Go, you can plug it in, configure it, and start building your app without having to build an authentication system each time. |
+| [markbates/goth](https://github.com/markbates/goth) | 7k | 631 | 2026-12-12T00:06:47Z |  provides a simple, clean, and idiomatic way to use OAuth and OAuth2. Handles multiple providers out of the box. |
+| [openfga/openfga](https://github.com/openfga/openfga) | 6k | 604 | 2026-12-15T13:57:51Z |  Implementation of fine-grained authorization based on the "Zanzibar: Google's Consistent, Global Authorization System" paper. Backed by [CNCF](https://www.cncf.io/). |
+| [authzed/spicedb](https://github.com/authzed/spicedb) | 7k | 478 | 2026-12-15T14:58:00Z |  A Zanzibar-inspired database that enables fine-grained authorization. |
+| [golang-jwt/jwt](https://github.com/golang-jwt/jwt) | 9k | 474 | 2026-12-15T15:14:34Z |  A full featured implementation of JSON Web Tokens (JWT). This library supports the parsing and verification as well as the generation and signing of JWTs. |
+| [ory/keto](https://github.com/ory/keto) | 5k | 401 | 2026-12-14T15:22:12Z |  Open Source (Go) implementation of "Zanzibar: Google's Consistent, Global Authorization System". Ships gRPC, REST APIs, newSQL, and an easy and granular permission language. Supports ACL, RBAC, and other access models. |
+| [openshift/osin](https://github.com/openshift/osin) | 2k | 396 | 2026-12-15T12:26:58Z |  Golang OAuth2 server library. |
+| [zitadel/oidc](https://github.com/zitadel/oidc) | 2k | 250 | 2026-12-14T16:27:21Z |  Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation. |
+| [volatiletech/authboss](https://github.com/volatiletech/authboss) | 4k | 223 | 2026-12-15T12:34:13Z |  Modular authentication system for the web. It tries to remove as much boilerplate and "hard things" as possible so that each time you start a new web project in Go, you can plug it in, configure it, and start building your app without having to build an authentication system each time. |
 | [alexedwards/scs](https://github.com/alexedwards/scs) | 3k | 210 | 2026-12-11T23:57:43Z |  Session Manager for HTTP servers. |
 | [lestrrat-go/jwx](https://github.com/lestrrat-go/jwx) | 2k | 198 | 2026-12-13T04:15:23Z |  Go module implementing various JWx (JWA/JWE/JWK/JWS/JWT, otherwise known as JOSE) technologies. |
-| [mikespook/gorbac](https://github.com/mikespook/gorbac) | 2k | 183 | 2026-12-06T07:39:37Z |  provides a lightweight role-based access control (RBAC) implementation in Golang. |
-| [go-jose/go-jose](https://github.com/go-jose/go-jose) | 557 | 182 | 2026-12-14T06:34:33Z |  Fairly complete implementation of the JOSE working group's JSON Web Token, JSON Web Signatures, and JSON Web Encryption specs. |
-| [dghubble/gologin](https://github.com/dghubble/gologin) | 2k | 148 | 2026-12-12T00:27:31Z |  chainable handlers for login with OAuth1 and OAuth2 authentication providers. |
+| [mikespook/gorbac](https://github.com/mikespook/gorbac) | 2k | 184 | 2026-12-06T07:39:37Z |  provides a lightweight role-based access control (RBAC) implementation in Golang. |
+| [go-jose/go-jose](https://github.com/go-jose/go-jose) | 560 | 183 | 2026-12-15T09:36:03Z |  Fairly complete implementation of the JOSE working group's JSON Web Token, JSON Web Signatures, and JSON Web Encryption specs. |
+| [dghubble/gologin](https://github.com/dghubble/gologin) | 2k | 148 | 2026-12-15T04:25:31Z |  chainable handlers for login with OAuth1 and OAuth2 authentication providers. |
 | [tarent/loginsrv](https://github.com/tarent/loginsrv) | 2k | 147 | 2026-12-13T16:59:06Z |  JWT login microservice with pluggable backends such as OAuth2 (Github), htpasswd, osiam. |
 | [shaj13/go-guardian](https://github.com/shaj13/go-guardian) | 613 | 61 | 2026-12-06T22:15:00Z |  Go-Guardian is a golang library that provides a simple, clean, and idiomatic way to create powerful modern API and web authentication that supports LDAP, Basic, Bearer token, and Certificate based authentication. |
 | [cristalhq/jwt](https://github.com/cristalhq/jwt) | 687 | 46 | 2026-11-19T21:28:23Z |  Safe, simple, and fast JSON Web Tokens for Go. |
@@ -100,30 +100,30 @@ Libraries for implementing authentication and authorization.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [openfga/openfga](https://github.com/openfga/openfga) | 6k | 603 | 2026-12-14T07:23:24Z |  Implementation of fine-grained authorization based on the "Zanzibar: Google's Consistent, Global Authorization System" paper. Backed by [CNCF](https://www.cncf.io/). |
-| [hsluoyz/casbin](https://github.com/hsluoyz/casbin) | 21k | 2k | 2026-12-14T07:02:15Z |  Authorization library that supports access control models like ACL, RBAC, and ABAC. |
-| [go-jose/go-jose](https://github.com/go-jose/go-jose) | 557 | 182 | 2026-12-14T06:34:33Z |  Fairly complete implementation of the JOSE working group's JSON Web Token, JSON Web Signatures, and JSON Web Encryption specs. |
-| [authzed/spicedb](https://github.com/authzed/spicedb) | 7k | 477 | 2026-12-14T06:13:12Z |  A Zanzibar-inspired database that enables fine-grained authorization. |
+| [golang-jwt/jwt](https://github.com/golang-jwt/jwt) | 9k | 474 | 2026-12-15T15:14:34Z |  A full featured implementation of JSON Web Tokens (JWT). This library supports the parsing and verification as well as the generation and signing of JWTs. |
+| [authzed/spicedb](https://github.com/authzed/spicedb) | 7k | 478 | 2026-12-15T14:58:00Z |  A Zanzibar-inspired database that enables fine-grained authorization. |
+| [openfga/openfga](https://github.com/openfga/openfga) | 6k | 604 | 2026-12-15T13:57:51Z |  Implementation of fine-grained authorization based on the "Zanzibar: Google's Consistent, Global Authorization System" paper. Backed by [CNCF](https://www.cncf.io/). |
+| [hsluoyz/casbin](https://github.com/hsluoyz/casbin) | 21k | 2k | 2026-12-15T13:28:50Z |  Authorization library that supports access control models like ACL, RBAC, and ABAC. |
+| [volatiletech/authboss](https://github.com/volatiletech/authboss) | 4k | 223 | 2026-12-15T12:34:13Z |  Modular authentication system for the web. It tries to remove as much boilerplate and "hard things" as possible so that each time you start a new web project in Go, you can plug it in, configure it, and start building your app without having to build an authentication system each time. |
+| [openshift/osin](https://github.com/openshift/osin) | 2k | 396 | 2026-12-15T12:26:58Z |  Golang OAuth2 server library. |
+| [go-jose/go-jose](https://github.com/go-jose/go-jose) | 560 | 183 | 2026-12-15T09:36:03Z |  Fairly complete implementation of the JOSE working group's JSON Web Token, JSON Web Signatures, and JSON Web Encryption specs. |
+| [dghubble/gologin](https://github.com/dghubble/gologin) | 2k | 148 | 2026-12-15T04:25:31Z |  chainable handlers for login with OAuth1 and OAuth2 authentication providers. |
+| [zitadel/oidc](https://github.com/zitadel/oidc) | 2k | 250 | 2026-12-14T16:27:21Z |  Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation. |
+| [ory/keto](https://github.com/ory/keto) | 5k | 401 | 2026-12-14T15:22:12Z |  Open Source (Go) implementation of "Zanzibar: Google's Consistent, Global Authorization System". Ships gRPC, REST APIs, newSQL, and an easy and granular permission language. Supports ACL, RBAC, and other access models. |
 | [tarent/loginsrv](https://github.com/tarent/loginsrv) | 2k | 147 | 2026-12-13T16:59:06Z |  JWT login microservice with pluggable backends such as OAuth2 (Github), htpasswd, osiam. |
 | [Kwynto/gosession](https://github.com/Kwynto/gosession) | 279 | 18 | 2026-12-13T15:54:30Z |  This is quick session for net/http in GoLang. This package is perhaps the best implementation of the session mechanism, or at least it tries to become one. |
 | [lestrrat-go/jwx](https://github.com/lestrrat-go/jwx) | 2k | 198 | 2026-12-13T04:15:23Z |  Go module implementing various JWx (JWA/JWE/JWK/JWS/JWT, otherwise known as JOSE) technologies. |
-| [ory/keto](https://github.com/ory/keto) | 5k | 401 | 2026-12-13T03:05:39Z |  Open Source (Go) implementation of "Zanzibar: Google's Consistent, Global Authorization System". Ships gRPC, REST APIs, newSQL, and an easy and granular permission language. Supports ACL, RBAC, and other access models. |
-| [openshift/osin](https://github.com/openshift/osin) | 2k | 396 | 2026-12-12T12:26:05Z |  Golang OAuth2 server library. |
 | [golang/oauth2](https://github.com/golang/oauth2) | 6k | 1k | 2026-12-12T12:16:58Z |  Successor of goauth2. Generic OAuth 2.0 package that comes with JWT, Google APIs, Compute Engine, and App Engine support. |
 | [pthm/melange](https://github.com/pthm/melange) | 124 | 13 | 2026-12-12T09:26:06Z |  Compiles OpenFGA authorization schemas into PL/pgSQL functions that run fine-grained relationship-based access control checks inside PostgreSQL. |
-| [dghubble/gologin](https://github.com/dghubble/gologin) | 2k | 148 | 2026-12-12T00:27:31Z |  chainable handlers for login with OAuth1 and OAuth2 authentication providers. |
-| [markbates/goth](https://github.com/markbates/goth) | 7k | 632 | 2026-12-12T00:06:47Z |  provides a simple, clean, and idiomatic way to use OAuth and OAuth2. Handles multiple providers out of the box. |
+| [markbates/goth](https://github.com/markbates/goth) | 7k | 631 | 2026-12-12T00:06:47Z |  provides a simple, clean, and idiomatic way to use OAuth and OAuth2. Handles multiple providers out of the box. |
 | [alexedwards/scs](https://github.com/alexedwards/scs) | 3k | 210 | 2026-12-11T23:57:43Z |  Session Manager for HTTP servers. |
-| [zitadel/oidc](https://github.com/zitadel/oidc) | 2k | 249 | 2026-12-11T16:48:15Z |  Easy to use OpenID Connect client and server library written for Go and certified by the OpenID Foundation. |
-| [golang-jwt/jwt](https://github.com/golang-jwt/jwt) | 9k | 475 | 2026-12-11T12:15:12Z |  A full featured implementation of JSON Web Tokens (JWT). This library supports the parsing and verification as well as the generation and signing of JWTs. |
 | [Authula/authula](https://github.com/Authula/authula) | 284 | 29 | 2026-12-11T07:25:13Z |  Authentication library and standalone auth server that can be embedded in a Go app or run as a service. |
 | [vkuznet/x509proxy](https://github.com/vkuznet/x509proxy) | 10 | 1 | 2026-12-10T09:31:09Z |  Library to handle X509 proxy certificates. |
 | [shaj13/go-guardian](https://github.com/shaj13/go-guardian) | 613 | 61 | 2026-12-06T22:15:00Z |  Go-Guardian is a golang library that provides a simple, clean, and idiomatic way to create powerful modern API and web authentication that supports LDAP, Basic, Bearer token, and Certificate based authentication. |
 | [leodip/goiabada](https://github.com/leodip/goiabada) | 206 | 27 | 2026-12-06T10:27:42Z |  An open-source authentication and authorization server supporting OAuth2 and OpenID Connect. |
-| [mikespook/gorbac](https://github.com/mikespook/gorbac) | 2k | 183 | 2026-12-06T07:39:37Z |  provides a lightweight role-based access control (RBAC) implementation in Golang. |
+| [mikespook/gorbac](https://github.com/mikespook/gorbac) | 2k | 184 | 2026-12-06T07:39:37Z |  provides a lightweight role-based access control (RBAC) implementation in Golang. |
 | [melvinodsa/go-iam](https://github.com/melvinodsa/go-iam) | 50 | 13 | 2026-12-04T01:32:48Z |  Developer-first Identity and Access Management system with a simple UI. |
 | [grijul/otpgen](https://github.com/grijul/otpgen) | 147 | 12 | 2026-12-03T22:37:20Z |  Library to generate TOTP/HOTP codes. |
-| [volatiletech/authboss](https://github.com/volatiletech/authboss) | 4k | 223 | 2026-12-02T07:11:09Z |  Modular authentication system for the web. It tries to remove as much boilerplate and "hard things" as possible so that each time you start a new web project in Go, you can plug it in, configure it, and start building your app without having to build an authentication system each time. |
 | [jferrl/go-githubauth](https://github.com/jferrl/go-githubauth) | 36 | 7 | 2026-12-01T22:53:10Z |  Utilities for GitHub authentication: generate and use GitHub application and installation tokens. |
 | [o1egl/paseto](https://github.com/o1egl/paseto) | 940 | 41 | 2026-11-29T03:37:48Z |  Golang implementation of Platform-Agnostic Security Tokens (PASETO). |
 | [adam-hanna/sessions](https://github.com/adam-hanna/sessions) | 81 | 11 | 2026-11-21T22:11:51Z |  Dead simple, highly performant, highly customizable sessions service for go http servers. |

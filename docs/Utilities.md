@@ -6,52 +6,52 @@ General utilities and tools to make your life easier.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-14T09:49:23Z |  Command-line fuzzy finder written in Go. |
-| [wagoodman/dive](https://github.com/wagoodman/dive) | 55k | 2k | 2026-12-14T11:04:04Z |  A tool for exploring each layer in a Docker image. |
-| [github/hub](https://github.com/github/hub) | 23k | 2k | 2026-12-13T19:27:46Z |  wrap git commands with additional functionality to interact with github from the terminal. |
-| [samber/lo](https://github.com/samber/lo) | 21k | 981 | 2026-12-14T07:54:04Z |  A Lodash like Go library based on Go 1.18+ Generics (map, filter, contains, find...) |
-| [bcicen/ctop](https://github.com/bcicen/ctop) | 18k | 596 | 2026-12-13T11:15:18Z |  [Top-like](https://ctop.sh) interface (e.g. htop) for container metrics. |
-| [jmoiron/sqlx](https://github.com/jmoiron/sqlx) | 18k | 1k | 2026-12-12T11:55:25Z |  provides a set of extensions on top of the excellent built-in database/sql package. |
-| [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) | 16k | 1k | 2026-12-14T05:30:53Z |  Deliver Go binaries as fast and easily as possible. |
-| [asciimoo/wuzz](https://github.com/asciimoo/wuzz) | 11k | 410 | 2026-12-13T19:28:08Z |  Interactive cli tool for HTTP inspection. |
-| [knq/usql](https://github.com/knq/usql) | 10k | 407 | 2026-12-14T08:21:02Z |  usql is a universal command-line interface for SQL databases. |
-| [peco/peco](https://github.com/peco/peco) | 8k | 233 | 2026-12-08T10:24:39Z |  Simplistic interactive filtering tool. |
-| [thoas/go-funk](https://github.com/thoas/go-funk) | 5k | 278 | 2026-12-08T23:02:24Z |  Modern Go utility library which provides helpers (map, find, contains, filter, chunk, reverse, ...). |
+| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-15T17:07:25Z |  Command-line fuzzy finder written in Go. |
+| [wagoodman/dive](https://github.com/wagoodman/dive) | 55k | 2k | 2026-12-15T13:13:30Z |  A tool for exploring each layer in a Docker image. |
+| [github/hub](https://github.com/github/hub) | 23k | 2k | 2026-12-15T07:31:09Z |  wrap git commands with additional functionality to interact with github from the terminal. |
+| [samber/lo](https://github.com/samber/lo) | 21k | 982 | 2026-12-15T14:27:33Z |  A Lodash like Go library based on Go 1.18+ Generics (map, filter, contains, find...) |
+| [bcicen/ctop](https://github.com/bcicen/ctop) | 18k | 596 | 2026-12-15T10:29:21Z |  [Top-like](https://ctop.sh) interface (e.g. htop) for container metrics. |
+| [jmoiron/sqlx](https://github.com/jmoiron/sqlx) | 18k | 1k | 2026-12-15T14:22:54Z |  provides a set of extensions on top of the excellent built-in database/sql package. |
+| [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) | 16k | 1k | 2026-12-15T11:45:58Z |  Deliver Go binaries as fast and easily as possible. |
+| [asciimoo/wuzz](https://github.com/asciimoo/wuzz) | 11k | 410 | 2026-12-15T05:29:32Z |  Interactive cli tool for HTTP inspection. |
+| [knq/usql](https://github.com/knq/usql) | 10k | 407 | 2026-12-15T11:24:43Z |  usql is a universal command-line interface for SQL databases. |
+| [peco/peco](https://github.com/peco/peco) | 8k | 233 | 2026-12-15T17:11:35Z |  Simplistic interactive filtering tool. |
+| [thoas/go-funk](https://github.com/thoas/go-funk) | 5k | 279 | 2026-12-15T09:18:53Z |  Modern Go utility library which provides helpers (map, find, contains, filter, chunk, reverse, ...). |
 | [dropbox/godropbox](https://github.com/dropbox/godropbox) | 4k | 426 | 2026-12-09T01:18:03Z |  Common libraries for writing Go services/applications from Dropbox. |
-| [tdewolff/minify](https://github.com/tdewolff/minify) | 4k | 251 | 2026-12-14T11:00:29Z |  Fast minifiers for HTML, CSS, JS, XML, JSON and SVG file formats. |
+| [tdewolff/minify](https://github.com/tdewolff/minify) | 4k | 250 | 2026-12-15T12:37:17Z |  Fast minifiers for HTML, CSS, JS, XML, JSON and SVG file formats. |
 | [maruel/panicparse](https://github.com/maruel/panicparse) | 4k | 103 | 2026-11-30T14:27:30Z |  Groups similar goroutines and colorizes stack dump. |
 | [minio/mc](https://github.com/minio/mc) | 3k | 769 | 2026-12-13T11:40:52Z |  Minio Client provides minimal tools to work with Amazon S3 compatible cloud storage and filesystems. |
 | [wgliang/goreporter](https://github.com/wgliang/goreporter) | 3k | 259 | 2026-12-09T16:36:23Z |  Golang tool that does static analysis, unit testing, code review and generate code quality report. |
-| [imdario/mergo](https://github.com/imdario/mergo) | 3k | 286 | 2026-12-11T17:24:03Z |  Helper to merge structs and maps in Golang. Useful for configuration default values, avoiding messy if-statements. |
-| [avast/retry-go](https://github.com/avast/retry-go) | 3k | 188 | 2026-12-14T09:17:36Z |  Simple library for retry mechanism. |
-| [joshmedeski/sesh](https://github.com/joshmedeski/sesh) | 3k | 144 | 2026-12-14T04:56:00Z |  Sesh is a CLI that helps you create and manage tmux sessions quickly and easily using zoxide. |
-| [create-go-app/cli](https://github.com/create-go-app/cli) | 3k | 265 | 2026-12-10T12:14:06Z |  A powerful CLI for create a new production-ready project with backend (Golang), frontend (JavaScript, TypeScript) & deploy automation (Ansible, Docker) by running one command. |
-| [h2non/filetype](https://github.com/h2non/filetype) | 2k | 197 | 2026-12-11T17:49:11Z |  Small package to infer the file type checking the magic numbers signature. |
+| [imdario/mergo](https://github.com/imdario/mergo) | 3k | 287 | 2026-12-11T17:24:03Z |  Helper to merge structs and maps in Golang. Useful for configuration default values, avoiding messy if-statements. |
+| [avast/retry-go](https://github.com/avast/retry-go) | 3k | 188 | 2026-12-15T01:27:45Z |  Simple library for retry mechanism. |
+| [joshmedeski/sesh](https://github.com/joshmedeski/sesh) | 3k | 144 | 2026-12-15T08:20:39Z |  Sesh is a CLI that helps you create and manage tmux sessions quickly and easily using zoxide. |
+| [create-go-app/cli](https://github.com/create-go-app/cli) | 3k | 267 | 2026-12-10T12:14:06Z |  A powerful CLI for create a new production-ready project with backend (Golang), frontend (JavaScript, TypeScript) & deploy automation (Ansible, Docker) by running one command. |
+| [h2non/filetype](https://github.com/h2non/filetype) | 2k | 197 | 2026-12-15T09:44:08Z |  Small package to infer the file type checking the magic numbers signature. |
 | [megaease/easeprobe](https://github.com/megaease/easeprobe) | 2k | 239 | 2026-12-13T10:03:34Z |  A simple, standalone, and lightWeight tool that can do health/status checking daemon, support HTTP/TCP/SSH/Shell/Client/... probes, and Slack/Discord/Telegram/SMS... notification. |
 | [failsafe-go/failsafe-go](https://github.com/failsafe-go/failsafe-go) | 2k | 53 | 2026-12-10T11:59:24Z |  Fault tolerance and resilience patterns for Go. |
 | [asdine/storm](https://github.com/asdine/storm) | 2k | 143 | 2026-12-12T15:34:30Z |  Simple and powerful toolkit for BoltDB. |
-| [gabriel-vasile/mimetype](https://github.com/gabriel-vasile/mimetype) | 2k | 219 | 2026-12-12T16:47:56Z |  Package for MIME type detection based on magic numbers. |
+| [gabriel-vasile/mimetype](https://github.com/gabriel-vasile/mimetype) | 2k | 218 | 2026-12-12T16:47:56Z |  Package for MIME type detection based on magic numbers. |
 | [gsamokovarov/jump](https://github.com/gsamokovarov/jump) | 2k | 66 | 2026-12-13T20:26:39Z |  Jump helps you navigate faster by learning your habits. |
 | [tmrts/boilr](https://github.com/tmrts/boilr) | 2k | 113 | 2026-11-28T21:21:24Z |  Blazingly fast CLI tool for creating projects from boilerplate templates. |
 | [davrodpin/mole](https://github.com/davrodpin/mole) | 2k | 99 | 2026-12-14T07:47:05Z |  cli app to easily create ssh tunnels. |
-| [alebeck/boring](https://github.com/alebeck/boring) | 2k | 62 | 2026-12-13T20:06:53Z |  Simple command-line SSH tunnel manager. |
+| [alebeck/boring](https://github.com/alebeck/boring) | 2k | 62 | 2026-12-14T14:32:44Z |  Simple command-line SSH tunnel manager. |
 | [isacikgoz/gitbatch](https://github.com/isacikgoz/gitbatch) | 2k | 52 | 2026-12-05T07:44:24Z |  manage your git repositories in one place. |
 | [georgysavva/scany](https://github.com/georgysavva/scany) | 2k | 76 | 2026-12-13T12:41:30Z |  Library for scanning data from a database into Go structs and more. |
 | [owenthereal/upterm](https://github.com/owenthereal/upterm) | 1k | 93 | 2026-12-12T11:31:41Z |  A tool for developers to share terminal/tmux sessions securely over the web. It’s perfect for remote pair programming, accessing computers behind NATs/firewalls, remote debugging, and more. |
 | [itchyny/bed](https://github.com/itchyny/bed) | 1k | 51 | 2026-12-12T03:08:22Z |  A Vim-like binary editor written in Go. |
-| [guumaster/hostctl](https://github.com/guumaster/hostctl) | 1k | 53 | 2026-12-11T09:06:33Z |  A CLI tool to manage /etc/hosts with easy commands. |
-| [291-Group/LAN-Orangutan](https://github.com/291-Group/LAN-Orangutan) | 1k | 66 | 2026-12-14T09:26:48Z |  Network device discovery and inventory with persistent labeling, multi-network scanning, and Tailscale integration. |
+| [guumaster/hostctl](https://github.com/guumaster/hostctl) | 1k | 53 | 2026-12-15T15:13:57Z |  A CLI tool to manage /etc/hosts with easy commands. |
+| [291-Group/LAN-Orangutan](https://github.com/291-Group/LAN-Orangutan) | 1k | 66 | 2026-12-15T15:12:28Z |  Network device discovery and inventory with persistent labeling, multi-network scanning, and Tailscale integration. |
 | [rubyist/circuitbreaker](https://github.com/rubyist/circuitbreaker) | 1k | 113 | 2026-11-26T09:46:11Z |  Circuit Breakers in Go. |
 | [git-time-metric/gtm](https://github.com/git-time-metric/gtm) | 1k | 56 | 2026-11-03T22:43:55Z |  Simple, seamless, lightweight time tracking for Git. |
 | [miniscruff/changie](https://github.com/miniscruff/changie) | 931 | 45 | 2026-12-12T18:34:38Z |  Automated changelog tool for preparing releases with lots of customization options. |
 | [golang-design/clipboard](https://github.com/golang-design/clipboard) | 868 | 82 | 2026-12-07T09:15:08Z |  📋 cross-platform clipboard package in Go. |
 | [immortal/immortal](https://github.com/immortal/immortal) | 844 | 57 | 2026-12-04T09:14:52Z |  \*nix cross-platform (OS agnostic) supervisor. |
 | [cep21/circuit](https://github.com/cep21/circuit) | 815 | 51 | 2026-11-23T21:45:37Z |  An efficient and feature complete Hystrix like Go implementation of the circuit breaker pattern. |
-| [alajmo/mani](https://github.com/alajmo/mani) | 807 | 48 | 2026-12-13T21:04:28Z |  CLI tool to help you manage multiple repositories. |
+| [alajmo/mani](https://github.com/alajmo/mani) | 808 | 48 | 2026-12-14T15:09:18Z |  CLI tool to help you manage multiple repositories. |
 | [jonboulle/clockwork](https://github.com/jonboulle/clockwork) | 729 | 68 | 2026-11-19T19:20:17Z |  A simple fake clock for golang. |
 | [Unrud/remote-touchpad](https://github.com/Unrud/remote-touchpad) | 703 | 80 | 2026-12-13T04:35:11Z |  Control mouse and keyboard from a smartphone. |
 | [derekparker/delve](https://github.com/derekparker/delve) | 660 | 117 | 2026-10-03T15:16:46Z |  Go debugger. |
-| [mennanov/limiters](https://github.com/mennanov/limiters) | 654 | 62 | 2026-11-21T03:27:11Z |  Rate limiters for distributed applications in Golang with configurable back-ends and distributed locks. |
+| [mennanov/limiters](https://github.com/mennanov/limiters) | 655 | 62 | 2026-12-15T04:33:51Z |  Rate limiters for distributed applications in Golang with configurable back-ends and distributed locks. |
 | [cristianoliveira/ergo](https://github.com/cristianoliveira/ergo) | 651 | 60 | 2026-11-19T20:36:02Z |  The management of multiple local services running over different ports made easy. |
 | [blockloop/scan](https://github.com/blockloop/scan) | 614 | 33 | 2026-11-30T06:24:17Z |  Scan golang `sql.Rows` directly to structs, slices, or primitive types. |
 | [htcat/htcat](https://github.com/htcat/htcat) | 557 | 34 | 2026-11-19T19:01:31Z |  Parallel and Pipelined HTTP GET Utility. |
@@ -69,7 +69,7 @@ General utilities and tools to make your life easier.
 | [pesos/grofer](https://github.com/pesos/grofer) | 375 | 53 | 2026-12-14T08:15:59Z |  A system and resource monitoring tool written in Golang! |
 | [syntaqx/serve](https://github.com/syntaqx/serve) | 357 | 21 | 2026-11-19T21:14:16Z |  A static http server anywhere you need. |
 | [kamilsk/retry](https://github.com/kamilsk/retry) | 344 | 14 | 2026-11-09T10:35:14Z |  The most advanced functional mechanism to perform actions repetitively until successful. |
-| [subosito/gotenv](https://github.com/subosito/gotenv) | 310 | 43 | 2026-11-19T19:02:20Z |  Load environment variables from `.env` or any `io.Reader` in Go. |
+| [subosito/gotenv](https://github.com/subosito/gotenv) | 310 | 44 | 2026-11-19T19:02:20Z |  Load environment variables from `.env` or any `io.Reader` in Go. |
 | [shomali11/util](https://github.com/shomali11/util) | 298 | 34 | 2026-11-03T17:00:21Z |  Collection of useful utility functions. (strings, concurrency, manipulations, ...). |
 | [reugn/wifiqr](https://github.com/reugn/wifiqr) | 288 | 19 | 2026-12-02T03:34:58Z |  Wi-Fi QR Code Generator. |
 | [drogers0/gh-image](https://github.com/drogers0/gh-image) | 286 | 32 | 2026-12-08T15:05:40Z |  A gh CLI extension that uploads images to GitHub issues, PRs, and READMEs from the command line, producing user-attachments URLs that respect repository visibility. |
@@ -88,7 +88,7 @@ General utilities and tools to make your life easier.
 | [antham/chyle](https://github.com/antham/chyle) | 165 | 10 | 2026-11-06T20:59:18Z |  Changelog generator using a git repository with multiple configuration possibilities. |
 | [Gituser143/cryptgo](https://github.com/Gituser143/cryptgo) | 163 | 19 | 2026-12-05T21:50:23Z |  Crytpgo is a TUI based application written purely in Go to monitor and observe cryptocurrency prices in real time! |
 | [ivpusic/rerun](https://github.com/ivpusic/rerun) | 161 | 11 | 2026-11-01T12:42:39Z |  Recompiling and rerunning go apps when source changes. |
-| [SimonBaeumer/cmd](https://github.com/SimonBaeumer/cmd) | 161 | 21 | 2026-05-23T10:50:14Z |  Library for executing shell commands on osx, windows and linux. |
+| [SimonBaeumer/cmd](https://github.com/SimonBaeumer/cmd) | 160 | 21 | 2026-12-14T13:21:55Z |  Library for executing shell commands on osx, windows and linux. |
 | [VividCortex/robustly](https://github.com/VividCortex/robustly) | 159 | 7 | 2024-11-21T09:00:02Z |  Runs functions resiliently, catching and restarting panics. |
 | [pokanop/nostromo](https://github.com/pokanop/nostromo) | 151 | 9 | 2026-11-28T05:35:07Z |  CLI for building powerful aliases. |
 | [gookit/filter](https://github.com/gookit/filter) | 151 | 16 | 2026-11-01T06:54:56Z |  provide filtering, sanitizing, and conversion of Go data. |
@@ -114,7 +114,7 @@ General utilities and tools to make your life easier.
 | [miguelpragier/handy](https://github.com/miguelpragier/handy) | 84 | 7 | 2026-11-26T18:10:43Z |  Many utilities and helpers like string handlers/formatters and validators. |
 | [ssgreg/repeat](https://github.com/ssgreg/repeat) | 82 | 7 | 2026-09-19T19:31:48Z |  Go implementation of different backoff strategies useful for retrying operations and heartbeating. |
 | [VividCortex/pm](https://github.com/VividCortex/pm) | 79 | 7 | 2024-11-06T11:54:35Z |  Process (i.e. goroutine) manager with an HTTP API. |
-| [piglig/go-qr](https://github.com/piglig/go-qr) | 73 | 9 | 2026-12-11T01:38:34Z |  A native, high-quality and minimalistic QR code generator. |
+| [piglig/go-qr](https://github.com/piglig/go-qr) | 74 | 9 | 2026-12-15T12:18:30Z |  A native, high-quality and minimalistic QR code generator. |
 | [e-dard/netbug](https://github.com/e-dard/netbug) | 72 | 4 | 2025-10-06T09:16:30Z |  Easy remote profiling of your services. |
 | [VividCortex/multitick](https://github.com/VividCortex/multitick) | 71 | 3 | 2026-01-09T20:49:35Z |  Multiplexor for aligned tickers. |
 | [esemplastic/unis](https://github.com/esemplastic/unis) | 70 | 4 | 2022-09-27T09:55:16Z |  Common Architecture™ for String Utilities in Go. |
@@ -128,7 +128,7 @@ General utilities and tools to make your life easier.
 | [Goldziher/go-utils](https://github.com/Goldziher/go-utils) | 63 | 16 | 2026-11-03T02:55:33Z |  Simple, performant generic utilities for Go inspired by JavaScript and Python (map, filter, reduce, and more). |
 | [icza/minquery](https://github.com/icza/minquery) | 61 | 19 | 2026-01-06T00:44:58Z |  MongoDB / mgo.v2 query that supports efficient pagination (cursors to continue listing documents where we left off). |
 | [ztrue/shutdown](https://github.com/ztrue/shutdown) | 60 | 7 | 2026-02-23T14:37:37Z |  App shutdown hooks for `os.Signal` handling. |
-| [antham/ghokin](https://github.com/antham/ghokin) | 58 | 11 | 2026-12-13T18:14:00Z |  Parallelized formatter with no external dependencies for gherkin (cucumber, behat...). |
+| [antham/ghokin](https://github.com/antham/ghokin) | 59 | 11 | 2026-12-14T13:00:56Z |  Parallelized formatter with no external dependencies for gherkin (cucumber, behat...). |
 | [shoobyban/sshman](https://github.com/shoobyban/sshman) | 58 | 5 | 2026-09-11T00:49:20Z |  SSH Manager for authorized_keys files on multiple remote servers. |
 | [jutkko/copy-pasta](https://github.com/jutkko/copy-pasta) | 55 | 10 | 2026-12-05T01:57:21Z |  Universal multi-workstation clipboard that uses S3 like backend for the storage. |
 | [tiendc/gofn](https://github.com/tiendc/gofn) | 54 | 1 | 2026-11-28T04:22:50Z |  High performance utility functions written using Generics for Go 1.18+. |
@@ -206,28 +206,28 @@ General utilities and tools to make your life easier.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-14T09:49:23Z |  Command-line fuzzy finder written in Go. |
-| [github/hub](https://github.com/github/hub) | 23k | 2k | 2026-12-13T19:27:46Z |  wrap git commands with additional functionality to interact with github from the terminal. |
-| [wagoodman/dive](https://github.com/wagoodman/dive) | 55k | 2k | 2026-12-14T11:04:04Z |  A tool for exploring each layer in a Docker image. |
-| [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) | 16k | 1k | 2026-12-14T05:30:53Z |  Deliver Go binaries as fast and easily as possible. |
-| [jmoiron/sqlx](https://github.com/jmoiron/sqlx) | 18k | 1k | 2026-12-12T11:55:25Z |  provides a set of extensions on top of the excellent built-in database/sql package. |
-| [samber/lo](https://github.com/samber/lo) | 21k | 981 | 2026-12-14T07:54:04Z |  A Lodash like Go library based on Go 1.18+ Generics (map, filter, contains, find...) |
+| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-15T17:07:25Z |  Command-line fuzzy finder written in Go. |
+| [github/hub](https://github.com/github/hub) | 23k | 2k | 2026-12-15T07:31:09Z |  wrap git commands with additional functionality to interact with github from the terminal. |
+| [wagoodman/dive](https://github.com/wagoodman/dive) | 55k | 2k | 2026-12-15T13:13:30Z |  A tool for exploring each layer in a Docker image. |
+| [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) | 16k | 1k | 2026-12-15T11:45:58Z |  Deliver Go binaries as fast and easily as possible. |
+| [jmoiron/sqlx](https://github.com/jmoiron/sqlx) | 18k | 1k | 2026-12-15T14:22:54Z |  provides a set of extensions on top of the excellent built-in database/sql package. |
+| [samber/lo](https://github.com/samber/lo) | 21k | 982 | 2026-12-15T14:27:33Z |  A Lodash like Go library based on Go 1.18+ Generics (map, filter, contains, find...) |
 | [minio/mc](https://github.com/minio/mc) | 3k | 769 | 2026-12-13T11:40:52Z |  Minio Client provides minimal tools to work with Amazon S3 compatible cloud storage and filesystems. |
-| [bcicen/ctop](https://github.com/bcicen/ctop) | 18k | 596 | 2026-12-13T11:15:18Z |  [Top-like](https://ctop.sh) interface (e.g. htop) for container metrics. |
+| [bcicen/ctop](https://github.com/bcicen/ctop) | 18k | 596 | 2026-12-15T10:29:21Z |  [Top-like](https://ctop.sh) interface (e.g. htop) for container metrics. |
 | [dropbox/godropbox](https://github.com/dropbox/godropbox) | 4k | 426 | 2026-12-09T01:18:03Z |  Common libraries for writing Go services/applications from Dropbox. |
-| [asciimoo/wuzz](https://github.com/asciimoo/wuzz) | 11k | 410 | 2026-12-13T19:28:08Z |  Interactive cli tool for HTTP inspection. |
-| [knq/usql](https://github.com/knq/usql) | 10k | 407 | 2026-12-14T08:21:02Z |  usql is a universal command-line interface for SQL databases. |
-| [imdario/mergo](https://github.com/imdario/mergo) | 3k | 286 | 2026-12-11T17:24:03Z |  Helper to merge structs and maps in Golang. Useful for configuration default values, avoiding messy if-statements. |
-| [thoas/go-funk](https://github.com/thoas/go-funk) | 5k | 278 | 2026-12-08T23:02:24Z |  Modern Go utility library which provides helpers (map, find, contains, filter, chunk, reverse, ...). |
-| [create-go-app/cli](https://github.com/create-go-app/cli) | 3k | 265 | 2026-12-10T12:14:06Z |  A powerful CLI for create a new production-ready project with backend (Golang), frontend (JavaScript, TypeScript) & deploy automation (Ansible, Docker) by running one command. |
+| [asciimoo/wuzz](https://github.com/asciimoo/wuzz) | 11k | 410 | 2026-12-15T05:29:32Z |  Interactive cli tool for HTTP inspection. |
+| [knq/usql](https://github.com/knq/usql) | 10k | 407 | 2026-12-15T11:24:43Z |  usql is a universal command-line interface for SQL databases. |
+| [imdario/mergo](https://github.com/imdario/mergo) | 3k | 287 | 2026-12-11T17:24:03Z |  Helper to merge structs and maps in Golang. Useful for configuration default values, avoiding messy if-statements. |
+| [thoas/go-funk](https://github.com/thoas/go-funk) | 5k | 279 | 2026-12-15T09:18:53Z |  Modern Go utility library which provides helpers (map, find, contains, filter, chunk, reverse, ...). |
+| [create-go-app/cli](https://github.com/create-go-app/cli) | 3k | 267 | 2026-12-10T12:14:06Z |  A powerful CLI for create a new production-ready project with backend (Golang), frontend (JavaScript, TypeScript) & deploy automation (Ansible, Docker) by running one command. |
 | [wgliang/goreporter](https://github.com/wgliang/goreporter) | 3k | 259 | 2026-12-09T16:36:23Z |  Golang tool that does static analysis, unit testing, code review and generate code quality report. |
-| [tdewolff/minify](https://github.com/tdewolff/minify) | 4k | 251 | 2026-12-14T11:00:29Z |  Fast minifiers for HTML, CSS, JS, XML, JSON and SVG file formats. |
+| [tdewolff/minify](https://github.com/tdewolff/minify) | 4k | 250 | 2026-12-15T12:37:17Z |  Fast minifiers for HTML, CSS, JS, XML, JSON and SVG file formats. |
 | [megaease/easeprobe](https://github.com/megaease/easeprobe) | 2k | 239 | 2026-12-13T10:03:34Z |  A simple, standalone, and lightWeight tool that can do health/status checking daemon, support HTTP/TCP/SSH/Shell/Client/... probes, and Slack/Discord/Telegram/SMS... notification. |
-| [peco/peco](https://github.com/peco/peco) | 8k | 233 | 2026-12-08T10:24:39Z |  Simplistic interactive filtering tool. |
-| [gabriel-vasile/mimetype](https://github.com/gabriel-vasile/mimetype) | 2k | 219 | 2026-12-12T16:47:56Z |  Package for MIME type detection based on magic numbers. |
-| [h2non/filetype](https://github.com/h2non/filetype) | 2k | 197 | 2026-12-11T17:49:11Z |  Small package to infer the file type checking the magic numbers signature. |
-| [avast/retry-go](https://github.com/avast/retry-go) | 3k | 188 | 2026-12-14T09:17:36Z |  Simple library for retry mechanism. |
-| [joshmedeski/sesh](https://github.com/joshmedeski/sesh) | 3k | 144 | 2026-12-14T04:56:00Z |  Sesh is a CLI that helps you create and manage tmux sessions quickly and easily using zoxide. |
+| [peco/peco](https://github.com/peco/peco) | 8k | 233 | 2026-12-15T17:11:35Z |  Simplistic interactive filtering tool. |
+| [gabriel-vasile/mimetype](https://github.com/gabriel-vasile/mimetype) | 2k | 218 | 2026-12-12T16:47:56Z |  Package for MIME type detection based on magic numbers. |
+| [h2non/filetype](https://github.com/h2non/filetype) | 2k | 197 | 2026-12-15T09:44:08Z |  Small package to infer the file type checking the magic numbers signature. |
+| [avast/retry-go](https://github.com/avast/retry-go) | 3k | 188 | 2026-12-15T01:27:45Z |  Simple library for retry mechanism. |
+| [joshmedeski/sesh](https://github.com/joshmedeski/sesh) | 3k | 144 | 2026-12-15T08:20:39Z |  Sesh is a CLI that helps you create and manage tmux sessions quickly and easily using zoxide. |
 | [asdine/storm](https://github.com/asdine/storm) | 2k | 143 | 2026-12-12T15:34:30Z |  Simple and powerful toolkit for BoltDB. |
 | [Boeing/config-file-validator](https://github.com/Boeing/config-file-validator) | 519 | 123 | 2026-12-09T15:15:57Z |  Cross Platform tool to validate configuration files. |
 | [derekparker/delve](https://github.com/derekparker/delve) | 660 | 117 | 2026-10-03T15:16:46Z |  Go debugger. |
@@ -242,25 +242,25 @@ General utilities and tools to make your life easier.
 | [biter777/countries](https://github.com/biter777/countries) | 524 | 78 | 2026-11-19T21:22:06Z |  Full implementation of ISO-3166-1, ISO-4217, ITU-T E.164, Unicode CLDR and IANA ccTLD standards. |
 | [georgysavva/scany](https://github.com/georgysavva/scany) | 2k | 76 | 2026-12-13T12:41:30Z |  Library for scanning data from a database into Go structs and more. |
 | [jonboulle/clockwork](https://github.com/jonboulle/clockwork) | 729 | 68 | 2026-11-19T19:20:17Z |  A simple fake clock for golang. |
-| [291-Group/LAN-Orangutan](https://github.com/291-Group/LAN-Orangutan) | 1k | 66 | 2026-12-14T09:26:48Z |  Network device discovery and inventory with persistent labeling, multi-network scanning, and Tailscale integration. |
+| [291-Group/LAN-Orangutan](https://github.com/291-Group/LAN-Orangutan) | 1k | 66 | 2026-12-15T15:12:28Z |  Network device discovery and inventory with persistent labeling, multi-network scanning, and Tailscale integration. |
 | [gsamokovarov/jump](https://github.com/gsamokovarov/jump) | 2k | 66 | 2026-12-13T20:26:39Z |  Jump helps you navigate faster by learning your habits. |
 | [ikeikeikeike/go-sitemap-generator](https://github.com/ikeikeikeike/go-sitemap-generator) | 230 | 62 | 2026-10-07T19:11:06Z |  XML Sitemap generator written in Go. |
-| [mennanov/limiters](https://github.com/mennanov/limiters) | 654 | 62 | 2026-11-21T03:27:11Z |  Rate limiters for distributed applications in Golang with configurable back-ends and distributed locks. |
-| [alebeck/boring](https://github.com/alebeck/boring) | 2k | 62 | 2026-12-13T20:06:53Z |  Simple command-line SSH tunnel manager. |
+| [mennanov/limiters](https://github.com/mennanov/limiters) | 655 | 62 | 2026-12-15T04:33:51Z |  Rate limiters for distributed applications in Golang with configurable back-ends and distributed locks. |
+| [alebeck/boring](https://github.com/alebeck/boring) | 2k | 62 | 2026-12-14T14:32:44Z |  Simple command-line SSH tunnel manager. |
 | [cristianoliveira/ergo](https://github.com/cristianoliveira/ergo) | 651 | 60 | 2026-11-19T20:36:02Z |  The management of multiple local services running over different ports made easy. |
 | [immortal/immortal](https://github.com/immortal/immortal) | 844 | 57 | 2026-12-04T09:14:52Z |  \*nix cross-platform (OS agnostic) supervisor. |
 | [git-time-metric/gtm](https://github.com/git-time-metric/gtm) | 1k | 56 | 2026-11-03T22:43:55Z |  Simple, seamless, lightweight time tracking for Git. |
 | [VividCortex/godaemon](https://github.com/VividCortex/godaemon) | 493 | 55 | 2026-11-16T02:21:43Z |  Utility to write daemons. |
-| [guumaster/hostctl](https://github.com/guumaster/hostctl) | 1k | 53 | 2026-12-11T09:06:33Z |  A CLI tool to manage /etc/hosts with easy commands. |
+| [guumaster/hostctl](https://github.com/guumaster/hostctl) | 1k | 53 | 2026-12-15T15:13:57Z |  A CLI tool to manage /etc/hosts with easy commands. |
 | [pesos/grofer](https://github.com/pesos/grofer) | 375 | 53 | 2026-12-14T08:15:59Z |  A system and resource monitoring tool written in Golang! |
 | [failsafe-go/failsafe-go](https://github.com/failsafe-go/failsafe-go) | 2k | 53 | 2026-12-10T11:59:24Z |  Fault tolerance and resilience patterns for Go. |
 | [isacikgoz/gitbatch](https://github.com/isacikgoz/gitbatch) | 2k | 52 | 2026-12-05T07:44:24Z |  manage your git repositories in one place. |
 | [linxGnu/goseaweedfs](https://github.com/linxGnu/goseaweedfs) | 119 | 51 | 2026-10-16T16:26:39Z |  SeaweedFS client library with almost full features. |
 | [cep21/circuit](https://github.com/cep21/circuit) | 815 | 51 | 2026-11-23T21:45:37Z |  An efficient and feature complete Hystrix like Go implementation of the circuit breaker pattern. |
 | [itchyny/bed](https://github.com/itchyny/bed) | 1k | 51 | 2026-12-12T03:08:22Z |  A Vim-like binary editor written in Go. |
-| [alajmo/mani](https://github.com/alajmo/mani) | 807 | 48 | 2026-12-13T21:04:28Z |  CLI tool to help you manage multiple repositories. |
+| [alajmo/mani](https://github.com/alajmo/mani) | 808 | 48 | 2026-12-14T15:09:18Z |  CLI tool to help you manage multiple repositories. |
 | [miniscruff/changie](https://github.com/miniscruff/changie) | 931 | 45 | 2026-12-12T18:34:38Z |  Automated changelog tool for preparing releases with lots of customization options. |
-| [subosito/gotenv](https://github.com/subosito/gotenv) | 310 | 43 | 2026-11-19T19:02:20Z |  Load environment variables from `.env` or any `io.Reader` in Go. |
+| [subosito/gotenv](https://github.com/subosito/gotenv) | 310 | 44 | 2026-11-19T19:02:20Z |  Load environment variables from `.env` or any `io.Reader` in Go. |
 | [sadlil/go-trigger](https://github.com/sadlil/go-trigger) | 250 | 42 | 2026-09-19T19:13:45Z |  Go-lang global event triggerer, Register Events with an id and trigger the event from anywhere from your project. |
 | [novalagung/gubrak](https://github.com/novalagung/gubrak) | 527 | 41 | 2026-12-14T02:34:02Z |  Golang utility library with syntactic sugar. It's like lodash, but for golang. |
 | [bndr/gopencils](https://github.com/bndr/gopencils) | 453 | 40 | 2026-11-19T19:16:19Z |  Small and simple package to easily consume REST APIs. |
@@ -278,7 +278,7 @@ General utilities and tools to make your life easier.
 | [gabstv/go-bsdiff](https://github.com/gabstv/go-bsdiff) | 172 | 29 | 2026-11-02T00:36:21Z |  Pure Go bsdiff and bspatch libraries and CLI tools. |
 | [maja42/goval](https://github.com/maja42/goval) | 176 | 27 | 2026-10-05T08:24:08Z |  Evaluate arbitrary expressions in Go. |
 | [syntaqx/serve](https://github.com/syntaqx/serve) | 357 | 21 | 2026-11-19T21:14:16Z |  A static http server anywhere you need. |
-| [SimonBaeumer/cmd](https://github.com/SimonBaeumer/cmd) | 161 | 21 | 2026-05-23T10:50:14Z |  Library for executing shell commands on osx, windows and linux. |
+| [SimonBaeumer/cmd](https://github.com/SimonBaeumer/cmd) | 160 | 21 | 2026-12-14T13:21:55Z |  Library for executing shell commands on osx, windows and linux. |
 | [reugn/wifiqr](https://github.com/reugn/wifiqr) | 288 | 19 | 2026-12-02T03:34:58Z |  Wi-Fi QR Code Generator. |
 | [icza/minquery](https://github.com/icza/minquery) | 61 | 19 | 2026-01-06T00:44:58Z |  MongoDB / mgo.v2 query that supports efficient pagination (cursors to continue listing documents where we left off). |
 | [vrecan/death](https://github.com/vrecan/death) | 199 | 19 | 2026-09-28T20:57:44Z |  Managing go application shutdown with signals. |
@@ -298,7 +298,7 @@ General utilities and tools to make your life easier.
 | [linxGnu/mssqlx](https://github.com/linxGnu/mssqlx) | 104 | 12 | 2026-09-24T09:48:26Z |  Database client library, proxy for any master slave, master master structures. Lightweight and auto balancing in mind. |
 | [knbr13/gitcs](https://github.com/knbr13/gitcs/) | 137 | 12 | 2026-12-01T04:26:13Z |  Git Commits Visualizer, CLI tool to visualize your Git commits on your local machine. |
 | [asticode/go-astitodo](https://github.com/asticode/go-astitodo) | 65 | 12 | 2026-06-29T20:51:06Z |  Parse TODOs in your GO code. |
-| [antham/ghokin](https://github.com/antham/ghokin) | 58 | 11 | 2026-12-13T18:14:00Z |  Parallelized formatter with no external dependencies for gherkin (cucumber, behat...). |
+| [antham/ghokin](https://github.com/antham/ghokin) | 59 | 11 | 2026-12-14T13:00:56Z |  Parallelized formatter with no external dependencies for gherkin (cucumber, behat...). |
 | [ivpusic/rerun](https://github.com/ivpusic/rerun) | 161 | 11 | 2026-11-01T12:42:39Z |  Recompiling and rerunning go apps when source changes. |
 | [wendigo/go-bind-plugin](https://github.com/wendigo/go-bind-plugin) | 181 | 11 | 2026-09-24T09:48:17Z |  go:generate tool for wrapping symbols exported by golang plugins (1.8 only). |
 | [stacktower-io/stacktower](https://github.com/stacktower-io/stacktower) | 525 | 10 | 2026-11-10T06:24:13Z |  Visualize dependency graphs as physical tower structures, inspired by XKCD #2347. |
@@ -309,7 +309,7 @@ General utilities and tools to make your life easier.
 | [alexpantyukhin/go-pattern-match](https://github.com/alexpantyukhin/go-pattern-match) | 252 | 9 | 2026-10-27T01:49:48Z |  Pattern matching library. |
 | [msempere/golarm](https://github.com/msempere/golarm) | 54 | 9 | 2025-03-06T10:38:56Z |  Fire alarms with system events. |
 | [nikogura/dbt](https://github.com/nikogura/dbt) | 70 | 9 | 2026-10-18T01:07:48Z |  A framework for running self-updating signed binaries from a central, trusted repository. |
-| [piglig/go-qr](https://github.com/piglig/go-qr) | 73 | 9 | 2026-12-11T01:38:34Z |  A native, high-quality and minimalistic QR code generator. |
+| [piglig/go-qr](https://github.com/piglig/go-qr) | 74 | 9 | 2026-12-15T12:18:30Z |  A native, high-quality and minimalistic QR code generator. |
 | [nullne/evaluator](https://github.com/nullne/evaluator) | 42 | 8 | 2026-11-02T01:49:56Z |  Evaluate an expression dynamically based on s-expression. It's simple and easy to extend. |
 | [carlescere/goback](https://github.com/carlescere/goback) | 50 | 8 | 2025-03-05T00:57:18Z |  Go simple exponential backoff package. |
 | [adelowo/onecache](https://github.com/adelowo/onecache) | 135 | 8 | 2025-10-06T09:21:18Z |  Caching library with support for multiple backend stores (Redis, Memcached, filesystem etc). |
@@ -406,51 +406,53 @@ General utilities and tools to make your life easier.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [wagoodman/dive](https://github.com/wagoodman/dive) | 55k | 2k | 2026-12-14T11:04:04Z |  A tool for exploring each layer in a Docker image. |
-| [tdewolff/minify](https://github.com/tdewolff/minify) | 4k | 251 | 2026-12-14T11:00:29Z |  Fast minifiers for HTML, CSS, JS, XML, JSON and SVG file formats. |
-| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-14T09:49:23Z |  Command-line fuzzy finder written in Go. |
-| [291-Group/LAN-Orangutan](https://github.com/291-Group/LAN-Orangutan) | 1k | 66 | 2026-12-14T09:26:48Z |  Network device discovery and inventory with persistent labeling, multi-network scanning, and Tailscale integration. |
-| [avast/retry-go](https://github.com/avast/retry-go) | 3k | 188 | 2026-12-14T09:17:36Z |  Simple library for retry mechanism. |
-| [knq/usql](https://github.com/knq/usql) | 10k | 407 | 2026-12-14T08:21:02Z |  usql is a universal command-line interface for SQL databases. |
+| [peco/peco](https://github.com/peco/peco) | 8k | 233 | 2026-12-15T17:11:35Z |  Simplistic interactive filtering tool. |
+| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-15T17:07:25Z |  Command-line fuzzy finder written in Go. |
+| [guumaster/hostctl](https://github.com/guumaster/hostctl) | 1k | 53 | 2026-12-15T15:13:57Z |  A CLI tool to manage /etc/hosts with easy commands. |
+| [291-Group/LAN-Orangutan](https://github.com/291-Group/LAN-Orangutan) | 1k | 66 | 2026-12-15T15:12:28Z |  Network device discovery and inventory with persistent labeling, multi-network scanning, and Tailscale integration. |
+| [samber/lo](https://github.com/samber/lo) | 21k | 982 | 2026-12-15T14:27:33Z |  A Lodash like Go library based on Go 1.18+ Generics (map, filter, contains, find...) |
+| [jmoiron/sqlx](https://github.com/jmoiron/sqlx) | 18k | 1k | 2026-12-15T14:22:54Z |  provides a set of extensions on top of the excellent built-in database/sql package. |
+| [wagoodman/dive](https://github.com/wagoodman/dive) | 55k | 2k | 2026-12-15T13:13:30Z |  A tool for exploring each layer in a Docker image. |
+| [tdewolff/minify](https://github.com/tdewolff/minify) | 4k | 250 | 2026-12-15T12:37:17Z |  Fast minifiers for HTML, CSS, JS, XML, JSON and SVG file formats. |
+| [piglig/go-qr](https://github.com/piglig/go-qr) | 74 | 9 | 2026-12-15T12:18:30Z |  A native, high-quality and minimalistic QR code generator. |
+| [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) | 16k | 1k | 2026-12-15T11:45:58Z |  Deliver Go binaries as fast and easily as possible. |
+| [knq/usql](https://github.com/knq/usql) | 10k | 407 | 2026-12-15T11:24:43Z |  usql is a universal command-line interface for SQL databases. |
+| [bcicen/ctop](https://github.com/bcicen/ctop) | 18k | 596 | 2026-12-15T10:29:21Z |  [Top-like](https://ctop.sh) interface (e.g. htop) for container metrics. |
+| [h2non/filetype](https://github.com/h2non/filetype) | 2k | 197 | 2026-12-15T09:44:08Z |  Small package to infer the file type checking the magic numbers signature. |
+| [thoas/go-funk](https://github.com/thoas/go-funk) | 5k | 279 | 2026-12-15T09:18:53Z |  Modern Go utility library which provides helpers (map, find, contains, filter, chunk, reverse, ...). |
+| [joshmedeski/sesh](https://github.com/joshmedeski/sesh) | 3k | 144 | 2026-12-15T08:20:39Z |  Sesh is a CLI that helps you create and manage tmux sessions quickly and easily using zoxide. |
+| [github/hub](https://github.com/github/hub) | 23k | 2k | 2026-12-15T07:31:09Z |  wrap git commands with additional functionality to interact with github from the terminal. |
+| [asciimoo/wuzz](https://github.com/asciimoo/wuzz) | 11k | 410 | 2026-12-15T05:29:32Z |  Interactive cli tool for HTTP inspection. |
+| [mennanov/limiters](https://github.com/mennanov/limiters) | 655 | 62 | 2026-12-15T04:33:51Z |  Rate limiters for distributed applications in Golang with configurable back-ends and distributed locks. |
+| [avast/retry-go](https://github.com/avast/retry-go) | 3k | 188 | 2026-12-15T01:27:45Z |  Simple library for retry mechanism. |
+| [alajmo/mani](https://github.com/alajmo/mani) | 808 | 48 | 2026-12-14T15:09:18Z |  CLI tool to help you manage multiple repositories. |
+| [alebeck/boring](https://github.com/alebeck/boring) | 2k | 62 | 2026-12-14T14:32:44Z |  Simple command-line SSH tunnel manager. |
+| [SimonBaeumer/cmd](https://github.com/SimonBaeumer/cmd) | 160 | 21 | 2026-12-14T13:21:55Z |  Library for executing shell commands on osx, windows and linux. |
+| [antham/ghokin](https://github.com/antham/ghokin) | 59 | 11 | 2026-12-14T13:00:56Z |  Parallelized formatter with no external dependencies for gherkin (cucumber, behat...). |
 | [pesos/grofer](https://github.com/pesos/grofer) | 375 | 53 | 2026-12-14T08:15:59Z |  A system and resource monitoring tool written in Golang! |
-| [samber/lo](https://github.com/samber/lo) | 21k | 981 | 2026-12-14T07:54:04Z |  A Lodash like Go library based on Go 1.18+ Generics (map, filter, contains, find...) |
 | [davrodpin/mole](https://github.com/davrodpin/mole) | 2k | 99 | 2026-12-14T07:47:05Z |  cli app to easily create ssh tunnels. |
-| [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) | 16k | 1k | 2026-12-14T05:30:53Z |  Deliver Go binaries as fast and easily as possible. |
-| [joshmedeski/sesh](https://github.com/joshmedeski/sesh) | 3k | 144 | 2026-12-14T04:56:00Z |  Sesh is a CLI that helps you create and manage tmux sessions quickly and easily using zoxide. |
 | [novalagung/gubrak](https://github.com/novalagung/gubrak) | 527 | 41 | 2026-12-14T02:34:02Z |  Golang utility library with syntactic sugar. It's like lodash, but for golang. |
-| [alajmo/mani](https://github.com/alajmo/mani) | 807 | 48 | 2026-12-13T21:04:28Z |  CLI tool to help you manage multiple repositories. |
 | [gsamokovarov/jump](https://github.com/gsamokovarov/jump) | 2k | 66 | 2026-12-13T20:26:39Z |  Jump helps you navigate faster by learning your habits. |
-| [alebeck/boring](https://github.com/alebeck/boring) | 2k | 62 | 2026-12-13T20:06:53Z |  Simple command-line SSH tunnel manager. |
-| [asciimoo/wuzz](https://github.com/asciimoo/wuzz) | 11k | 410 | 2026-12-13T19:28:08Z |  Interactive cli tool for HTTP inspection. |
-| [github/hub](https://github.com/github/hub) | 23k | 2k | 2026-12-13T19:27:46Z |  wrap git commands with additional functionality to interact with github from the terminal. |
-| [antham/ghokin](https://github.com/antham/ghokin) | 58 | 11 | 2026-12-13T18:14:00Z |  Parallelized formatter with no external dependencies for gherkin (cucumber, behat...). |
 | [georgysavva/scany](https://github.com/georgysavva/scany) | 2k | 76 | 2026-12-13T12:41:30Z |  Library for scanning data from a database into Go structs and more. |
 | [minio/mc](https://github.com/minio/mc) | 3k | 769 | 2026-12-13T11:40:52Z |  Minio Client provides minimal tools to work with Amazon S3 compatible cloud storage and filesystems. |
-| [bcicen/ctop](https://github.com/bcicen/ctop) | 18k | 596 | 2026-12-13T11:15:18Z |  [Top-like](https://ctop.sh) interface (e.g. htop) for container metrics. |
 | [megaease/easeprobe](https://github.com/megaease/easeprobe) | 2k | 239 | 2026-12-13T10:03:34Z |  A simple, standalone, and lightWeight tool that can do health/status checking daemon, support HTTP/TCP/SSH/Shell/Client/... probes, and Slack/Discord/Telegram/SMS... notification. |
 | [Unrud/remote-touchpad](https://github.com/Unrud/remote-touchpad) | 703 | 80 | 2026-12-13T04:35:11Z |  Control mouse and keyboard from a smartphone. |
 | [miniscruff/changie](https://github.com/miniscruff/changie) | 931 | 45 | 2026-12-12T18:34:38Z |  Automated changelog tool for preparing releases with lots of customization options. |
-| [gabriel-vasile/mimetype](https://github.com/gabriel-vasile/mimetype) | 2k | 219 | 2026-12-12T16:47:56Z |  Package for MIME type detection based on magic numbers. |
+| [gabriel-vasile/mimetype](https://github.com/gabriel-vasile/mimetype) | 2k | 218 | 2026-12-12T16:47:56Z |  Package for MIME type detection based on magic numbers. |
 | [asdine/storm](https://github.com/asdine/storm) | 2k | 143 | 2026-12-12T15:34:30Z |  Simple and powerful toolkit for BoltDB. |
-| [jmoiron/sqlx](https://github.com/jmoiron/sqlx) | 18k | 1k | 2026-12-12T11:55:25Z |  provides a set of extensions on top of the excellent built-in database/sql package. |
 | [owenthereal/upterm](https://github.com/owenthereal/upterm) | 1k | 93 | 2026-12-12T11:31:41Z |  A tool for developers to share terminal/tmux sessions securely over the web. It’s perfect for remote pair programming, accessing computers behind NATs/firewalls, remote debugging, and more. |
 | [itchyny/bed](https://github.com/itchyny/bed) | 1k | 51 | 2026-12-12T03:08:22Z |  A Vim-like binary editor written in Go. |
-| [h2non/filetype](https://github.com/h2non/filetype) | 2k | 197 | 2026-12-11T17:49:11Z |  Small package to infer the file type checking the magic numbers signature. |
-| [imdario/mergo](https://github.com/imdario/mergo) | 3k | 286 | 2026-12-11T17:24:03Z |  Helper to merge structs and maps in Golang. Useful for configuration default values, avoiding messy if-statements. |
-| [guumaster/hostctl](https://github.com/guumaster/hostctl) | 1k | 53 | 2026-12-11T09:06:33Z |  A CLI tool to manage /etc/hosts with easy commands. |
+| [imdario/mergo](https://github.com/imdario/mergo) | 3k | 287 | 2026-12-11T17:24:03Z |  Helper to merge structs and maps in Golang. Useful for configuration default values, avoiding messy if-statements. |
 | [yurirocha15/topic](https://github.com/yurirocha15/topic) | 5 | 0 | 2026-12-11T04:30:10Z |  Top-like terminal monitor for containers that shows CPU, memory, GPU and process usage against the container's cgroup limits. |
-| [piglig/go-qr](https://github.com/piglig/go-qr) | 73 | 9 | 2026-12-11T01:38:34Z |  A native, high-quality and minimalistic QR code generator. |
 | [webriots/rate](https://github.com/webriots/rate) | 173 | 5 | 2026-12-10T19:44:44Z |  High-performance rate limiting library with token bucket and AIMD strategies. |
 | [donseba/go-importmap](https://github.com/donseba/go-importmap) | 17 | 2 | 2026-12-10T15:55:53Z |  Generate import maps and stylesheet tags for Go templates from CDN packages, with optional vendoring. |
-| [create-go-app/cli](https://github.com/create-go-app/cli) | 3k | 265 | 2026-12-10T12:14:06Z |  A powerful CLI for create a new production-ready project with backend (Golang), frontend (JavaScript, TypeScript) & deploy automation (Ansible, Docker) by running one command. |
+| [create-go-app/cli](https://github.com/create-go-app/cli) | 3k | 267 | 2026-12-10T12:14:06Z |  A powerful CLI for create a new production-ready project with backend (Golang), frontend (JavaScript, TypeScript) & deploy automation (Ansible, Docker) by running one command. |
 | [failsafe-go/failsafe-go](https://github.com/failsafe-go/failsafe-go) | 2k | 53 | 2026-12-10T11:59:24Z |  Fault tolerance and resilience patterns for Go. |
 | [clevergo/jsend](https://github.com/clevergo/jsend) | 22 | 7 | 2026-12-09T21:53:29Z |  JSend's implementation written in Go. |
 | [wgliang/goreporter](https://github.com/wgliang/goreporter) | 3k | 259 | 2026-12-09T16:36:23Z |  Golang tool that does static analysis, unit testing, code review and generate code quality report. |
 | [Boeing/config-file-validator](https://github.com/Boeing/config-file-validator) | 519 | 123 | 2026-12-09T15:15:57Z |  Cross Platform tool to validate configuration files. |
 | [dropbox/godropbox](https://github.com/dropbox/godropbox) | 4k | 426 | 2026-12-09T01:18:03Z |  Common libraries for writing Go services/applications from Dropbox. |
-| [thoas/go-funk](https://github.com/thoas/go-funk) | 5k | 278 | 2026-12-08T23:02:24Z |  Modern Go utility library which provides helpers (map, find, contains, filter, chunk, reverse, ...). |
 | [drogers0/gh-image](https://github.com/drogers0/gh-image) | 286 | 32 | 2026-12-08T15:05:40Z |  A gh CLI extension that uploads images to GitHub issues, PRs, and READMEs from the command line, producing user-attachments URLs that respect repository visibility. |
-| [peco/peco](https://github.com/peco/peco) | 8k | 233 | 2026-12-08T10:24:39Z |  Simplistic interactive filtering tool. |
 | [golang-design/clipboard](https://github.com/golang-design/clipboard) | 868 | 82 | 2026-12-07T09:15:08Z |  📋 cross-platform clipboard package in Go. |
 | [Talento90/go-health](https://github.com/Talento90/go-health) | 96 | 4 | 2026-12-07T04:01:18Z |  Health package simplifies the way you add health check to your services. |
 | [Gituser143/cryptgo](https://github.com/Gituser143/cryptgo) | 163 | 19 | 2026-12-05T21:50:23Z |  Crytpgo is a TUI based application written purely in Go to monitor and observe cryptocurrency prices in real time! |
@@ -481,14 +483,13 @@ General utilities and tools to make your life easier.
 | [cep21/circuit](https://github.com/cep21/circuit) | 815 | 51 | 2026-11-23T21:45:37Z |  An efficient and feature complete Hystrix like Go implementation of the circuit breaker pattern. |
 | [PhakornKiong/go-pattern-match](https://github.com/PhakornKiong/go-pattern-match) | 101 | 3 | 2026-11-23T14:57:40Z |  A Pattern matching library inspired by ts-pattern. |
 | [ferama/rospo](https://github.com/ferama/rospo) | 378 | 32 | 2026-11-23T12:05:54Z |  Simple and reliable ssh tunnels with embedded ssh server in Golang. |
-| [mennanov/limiters](https://github.com/mennanov/limiters) | 654 | 62 | 2026-11-21T03:27:11Z |  Rate limiters for distributed applications in Golang with configurable back-ends and distributed locks. |
 | [mozillazg/request](https://github.com/mozillazg/request) | 421 | 36 | 2026-11-20T09:08:56Z |  Go HTTP Requests for Humans™. |
 | [biter777/countries](https://github.com/biter777/countries) | 524 | 78 | 2026-11-19T21:22:06Z |  Full implementation of ISO-3166-1, ISO-4217, ITU-T E.164, Unicode CLDR and IANA ccTLD standards. |
 | [syntaqx/serve](https://github.com/syntaqx/serve) | 357 | 21 | 2026-11-19T21:14:16Z |  A static http server anywhere you need. |
 | [cristianoliveira/ergo](https://github.com/cristianoliveira/ergo) | 651 | 60 | 2026-11-19T20:36:02Z |  The management of multiple local services running over different ports made easy. |
 | [jonboulle/clockwork](https://github.com/jonboulle/clockwork) | 729 | 68 | 2026-11-19T19:20:17Z |  A simple fake clock for golang. |
 | [bndr/gopencils](https://github.com/bndr/gopencils) | 453 | 40 | 2026-11-19T19:16:19Z |  Small and simple package to easily consume REST APIs. |
-| [subosito/gotenv](https://github.com/subosito/gotenv) | 310 | 43 | 2026-11-19T19:02:20Z |  Load environment variables from `.env` or any `io.Reader` in Go. |
+| [subosito/gotenv](https://github.com/subosito/gotenv) | 310 | 44 | 2026-11-19T19:02:20Z |  Load environment variables from `.env` or any `io.Reader` in Go. |
 | [htcat/htcat](https://github.com/htcat/htcat) | 557 | 34 | 2026-11-19T19:01:31Z |  Parallel and Pipelined HTTP GET Utility. |
 | [olgasafonova/miro-cli](https://github.com/olgasafonova/miro-cli) | 3 | 0 | 2026-11-19T13:07:59Z |  CLI for the Miro REST API with JSON output, dry-run mode, and a local SQLite mirror for offline board search. |
 | [rajnandan1/go-tripper](https://github.com/rajnandan1/go-tripper) | 17 | 0 | 2026-11-18T21:06:48Z |  Tripper is a circuit breaker package for Go that allows you to circuit and control the status of circuits. |
@@ -558,7 +559,6 @@ General utilities and tools to make your life easier.
 | [monmohan/xferspdy](https://github.com/monmohan/xferspdy) | 99 | 15 | 2026-06-29T20:50:38Z |  Xferspdy provides binary diff and patch library in golang. |
 | [rafaeljesus/retry-go](https://github.com/rafaeljesus/retry-go) | 49 | 6 | 2026-06-06T05:23:35Z |  Retrying made simple and easy for golang. |
 | [gotidy/ptr](https://github.com/gotidy/ptr) | 30 | 1 | 2026-06-05T14:42:03Z |  Package that provide functions for simplified creation of pointers from constants of basic types. |
-| [SimonBaeumer/cmd](https://github.com/SimonBaeumer/cmd) | 161 | 21 | 2026-05-23T10:50:14Z |  Library for executing shell commands on osx, windows and linux. |
 | [posener/ctxutil](https://github.com/posener/ctxutil) | 26 | 4 | 2026-05-13T23:19:48Z |  A collection of utility functions for contexts. |
 | [jaschaephraim/lrserver](https://github.com/jaschaephraim/lrserver) | 128 | 15 | 2026-05-04T06:06:55Z |  LiveReload server for Go. |
 | [reugn/equalizer](https://github.com/reugn/equalizer) | 89 | 3 | 2026-04-29T11:38:28Z |  Quota manager and rate limiter collection for Go. |

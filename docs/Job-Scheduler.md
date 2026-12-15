@@ -6,12 +6,12 @@ Libraries for scheduling jobs.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [jasonlvhit/gocron](https://github.com/jasonlvhit/gocron) | 3k | 337 | 2026-11-28T14:46:24Z | . |
-| [reugn/go-quartz](https://github.com/reugn/go-quartz) | 2k | 104 | 2026-12-09T12:49:05Z |  Simple, zero-dependency scheduling library for Go. |
+| [jasonlvhit/gocron](https://github.com/jasonlvhit/gocron) | 3k | 336 | 2026-11-28T14:46:24Z | . |
+| [reugn/go-quartz](https://github.com/reugn/go-quartz) | 2k | 104 | 2026-12-14T12:07:47Z |  Simple, zero-dependency scheduling library for Go. |
 | [bamzi/jobrunner](https://github.com/bamzi/jobrunner) | 1k | 97 | 2026-11-17T17:11:07Z |  Smart and featureful cron job scheduler with job queuing and live monitoring built in. |
 | [roylee0704/gron](https://github.com/roylee0704/gron) | 1k | 64 | 2026-11-19T20:01:16Z |  Define time-based tasks using a simple Go API and Gron’s scheduler will run them accordingly. |
 | [adhocore/gronx](https://github.com/adhocore/gronx) | 515 | 50 | 2026-12-06T08:05:57Z |  Cron expression parser, task runner and daemon consuming crontab like task list. |
-| [fieldryand/goflow](https://github.com/fieldryand/goflow) | 483 | 37 | 2026-12-13T18:14:30Z |  A simple but powerful DAG scheduler and dashboard. |
+| [fieldryand/goflow](https://github.com/fieldryand/goflow) | 484 | 37 | 2026-12-14T13:01:20Z |  A simple but powerful DAG scheduler and dashboard. |
 | [carlescere/scheduler](https://github.com/carlescere/scheduler) | 465 | 51 | 2026-12-01T16:12:44Z |  Cronjobs scheduling made easy. |
 | [madflojo/tasks](https://github.com/madflojo/tasks) | 335 | 26 | 2026-12-04T09:29:27Z |  An easy to use in-process scheduler for recurring tasks in Go. |
 | [rk/go-cron](https://github.com/rk/go-cron) | 240 | 10 | 2026-11-30T12:03:31Z |  Simple Cron library for go that can execute closures or functions at varying intervals, from once a second to once a year on a specific date and time. Primarily for web applications and long running daemons. |
@@ -35,13 +35,13 @@ Libraries for scheduling jobs.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [jasonlvhit/gocron](https://github.com/jasonlvhit/gocron) | 3k | 337 | 2026-11-28T14:46:24Z | . |
-| [reugn/go-quartz](https://github.com/reugn/go-quartz) | 2k | 104 | 2026-12-09T12:49:05Z |  Simple, zero-dependency scheduling library for Go. |
+| [jasonlvhit/gocron](https://github.com/jasonlvhit/gocron) | 3k | 336 | 2026-11-28T14:46:24Z | . |
+| [reugn/go-quartz](https://github.com/reugn/go-quartz) | 2k | 104 | 2026-12-14T12:07:47Z |  Simple, zero-dependency scheduling library for Go. |
 | [bamzi/jobrunner](https://github.com/bamzi/jobrunner) | 1k | 97 | 2026-11-17T17:11:07Z |  Smart and featureful cron job scheduler with job queuing and live monitoring built in. |
 | [roylee0704/gron](https://github.com/roylee0704/gron) | 1k | 64 | 2026-11-19T20:01:16Z |  Define time-based tasks using a simple Go API and Gron’s scheduler will run them accordingly. |
 | [carlescere/scheduler](https://github.com/carlescere/scheduler) | 465 | 51 | 2026-12-01T16:12:44Z |  Cronjobs scheduling made easy. |
 | [adhocore/gronx](https://github.com/adhocore/gronx) | 515 | 50 | 2026-12-06T08:05:57Z |  Cron expression parser, task runner and daemon consuming crontab like task list. |
-| [fieldryand/goflow](https://github.com/fieldryand/goflow) | 483 | 37 | 2026-12-13T18:14:30Z |  A simple but powerful DAG scheduler and dashboard. |
+| [fieldryand/goflow](https://github.com/fieldryand/goflow) | 484 | 37 | 2026-12-14T13:01:20Z |  A simple but powerful DAG scheduler and dashboard. |
 | [madflojo/tasks](https://github.com/madflojo/tasks) | 335 | 26 | 2026-12-04T09:29:27Z |  An easy to use in-process scheduler for recurring tasks in Go. |
 | [bart6114/cheek](https://github.com/bart6114/cheek) | 202 | 16 | 2026-12-05T04:08:07Z |  A simple crontab like scheduler that aims to offer a KISS approach to job scheduling. |
 | [onatm/clockwerk](https://github.com/onatm/clockwerk) | 183 | 15 | 2026-09-20T00:36:00Z |  Go package to schedule periodic jobs using a simple, fluent syntax. |
@@ -64,17 +64,17 @@ Libraries for scheduling jobs.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [fieldryand/goflow](https://github.com/fieldryand/goflow) | 484 | 37 | 2026-12-14T13:01:20Z |  A simple but powerful DAG scheduler and dashboard. |
+| [reugn/go-quartz](https://github.com/reugn/go-quartz) | 2k | 104 | 2026-12-14T12:07:47Z |  Simple, zero-dependency scheduling library for Go. |
 | [runwisp/runwisp](https://github.com/runwisp/runwisp) | 123 | 10 | 2026-12-13T23:59:12Z |  Single-binary replacement for cron and supervisord that keeps the exit code and output of every run, with a web UI and a TUI. |
-| [fieldryand/goflow](https://github.com/fieldryand/goflow) | 483 | 37 | 2026-12-13T18:14:30Z |  A simple but powerful DAG scheduler and dashboard. |
 | [netresearch/go-cron](https://github.com/netresearch/go-cron) | 68 | 9 | 2026-12-13T15:53:51Z |  Cron job scheduler with runtime schedule updates, per-entry context, resilience middleware (retry, circuit breaker, rate limiting), and observability hooks; successor to robfig/cron. |
-| [reugn/go-quartz](https://github.com/reugn/go-quartz) | 2k | 104 | 2026-12-09T12:49:05Z |  Simple, zero-dependency scheduling library for Go. |
 | [adhocore/gronx](https://github.com/adhocore/gronx) | 515 | 50 | 2026-12-06T08:05:57Z |  Cron expression parser, task runner and daemon consuming crontab like task list. |
 | [bart6114/cheek](https://github.com/bart6114/cheek) | 202 | 16 | 2026-12-05T04:08:07Z |  A simple crontab like scheduler that aims to offer a KISS approach to job scheduling. |
 | [madflojo/tasks](https://github.com/madflojo/tasks) | 335 | 26 | 2026-12-04T09:29:27Z |  An easy to use in-process scheduler for recurring tasks in Go. |
 | [carlescere/scheduler](https://github.com/carlescere/scheduler) | 465 | 51 | 2026-12-01T16:12:44Z |  Cronjobs scheduling made easy. |
 | [rk/go-cron](https://github.com/rk/go-cron) | 240 | 10 | 2026-11-30T12:03:31Z |  Simple Cron library for go that can execute closures or functions at varying intervals, from once a second to once a year on a specific date and time. Primarily for web applications and long running daemons. |
 | [netresearch/ofelia](https://github.com/netresearch/ofelia) | 74 | 10 | 2026-11-30T00:06:31Z |  Docker job scheduler (crontab for Docker); fork of mcuadros/ofelia that adds a web UI, job dependencies, retries, and job persistence. |
-| [jasonlvhit/gocron](https://github.com/jasonlvhit/gocron) | 3k | 337 | 2026-11-28T14:46:24Z | . |
+| [jasonlvhit/gocron](https://github.com/jasonlvhit/gocron) | 3k | 336 | 2026-11-28T14:46:24Z | . |
 | [pardnchiu/go-scheduler](https://github.com/pardnchiu/go-scheduler) | 37 | 6 | 2026-11-22T16:25:12Z |  Job scheduler supporting standard cron expressions, custom descriptors, intervals, and task dependencies. |
 | [roylee0704/gron](https://github.com/roylee0704/gron) | 1k | 64 | 2026-11-19T20:01:16Z |  Define time-based tasks using a simple Go API and Gron’s scheduler will run them accordingly. |
 | [bamzi/jobrunner](https://github.com/bamzi/jobrunner) | 1k | 97 | 2026-11-17T17:11:07Z |  Smart and featureful cron job scheduler with job queuing and live monitoring built in. |

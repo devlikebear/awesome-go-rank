@@ -6,15 +6,15 @@ Tools for building blockchains.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) | 52k | 22k | 2026-12-14T11:16:01Z |  Official Go implementation of the Ethereum protocol. |
-| [ipfs/kubo](https://github.com/ipfs/kubo) | 17k | 3k | 2026-12-13T11:15:10Z |  An IPFS implementation in Go. It provides content-addressable storage which can be used for decentralized storage in DApps. It is based on the IPFS protocol. |
-| [lightningnetwork/lnd](https://github.com/lightningnetwork/lnd) | 8k | 2k | 2026-12-12T08:41:23Z |  A complete implementation of a Lightning Network node. |
-| [cosmos/cosmos-sdk](https://github.com/cosmos/cosmos-sdk) | 7k | 4k | 2026-12-14T03:20:20Z |  A Framework for Building Public Blockchains in the Cosmos Ecosystem. |
+| [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) | 52k | 22k | 2026-12-15T13:35:52Z |  Official Go implementation of the Ethereum protocol. |
+| [ipfs/kubo](https://github.com/ipfs/kubo) | 17k | 3k | 2026-12-15T09:19:04Z |  An IPFS implementation in Go. It provides content-addressable storage which can be used for decentralized storage in DApps. It is based on the IPFS protocol. |
+| [lightningnetwork/lnd](https://github.com/lightningnetwork/lnd) | 8k | 2k | 2026-12-15T16:17:45Z |  A complete implementation of a Lightning Network node. |
+| [cosmos/cosmos-sdk](https://github.com/cosmos/cosmos-sdk) | 7k | 4k | 2026-12-15T12:31:11Z |  A Framework for Building Public Blockchains in the Cosmos Ecosystem. |
 | [tendermint/tendermint](https://github.com/tendermint/tendermint) | 6k | 2k | 2026-12-12T08:42:04Z |  High-performance middleware for transforming a state machine written in any programming language into a Byzantine Fault Tolerant replicated state machine using the Tendermint consensus and blockchain protocols. |
-| [gagliardetto/solana-go](https://github.com/gagliardetto/solana-go) | 2k | 449 | 2026-12-13T11:15:34Z |  Go library to interface with Solana JSON RPC and WebSocket interfaces. |
-| [gnolang/gno](https://github.com/gnolang/gno) | 1k | 471 | 2026-12-12T06:58:15Z |  A comprehensive smart contract suite built with Golang and Gnolang, a deterministic, purpose-built Go variant for blockchains. |
-| [cometbft/cometbft](https://github.com/cometbft/cometbft) | 946 | 865 | 2026-12-12T02:42:15Z |  A distributed, Byzantine fault-tolerant, deterministic state machine replication engine. It is a fork of Tendermint Core and implements the Tendermint consensus algorithm. |
-| [erpc/erpc](https://github.com/erpc/erpc) | 817 | 152 | 2026-12-13T07:59:15Z |  Fault-tolerant RPC proxy for EVM and Solana chains with caching, failover, hedging and rate limiting. |
+| [gagliardetto/solana-go](https://github.com/gagliardetto/solana-go) | 2k | 450 | 2026-12-13T11:15:34Z |  Go library to interface with Solana JSON RPC and WebSocket interfaces. |
+| [gnolang/gno](https://github.com/gnolang/gno) | 1k | 471 | 2026-12-15T16:13:22Z |  A comprehensive smart contract suite built with Golang and Gnolang, a deterministic, purpose-built Go variant for blockchains. |
+| [cometbft/cometbft](https://github.com/cometbft/cometbft) | 947 | 868 | 2026-12-15T16:32:38Z |  A distributed, Byzantine fault-tolerant, deterministic state machine replication engine. It is a fork of Tendermint Core and implements the Tendermint consensus algorithm. |
+| [erpc/erpc](https://github.com/erpc/erpc) | 814 | 151 | 2026-12-14T20:52:38Z |  Fault-tolerant RPC proxy for EVM and Solana chains with caching, failover, hedging and rate limiting. |
 | [ChainSafe/gossamer](https://github.com/ChainSafe/gossamer) | 454 | 144 | 2026-12-13T11:15:27Z |  A Go implementation of the Polkadot Host. |
 | [pactus-project/pactus](https://github.com/pactus-project/pactus) | 233 | 173 | 2026-11-19T05:25:29Z |  A full-node implementation of the Pactus blockchain in Go. |
 | [blinklabs-io/nview](https://github.com/blinklabs-io/nview) | 40 | 5 | 2026-12-07T08:11:31Z |  Local monitoring tool for a Cardano Node. It's a TUI (terminal user interface) designed to fit most screens. |
@@ -26,16 +26,16 @@ Tools for building blockchains.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) | 52k | 22k | 2026-12-14T11:16:01Z |  Official Go implementation of the Ethereum protocol. |
-| [cosmos/cosmos-sdk](https://github.com/cosmos/cosmos-sdk) | 7k | 4k | 2026-12-14T03:20:20Z |  A Framework for Building Public Blockchains in the Cosmos Ecosystem. |
-| [ipfs/kubo](https://github.com/ipfs/kubo) | 17k | 3k | 2026-12-13T11:15:10Z |  An IPFS implementation in Go. It provides content-addressable storage which can be used for decentralized storage in DApps. It is based on the IPFS protocol. |
-| [lightningnetwork/lnd](https://github.com/lightningnetwork/lnd) | 8k | 2k | 2026-12-12T08:41:23Z |  A complete implementation of a Lightning Network node. |
+| [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) | 52k | 22k | 2026-12-15T13:35:52Z |  Official Go implementation of the Ethereum protocol. |
+| [cosmos/cosmos-sdk](https://github.com/cosmos/cosmos-sdk) | 7k | 4k | 2026-12-15T12:31:11Z |  A Framework for Building Public Blockchains in the Cosmos Ecosystem. |
+| [ipfs/kubo](https://github.com/ipfs/kubo) | 17k | 3k | 2026-12-15T09:19:04Z |  An IPFS implementation in Go. It provides content-addressable storage which can be used for decentralized storage in DApps. It is based on the IPFS protocol. |
+| [lightningnetwork/lnd](https://github.com/lightningnetwork/lnd) | 8k | 2k | 2026-12-15T16:17:45Z |  A complete implementation of a Lightning Network node. |
 | [tendermint/tendermint](https://github.com/tendermint/tendermint) | 6k | 2k | 2026-12-12T08:42:04Z |  High-performance middleware for transforming a state machine written in any programming language into a Byzantine Fault Tolerant replicated state machine using the Tendermint consensus and blockchain protocols. |
-| [cometbft/cometbft](https://github.com/cometbft/cometbft) | 946 | 865 | 2026-12-12T02:42:15Z |  A distributed, Byzantine fault-tolerant, deterministic state machine replication engine. It is a fork of Tendermint Core and implements the Tendermint consensus algorithm. |
-| [gnolang/gno](https://github.com/gnolang/gno) | 1k | 471 | 2026-12-12T06:58:15Z |  A comprehensive smart contract suite built with Golang and Gnolang, a deterministic, purpose-built Go variant for blockchains. |
-| [gagliardetto/solana-go](https://github.com/gagliardetto/solana-go) | 2k | 449 | 2026-12-13T11:15:34Z |  Go library to interface with Solana JSON RPC and WebSocket interfaces. |
+| [cometbft/cometbft](https://github.com/cometbft/cometbft) | 947 | 868 | 2026-12-15T16:32:38Z |  A distributed, Byzantine fault-tolerant, deterministic state machine replication engine. It is a fork of Tendermint Core and implements the Tendermint consensus algorithm. |
+| [gnolang/gno](https://github.com/gnolang/gno) | 1k | 471 | 2026-12-15T16:13:22Z |  A comprehensive smart contract suite built with Golang and Gnolang, a deterministic, purpose-built Go variant for blockchains. |
+| [gagliardetto/solana-go](https://github.com/gagliardetto/solana-go) | 2k | 450 | 2026-12-13T11:15:34Z |  Go library to interface with Solana JSON RPC and WebSocket interfaces. |
 | [pactus-project/pactus](https://github.com/pactus-project/pactus) | 233 | 173 | 2026-11-19T05:25:29Z |  A full-node implementation of the Pactus blockchain in Go. |
-| [erpc/erpc](https://github.com/erpc/erpc) | 817 | 152 | 2026-12-13T07:59:15Z |  Fault-tolerant RPC proxy for EVM and Solana chains with caching, failover, hedging and rate limiting. |
+| [erpc/erpc](https://github.com/erpc/erpc) | 814 | 151 | 2026-12-14T20:52:38Z |  Fault-tolerant RPC proxy for EVM and Solana chains with caching, failover, hedging and rate limiting. |
 | [ChainSafe/gossamer](https://github.com/ChainSafe/gossamer) | 454 | 144 | 2026-12-13T11:15:27Z |  A Go implementation of the Polkadot Host. |
 | [blinklabs-io/nview](https://github.com/blinklabs-io/nview) | 40 | 5 | 2026-12-07T08:11:31Z |  Local monitoring tool for a Cardano Node. It's a TUI (terminal user interface) designed to fit most screens. |
 | [LimeChain/gosemble](https://github.com/LimeChain/gosemble) | 15 | 5 | 2026-04-19T02:38:31Z |  A Go-based framework for building Polkadot/Substrate-compatible runtimes. |
@@ -46,16 +46,16 @@ Tools for building blockchains.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) | 52k | 22k | 2026-12-14T11:16:01Z |  Official Go implementation of the Ethereum protocol. |
-| [cosmos/cosmos-sdk](https://github.com/cosmos/cosmos-sdk) | 7k | 4k | 2026-12-14T03:20:20Z |  A Framework for Building Public Blockchains in the Cosmos Ecosystem. |
-| [gagliardetto/solana-go](https://github.com/gagliardetto/solana-go) | 2k | 449 | 2026-12-13T11:15:34Z |  Go library to interface with Solana JSON RPC and WebSocket interfaces. |
+| [cometbft/cometbft](https://github.com/cometbft/cometbft) | 947 | 868 | 2026-12-15T16:32:38Z |  A distributed, Byzantine fault-tolerant, deterministic state machine replication engine. It is a fork of Tendermint Core and implements the Tendermint consensus algorithm. |
+| [lightningnetwork/lnd](https://github.com/lightningnetwork/lnd) | 8k | 2k | 2026-12-15T16:17:45Z |  A complete implementation of a Lightning Network node. |
+| [gnolang/gno](https://github.com/gnolang/gno) | 1k | 471 | 2026-12-15T16:13:22Z |  A comprehensive smart contract suite built with Golang and Gnolang, a deterministic, purpose-built Go variant for blockchains. |
+| [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) | 52k | 22k | 2026-12-15T13:35:52Z |  Official Go implementation of the Ethereum protocol. |
+| [cosmos/cosmos-sdk](https://github.com/cosmos/cosmos-sdk) | 7k | 4k | 2026-12-15T12:31:11Z |  A Framework for Building Public Blockchains in the Cosmos Ecosystem. |
+| [ipfs/kubo](https://github.com/ipfs/kubo) | 17k | 3k | 2026-12-15T09:19:04Z |  An IPFS implementation in Go. It provides content-addressable storage which can be used for decentralized storage in DApps. It is based on the IPFS protocol. |
+| [erpc/erpc](https://github.com/erpc/erpc) | 814 | 151 | 2026-12-14T20:52:38Z |  Fault-tolerant RPC proxy for EVM and Solana chains with caching, failover, hedging and rate limiting. |
+| [gagliardetto/solana-go](https://github.com/gagliardetto/solana-go) | 2k | 450 | 2026-12-13T11:15:34Z |  Go library to interface with Solana JSON RPC and WebSocket interfaces. |
 | [ChainSafe/gossamer](https://github.com/ChainSafe/gossamer) | 454 | 144 | 2026-12-13T11:15:27Z |  A Go implementation of the Polkadot Host. |
-| [ipfs/kubo](https://github.com/ipfs/kubo) | 17k | 3k | 2026-12-13T11:15:10Z |  An IPFS implementation in Go. It provides content-addressable storage which can be used for decentralized storage in DApps. It is based on the IPFS protocol. |
-| [erpc/erpc](https://github.com/erpc/erpc) | 817 | 152 | 2026-12-13T07:59:15Z |  Fault-tolerant RPC proxy for EVM and Solana chains with caching, failover, hedging and rate limiting. |
 | [tendermint/tendermint](https://github.com/tendermint/tendermint) | 6k | 2k | 2026-12-12T08:42:04Z |  High-performance middleware for transforming a state machine written in any programming language into a Byzantine Fault Tolerant replicated state machine using the Tendermint consensus and blockchain protocols. |
-| [lightningnetwork/lnd](https://github.com/lightningnetwork/lnd) | 8k | 2k | 2026-12-12T08:41:23Z |  A complete implementation of a Lightning Network node. |
-| [gnolang/gno](https://github.com/gnolang/gno) | 1k | 471 | 2026-12-12T06:58:15Z |  A comprehensive smart contract suite built with Golang and Gnolang, a deterministic, purpose-built Go variant for blockchains. |
-| [cometbft/cometbft](https://github.com/cometbft/cometbft) | 946 | 865 | 2026-12-12T02:42:15Z |  A distributed, Byzantine fault-tolerant, deterministic state machine replication engine. It is a fork of Tendermint Core and implements the Tendermint consensus algorithm. |
 | [blinklabs-io/nview](https://github.com/blinklabs-io/nview) | 40 | 5 | 2026-12-07T08:11:31Z |  Local monitoring tool for a Cardano Node. It's a TUI (terminal user interface) designed to fit most screens. |
 | [kslamph/tronlib](https://github.com/kslamph/tronlib) | 7 | 1 | 2026-12-05T14:47:25Z |  A comprehensive, production-ready Go SDK for interacting with the TRON blockchain with TRC20 token support. |
 | [pactus-project/pactus](https://github.com/pactus-project/pactus) | 233 | 173 | 2026-11-19T05:25:29Z |  A full-node implementation of the Pactus blockchain in Go. |
