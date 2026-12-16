@@ -8,7 +8,7 @@ Libraries for scheduling jobs.
 |------------|-------|-------|--------------|-------------|
 | [jasonlvhit/gocron](https://github.com/jasonlvhit/gocron) | 3k | 336 | 2026-11-28T14:46:24Z | . |
 | [reugn/go-quartz](https://github.com/reugn/go-quartz) | 2k | 104 | 2026-12-14T12:07:47Z |  Simple, zero-dependency scheduling library for Go. |
-| [bamzi/jobrunner](https://github.com/bamzi/jobrunner) | 1k | 97 | 2026-11-17T17:11:07Z |  Smart and featureful cron job scheduler with job queuing and live monitoring built in. |
+| [bamzi/jobrunner](https://github.com/bamzi/jobrunner) | 1k | 96 | 2026-11-17T17:11:07Z |  Smart and featureful cron job scheduler with job queuing and live monitoring built in. |
 | [roylee0704/gron](https://github.com/roylee0704/gron) | 1k | 64 | 2026-11-19T20:01:16Z |  Define time-based tasks using a simple Go API and Gron’s scheduler will run them accordingly. |
 | [adhocore/gronx](https://github.com/adhocore/gronx) | 515 | 50 | 2026-12-06T08:05:57Z |  Cron expression parser, task runner and daemon consuming crontab like task list. |
 | [fieldryand/goflow](https://github.com/fieldryand/goflow) | 484 | 37 | 2026-12-14T13:01:20Z |  A simple but powerful DAG scheduler and dashboard. |
@@ -37,7 +37,7 @@ Libraries for scheduling jobs.
 |------------|-------|-------|--------------|-------------|
 | [jasonlvhit/gocron](https://github.com/jasonlvhit/gocron) | 3k | 336 | 2026-11-28T14:46:24Z | . |
 | [reugn/go-quartz](https://github.com/reugn/go-quartz) | 2k | 104 | 2026-12-14T12:07:47Z |  Simple, zero-dependency scheduling library for Go. |
-| [bamzi/jobrunner](https://github.com/bamzi/jobrunner) | 1k | 97 | 2026-11-17T17:11:07Z |  Smart and featureful cron job scheduler with job queuing and live monitoring built in. |
+| [bamzi/jobrunner](https://github.com/bamzi/jobrunner) | 1k | 96 | 2026-11-17T17:11:07Z |  Smart and featureful cron job scheduler with job queuing and live monitoring built in. |
 | [roylee0704/gron](https://github.com/roylee0704/gron) | 1k | 64 | 2026-11-19T20:01:16Z |  Define time-based tasks using a simple Go API and Gron’s scheduler will run them accordingly. |
 | [carlescere/scheduler](https://github.com/carlescere/scheduler) | 465 | 51 | 2026-12-01T16:12:44Z |  Cronjobs scheduling made easy. |
 | [adhocore/gronx](https://github.com/adhocore/gronx) | 515 | 50 | 2026-12-06T08:05:57Z |  Cron expression parser, task runner and daemon consuming crontab like task list. |
@@ -77,7 +77,7 @@ Libraries for scheduling jobs.
 | [jasonlvhit/gocron](https://github.com/jasonlvhit/gocron) | 3k | 336 | 2026-11-28T14:46:24Z | . |
 | [pardnchiu/go-scheduler](https://github.com/pardnchiu/go-scheduler) | 37 | 6 | 2026-11-22T16:25:12Z |  Job scheduler supporting standard cron expressions, custom descriptors, intervals, and task dependencies. |
 | [roylee0704/gron](https://github.com/roylee0704/gron) | 1k | 64 | 2026-11-19T20:01:16Z |  Define time-based tasks using a simple Go API and Gron’s scheduler will run them accordingly. |
-| [bamzi/jobrunner](https://github.com/bamzi/jobrunner) | 1k | 97 | 2026-11-17T17:11:07Z |  Smart and featureful cron job scheduler with job queuing and live monitoring built in. |
+| [bamzi/jobrunner](https://github.com/bamzi/jobrunner) | 1k | 96 | 2026-11-17T17:11:07Z |  Smart and featureful cron job scheduler with job queuing and live monitoring built in. |
 | [cybergarage/go-job](https://github.com/cybergarage/go-job) | 3 | 0 | 2026-11-10T15:05:43Z |  A flexible and extensible job scheduling and execution library for Go. |
 | [romshark/sched](https://github.com/romshark/sched) | 30 | 1 | 2026-10-03T17:07:04Z |  A job scheduler with the ability to fast-forward time. |
 | [onatm/clockwerk](https://github.com/onatm/clockwerk) | 183 | 15 | 2026-09-20T00:36:00Z |  Go package to schedule periodic jobs using a simple, fluent syntax. |

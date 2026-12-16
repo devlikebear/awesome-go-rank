@@ -6,11 +6,11 @@ Source code analysis tools, also known as Static Application Security Testing (S
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 59k | 5k | 2026-12-15T17:17:52Z |  AI-powered code review CLI that reads Git diffs and generates structured review comments with line-level precision via LLM agents. |
-| [stretchr/testify](https://github.com/stretchr/testify) | 26k | 2k | 2026-12-15T12:25:34Z | . |
-| [golangci/golangci-lint](https://github.com/golangci/golangci-lint) | 20k | 2k | 2026-12-15T12:14:16Z | – A fast Go linters runner. It runs linters in parallel, uses caching, supports `yaml` config, has integrations with all major IDE and has dozens of linters included. |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 60k | 5k | 2026-12-16T10:04:59Z |  AI-powered code review CLI that reads Git diffs and generates structured review comments with line-level precision via LLM agents. |
+| [stretchr/testify](https://github.com/stretchr/testify) | 26k | 2k | 2026-12-15T22:44:00Z | . |
+| [golangci/golangci-lint](https://github.com/golangci/golangci-lint) | 20k | 2k | 2026-12-16T10:14:46Z | – A fast Go linters runner. It runs linters in parallel, uses caching, supports `yaml` config, has integrations with all major IDE and has dozens of linters included. |
 | [dominikh/go-tools](https://github.com/dominikh/go-tools/tree/master/cmd/staticcheck) | 7k | 434 | 2026-12-15T12:14:11Z |  staticcheck is `go vet` on steroids, applying a ton of static analysis checks you might be used to from tools like ReSharper for C#. |
-| [mgechev/revive](https://github.com/mgechev/revive) | 6k | 336 | 2026-12-15T16:33:38Z | – ~6x faster, stricter, configurable, extensible, and beautiful drop-in replacement for `golint`. |
+| [mgechev/revive](https://github.com/mgechev/revive) | 6k | 336 | 2026-12-15T21:53:59Z | – ~6x faster, stricter, configurable, extensible, and beautiful drop-in replacement for `golint`. |
 | [kisielk/errcheck](https://github.com/kisielk/errcheck) | 3k | 157 | 2026-12-14T19:31:21Z |  Errcheck is a program for checking for unchecked errors in Go programs. |
 | [go-critic/go-critic](https://github.com/go-critic/go-critic) | 2k | 150 | 2026-12-14T19:31:28Z |  source code linter that brings checks that are currently not implemented in other linters. |
 | [jfeliu007/goplantuml](https://github.com/jfeliu007/goplantuml) | 2k | 176 | 2026-12-07T07:53:16Z |  Library and CLI that generates text plantump class diagram containing information about structures and interfaces with the relationship among them. |
@@ -48,11 +48,11 @@ Source code analysis tools, also known as Static Application Security Testing (S
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 59k | 5k | 2026-12-15T17:17:52Z |  AI-powered code review CLI that reads Git diffs and generates structured review comments with line-level precision via LLM agents. |
-| [stretchr/testify](https://github.com/stretchr/testify) | 26k | 2k | 2026-12-15T12:25:34Z | . |
-| [golangci/golangci-lint](https://github.com/golangci/golangci-lint) | 20k | 2k | 2026-12-15T12:14:16Z | – A fast Go linters runner. It runs linters in parallel, uses caching, supports `yaml` config, has integrations with all major IDE and has dozens of linters included. |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 60k | 5k | 2026-12-16T10:04:59Z |  AI-powered code review CLI that reads Git diffs and generates structured review comments with line-level precision via LLM agents. |
+| [stretchr/testify](https://github.com/stretchr/testify) | 26k | 2k | 2026-12-15T22:44:00Z | . |
+| [golangci/golangci-lint](https://github.com/golangci/golangci-lint) | 20k | 2k | 2026-12-16T10:14:46Z | – A fast Go linters runner. It runs linters in parallel, uses caching, supports `yaml` config, has integrations with all major IDE and has dozens of linters included. |
 | [dominikh/go-tools](https://github.com/dominikh/go-tools/tree/master/cmd/staticcheck) | 7k | 434 | 2026-12-15T12:14:11Z |  staticcheck is `go vet` on steroids, applying a ton of static analysis checks you might be used to from tools like ReSharper for C#. |
-| [mgechev/revive](https://github.com/mgechev/revive) | 6k | 336 | 2026-12-15T16:33:38Z | – ~6x faster, stricter, configurable, extensible, and beautiful drop-in replacement for `golint`. |
+| [mgechev/revive](https://github.com/mgechev/revive) | 6k | 336 | 2026-12-15T21:53:59Z | – ~6x faster, stricter, configurable, extensible, and beautiful drop-in replacement for `golint`. |
 | [jfeliu007/goplantuml](https://github.com/jfeliu007/goplantuml) | 2k | 176 | 2026-12-07T07:53:16Z |  Library and CLI that generates text plantump class diagram containing information about structures and interfaces with the relationship among them. |
 | [kisielk/errcheck](https://github.com/kisielk/errcheck) | 3k | 157 | 2026-12-14T19:31:21Z |  Errcheck is a program for checking for unchecked errors in Go programs. |
 | [go-critic/go-critic](https://github.com/go-critic/go-critic) | 2k | 150 | 2026-12-14T19:31:28Z |  source code linter that brings checks that are currently not implemented in other linters. |
@@ -90,11 +90,11 @@ Source code analysis tools, also known as Static Application Security Testing (S
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 59k | 5k | 2026-12-15T17:17:52Z |  AI-powered code review CLI that reads Git diffs and generates structured review comments with line-level precision via LLM agents. |
-| [mgechev/revive](https://github.com/mgechev/revive) | 6k | 336 | 2026-12-15T16:33:38Z | – ~6x faster, stricter, configurable, extensible, and beautiful drop-in replacement for `golint`. |
+| [golangci/golangci-lint](https://github.com/golangci/golangci-lint) | 20k | 2k | 2026-12-16T10:14:46Z | – A fast Go linters runner. It runs linters in parallel, uses caching, supports `yaml` config, has integrations with all major IDE and has dozens of linters included. |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 60k | 5k | 2026-12-16T10:04:59Z |  AI-powered code review CLI that reads Git diffs and generates structured review comments with line-level precision via LLM agents. |
+| [stretchr/testify](https://github.com/stretchr/testify) | 26k | 2k | 2026-12-15T22:44:00Z | . |
+| [mgechev/revive](https://github.com/mgechev/revive) | 6k | 336 | 2026-12-15T21:53:59Z | – ~6x faster, stricter, configurable, extensible, and beautiful drop-in replacement for `golint`. |
 | [segmentio/golines](https://github.com/segmentio/golines) | 1k | 79 | 2026-12-15T14:02:09Z |  Formatter that automatically shortens long lines in Go code. |
-| [stretchr/testify](https://github.com/stretchr/testify) | 26k | 2k | 2026-12-15T12:25:34Z | . |
-| [golangci/golangci-lint](https://github.com/golangci/golangci-lint) | 20k | 2k | 2026-12-15T12:14:16Z | – A fast Go linters runner. It runs linters in parallel, uses caching, supports `yaml` config, has integrations with all major IDE and has dozens of linters included. |
 | [dominikh/go-tools](https://github.com/dominikh/go-tools/tree/master/cmd/staticcheck) | 7k | 434 | 2026-12-15T12:14:11Z |  staticcheck is `go vet` on steroids, applying a ton of static analysis checks you might be used to from tools like ReSharper for C#. |
 | [abemedia/gocondense](https://github.com/abemedia/gocondense) | 64 | 42 | 2026-12-15T06:06:48Z |  A gofmt-compatible formatter that condenses multi-line constructs onto single lines where they fit. |
 | [go-critic/go-critic](https://github.com/go-critic/go-critic) | 2k | 150 | 2026-12-14T19:31:28Z |  source code linter that brings checks that are currently not implemented in other linters. |
