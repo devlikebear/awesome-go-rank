@@ -6,15 +6,15 @@ Source code analysis tools, also known as Static Application Security Testing (S
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 60k | 5k | 2026-12-16T10:04:59Z |  AI-powered code review CLI that reads Git diffs and generates structured review comments with line-level precision via LLM agents. |
-| [stretchr/testify](https://github.com/stretchr/testify) | 26k | 2k | 2026-12-15T22:44:00Z | . |
-| [golangci/golangci-lint](https://github.com/golangci/golangci-lint) | 20k | 2k | 2026-12-16T10:14:46Z | – A fast Go linters runner. It runs linters in parallel, uses caching, supports `yaml` config, has integrations with all major IDE and has dozens of linters included. |
-| [dominikh/go-tools](https://github.com/dominikh/go-tools/tree/master/cmd/staticcheck) | 7k | 434 | 2026-12-15T12:14:11Z |  staticcheck is `go vet` on steroids, applying a ton of static analysis checks you might be used to from tools like ReSharper for C#. |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 60k | 5k | 2026-12-17T03:15:21Z |  AI-powered code review CLI that reads Git diffs and generates structured review comments with line-level precision via LLM agents. |
+| [stretchr/testify](https://github.com/stretchr/testify) | 26k | 2k | 2026-12-17T00:20:18Z | . |
+| [golangci/golangci-lint](https://github.com/golangci/golangci-lint) | 20k | 2k | 2026-12-17T00:00:48Z | – A fast Go linters runner. It runs linters in parallel, uses caching, supports `yaml` config, has integrations with all major IDE and has dozens of linters included. |
+| [dominikh/go-tools](https://github.com/dominikh/go-tools/tree/master/cmd/staticcheck) | 7k | 433 | 2026-12-17T00:14:54Z |  staticcheck is `go vet` on steroids, applying a ton of static analysis checks you might be used to from tools like ReSharper for C#. |
 | [mgechev/revive](https://github.com/mgechev/revive) | 6k | 336 | 2026-12-15T21:53:59Z | – ~6x faster, stricter, configurable, extensible, and beautiful drop-in replacement for `golint`. |
 | [kisielk/errcheck](https://github.com/kisielk/errcheck) | 3k | 157 | 2026-12-14T19:31:21Z |  Errcheck is a program for checking for unchecked errors in Go programs. |
 | [go-critic/go-critic](https://github.com/go-critic/go-critic) | 2k | 150 | 2026-12-14T19:31:28Z |  source code linter that brings checks that are currently not implemented in other linters. |
 | [jfeliu007/goplantuml](https://github.com/jfeliu007/goplantuml) | 2k | 176 | 2026-12-07T07:53:16Z |  Library and CLI that generates text plantump class diagram containing information about structures and interfaces with the relationship among them. |
-| [daveshanley/vacuum](https://github.com/daveshanley/vacuum) | 1k | 99 | 2026-12-14T13:02:05Z |  An ultra-super-fast, lightweight OpenAPI linter and quality checking tool. |
+| [daveshanley/vacuum](https://github.com/daveshanley/vacuum) | 1k | 100 | 2026-12-17T01:07:14Z |  An ultra-super-fast, lightweight OpenAPI linter and quality checking tool. |
 | [segmentio/golines](https://github.com/segmentio/golines) | 1k | 79 | 2026-12-15T14:02:09Z |  Formatter that automatically shortens long lines in Go code. |
 | [roblaszczak/go-cleanarch](https://github.com/roblaszczak/go-cleanarch) | 987 | 49 | 2026-12-09T12:41:43Z |  go-cleanarch was created to validate Clean Architecture rules, like a The Dependency Rule and interaction between packages in your Go projects. |
 | [z7zmey/php-parser](https://github.com/z7zmey/php-parser) | 957 | 63 | 2026-11-19T20:42:06Z |  A Parser for PHP written in Go. |
@@ -28,7 +28,7 @@ Source code analysis tools, also known as Static Application Security Testing (S
 | [mibk/dupl](https://github.com/mibk/dupl) | 374 | 27 | 2026-12-13T11:52:17Z |  Tool for code clone detection. |
 | [augmentable-dev/tickgit](https://github.com/augmentable-dev/tickgit) | 324 | 18 | 2026-11-19T21:34:00Z |  CLI and go package for surfacing code comment TODOs (in any language) and applying a `git blame`to identify the author. |
 | [shurcooL/gostatus](https://github.com/shurcooL/gostatus) | 246 | 9 | 2026-09-25T00:56:00Z |  Command line tool, shows the status of repositories that contain Go packages. |
-| [ast-metrics/ast-metrics](https://github.com/ast-metrics/ast-metrics) | 183 | 18 | 2026-12-10T01:32:57Z |  Static code analyzer for Go and other languages: complexity, coupling, cohesion and maintainability metrics, with HTML, JSON, Markdown and SARIF reports. |
+| [ast-metrics/ast-metrics](https://github.com/ast-metrics/ast-metrics) | 183 | 17 | 2026-12-16T14:26:27Z |  Static code analyzer for Go and other languages: complexity, coupling, cohesion and maintainability metrics, with HTML, JSON, Markdown and SARIF reports. |
 | [bradleyfalzon/apicompat](https://github.com/bradleyfalzon/apicompat) | 182 | 5 | 2026-04-07T13:59:30Z |  Checks recent changes to a Go project for backwards incompatible changes. |
 | [qiniu/checkstyle](https://github.com/qiniu/checkstyle) | 130 | 17 | 2026-02-23T14:36:51Z |  checkstyle is a style check tool like java checkstyle. This tool inspired by java checkstyle, golint. The style referred to some points in Go Code Review Comments. |
 | [asty-org/asty](https://github.com/asty-org/asty) | 89 | 5 | 2026-11-14T13:54:32Z |  Converts golang AST to JSON and JSON to AST. |
@@ -48,15 +48,15 @@ Source code analysis tools, also known as Static Application Security Testing (S
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 60k | 5k | 2026-12-16T10:04:59Z |  AI-powered code review CLI that reads Git diffs and generates structured review comments with line-level precision via LLM agents. |
-| [stretchr/testify](https://github.com/stretchr/testify) | 26k | 2k | 2026-12-15T22:44:00Z | . |
-| [golangci/golangci-lint](https://github.com/golangci/golangci-lint) | 20k | 2k | 2026-12-16T10:14:46Z | – A fast Go linters runner. It runs linters in parallel, uses caching, supports `yaml` config, has integrations with all major IDE and has dozens of linters included. |
-| [dominikh/go-tools](https://github.com/dominikh/go-tools/tree/master/cmd/staticcheck) | 7k | 434 | 2026-12-15T12:14:11Z |  staticcheck is `go vet` on steroids, applying a ton of static analysis checks you might be used to from tools like ReSharper for C#. |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 60k | 5k | 2026-12-17T03:15:21Z |  AI-powered code review CLI that reads Git diffs and generates structured review comments with line-level precision via LLM agents. |
+| [stretchr/testify](https://github.com/stretchr/testify) | 26k | 2k | 2026-12-17T00:20:18Z | . |
+| [golangci/golangci-lint](https://github.com/golangci/golangci-lint) | 20k | 2k | 2026-12-17T00:00:48Z | – A fast Go linters runner. It runs linters in parallel, uses caching, supports `yaml` config, has integrations with all major IDE and has dozens of linters included. |
+| [dominikh/go-tools](https://github.com/dominikh/go-tools/tree/master/cmd/staticcheck) | 7k | 433 | 2026-12-17T00:14:54Z |  staticcheck is `go vet` on steroids, applying a ton of static analysis checks you might be used to from tools like ReSharper for C#. |
 | [mgechev/revive](https://github.com/mgechev/revive) | 6k | 336 | 2026-12-15T21:53:59Z | – ~6x faster, stricter, configurable, extensible, and beautiful drop-in replacement for `golint`. |
 | [jfeliu007/goplantuml](https://github.com/jfeliu007/goplantuml) | 2k | 176 | 2026-12-07T07:53:16Z |  Library and CLI that generates text plantump class diagram containing information about structures and interfaces with the relationship among them. |
 | [kisielk/errcheck](https://github.com/kisielk/errcheck) | 3k | 157 | 2026-12-14T19:31:21Z |  Errcheck is a program for checking for unchecked errors in Go programs. |
 | [go-critic/go-critic](https://github.com/go-critic/go-critic) | 2k | 150 | 2026-12-14T19:31:28Z |  source code linter that brings checks that are currently not implemented in other linters. |
-| [daveshanley/vacuum](https://github.com/daveshanley/vacuum) | 1k | 99 | 2026-12-14T13:02:05Z |  An ultra-super-fast, lightweight OpenAPI linter and quality checking tool. |
+| [daveshanley/vacuum](https://github.com/daveshanley/vacuum) | 1k | 100 | 2026-12-17T01:07:14Z |  An ultra-super-fast, lightweight OpenAPI linter and quality checking tool. |
 | [segmentio/golines](https://github.com/segmentio/golines) | 1k | 79 | 2026-12-15T14:02:09Z |  Formatter that automatically shortens long lines in Go code. |
 | [yuroyoro/goast-viewer](https://github.com/yuroyoro/goast-viewer) | 789 | 66 | 2026-11-19T19:16:43Z |  Web based Golang AST visualizer. |
 | [z7zmey/php-parser](https://github.com/z7zmey/php-parser) | 957 | 63 | 2026-11-19T20:42:06Z |  A Parser for PHP written in Go. |
@@ -69,7 +69,7 @@ Source code analysis tools, also known as Static Application Security Testing (S
 | [mdempsky/unconvert](https://github.com/mdempsky/unconvert) | 391 | 28 | 2026-12-06T03:15:45Z |  Remove unnecessary type conversions from Go source. |
 | [mibk/dupl](https://github.com/mibk/dupl) | 374 | 27 | 2026-12-13T11:52:17Z |  Tool for code clone detection. |
 | [augmentable-dev/tickgit](https://github.com/augmentable-dev/tickgit) | 324 | 18 | 2026-11-19T21:34:00Z |  CLI and go package for surfacing code comment TODOs (in any language) and applying a `git blame`to identify the author. |
-| [ast-metrics/ast-metrics](https://github.com/ast-metrics/ast-metrics) | 183 | 18 | 2026-12-10T01:32:57Z |  Static code analyzer for Go and other languages: complexity, coupling, cohesion and maintainability metrics, with HTML, JSON, Markdown and SARIF reports. |
+| [ast-metrics/ast-metrics](https://github.com/ast-metrics/ast-metrics) | 183 | 17 | 2026-12-16T14:26:27Z |  Static code analyzer for Go and other languages: complexity, coupling, cohesion and maintainability metrics, with HTML, JSON, Markdown and SARIF reports. |
 | [qiniu/checkstyle](https://github.com/qiniu/checkstyle) | 130 | 17 | 2026-02-23T14:36:51Z |  checkstyle is a style check tool like java checkstyle. This tool inspired by java checkstyle, golint. The style referred to some points in Go Code Review Comments. |
 | [Checkmarx/chainjacking](https://github.com/Checkmarx/chainjacking) | 65 | 15 | 2026-11-21T00:20:21Z |  Find which of your Go lang direct GitHub dependencies is susceptible to ChainJacking attack. |
 | [mccoyst/validate](https://github.com/mccoyst/validate) | 62 | 14 | 2025-02-27T22:04:43Z |  Automatically validates struct fields with tags. |
@@ -90,19 +90,19 @@ Source code analysis tools, also known as Static Application Security Testing (S
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [golangci/golangci-lint](https://github.com/golangci/golangci-lint) | 20k | 2k | 2026-12-16T10:14:46Z | – A fast Go linters runner. It runs linters in parallel, uses caching, supports `yaml` config, has integrations with all major IDE and has dozens of linters included. |
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 60k | 5k | 2026-12-16T10:04:59Z |  AI-powered code review CLI that reads Git diffs and generates structured review comments with line-level precision via LLM agents. |
-| [stretchr/testify](https://github.com/stretchr/testify) | 26k | 2k | 2026-12-15T22:44:00Z | . |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 60k | 5k | 2026-12-17T03:15:21Z |  AI-powered code review CLI that reads Git diffs and generates structured review comments with line-level precision via LLM agents. |
+| [daveshanley/vacuum](https://github.com/daveshanley/vacuum) | 1k | 100 | 2026-12-17T01:07:14Z |  An ultra-super-fast, lightweight OpenAPI linter and quality checking tool. |
+| [stretchr/testify](https://github.com/stretchr/testify) | 26k | 2k | 2026-12-17T00:20:18Z | . |
+| [dominikh/go-tools](https://github.com/dominikh/go-tools/tree/master/cmd/staticcheck) | 7k | 433 | 2026-12-17T00:14:54Z |  staticcheck is `go vet` on steroids, applying a ton of static analysis checks you might be used to from tools like ReSharper for C#. |
+| [golangci/golangci-lint](https://github.com/golangci/golangci-lint) | 20k | 2k | 2026-12-17T00:00:48Z | – A fast Go linters runner. It runs linters in parallel, uses caching, supports `yaml` config, has integrations with all major IDE and has dozens of linters included. |
+| [ast-metrics/ast-metrics](https://github.com/ast-metrics/ast-metrics) | 183 | 17 | 2026-12-16T14:26:27Z |  Static code analyzer for Go and other languages: complexity, coupling, cohesion and maintainability metrics, with HTML, JSON, Markdown and SARIF reports. |
 | [mgechev/revive](https://github.com/mgechev/revive) | 6k | 336 | 2026-12-15T21:53:59Z | – ~6x faster, stricter, configurable, extensible, and beautiful drop-in replacement for `golint`. |
 | [segmentio/golines](https://github.com/segmentio/golines) | 1k | 79 | 2026-12-15T14:02:09Z |  Formatter that automatically shortens long lines in Go code. |
-| [dominikh/go-tools](https://github.com/dominikh/go-tools/tree/master/cmd/staticcheck) | 7k | 434 | 2026-12-15T12:14:11Z |  staticcheck is `go vet` on steroids, applying a ton of static analysis checks you might be used to from tools like ReSharper for C#. |
 | [abemedia/gocondense](https://github.com/abemedia/gocondense) | 64 | 42 | 2026-12-15T06:06:48Z |  A gofmt-compatible formatter that condenses multi-line constructs onto single lines where they fit. |
 | [go-critic/go-critic](https://github.com/go-critic/go-critic) | 2k | 150 | 2026-12-14T19:31:28Z |  source code linter that brings checks that are currently not implemented in other linters. |
 | [kisielk/errcheck](https://github.com/kisielk/errcheck) | 3k | 157 | 2026-12-14T19:31:21Z |  Errcheck is a program for checking for unchecked errors in Go programs. |
-| [daveshanley/vacuum](https://github.com/daveshanley/vacuum) | 1k | 99 | 2026-12-14T13:02:05Z |  An ultra-super-fast, lightweight OpenAPI linter and quality checking tool. |
 | [arxeiss/deadmono](https://github.com/arxeiss/deadmono) | 3 | 0 | 2026-12-13T11:52:23Z |  Wrapper around deadcode for detection of dead code in Go monorepo. |
 | [mibk/dupl](https://github.com/mibk/dupl) | 374 | 27 | 2026-12-13T11:52:17Z |  Tool for code clone detection. |
-| [ast-metrics/ast-metrics](https://github.com/ast-metrics/ast-metrics) | 183 | 18 | 2026-12-10T01:32:57Z |  Static code analyzer for Go and other languages: complexity, coupling, cohesion and maintainability metrics, with HTML, JSON, Markdown and SARIF reports. |
 | [roblaszczak/go-cleanarch](https://github.com/roblaszczak/go-cleanarch) | 987 | 49 | 2026-12-09T12:41:43Z |  go-cleanarch was created to validate Clean Architecture rules, like a The Dependency Rule and interaction between packages in your Go projects. |
 | [sqs/goreturns](https://github.com/sqs/goreturns) | 538 | 53 | 2026-12-09T10:30:15Z |  Adds zero-value return statements to match the func return types. |
 | [jfeliu007/goplantuml](https://github.com/jfeliu007/goplantuml) | 2k | 176 | 2026-12-07T07:53:16Z |  Library and CLI that generates text plantump class diagram containing information about structures and interfaces with the relationship among them. |

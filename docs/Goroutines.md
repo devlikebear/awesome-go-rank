@@ -7,17 +7,17 @@ Tools for managing and working with Goroutines.
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
 | [panjf2000/ants](https://github.com/panjf2000/ants) | 15k | 1k | 2026-12-16T10:25:46Z |  A high-performance and low-cost goroutine pool in Go. |
-| [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 367 | 2026-12-10T11:59:25Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
+| [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 368 | 2026-12-16T19:13:44Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
 | [Jeffail/tunny](https://github.com/Jeffail/tunny) | 4k | 305 | 2026-12-16T07:45:26Z |  Goroutine pool for golang. |
 | [benmanns/goworker](https://github.com/benmanns/goworker) | 3k | 240 | 2026-12-06T03:20:41Z |  goworker is a Go-based background worker. |
 | [alitto/pond](https://github.com/alitto/pond) | 2k | 95 | 2026-12-12T22:31:59Z |  Minimalistic and High-performance goroutine worker pool written in Go. |
-| [destel/rill](https://github.com/destel/rill) | 2k | 35 | 2026-12-15T13:30:18Z |  Go toolkit for clean, composable, channel-based concurrency. |
-| [gammazero/workerpool](https://github.com/gammazero/workerpool) | 1k | 152 | 2026-12-06T03:15:40Z |  Goroutine pool that limits the concurrency of task execution, not the number of tasks queued. |
+| [destel/rill](https://github.com/destel/rill) | 2k | 35 | 2026-12-16T22:18:24Z |  Go toolkit for clean, composable, channel-based concurrency. |
+| [gammazero/workerpool](https://github.com/gammazero/workerpool) | 1k | 151 | 2026-12-06T03:15:40Z |  Goroutine pool that limits the concurrency of task execution, not the number of tasks queued. |
 | [ivpusic/grpool](https://github.com/ivpusic/grpool) | 732 | 99 | 2026-12-11T13:02:02Z |  Lightweight Goroutine pool. |
 | [go-playground/pool](https://github.com/go-playground/pool) | 719 | 63 | 2026-12-14T12:09:23Z |  Limited consumer goroutine or unlimited goroutine pool for easier goroutine handling and cancellation. |
 | [xxjwxc/gowp](https://github.com/xxjwxc/gowp) | 515 | 66 | 2026-11-25T02:15:15Z |  gowp is concurrency limiting goroutine pool. |
 | [carlmjohnson/flowmatic](https://github.com/carlmjohnson/flowmatic) | 407 | 9 | 2026-12-04T22:26:55Z |  Structured concurrency made easy. |
-| [Yiming1997/agilePool](https://github.com/Yiming1997/agilePool) | 330 | 51 | 2026-12-13T06:59:41Z |  Goroutine pool with adaptive worker scaling, bounded concurrency, and overflow task buffering. |
+| [Yiming1997/agilePool](https://github.com/Yiming1997/agilePool) | 331 | 52 | 2026-12-16T11:47:14Z |  Goroutine pool with adaptive worker scaling, bounded concurrency, and overflow task buffering. |
 | [reugn/async](https://github.com/reugn/async) | 316 | 15 | 2026-12-09T03:22:45Z |  An alternative sync library for Go (Future, Promise, Locks). |
 | [vladopajic/go-actor](https://github.com/vladopajic/go-actor) | 315 | 19 | 2026-12-09T23:44:15Z |  A tiny library for writing concurrent programs using actor model. |
 | [timandy/routine](https://github.com/timandy/routine) | 292 | 30 | 2026-11-14T13:54:34Z |  `routine` is a `ThreadLocal` for go library. It encapsulates and provides some easy-to-use, non-competitive, high-performance `goroutine` context access interfaces, which can help you access coroutine context information more gracefully. |
@@ -35,7 +35,7 @@ Tools for managing and working with Goroutines.
 | [kamilsk/semaphore](https://github.com/kamilsk/semaphore) | 102 | 10 | 2026-11-09T10:36:21Z |  Semaphore pattern implementation with timeout of lock/unlock operations based on channel and context. |
 | [vardius/worker-pool](https://github.com/vardius/worker-pool) | 93 | 13 | 2026-10-24T22:40:38Z |  goworker is a Go simple async worker pool. |
 | [Sherifabdlnaby/gpool](https://github.com/Sherifabdlnaby/gpool) | 90 | 5 | 2026-12-06T07:40:35Z |  manages a resizeable pool of context-aware goroutines to bound concurrency. |
-| [hamed-yousefi/gowl](https://github.com/hamed-yousefi/gowl) | 76 | 10 | 2026-11-15T10:59:28Z |  Gowl is a process management and process monitoring tool at once. An infinite worker pool gives you the ability to control the pool and processes and monitor their status. |
+| [hamed-yousefi/gowl](https://github.com/hamed-yousefi/gowl) | 77 | 10 | 2026-12-16T11:39:49Z |  Gowl is a process management and process monitoring tool at once. An infinite worker pool gives you the ability to control the pool and processes and monitor their status. |
 | [zenthangplus/goccm](https://github.com/zenthangplus/goccm) | 73 | 13 | 2026-11-27T11:42:00Z |  Go Concurrency Manager package limits the number of goroutines that allowed to run concurrently. |
 | [arunsworld/nursery](https://github.com/arunsworld/nursery) | 71 | 5 | 2026-07-02T04:16:37Z |  Structured concurrency in Go. |
 | [x-mod/routine](https://github.com/x-mod/routine) | 62 | 8 | 2026-12-10T06:43:11Z |  go routine control with context, support: Main, Go, Pool and some useful Executors. |
@@ -45,8 +45,8 @@ Tools for managing and working with Goroutines.
 | [rafaeljesus/parallel-fn](https://github.com/rafaeljesus/parallel-fn) | 37 | 2 | 2026-09-24T09:49:00Z |  Run functions in parallel. |
 | [subchen/go-trylock](https://github.com/subchen/go-trylock) | 35 | 9 | 2026-10-02T15:14:57Z |  TryLock support on read-write lock for Golang. |
 | [ddelizia/channelify](https://github.com/ddelizia/channelify) | 34 | 3 | 2026-09-20T07:25:57Z |  Transform your function to return channels for easy and powerful parallel processing. |
+| [ssgreg/stl](https://github.com/ssgreg/stl) | 31 | 6 | 2026-12-16T13:19:49Z |  Software transactional locks based on Software Transactional Memory (STM) concurrency control mechanism. |
 | [hexdigest/execpool](https://github.com/hexdigest/execpool) | 30 | 2 | 2026-10-25T02:23:30Z |  A pool built around exec.Cmd that spins up a given number of processes in advance and attaches stdin and stdout to them when needed. Very similar to FastCGI or Apache Prefork MPM but works for any command. |
-| [ssgreg/stl](https://github.com/ssgreg/stl) | 30 | 6 | 2026-07-28T13:32:44Z |  Software transactional locks based on Software Transactional Memory (STM) concurrency control mechanism. |
 | [ognick/goscade](https://github.com/ognick/goscade) | 23 | 1 | 2026-11-20T16:45:37Z |  Minimalistic lifecycle orchestrator for Go components with dependency graphs, startup sequencing, readiness coordination, and graceful shutdown. |
 | [kamilsk/breaker](https://github.com/kamilsk/breaker) | 21 | 1 | 2026-05-13T23:08:04Z |  Flexible mechanism to make execution flow interruptible. |
 | [vivek-ng/concurrency-limiter](https://github.com/vivek-ng/concurrency-limiter) | 18 | 5 | 2026-09-17T17:50:21Z |  Concurrency limiter with support for timeouts, dynamic priority and context cancellation of goroutines. |
@@ -66,16 +66,16 @@ Tools for managing and working with Goroutines.
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
 | [panjf2000/ants](https://github.com/panjf2000/ants) | 15k | 1k | 2026-12-16T10:25:46Z |  A high-performance and low-cost goroutine pool in Go. |
-| [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 367 | 2026-12-10T11:59:25Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
+| [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 368 | 2026-12-16T19:13:44Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
 | [Jeffail/tunny](https://github.com/Jeffail/tunny) | 4k | 305 | 2026-12-16T07:45:26Z |  Goroutine pool for golang. |
 | [benmanns/goworker](https://github.com/benmanns/goworker) | 3k | 240 | 2026-12-06T03:20:41Z |  goworker is a Go-based background worker. |
-| [gammazero/workerpool](https://github.com/gammazero/workerpool) | 1k | 152 | 2026-12-06T03:15:40Z |  Goroutine pool that limits the concurrency of task execution, not the number of tasks queued. |
+| [gammazero/workerpool](https://github.com/gammazero/workerpool) | 1k | 151 | 2026-12-06T03:15:40Z |  Goroutine pool that limits the concurrency of task execution, not the number of tasks queued. |
 | [ivpusic/grpool](https://github.com/ivpusic/grpool) | 732 | 99 | 2026-12-11T13:02:02Z |  Lightweight Goroutine pool. |
 | [alitto/pond](https://github.com/alitto/pond) | 2k | 95 | 2026-12-12T22:31:59Z |  Minimalistic and High-performance goroutine worker pool written in Go. |
 | [xxjwxc/gowp](https://github.com/xxjwxc/gowp) | 515 | 66 | 2026-11-25T02:15:15Z |  gowp is concurrency limiting goroutine pool. |
 | [go-playground/pool](https://github.com/go-playground/pool) | 719 | 63 | 2026-12-14T12:09:23Z |  Limited consumer goroutine or unlimited goroutine pool for easier goroutine handling and cancellation. |
-| [Yiming1997/agilePool](https://github.com/Yiming1997/agilePool) | 330 | 51 | 2026-12-13T06:59:41Z |  Goroutine pool with adaptive worker scaling, bounded concurrency, and overflow task buffering. |
-| [destel/rill](https://github.com/destel/rill) | 2k | 35 | 2026-12-15T13:30:18Z |  Go toolkit for clean, composable, channel-based concurrency. |
+| [Yiming1997/agilePool](https://github.com/Yiming1997/agilePool) | 331 | 52 | 2026-12-16T11:47:14Z |  Goroutine pool with adaptive worker scaling, bounded concurrency, and overflow task buffering. |
+| [destel/rill](https://github.com/destel/rill) | 2k | 35 | 2026-12-16T22:18:24Z |  Go toolkit for clean, composable, channel-based concurrency. |
 | [timandy/routine](https://github.com/timandy/routine) | 292 | 30 | 2026-11-14T13:54:34Z |  `routine` is a `ThreadLocal` for go library. It encapsulates and provides some easy-to-use, non-competitive, high-performance `goroutine` context access interfaces, which can help you access coroutine context information more gracefully. |
 | [kamildrazkiewicz/go-flow](https://github.com/kamildrazkiewicz/go-flow) | 221 | 27 | 2026-06-15T06:07:08Z |  Control goroutines execution order. |
 | [marusama/cyclicbarrier](https://github.com/marusama/cyclicbarrier) | 158 | 19 | 2026-05-23T10:49:11Z |  CyclicBarrier for golang. |
@@ -90,27 +90,27 @@ Tools for managing and working with Goroutines.
 | [zenthangplus/goccm](https://github.com/zenthangplus/goccm) | 73 | 13 | 2026-11-27T11:42:00Z |  Go Concurrency Manager package limits the number of goroutines that allowed to run concurrently. |
 | [AaronJan/Hunch](https://github.com/AaronJan/Hunch) | 104 | 12 | 2026-11-05T01:18:12Z |  Hunch provides functions like: `All`, `First`, `Retry`, `Waterfall` etc., that makes asynchronous flow control more intuitive. |
 | [neilotoole/errgroup](https://github.com/neilotoole/errgroup) | 163 | 11 | 2026-11-05T01:19:12Z |  Drop-in alternative to `sync/errgroup`, limited to a pool of N worker goroutines. |
-| [hamed-yousefi/gowl](https://github.com/hamed-yousefi/gowl) | 76 | 10 | 2026-11-15T10:59:28Z |  Gowl is a process management and process monitoring tool at once. An infinite worker pool gives you the ability to control the pool and processes and monitor their status. |
+| [hamed-yousefi/gowl](https://github.com/hamed-yousefi/gowl) | 77 | 10 | 2026-12-16T11:39:49Z |  Gowl is a process management and process monitoring tool at once. An infinite worker pool gives you the ability to control the pool and processes and monitor their status. |
 | [kamilsk/semaphore](https://github.com/kamilsk/semaphore) | 102 | 10 | 2026-11-09T10:36:21Z |  Semaphore pattern implementation with timeout of lock/unlock operations based on channel and context. |
 | [subchen/go-trylock](https://github.com/subchen/go-trylock) | 35 | 9 | 2026-10-02T15:14:57Z |  TryLock support on read-write lock for Golang. |
 | [carlmjohnson/flowmatic](https://github.com/carlmjohnson/flowmatic) | 407 | 9 | 2026-12-04T22:26:55Z |  Structured concurrency made easy. |
 | [marusama/semaphore](https://github.com/marusama/semaphore) | 178 | 9 | 2026-05-07T13:50:26Z |  Fast resizable semaphore implementation based on CAS (faster than channel-based semaphore implementations). |
 | [x-mod/routine](https://github.com/x-mod/routine) | 62 | 8 | 2026-12-10T06:43:11Z |  go routine control with context, support: Main, Go, Pool and some useful Executors. |
-| [ssgreg/stl](https://github.com/ssgreg/stl) | 30 | 6 | 2026-07-28T13:32:44Z |  Software transactional locks based on Software Transactional Memory (STM) concurrency control mechanism. |
+| [ssgreg/stl](https://github.com/ssgreg/stl) | 31 | 6 | 2026-12-16T13:19:49Z |  Software transactional locks based on Software Transactional Memory (STM) concurrency control mechanism. |
 | [dirkaholic/kyoo](https://github.com/dirkaholic/kyoo) | 50 | 5 | 2026-08-30T20:23:06Z |  Provides an unlimited job queue and concurrent worker pools. |
+| [loveleshsharma/gohive](https://github.com/loveleshsharma/gohive) | 54 | 5 | 2026-05-13T23:08:55Z |  A highly performant and easy to use Goroutine pool for Go. |
+| [vivek-ng/concurrency-limiter](https://github.com/vivek-ng/concurrency-limiter) | 18 | 5 | 2026-09-17T17:50:21Z |  Concurrency limiter with support for timeouts, dynamic priority and context cancellation of goroutines. |
 | [arunsworld/nursery](https://github.com/arunsworld/nursery) | 71 | 5 | 2026-07-02T04:16:37Z |  Structured concurrency in Go. |
 | [Sherifabdlnaby/gpool](https://github.com/Sherifabdlnaby/gpool) | 90 | 5 | 2026-12-06T07:40:35Z |  manages a resizeable pool of context-aware goroutines to bound concurrency. |
-| [vivek-ng/concurrency-limiter](https://github.com/vivek-ng/concurrency-limiter) | 18 | 5 | 2026-09-17T17:50:21Z |  Concurrency limiter with support for timeouts, dynamic priority and context cancellation of goroutines. |
-| [loveleshsharma/gohive](https://github.com/loveleshsharma/gohive) | 54 | 5 | 2026-05-13T23:08:55Z |  A highly performant and easy to use Goroutine pool for Go. |
 | [pieterclaerhout/go-waitgroup](https://github.com/pieterclaerhout/go-waitgroup) | 48 | 4 | 2026-12-12T06:58:02Z |  Like `sync.WaitGroup` with error handling and concurrency control. |
 | [jizhuozhi/go-future](https://github.com/jizhuozhi/go-future) | 107 | 4 | 2026-11-17T04:21:31Z |  A Future/Promise library with generic combinators and a DAG execution engine. |
-| [ddelizia/channelify](https://github.com/ddelizia/channelify) | 34 | 3 | 2026-09-20T07:25:57Z |  Transform your function to return channels for easy and powerful parallel processing. |
 | [duanckham/hands](https://github.com/duanckham/hands) | 10 | 3 | 2025-08-26T05:37:56Z |  A process controller used to control the execution and return strategies of multiple goroutines. |
-| [yaitoo/async](https://github.com/yaitoo/async) | 17 | 2 | 2026-07-24T13:12:51Z |  An asynchronous task package with async/await style for Go. |
-| [rafaeljesus/parallel-fn](https://github.com/rafaeljesus/parallel-fn) | 37 | 2 | 2026-09-24T09:49:00Z |  Run functions in parallel. |
+| [ddelizia/channelify](https://github.com/ddelizia/channelify) | 34 | 3 | 2026-09-20T07:25:57Z |  Transform your function to return channels for easy and powerful parallel processing. |
+| [hexdigest/execpool](https://github.com/hexdigest/execpool) | 30 | 2 | 2026-10-25T02:23:30Z |  A pool built around exec.Cmd that spins up a given number of processes in advance and attaches stdin and stdout to them when needed. Very similar to FastCGI or Apache Prefork MPM but works for any command. |
 | [ITcathyh/conexec](https://github.com/ITcathyh/conexec) | 18 | 2 | 2026-07-06T08:29:41Z |  A concurrent toolkit to help execute funcs concurrently in an efficient and safe way. It supports specifying the overall timeout to avoid blocking and uses goroutine pool to improve efficiency. |
 | [nikhilsaraf/go-tools](https://github.com/nikhilsaraf/go-tools) | 18 | 2 | 2026-11-08T18:09:45Z |  Manage a pool of goroutines using this lightweight library with a simple API. |
-| [hexdigest/execpool](https://github.com/hexdigest/execpool) | 30 | 2 | 2026-10-25T02:23:30Z |  A pool built around exec.Cmd that spins up a given number of processes in advance and attaches stdin and stdout to them when needed. Very similar to FastCGI or Apache Prefork MPM but works for any command. |
+| [yaitoo/async](https://github.com/yaitoo/async) | 17 | 2 | 2026-07-24T13:12:51Z |  An asynchronous task package with async/await style for Go. |
+| [rafaeljesus/parallel-fn](https://github.com/rafaeljesus/parallel-fn) | 37 | 2 | 2026-09-24T09:49:00Z |  Run functions in parallel. |
 | [kamilsk/breaker](https://github.com/kamilsk/breaker) | 21 | 1 | 2026-05-13T23:08:04Z |  Flexible mechanism to make execution flow interruptible. |
 | [ognick/goscade](https://github.com/ognick/goscade) | 23 | 1 | 2026-11-20T16:45:37Z |  Minimalistic lifecycle orchestrator for Go components with dependency graphs, startup sequencing, readiness coordination, and graceful shutdown. |
 | [kyuff/anchor](https://github.com/kyuff/anchor) | 6 | 1 | 2026-10-08T06:04:50Z |  Library to manage component lifecycle in microservice architectures. |
@@ -124,29 +124,30 @@ Tools for managing and working with Goroutines.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [destel/rill](https://github.com/destel/rill) | 2k | 35 | 2026-12-16T22:18:24Z |  Go toolkit for clean, composable, channel-based concurrency. |
+| [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 368 | 2026-12-16T19:13:44Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
+| [ssgreg/stl](https://github.com/ssgreg/stl) | 31 | 6 | 2026-12-16T13:19:49Z |  Software transactional locks based on Software Transactional Memory (STM) concurrency control mechanism. |
+| [Yiming1997/agilePool](https://github.com/Yiming1997/agilePool) | 331 | 52 | 2026-12-16T11:47:14Z |  Goroutine pool with adaptive worker scaling, bounded concurrency, and overflow task buffering. |
+| [hamed-yousefi/gowl](https://github.com/hamed-yousefi/gowl) | 77 | 10 | 2026-12-16T11:39:49Z |  Gowl is a process management and process monitoring tool at once. An infinite worker pool gives you the ability to control the pool and processes and monitor their status. |
 | [panjf2000/ants](https://github.com/panjf2000/ants) | 15k | 1k | 2026-12-16T10:25:46Z |  A high-performance and low-cost goroutine pool in Go. |
 | [Jeffail/tunny](https://github.com/Jeffail/tunny) | 4k | 305 | 2026-12-16T07:45:26Z |  Goroutine pool for golang. |
-| [destel/rill](https://github.com/destel/rill) | 2k | 35 | 2026-12-15T13:30:18Z |  Go toolkit for clean, composable, channel-based concurrency. |
 | [go-playground/pool](https://github.com/go-playground/pool) | 719 | 63 | 2026-12-14T12:09:23Z |  Limited consumer goroutine or unlimited goroutine pool for easier goroutine handling and cancellation. |
-| [Yiming1997/agilePool](https://github.com/Yiming1997/agilePool) | 330 | 51 | 2026-12-13T06:59:41Z |  Goroutine pool with adaptive worker scaling, bounded concurrency, and overflow task buffering. |
 | [alitto/pond](https://github.com/alitto/pond) | 2k | 95 | 2026-12-12T22:31:59Z |  Minimalistic and High-performance goroutine worker pool written in Go. |
 | [pieterclaerhout/go-waitgroup](https://github.com/pieterclaerhout/go-waitgroup) | 48 | 4 | 2026-12-12T06:58:02Z |  Like `sync.WaitGroup` with error handling and concurrency control. |
 | [ivpusic/grpool](https://github.com/ivpusic/grpool) | 732 | 99 | 2026-12-11T13:02:02Z |  Lightweight Goroutine pool. |
-| [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 367 | 2026-12-10T11:59:25Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
 | [x-mod/routine](https://github.com/x-mod/routine) | 62 | 8 | 2026-12-10T06:43:11Z |  go routine control with context, support: Main, Go, Pool and some useful Executors. |
 | [vladopajic/go-actor](https://github.com/vladopajic/go-actor) | 315 | 19 | 2026-12-09T23:44:15Z |  A tiny library for writing concurrent programs using actor model. |
 | [reugn/async](https://github.com/reugn/async) | 316 | 15 | 2026-12-09T03:22:45Z |  An alternative sync library for Go (Future, Promise, Locks). |
 | [borderstech/artifex](https://github.com/borderstech/artifex) | 215 | 15 | 2026-12-06T07:46:06Z |  Simple in-memory job queue for Golang using worker-based dispatching. |
 | [Sherifabdlnaby/gpool](https://github.com/Sherifabdlnaby/gpool) | 90 | 5 | 2026-12-06T07:40:35Z |  manages a resizeable pool of context-aware goroutines to bound concurrency. |
 | [benmanns/goworker](https://github.com/benmanns/goworker) | 3k | 240 | 2026-12-06T03:20:41Z |  goworker is a Go-based background worker. |
-| [gammazero/workerpool](https://github.com/gammazero/workerpool) | 1k | 152 | 2026-12-06T03:15:40Z |  Goroutine pool that limits the concurrency of task execution, not the number of tasks queued. |
+| [gammazero/workerpool](https://github.com/gammazero/workerpool) | 1k | 151 | 2026-12-06T03:15:40Z |  Goroutine pool that limits the concurrency of task execution, not the number of tasks queued. |
 | [carlmjohnson/flowmatic](https://github.com/carlmjohnson/flowmatic) | 407 | 9 | 2026-12-04T22:26:55Z |  Structured concurrency made easy. |
 | [vardius/gollback](https://github.com/vardius/gollback) | 123 | 13 | 2026-12-04T09:34:40Z |  asynchronous simple function utilities, for managing execution of closures and callbacks. |
 | [zenthangplus/goccm](https://github.com/zenthangplus/goccm) | 73 | 13 | 2026-11-27T11:42:00Z |  Go Concurrency Manager package limits the number of goroutines that allowed to run concurrently. |
 | [xxjwxc/gowp](https://github.com/xxjwxc/gowp) | 515 | 66 | 2026-11-25T02:15:15Z |  gowp is concurrency limiting goroutine pool. |
 | [ognick/goscade](https://github.com/ognick/goscade) | 23 | 1 | 2026-11-20T16:45:37Z |  Minimalistic lifecycle orchestrator for Go components with dependency graphs, startup sequencing, readiness coordination, and graceful shutdown. |
 | [jizhuozhi/go-future](https://github.com/jizhuozhi/go-future) | 107 | 4 | 2026-11-17T04:21:31Z |  A Future/Promise library with generic combinators and a DAG execution engine. |
-| [hamed-yousefi/gowl](https://github.com/hamed-yousefi/gowl) | 76 | 10 | 2026-11-15T10:59:28Z |  Gowl is a process management and process monitoring tool at once. An infinite worker pool gives you the ability to control the pool and processes and monitor their status. |
 | [timandy/routine](https://github.com/timandy/routine) | 292 | 30 | 2026-11-14T13:54:34Z |  `routine` is a `ThreadLocal` for go library. It encapsulates and provides some easy-to-use, non-competitive, high-performance `goroutine` context access interfaces, which can help you access coroutine context information more gracefully. |
 | [kamilsk/semaphore](https://github.com/kamilsk/semaphore) | 102 | 10 | 2026-11-09T10:36:21Z |  Semaphore pattern implementation with timeout of lock/unlock operations based on channel and context. |
 | [nikhilsaraf/go-tools](https://github.com/nikhilsaraf/go-tools) | 18 | 2 | 2026-11-08T18:09:45Z |  Manage a pool of goroutines using this lightweight library with a simple API. |
@@ -164,7 +165,6 @@ Tools for managing and working with Goroutines.
 | [ddelizia/channelify](https://github.com/ddelizia/channelify) | 34 | 3 | 2026-09-20T07:25:57Z |  Transform your function to return channels for easy and powerful parallel processing. |
 | [vivek-ng/concurrency-limiter](https://github.com/vivek-ng/concurrency-limiter) | 18 | 5 | 2026-09-17T17:50:21Z |  Concurrency limiter with support for timeouts, dynamic priority and context cancellation of goroutines. |
 | [dirkaholic/kyoo](https://github.com/dirkaholic/kyoo) | 50 | 5 | 2026-08-30T20:23:06Z |  Provides an unlimited job queue and concurrent worker pools. |
-| [ssgreg/stl](https://github.com/ssgreg/stl) | 30 | 6 | 2026-07-28T13:32:44Z |  Software transactional locks based on Software Transactional Memory (STM) concurrency control mechanism. |
 | [yaitoo/async](https://github.com/yaitoo/async) | 17 | 2 | 2026-07-24T13:12:51Z |  An asynchronous task package with async/await style for Go. |
 | [nar10z/go-accumulator](https://github.com/nar10z/go-accumulator) | 11 | 0 | 2026-07-06T09:12:13Z |  Solution for accumulation of events and their subsequent processing. |
 | [ITcathyh/conexec](https://github.com/ITcathyh/conexec) | 18 | 2 | 2026-07-06T08:29:41Z |  A concurrent toolkit to help execute funcs concurrently in an efficient and safe way. It supports specifying the overall timeout to avoid blocking and uses goroutine pool to improve efficiency. |
