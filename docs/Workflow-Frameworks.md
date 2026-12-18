@@ -6,7 +6,7 @@ Libraries for creating Workflows.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [dagucloud/dagu](https://github.com/dagucloud/dagu) | 5k | 463 | 2026-12-17T03:25:01Z |  Workflow engine that runs DAGs of commands, containers, and HTTP calls defined in YAML. |
+| [dagucloud/dagu](https://github.com/dagucloud/dagu) | 5k | 467 | 2026-12-18T01:25:23Z |  Workflow engine that runs DAGs of commands, containers, and HTTP calls defined in YAML. |
 | [noneback/go-taskflow](https://github.com/noneback/go-taskflow) | 646 | 32 | 2026-12-10T09:57:34Z |  A taskflow-like General-purpose Task-parallel Programming Framework with integrated visualizer and profiler. |
 | [uber-go/cadence-client](https://github.com/uber-go/cadence-client) | 381 | 158 | 2026-12-11T18:04:36Z |  A framework for authoring workflows and activities running on top of the Cadence orchestration engine made by Uber. |
 | [luno/workflow](https://github.com/luno/workflow) | 264 | 24 | 2026-12-14T12:09:20Z |  A tech stack agnostic Event Driven Workflow framework. |
@@ -20,7 +20,7 @@ Libraries for creating Workflows.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [dagucloud/dagu](https://github.com/dagucloud/dagu) | 5k | 463 | 2026-12-17T03:25:01Z |  Workflow engine that runs DAGs of commands, containers, and HTTP calls defined in YAML. |
+| [dagucloud/dagu](https://github.com/dagucloud/dagu) | 5k | 467 | 2026-12-18T01:25:23Z |  Workflow engine that runs DAGs of commands, containers, and HTTP calls defined in YAML. |
 | [uber-go/cadence-client](https://github.com/uber-go/cadence-client) | 381 | 158 | 2026-12-11T18:04:36Z |  A framework for authoring workflows and activities running on top of the Cadence orchestration engine made by Uber. |
 | [noneback/go-taskflow](https://github.com/noneback/go-taskflow) | 646 | 32 | 2026-12-10T09:57:34Z |  A taskflow-like General-purpose Task-parallel Programming Framework with integrated visualizer and profiler. |
 | [luno/workflow](https://github.com/luno/workflow) | 264 | 24 | 2026-12-14T12:09:20Z |  A tech stack agnostic Event Driven Workflow framework. |
@@ -34,7 +34,7 @@ Libraries for creating Workflows.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [dagucloud/dagu](https://github.com/dagucloud/dagu) | 5k | 463 | 2026-12-17T03:25:01Z |  Workflow engine that runs DAGs of commands, containers, and HTTP calls defined in YAML. |
+| [dagucloud/dagu](https://github.com/dagucloud/dagu) | 5k | 467 | 2026-12-18T01:25:23Z |  Workflow engine that runs DAGs of commands, containers, and HTTP calls defined in YAML. |
 | [luno/workflow](https://github.com/luno/workflow) | 264 | 24 | 2026-12-14T12:09:20Z |  A tech stack agnostic Event Driven Workflow framework. |
 | [uber-go/cadence-client](https://github.com/uber-go/cadence-client) | 381 | 158 | 2026-12-11T18:04:36Z |  A framework for authoring workflows and activities running on top of the Cadence orchestration engine made by Uber. |
 | [noneback/go-taskflow](https://github.com/noneback/go-taskflow) | 646 | 32 | 2026-12-10T09:57:34Z |  A taskflow-like General-purpose Task-parallel Programming Framework with integrated visualizer and profiler. |

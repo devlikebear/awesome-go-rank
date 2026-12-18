@@ -6,69 +6,69 @@ Where to discover new Go libraries.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 128k | 45k | 2026-12-17T03:01:59Z |  Container Cluster Manager from Google. |
-| [moby/moby](https://github.com/moby/moby) | 72k | 19k | 2026-12-17T02:05:47Z |  Collaborative project for the container ecosystem to assemble container-based systems. |
-| [containous/traefik](https://github.com/containous/traefik) | 66k | 6k | 2026-12-17T02:55:55Z |  Reverse proxy and load balancer with support for multiple backends. |
-| [go-gitea/gitea](https://github.com/go-gitea/gitea) | 60k | 8k | 2026-12-17T01:54:59Z |  Fork of Gogs, entirely community driven. |
-| [schollz/croc](https://github.com/schollz/croc) | 41k | 2k | 2026-12-17T03:09:45Z |  Easily and securely send files or folders from one computer to another. |
-| [restic/restic](https://github.com/restic/restic) | 38k | 2k | 2026-12-17T01:26:21Z |  De-duplicating backup program. |
-| [derailed/k9s](https://github.com/derailed/k9s) | 35k | 2k | 2026-12-16T23:27:25Z |  Kubernetes CLI to manage your clusters in style. |
-| [k3s-io/k3s](https://github.com/k3s-io/k3s) | 35k | 3k | 2026-12-17T02:22:01Z |  Lightweight Kubernetes. |
-| [grafana/k6](https://github.com/grafana/k6) | 33k | 2k | 2026-12-17T03:41:39Z |  A modern load testing tool, using Go and JavaScript. |
-| [kubernetes/minikube](https://github.com/kubernetes/minikube) | 32k | 5k | 2026-12-17T02:52:53Z |  Run Kubernetes locally. |
-| [abiosoft/colima](https://github.com/abiosoft/colima) | 32k | 663 | 2026-12-17T02:36:15Z |  Container runtimes on macOS (and Linux) with minimal setup. |
-| [tsenart/vegeta](https://github.com/tsenart/vegeta) | 25k | 1k | 2026-12-17T01:28:18Z |  HTTP load testing tool and library. It's over 9000! |
-| [lima-vm/lima](https://github.com/lima-vm/lima) | 23k | 1k | 2026-12-17T03:20:44Z |  Linux virtual machines with a focus on running containers and local VM workloads. |
-| [rakyll/hey](https://github.com/rakyll/hey) | 21k | 1k | 2026-12-16T23:59:54Z |  Hey is a tiny program that sends some load to a web application. |
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 128k | 45k | 2026-12-18T02:41:18Z |  Container Cluster Manager from Google. |
+| [moby/moby](https://github.com/moby/moby) | 72k | 19k | 2026-12-17T23:18:20Z |  Collaborative project for the container ecosystem to assemble container-based systems. |
+| [containous/traefik](https://github.com/containous/traefik) | 66k | 6k | 2026-12-18T01:51:41Z |  Reverse proxy and load balancer with support for multiple backends. |
+| [go-gitea/gitea](https://github.com/go-gitea/gitea) | 60k | 8k | 2026-12-18T02:51:00Z |  Fork of Gogs, entirely community driven. |
+| [schollz/croc](https://github.com/schollz/croc) | 41k | 2k | 2026-12-18T02:24:36Z |  Easily and securely send files or folders from one computer to another. |
+| [restic/restic](https://github.com/restic/restic) | 38k | 2k | 2026-12-18T02:28:54Z |  De-duplicating backup program. |
+| [derailed/k9s](https://github.com/derailed/k9s) | 35k | 2k | 2026-12-17T21:45:04Z |  Kubernetes CLI to manage your clusters in style. |
+| [k3s-io/k3s](https://github.com/k3s-io/k3s) | 35k | 3k | 2026-12-18T02:13:31Z |  Lightweight Kubernetes. |
+| [grafana/k6](https://github.com/grafana/k6) | 33k | 2k | 2026-12-17T17:50:12Z |  A modern load testing tool, using Go and JavaScript. |
+| [kubernetes/minikube](https://github.com/kubernetes/minikube) | 32k | 5k | 2026-12-18T00:24:37Z |  Run Kubernetes locally. |
+| [abiosoft/colima](https://github.com/abiosoft/colima) | 32k | 662 | 2026-12-18T02:04:20Z |  Container runtimes on macOS (and Linux) with minimal setup. |
+| [tsenart/vegeta](https://github.com/tsenart/vegeta) | 25k | 1k | 2026-12-18T01:36:19Z |  HTTP load testing tool and library. It's over 9000! |
+| [lima-vm/lima](https://github.com/lima-vm/lima) | 23k | 1k | 2026-12-18T00:31:36Z |  Linux virtual machines with a focus on running containers and local VM workloads. |
+| [rakyll/hey](https://github.com/rakyll/hey) | 21k | 1k | 2026-12-17T20:39:10Z |  Hey is a tiny program that sends some load to a web application. |
 | [buger/gor](https://github.com/buger/gor) | 19k | 104 | 2026-12-16T22:27:36Z |  Http traffic replication tool, for replaying traffic from production to stage/dev environments in real-time. |
-| [Netflix/chaosmonkey](https://github.com/Netflix/chaosmonkey) | 17k | 1k | 2026-12-16T22:24:41Z |  A resiliency tool that helps applications tolerate random instance failures. |
-| [mitchellh/packer](https://github.com/mitchellh/packer) | 16k | 3k | 2026-12-16T21:29:53Z |  Packer is a tool for creating identical machine images for multiple platforms from a single source configuration. |
-| [kubernetes-sigs/kind](https://github.com/kubernetes-sigs/kind) | 16k | 2k | 2026-12-17T01:28:02Z |  Kubernetes IN Docker - local clusters for testing Kubernetes. |
-| [juicedata/juicefs](https://github.com/juicedata/juicefs) | 15k | 1k | 2026-12-17T02:11:03Z |  Distributed POSIX file system built on top of Redis and AWS S3. |
-| [ccfos/nightingale](https://github.com/ccfos/nightingale) | 14k | 2k | 2026-12-17T03:24:49Z |  Self-hosted monitoring and alerting platform for metrics, logs, and databases. |
-| [shopify/toxiproxy](https://github.com/shopify/toxiproxy) | 13k | 530 | 2026-12-16T22:02:16Z |  Proxy to simulate network and system conditions for automated tests. |
-| [kubeshark/kubeshark](https://github.com/kubeshark/kubeshark) | 12k | 564 | 2026-12-16T22:10:57Z |  API traffic analyzer for Kubernetes, inspired by Wireshark, purposely built for Kubernetes. |
+| [Netflix/chaosmonkey](https://github.com/Netflix/chaosmonkey) | 17k | 1k | 2026-12-18T00:49:46Z |  A resiliency tool that helps applications tolerate random instance failures. |
+| [mitchellh/packer](https://github.com/mitchellh/packer) | 16k | 3k | 2026-12-17T23:54:44Z |  Packer is a tool for creating identical machine images for multiple platforms from a single source configuration. |
+| [kubernetes-sigs/kind](https://github.com/kubernetes-sigs/kind) | 16k | 2k | 2026-12-17T13:56:38Z |  Kubernetes IN Docker - local clusters for testing Kubernetes. |
+| [juicedata/juicefs](https://github.com/juicedata/juicefs) | 15k | 1k | 2026-12-17T09:36:45Z |  Distributed POSIX file system built on top of Redis and AWS S3. |
+| [ccfos/nightingale](https://github.com/ccfos/nightingale) | 14k | 2k | 2026-12-18T02:17:28Z |  Self-hosted monitoring and alerting platform for metrics, logs, and databases. |
+| [shopify/toxiproxy](https://github.com/shopify/toxiproxy) | 13k | 532 | 2026-12-17T20:29:22Z |  Proxy to simulate network and system conditions for automated tests. |
+| [kubeshark/kubeshark](https://github.com/kubeshark/kubeshark) | 12k | 564 | 2026-12-18T00:25:43Z |  API traffic analyzer for Kubernetes, inspired by Wireshark, purposely built for Kubernetes. |
 | [moovweb/gvm](https://github.com/moovweb/gvm) | 12k | 585 | 2026-12-16T18:46:04Z |  GVM provides an interface to manage Go versions. |
 | [tylertreat/Comcast](https://github.com/tylertreat/Comcast) | 11k | 375 | 2026-12-13T07:26:50Z |  Simulate bad network connections. |
-| [flannel-io/flannel](https://github.com/flannel-io/flannel) | 10k | 3k | 2026-12-15T14:23:03Z |  Flannel is a network fabric for containers, designed for Kubernetes. |
-| [boyter/scc](https://github.com/boyter/scc) | 9k | 374 | 2026-12-16T20:02:09Z |  Sloc Cloc and Code, a very fast accurate code counter with complexity calculations and COCOMO estimates. |
-| [google/ko](https://github.com/google/ko) | 9k | 465 | 2026-12-17T01:13:50Z |  Command line tool for building and deploying Go applications on Kubernetes |
-| [ddosify/ddosify](https://github.com/ddosify/ddosify) | 9k | 382 | 2026-12-17T00:03:26Z |  High-performance load testing tool, written in Golang. |
+| [flannel-io/flannel](https://github.com/flannel-io/flannel) | 10k | 3k | 2026-12-17T20:38:17Z |  Flannel is a network fabric for containers, designed for Kubernetes. |
+| [boyter/scc](https://github.com/boyter/scc) | 9k | 374 | 2026-12-17T20:19:32Z |  Sloc Cloc and Code, a very fast accurate code counter with complexity calculations and COCOMO estimates. |
+| [google/ko](https://github.com/google/ko) | 9k | 465 | 2026-12-18T01:42:05Z |  Command line tool for building and deploying Go applications on Kubernetes |
+| [ddosify/ddosify](https://github.com/ddosify/ddosify) | 9k | 381 | 2026-12-17T00:03:26Z |  High-performance load testing tool, written in Golang. |
 | [kelseyhightower/confd](https://github.com/kelseyhightower/confd) | 8k | 1k | 2026-12-17T02:48:27Z |  Manage local application configuration files using templates and data from etcd or consul. |
-| [garethgeorge/backrest](https://github.com/garethgeorge/backrest) | 8k | 277 | 2026-12-17T01:49:13Z |  Web-based UI and orchestrator for restic backup. |
-| [kubevela/kubevela](https://github.com/kubevela/kubevela) | 8k | 1k | 2026-12-16T23:49:22Z |  Cloud native application delivery. |
-| [visualfc/liteide](https://github.com/visualfc/liteide) | 8k | 987 | 2026-12-17T03:33:24Z |  LiteIDE is a simple, open source, cross-platform Go IDE. |
-| [fleetdm/fleet](https://github.com/fleetdm/fleet) | 7k | 1k | 2026-12-16T22:42:18Z |  Lightweight, programmable telemetry for servers and workstations. |
-| [0xERR0R/blocky](https://github.com/0xERR0R/blocky) | 7k | 354 | 2026-12-17T01:19:25Z |  Fast and lightweight DNS proxy as ad-blocker for local network with many features. |
+| [garethgeorge/backrest](https://github.com/garethgeorge/backrest) | 8k | 277 | 2026-12-18T01:15:32Z |  Web-based UI and orchestrator for restic backup. |
+| [kubevela/kubevela](https://github.com/kubevela/kubevela) | 8k | 1k | 2026-12-17T22:13:01Z |  Cloud native application delivery. |
+| [visualfc/liteide](https://github.com/visualfc/liteide) | 8k | 986 | 2026-12-17T03:33:24Z |  LiteIDE is a simple, open source, cross-platform Go IDE. |
+| [fleetdm/fleet](https://github.com/fleetdm/fleet) | 7k | 1k | 2026-12-18T01:07:31Z |  Lightweight, programmable telemetry for servers and workstations. |
+| [0xERR0R/blocky](https://github.com/0xERR0R/blocky) | 7k | 354 | 2026-12-17T12:42:11Z |  Fast and lightweight DNS proxy as ad-blocker for local network with many features. |
 | [bitfield/script](https://github.com/bitfield/script) | 7k | 370 | 2026-12-14T17:35:44Z |  Making it easy to write shell-like scripts in Go for DevOps and system administration tasks. |
 | [codesenberg/bombardier](https://github.com/codesenberg/bombardier) | 7k | 331 | 2026-12-16T23:59:44Z |  Fast cross-platform HTTP benchmarking tool. |
-| [odeke-em/drive](https://github.com/odeke-em/drive) | 7k | 424 | 2026-12-08T02:32:38Z |  Google Drive client for the commandline. |
-| [k3d-io/k3d](https://github.com/k3d-io/k3d) | 7k | 556 | 2026-12-17T02:41:58Z |  Little helper to run CNCF's k3s in Docker. |
-| [k0sproject/k0s](https://github.com/k0sproject/k0s) | 7k | 553 | 2026-12-16T21:53:03Z |  Zero Friction Kubernetes distribution. |
-| [stefanprodan/podinfo](https://github.com/stefanprodan/podinfo) | 6k | 2k | 2026-12-16T20:45:43Z |  Podinfo is a tiny web application made with Go that showcases best practices of running microservices in Kubernetes. Podinfo is used by CNCF projects like Flux and Flagger for end-to-end testing and workshops. |
+| [odeke-em/drive](https://github.com/odeke-em/drive) | 7k | 425 | 2026-12-08T02:32:38Z |  Google Drive client for the commandline. |
+| [k3d-io/k3d](https://github.com/k3d-io/k3d) | 7k | 555 | 2026-12-17T23:24:13Z |  Little helper to run CNCF's k3s in Docker. |
+| [k0sproject/k0s](https://github.com/k0sproject/k0s) | 7k | 555 | 2026-12-17T21:15:04Z |  Zero Friction Kubernetes distribution. |
+| [stefanprodan/podinfo](https://github.com/stefanprodan/podinfo) | 6k | 2k | 2026-12-17T20:54:51Z |  Podinfo is a tiny web application made with Go that showcases best practices of running microservices in Kubernetes. Podinfo is used by CNCF projects like Flux and Flagger for end-to-end testing and workshops. |
 | [gilbertchen/duplicacy](https://github.com/gilbertchen/duplicacy) | 6k | 359 | 2026-12-16T23:59:36Z |  A cross-platform network and cloud backup tool based on the idea of lock-free deduplication. |
-| [fogleman/nes](https://github.com/fogleman/nes) | 6k | 530 | 2026-12-15T18:46:17Z |  Nintendo Entertainment System (NES) emulator written in Go. |
+| [fogleman/nes](https://github.com/fogleman/nes) | 6k | 530 | 2026-12-17T04:10:14Z |  Nintendo Entertainment System (NES) emulator written in Go. |
 | [gaia-pipeline/gaia](https://github.com/gaia-pipeline/gaia) | 5k | 235 | 2026-12-12T18:22:46Z |  Build powerful pipelines in any programming language. |
 | [taubyte/tau](https://github.com/taubyte/tau) | 5k | 223 | 2026-12-17T02:03:44Z |  Easily build Cloud Computing Platforms with features like Serverless WebAssembly Functions, Frontend Hosting, CI/CD, Object Storage, K/V Database, and Pub-Sub Messaging. |
-| [pomerium/pomerium](https://github.com/pomerium/pomerium) | 5k | 381 | 2026-12-16T13:53:17Z |  Pomerium is an identity-aware access proxy. |
-| [peak/s5cmd](https://github.com/peak/s5cmd) | 4k | 349 | 2026-12-17T00:17:04Z |  Blazing fast S3 and local filesystem execution tool. |
-| [txn2/kubefwd](https://github.com/txn2/kubefwd) | 4k | 238 | 2026-12-15T17:23:20Z |  Bulk Kubernetes port forwarding with unique IPs per service for local development. |
-| [offen/docker-volume-backup](https://github.com/offen/docker-volume-backup) | 4k | 171 | 2026-12-17T00:54:47Z |  Backup Docker volumes locally or to any S3, WebDAV, Azure Blob Storage, Dropbox or SSH compatible storage. |
+| [pomerium/pomerium](https://github.com/pomerium/pomerium) | 5k | 381 | 2026-12-17T18:41:20Z |  Pomerium is an identity-aware access proxy. |
+| [peak/s5cmd](https://github.com/peak/s5cmd) | 4k | 349 | 2026-12-18T02:38:12Z |  Blazing fast S3 and local filesystem execution tool. |
+| [txn2/kubefwd](https://github.com/txn2/kubefwd) | 4k | 238 | 2026-12-17T20:41:17Z |  Bulk Kubernetes port forwarding with unique IPs per service for local development. |
+| [offen/docker-volume-backup](https://github.com/offen/docker-volume-backup) | 4k | 171 | 2026-12-17T22:36:16Z |  Backup Docker volumes locally or to any S3, WebDAV, Azure Blob Storage, Dropbox or SSH compatible storage. |
 | [apecloud/kubeblocks](https://github.com/apecloud/kubeblocks) | 3k | 291 | 2026-12-15T09:32:17Z |  KubeBlocks is an open-source control plane that runs and manages databases, message queues and other data infrastructure on K8s. |
-| [Forceu/gokapi](https://github.com/Forceu/gokapi) | 3k | 167 | 2026-12-16T19:18:18Z |  Lightweight server to share files, which expire after a set amount of downloads or days. Similar to Firefox Send, but without public upload. |
+| [Forceu/gokapi](https://github.com/Forceu/gokapi) | 3k | 167 | 2026-12-17T16:17:15Z |  Lightweight server to share files, which expire after a set amount of downloads or days. Similar to Firefox Send, but without public upload. |
 | [aptly-dev/aptly](https://github.com/aptly-dev/aptly) | 3k | 442 | 2026-12-13T20:22:12Z |  aptly is a Debian repository management tool. |
 | [mehrdadrad/mylg](https://github.com/mehrdadrad/mylg) | 3k | 233 | 2026-12-16T23:26:03Z |  Command Line Network Diagnostic tool written in Go. |
 | [Humpheh/goboy](https://github.com/Humpheh/goboy) | 3k | 119 | 2026-11-19T20:36:05Z |  Nintendo Game Boy Color emulator written in Go. |
 | [pressly/sup](https://github.com/pressly/sup) | 3k | 184 | 2026-12-05T12:50:45Z |  Stack Up, a super simple deployment tool - just Unix - think of it like 'make' for a network of servers. |
-| [PlakarKorp/plakar](https://github.com/PlakarKorp/plakar) | 3k | 106 | 2026-12-14T15:11:04Z |  An encrypted, deduplicated, verifiable, and scalable backup engine with no vendor lock-in. |
+| [PlakarKorp/plakar](https://github.com/PlakarKorp/plakar) | 3k | 106 | 2026-12-17T16:34:33Z |  An encrypted, deduplicated, verifiable, and scalable backup engine with no vendor lock-in. |
 | [yunabe/lgo](https://github.com/yunabe/lgo) | 2k | 117 | 2026-12-16T22:06:18Z |  Interactive Go programming with Jupyter. It supports code completion, code inspection and 100% Go compatibility. |
 | [documize/community](https://github.com/documize/community) | 2k | 236 | 2026-12-09T17:06:39Z |  Modern wiki software that integrates data from SaaS tools. |
 | [gabrie30/ghorg](https://github.com/gabrie30/ghorg) | 2k | 193 | 2026-12-15T06:50:26Z |  Quickly clone an entire org/users repositories into one directory - Supports GitHub, GitLab, Gitea, and Bitbucket. |
 | [ajvb/kala](https://github.com/ajvb/kala) | 2k | 187 | 2026-12-04T02:00:38Z |  Simplistic, modern, and performant job scheduler. |
-| [go-sonic/sonic](https://github.com/go-sonic/sonic) | 2k | 253 | 2026-12-16T01:57:03Z |  Sonic is a Go Blogging Platform. Simple and Powerful. |
+| [go-sonic/sonic](https://github.com/go-sonic/sonic) | 2k | 253 | 2026-12-17T11:14:42Z |  Sonic is a Go Blogging Platform. Simple and Powerful. |
 | [gocircuit/circuit](https://github.com/gocircuit/circuit) | 2k | 165 | 2026-12-10T22:45:24Z |  Circuit is a programmable platform-as-a-service (PaaS) and/or Infrastructure-as-a-Service (IaaS), for management, discovery, synchronization and orchestration of services and hosts comprising cloud applications. |
-| [brandonyoungdev/tldx](https://github.com/brandonyoungdev/tldx) | 2k | 86 | 2026-12-14T09:46:00Z |  Bulk domain availability checker using RDAP, DNS, and WHOIS fallback with keyword permutation generation. |
-| [root-gg/plik](https://github.com/root-gg/plik) | 2k | 211 | 2026-12-17T02:49:24Z |  Plik is a temporary file upload system (Wetransfer like) in Go. |
+| [brandonyoungdev/tldx](https://github.com/brandonyoungdev/tldx) | 2k | 86 | 2026-12-17T16:25:44Z |  Bulk domain availability checker using RDAP, DNS, and WHOIS fallback with keyword permutation generation. |
+| [root-gg/plik](https://github.com/root-gg/plik) | 2k | 211 | 2026-12-18T01:56:15Z |  Plik is a temporary file upload system (Wetransfer like) in Go. |
 | [mkchoi212/fac](https://github.com/mkchoi212/fac) | 2k | 50 | 2026-12-07T03:27:04Z |  Command-line user interface to fix git merge conflicts. |
 | [SpatiumPortae/portal](https://github.com/SpatiumPortae/portal) | 2k | 55 | 2026-12-09T01:59:09Z |  Portal is a quick and easy command-line file transfer utility from any computer to another. |
 | [sanbornm/go-selfupdate](https://github.com/sanbornm/go-selfupdate) | 2k | 182 | 2026-12-13T23:15:16Z |  Enable your Go applications to self update. |
@@ -77,11 +77,11 @@ Where to discover new Go libraries.
 | [msoap/shell2http](https://github.com/msoap/shell2http) | 2k | 152 | 2026-11-30T01:37:23Z |  Executing shell commands via http server (for prototyping or remote control). |
 | [yusufcanb/tlm](https://github.com/yusufcanb/tlm) | 1k | 54 | 2026-12-14T00:18:19Z |  Local cli copilot, powered by CodeLLaMa |
 | [bluetuith-org/bluetuith](https://github.com/bluetuith-org/bluetuith) | 1k | 37 | 2026-12-09T23:43:40Z |  TUI Bluetooth manager for Linux. |
-| [ovh/utask](https://github.com/ovh/utask) | 1k | 107 | 2026-12-16T22:27:04Z |  Automation engine that models and executes business processes declared in yaml. |
+| [ovh/utask](https://github.com/ovh/utask) | 1k | 107 | 2026-12-18T02:57:32Z |  Automation engine that models and executes business processes declared in yaml. |
 | [pipe-cd/pipecd](https://github.com/pipe-cd/pipecd) | 1k | 418 | 2026-12-16T03:36:29Z |  A GitOps-style continuous delivery platform that provides consistent deployment and operations experience for any applications. |
 | [kubenetworks/kubevpn](https://github.com/kubenetworks/kubevpn) | 1k | 77 | 2026-12-08T16:18:47Z |  KubeVPN offers a Cloud-Native Dev Environment that seamlessly connects to your Kubernetes cluster network. |
 | [KusionStack/kusion](https://github.com/KusionStack/kusion) | 1k | 110 | 2026-12-08T07:25:55Z |  A unified programmable configuration techstack to deliver modern app in 'platform as code' and 'infra as code' approach. |
-| [containers/podman-tui](https://github.com/containers/podman-tui) | 1k | 57 | 2026-12-16T23:13:29Z |  Terminal UI for Podman management. |
+| [containers/podman-tui](https://github.com/containers/podman-tui) | 1k | 58 | 2026-12-17T15:22:22Z |  Terminal UI for Podman management. |
 | [VerizonDigital/vflow](https://github.com/VerizonDigital/vflow) | 1k | 232 | 2026-12-11T21:24:28Z |  High-performance, scalable and reliable IPFIX, sFlow and Netflow collector. |
 | [rlmcpherson/s3gof3r](https://github.com/rlmcpherson/s3gof3r) | 1k | 180 | 2026-11-19T19:01:26Z |  Small utility/library optimized for high speed transfer of large objects into and out of Amazon S3. |
 | [pointlander/peg](https://github.com/pointlander/peg) | 1k | 126 | 2026-12-15T12:19:19Z |  Peg, Parsing Expression Grammar, is an implementation of a Packrat parser generator. |
@@ -94,7 +94,7 @@ Where to discover new Go libraries.
 | [ekkinox/yai](https://github.com/ekkinox/yai) | 864 | 60 | 2026-12-13T14:15:57Z |  AI powered terminal assistant. |
 | [rogerwelin/cassowary](https://github.com/rogerwelin/cassowary) | 812 | 39 | 2026-12-10T16:01:24Z |  Modern cross-platform HTTP load-testing tool written in Go. |
 | [onllm-dev/onWatch](https://github.com/onllm-dev/onWatch) | 785 | 75 | 2026-12-16T23:30:11Z |  Monitor AI API quotas across providers locally with historical tracking, alerts, and a web dashboard to avoid surprise throttling and budget overruns. |
-| [chapar-rest/chapar](https://github.com/chapar-rest/chapar) | 763 | 45 | 2026-12-17T00:42:19Z |  Chapar is a cross-platform Postman alternative built with go, aims to help developers to test their api endpoints. it support http and grpc protocols. |
+| [chapar-rest/chapar](https://github.com/chapar-rest/chapar) | 765 | 45 | 2026-12-17T18:53:56Z |  Chapar is a cross-platform Postman alternative built with go, aims to help developers to test their api endpoints. it support http and grpc protocols. |
 | [Antonito/gfile](https://github.com/Antonito/gfile) | 761 | 51 | 2026-12-11T19:11:18Z |  Securely transfer files between two computers, without any third party, over WebRTC. |
 | [alajmo/sake](https://github.com/alajmo/sake) | 754 | 23 | 2026-12-06T17:37:23Z |  sake is a command runner for local and remote hosts. |
 | [jeffail/leaps](https://github.com/jeffail/leaps) | 752 | 55 | 2026-12-04T02:49:23Z |  Pair programming service using Operational Transforms. |
@@ -110,9 +110,9 @@ Where to discover new Go libraries.
 | [oxyno-zeta/s3-proxy](https://github.com/oxyno-zeta/s3-proxy) | 501 | 59 | 2026-12-13T07:40:51Z |  S3 Proxy with GET, PUT and DELETE methods and authentication (OpenID Connect and Basic Auth). |
 | [Sioro-Neoku/go-peerflix](https://github.com/Sioro-Neoku/go-peerflix) | 477 | 76 | 2026-12-02T05:59:30Z |  Video streaming torrent client. |
 | [2ykwang/mac-cleanup-go](https://github.com/2ykwang/mac-cleanup-go) | 470 | 12 | 2026-12-10T04:23:03Z |  Preview-first TUI for cleaning macOS caches, logs, and temporary files. |
-| [heymaikol/network-doctor](https://github.com/heymaikol/network-doctor) | 461 | 41 | 2026-12-16T09:36:37Z |  Cross-platform terminal application for diagnosing DNS, TCP, TLS, HTTP, proxy, and path-MTU failures. |
+| [heymaikol/network-doctor](https://github.com/heymaikol/network-doctor) | 463 | 41 | 2026-12-17T22:18:45Z |  Cross-platform terminal application for diagnosing DNS, TCP, TLS, HTTP, proxy, and path-MTU failures. |
 | [bengadbois/pewpew](https://github.com/bengadbois/pewpew) | 459 | 40 | 2026-12-16T22:04:51Z |  Flexible HTTP command line stress tester. |
-| [mulgadc/spinifex](https://github.com/mulgadc/spinifex) | 456 | 30 | 2026-12-15T12:09:53Z |  Self-hosted, AWS-compatible cloud platform providing EC2, EBS, S3, VPC and IAM APIs for bare-metal, edge and on-premises infrastructure. |
+| [mulgadc/spinifex](https://github.com/mulgadc/spinifex) | 457 | 30 | 2026-12-17T11:11:05Z |  Self-hosted, AWS-compatible cloud platform providing EC2, EBS, S3, VPC and IAM APIs for bare-metal, edge and on-premises infrastructure. |
 | [elC0mpa/aws-doctor](https://github.com/elC0mpa/aws-doctor) | 441 | 24 | 2026-12-15T15:22:16Z |  Diagnose AWS costs, detect idle resources, and optimize cloud spending directly from your terminal 🩺 ☁️. |
 | [kevincobain2000/gobrew](https://github.com/kevincobain2000/gobrew) | 431 | 25 | 2026-11-27T07:26:42Z |  Go version manager. Super simple tool to install and manage Go versions. Install go without root. Gobrew doesn't require shell rehash. |
 | [jenkins-zh/jenkins-cli](https://github.com/jenkins-zh/jenkins-cli) | 429 | 84 | 2026-12-17T00:54:30Z |  Jenkins CLI allows you manage your Jenkins as an easy way. |
@@ -123,8 +123,8 @@ Where to discover new Go libraries.
 | [Code-Hex/Neo-cowsay](https://github.com/Code-Hex/Neo-cowsay) | 347 | 26 | 2026-12-08T07:05:18Z |  🐮 cowsay is reborn. for a New Era. |
 | [s0rg/crawley](https://github.com/s0rg/crawley) | 341 | 19 | 2026-12-07T00:55:46Z |  Web scraper/crawler for cli. |
 | [ivanilves/lstags](https://github.com/ivanilves/lstags) | 341 | 26 | 2026-11-26T02:19:32Z |  Tool and API to sync Docker images across different registries. |
-| [xitonix/trubka](https://github.com/xitonix/trubka) | 337 | 20 | 2026-11-19T21:27:21Z |  A CLI tool to manage and troubleshoot Apache Kafka clusters with the ability of generically publishing/consuming protocol buffer and plain text events to/from Kafka. |
 | [inconshreveable/gonative](https://github.com/inconshreveable/gonative) | 337 | 31 | 2026-10-21T05:22:43Z |  Tool which creates a build of Go that can cross compile to all platforms while still using the Cgo-enabled versions of the stdlib packages. |
+| [xitonix/trubka](https://github.com/xitonix/trubka) | 336 | 19 | 2026-12-17T22:58:41Z |  A CLI tool to manage and troubleshoot Apache Kafka clusters with the ability of generically publishing/consuming protocol buffer and plain text events to/from Kafka. |
 | [emicklei/mora](https://github.com/emicklei/mora) | 313 | 51 | 2026-11-03T18:30:47Z |  REST server for accessing MongoDB documents and meta data. |
 | [xwjdsh/manssh](https://github.com/xwjdsh/manssh) | 307 | 25 | 2026-11-19T20:39:50Z |  manssh is a command line tool for managing your ssh alias config easily. |
 | [balerter/balerter](https://github.com/balerter/balerter) | 305 | 18 | 2026-12-14T23:05:26Z |  A self-hosted script-based alerting manager. |
@@ -135,7 +135,7 @@ Where to discover new Go libraries.
 | [liudng/dogo](https://github.com/liudng/dogo) | 275 | 44 | 2026-10-06T08:14:05Z |  Monitoring changes in the source file and automatically compile and run (restart). |
 | [mk-5/fjira](https://github.com/mk-5/fjira) | 272 | 12 | 2026-12-12T03:02:26Z |  A fuzzy-search based terminal UI application for Attlasian Jira |
 | [mehrdadrad/tcpdog](https://github.com/mehrdadrad/tcpdog) | 263 | 22 | 2026-10-07T00:16:28Z |  eBPF based TCP observability. |
-| [sortie-ai/sortie](https://github.com/sortie-ai/sortie) | 246 | 33 | 2026-12-16T04:07:22Z |  Turn tracker tickets into autonomous coding agent sessions. |
+| [sortie-ai/sortie](https://github.com/sortie-ai/sortie) | 248 | 34 | 2026-12-17T20:59:38Z |  Turn tracker tickets into autonomous coding agent sessions. |
 | [cswank/kcli](https://github.com/cswank/kcli) | 225 | 16 | 2026-09-09T01:31:03Z |  Command line tool for inspecting kafka topics/partitions/messages. |
 | [sirnewton01/godbg](https://github.com/sirnewton01/godbg) | 224 | 22 | 2026-12-04T17:03:46Z |  Web-based gdb front-end application. |
 | [dnnrly/abbreviate](https://github.com/dnnrly/abbreviate) | 222 | 19 | 2026-09-24T09:50:57Z |  abbreviate is a tool turning long strings in to shorter ones with configurable separators, for example to embed branch names in to deployment stack IDs. |
@@ -157,7 +157,7 @@ Where to discover new Go libraries.
 | [s0rg/decompose](https://github.com/s0rg/decompose) | 144 | 7 | 2026-11-27T11:48:19Z |  tool to generate and process Docker containers connections graphs. |
 | [mouuff/go-rocket-update](https://github.com/mouuff/go-rocket-update) | 134 | 12 | 2026-12-10T08:59:34Z |  A simple way to make self updating Go applications - Supports Github and Gitlab. |
 | [mantil-io/mantil](https://github.com/mantil-io/mantil) | 114 | 3 | 2026-10-28T20:49:45Z |  Go specific framework for building serverless applications on AWS that enables you to focus on pure Go code while Mantil takes care of the infrastructure. |
-| [amigoer/mq-studio](https://github.com/amigoer/mq-studio) | 110 | 8 | 2026-12-13T14:06:54Z |  Cross-platform desktop client for managing and monitoring RocketMQ, RabbitMQ, Kafka, Pulsar, Redis Stream, MQTT, NATS, and ActiveMQ clusters. |
+| [amigoer/mq-studio](https://github.com/amigoer/mq-studio) | 111 | 8 | 2026-12-17T06:27:22Z |  Cross-platform desktop client for managing and monitoring RocketMQ, RabbitMQ, Kafka, Pulsar, Redis Stream, MQTT, NATS, and ActiveMQ clusters. |
 | [go-furnace/go-furnace](https://github.com/go-furnace/go-furnace) | 99 | 28 | 2026-04-13T17:35:22Z |  Hosting solution written in Go. Deploy your Application with ease on AWS, GCP or DigitalOcean. |
 | [tejo/boxed](https://github.com/tejo/boxed) | 78 | 9 | 2025-02-11T21:31:47Z |  Dropbox based blog engine. |
 | [scryinfo/dp](https://github.com/scryinfo/dp) | 77 | 36 | 2026-06-29T08:30:38Z |  Through SDK for data exchange with blockchain, developers can get easy access to DAPP development. |
@@ -165,7 +165,7 @@ Where to discover new Go libraries.
 | [chrismckenzie/dropship](https://github.com/chrismckenzie/dropship) | 67 | 12 | 2026-11-01T11:37:07Z |  Tool for deploying code via cdn. |
 | [x1unix/docker-go-mingw](https://github.com/x1unix/docker-go-mingw) | 56 | 8 | 2026-09-21T15:40:26Z |  Docker image for building Go binaries for Windows with MinGW toolchain. |
 | [chrislusf/seaweedfs](https://github.com/chrislusf/seaweedfs) | 47 | 7 | 2026-12-12T02:13:49Z |  Fast, Simple and Scalable Distributed File System with O(1) disk seek. |
-| [Cepat-Kilat-Teknologi/snmp-olt-zte](https://github.com/Cepat-Kilat-Teknologi/snmp-olt-zte) | 47 | 31 | 2026-12-15T03:46:31Z |  REST API for monitoring ZTE C320 and C300 GPON OLTs over SNMP. |
+| [Cepat-Kilat-Teknologi/snmp-olt-zte](https://github.com/Cepat-Kilat-Teknologi/snmp-olt-zte) | 47 | 32 | 2026-12-17T16:35:18Z |  REST API for monitoring ZTE C320 and C300 GPON OLTs over SNMP. |
 | [dnnrly/httpref](https://github.com/dnnrly/httpref) | 45 | 13 | 2026-09-07T10:35:51Z |  httpref is a handy CLI reference for HTTP methods, status codes, headers, and TCP and UDP ports. |
 | [appleboy/drone-jenkins](https://github.com/appleboy/drone-jenkins) | 43 | 18 | 2026-11-08T10:39:35Z |  Trigger downstream Jenkins jobs using a binary, docker or Drone CI. |
 | [jonradoff/lightcms](https://github.com/jonradoff/lightcms) | 38 | 7 | 2026-12-08T11:18:05Z |  Self-hosted content management system with static page generation, role-based access control, and an MCP server for agent-driven content operations. |
@@ -203,60 +203,60 @@ Where to discover new Go libraries.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 128k | 45k | 2026-12-17T03:01:59Z |  Container Cluster Manager from Google. |
-| [moby/moby](https://github.com/moby/moby) | 72k | 19k | 2026-12-17T02:05:47Z |  Collaborative project for the container ecosystem to assemble container-based systems. |
-| [go-gitea/gitea](https://github.com/go-gitea/gitea) | 60k | 8k | 2026-12-17T01:54:59Z |  Fork of Gogs, entirely community driven. |
-| [containous/traefik](https://github.com/containous/traefik) | 66k | 6k | 2026-12-17T02:55:55Z |  Reverse proxy and load balancer with support for multiple backends. |
-| [kubernetes/minikube](https://github.com/kubernetes/minikube) | 32k | 5k | 2026-12-17T02:52:53Z |  Run Kubernetes locally. |
-| [mitchellh/packer](https://github.com/mitchellh/packer) | 16k | 3k | 2026-12-16T21:29:53Z |  Packer is a tool for creating identical machine images for multiple platforms from a single source configuration. |
-| [flannel-io/flannel](https://github.com/flannel-io/flannel) | 10k | 3k | 2026-12-15T14:23:03Z |  Flannel is a network fabric for containers, designed for Kubernetes. |
-| [k3s-io/k3s](https://github.com/k3s-io/k3s) | 35k | 3k | 2026-12-17T02:22:01Z |  Lightweight Kubernetes. |
-| [derailed/k9s](https://github.com/derailed/k9s) | 35k | 2k | 2026-12-16T23:27:25Z |  Kubernetes CLI to manage your clusters in style. |
-| [restic/restic](https://github.com/restic/restic) | 38k | 2k | 2026-12-17T01:26:21Z |  De-duplicating backup program. |
-| [stefanprodan/podinfo](https://github.com/stefanprodan/podinfo) | 6k | 2k | 2026-12-16T20:45:43Z |  Podinfo is a tiny web application made with Go that showcases best practices of running microservices in Kubernetes. Podinfo is used by CNCF projects like Flux and Flagger for end-to-end testing and workshops. |
-| [kubernetes-sigs/kind](https://github.com/kubernetes-sigs/kind) | 16k | 2k | 2026-12-17T01:28:02Z |  Kubernetes IN Docker - local clusters for testing Kubernetes. |
-| [ccfos/nightingale](https://github.com/ccfos/nightingale) | 14k | 2k | 2026-12-17T03:24:49Z |  Self-hosted monitoring and alerting platform for metrics, logs, and databases. |
-| [grafana/k6](https://github.com/grafana/k6) | 33k | 2k | 2026-12-17T03:41:39Z |  A modern load testing tool, using Go and JavaScript. |
-| [schollz/croc](https://github.com/schollz/croc) | 41k | 2k | 2026-12-17T03:09:45Z |  Easily and securely send files or folders from one computer to another. |
-| [tsenart/vegeta](https://github.com/tsenart/vegeta) | 25k | 1k | 2026-12-17T01:28:18Z |  HTTP load testing tool and library. It's over 9000! |
-| [juicedata/juicefs](https://github.com/juicedata/juicefs) | 15k | 1k | 2026-12-17T02:11:03Z |  Distributed POSIX file system built on top of Redis and AWS S3. |
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 128k | 45k | 2026-12-18T02:41:18Z |  Container Cluster Manager from Google. |
+| [moby/moby](https://github.com/moby/moby) | 72k | 19k | 2026-12-17T23:18:20Z |  Collaborative project for the container ecosystem to assemble container-based systems. |
+| [go-gitea/gitea](https://github.com/go-gitea/gitea) | 60k | 8k | 2026-12-18T02:51:00Z |  Fork of Gogs, entirely community driven. |
+| [containous/traefik](https://github.com/containous/traefik) | 66k | 6k | 2026-12-18T01:51:41Z |  Reverse proxy and load balancer with support for multiple backends. |
+| [kubernetes/minikube](https://github.com/kubernetes/minikube) | 32k | 5k | 2026-12-18T00:24:37Z |  Run Kubernetes locally. |
+| [mitchellh/packer](https://github.com/mitchellh/packer) | 16k | 3k | 2026-12-17T23:54:44Z |  Packer is a tool for creating identical machine images for multiple platforms from a single source configuration. |
+| [flannel-io/flannel](https://github.com/flannel-io/flannel) | 10k | 3k | 2026-12-17T20:38:17Z |  Flannel is a network fabric for containers, designed for Kubernetes. |
+| [k3s-io/k3s](https://github.com/k3s-io/k3s) | 35k | 3k | 2026-12-18T02:13:31Z |  Lightweight Kubernetes. |
+| [derailed/k9s](https://github.com/derailed/k9s) | 35k | 2k | 2026-12-17T21:45:04Z |  Kubernetes CLI to manage your clusters in style. |
+| [restic/restic](https://github.com/restic/restic) | 38k | 2k | 2026-12-18T02:28:54Z |  De-duplicating backup program. |
+| [stefanprodan/podinfo](https://github.com/stefanprodan/podinfo) | 6k | 2k | 2026-12-17T20:54:51Z |  Podinfo is a tiny web application made with Go that showcases best practices of running microservices in Kubernetes. Podinfo is used by CNCF projects like Flux and Flagger for end-to-end testing and workshops. |
+| [kubernetes-sigs/kind](https://github.com/kubernetes-sigs/kind) | 16k | 2k | 2026-12-17T13:56:38Z |  Kubernetes IN Docker - local clusters for testing Kubernetes. |
+| [ccfos/nightingale](https://github.com/ccfos/nightingale) | 14k | 2k | 2026-12-18T02:17:28Z |  Self-hosted monitoring and alerting platform for metrics, logs, and databases. |
+| [grafana/k6](https://github.com/grafana/k6) | 33k | 2k | 2026-12-17T17:50:12Z |  A modern load testing tool, using Go and JavaScript. |
+| [schollz/croc](https://github.com/schollz/croc) | 41k | 2k | 2026-12-18T02:24:36Z |  Easily and securely send files or folders from one computer to another. |
+| [tsenart/vegeta](https://github.com/tsenart/vegeta) | 25k | 1k | 2026-12-18T01:36:19Z |  HTTP load testing tool and library. It's over 9000! |
+| [juicedata/juicefs](https://github.com/juicedata/juicefs) | 15k | 1k | 2026-12-17T09:36:45Z |  Distributed POSIX file system built on top of Redis and AWS S3. |
 | [kelseyhightower/confd](https://github.com/kelseyhightower/confd) | 8k | 1k | 2026-12-17T02:48:27Z |  Manage local application configuration files using templates and data from etcd or consul. |
-| [rakyll/hey](https://github.com/rakyll/hey) | 21k | 1k | 2026-12-16T23:59:54Z |  Hey is a tiny program that sends some load to a web application. |
-| [Netflix/chaosmonkey](https://github.com/Netflix/chaosmonkey) | 17k | 1k | 2026-12-16T22:24:41Z |  A resiliency tool that helps applications tolerate random instance failures. |
-| [fleetdm/fleet](https://github.com/fleetdm/fleet) | 7k | 1k | 2026-12-16T22:42:18Z |  Lightweight, programmable telemetry for servers and workstations. |
-| [kubevela/kubevela](https://github.com/kubevela/kubevela) | 8k | 1k | 2026-12-16T23:49:22Z |  Cloud native application delivery. |
-| [lima-vm/lima](https://github.com/lima-vm/lima) | 23k | 1k | 2026-12-17T03:20:44Z |  Linux virtual machines with a focus on running containers and local VM workloads. |
-| [visualfc/liteide](https://github.com/visualfc/liteide) | 8k | 987 | 2026-12-17T03:33:24Z |  LiteIDE is a simple, open source, cross-platform Go IDE. |
-| [abiosoft/colima](https://github.com/abiosoft/colima) | 32k | 663 | 2026-12-17T02:36:15Z |  Container runtimes on macOS (and Linux) with minimal setup. |
+| [rakyll/hey](https://github.com/rakyll/hey) | 21k | 1k | 2026-12-17T20:39:10Z |  Hey is a tiny program that sends some load to a web application. |
+| [Netflix/chaosmonkey](https://github.com/Netflix/chaosmonkey) | 17k | 1k | 2026-12-18T00:49:46Z |  A resiliency tool that helps applications tolerate random instance failures. |
+| [fleetdm/fleet](https://github.com/fleetdm/fleet) | 7k | 1k | 2026-12-18T01:07:31Z |  Lightweight, programmable telemetry for servers and workstations. |
+| [kubevela/kubevela](https://github.com/kubevela/kubevela) | 8k | 1k | 2026-12-17T22:13:01Z |  Cloud native application delivery. |
+| [lima-vm/lima](https://github.com/lima-vm/lima) | 23k | 1k | 2026-12-18T00:31:36Z |  Linux virtual machines with a focus on running containers and local VM workloads. |
+| [visualfc/liteide](https://github.com/visualfc/liteide) | 8k | 986 | 2026-12-17T03:33:24Z |  LiteIDE is a simple, open source, cross-platform Go IDE. |
+| [abiosoft/colima](https://github.com/abiosoft/colima) | 32k | 662 | 2026-12-18T02:04:20Z |  Container runtimes on macOS (and Linux) with minimal setup. |
 | [moovweb/gvm](https://github.com/moovweb/gvm) | 12k | 585 | 2026-12-16T18:46:04Z |  GVM provides an interface to manage Go versions. |
-| [kubeshark/kubeshark](https://github.com/kubeshark/kubeshark) | 12k | 564 | 2026-12-16T22:10:57Z |  API traffic analyzer for Kubernetes, inspired by Wireshark, purposely built for Kubernetes. |
-| [k3d-io/k3d](https://github.com/k3d-io/k3d) | 7k | 556 | 2026-12-17T02:41:58Z |  Little helper to run CNCF's k3s in Docker. |
-| [k0sproject/k0s](https://github.com/k0sproject/k0s) | 7k | 553 | 2026-12-16T21:53:03Z |  Zero Friction Kubernetes distribution. |
-| [fogleman/nes](https://github.com/fogleman/nes) | 6k | 530 | 2026-12-15T18:46:17Z |  Nintendo Entertainment System (NES) emulator written in Go. |
-| [shopify/toxiproxy](https://github.com/shopify/toxiproxy) | 13k | 530 | 2026-12-16T22:02:16Z |  Proxy to simulate network and system conditions for automated tests. |
-| [google/ko](https://github.com/google/ko) | 9k | 465 | 2026-12-17T01:13:50Z |  Command line tool for building and deploying Go applications on Kubernetes |
+| [kubeshark/kubeshark](https://github.com/kubeshark/kubeshark) | 12k | 564 | 2026-12-18T00:25:43Z |  API traffic analyzer for Kubernetes, inspired by Wireshark, purposely built for Kubernetes. |
+| [k0sproject/k0s](https://github.com/k0sproject/k0s) | 7k | 555 | 2026-12-17T21:15:04Z |  Zero Friction Kubernetes distribution. |
+| [k3d-io/k3d](https://github.com/k3d-io/k3d) | 7k | 555 | 2026-12-17T23:24:13Z |  Little helper to run CNCF's k3s in Docker. |
+| [shopify/toxiproxy](https://github.com/shopify/toxiproxy) | 13k | 532 | 2026-12-17T20:29:22Z |  Proxy to simulate network and system conditions for automated tests. |
+| [fogleman/nes](https://github.com/fogleman/nes) | 6k | 530 | 2026-12-17T04:10:14Z |  Nintendo Entertainment System (NES) emulator written in Go. |
+| [google/ko](https://github.com/google/ko) | 9k | 465 | 2026-12-18T01:42:05Z |  Command line tool for building and deploying Go applications on Kubernetes |
 | [aptly-dev/aptly](https://github.com/aptly-dev/aptly) | 3k | 442 | 2026-12-13T20:22:12Z |  aptly is a Debian repository management tool. |
-| [odeke-em/drive](https://github.com/odeke-em/drive) | 7k | 424 | 2026-12-08T02:32:38Z |  Google Drive client for the commandline. |
+| [odeke-em/drive](https://github.com/odeke-em/drive) | 7k | 425 | 2026-12-08T02:32:38Z |  Google Drive client for the commandline. |
 | [pipe-cd/pipecd](https://github.com/pipe-cd/pipecd) | 1k | 418 | 2026-12-16T03:36:29Z |  A GitOps-style continuous delivery platform that provides consistent deployment and operations experience for any applications. |
-| [ddosify/ddosify](https://github.com/ddosify/ddosify) | 9k | 382 | 2026-12-17T00:03:26Z |  High-performance load testing tool, written in Golang. |
-| [pomerium/pomerium](https://github.com/pomerium/pomerium) | 5k | 381 | 2026-12-16T13:53:17Z |  Pomerium is an identity-aware access proxy. |
+| [ddosify/ddosify](https://github.com/ddosify/ddosify) | 9k | 381 | 2026-12-17T00:03:26Z |  High-performance load testing tool, written in Golang. |
+| [pomerium/pomerium](https://github.com/pomerium/pomerium) | 5k | 381 | 2026-12-17T18:41:20Z |  Pomerium is an identity-aware access proxy. |
 | [tylertreat/Comcast](https://github.com/tylertreat/Comcast) | 11k | 375 | 2026-12-13T07:26:50Z |  Simulate bad network connections. |
-| [boyter/scc](https://github.com/boyter/scc) | 9k | 374 | 2026-12-16T20:02:09Z |  Sloc Cloc and Code, a very fast accurate code counter with complexity calculations and COCOMO estimates. |
+| [boyter/scc](https://github.com/boyter/scc) | 9k | 374 | 2026-12-17T20:19:32Z |  Sloc Cloc and Code, a very fast accurate code counter with complexity calculations and COCOMO estimates. |
 | [bitfield/script](https://github.com/bitfield/script) | 7k | 370 | 2026-12-14T17:35:44Z |  Making it easy to write shell-like scripts in Go for DevOps and system administration tasks. |
 | [gilbertchen/duplicacy](https://github.com/gilbertchen/duplicacy) | 6k | 359 | 2026-12-16T23:59:36Z |  A cross-platform network and cloud backup tool based on the idea of lock-free deduplication. |
-| [0xERR0R/blocky](https://github.com/0xERR0R/blocky) | 7k | 354 | 2026-12-17T01:19:25Z |  Fast and lightweight DNS proxy as ad-blocker for local network with many features. |
-| [peak/s5cmd](https://github.com/peak/s5cmd) | 4k | 349 | 2026-12-17T00:17:04Z |  Blazing fast S3 and local filesystem execution tool. |
+| [0xERR0R/blocky](https://github.com/0xERR0R/blocky) | 7k | 354 | 2026-12-17T12:42:11Z |  Fast and lightweight DNS proxy as ad-blocker for local network with many features. |
+| [peak/s5cmd](https://github.com/peak/s5cmd) | 4k | 349 | 2026-12-18T02:38:12Z |  Blazing fast S3 and local filesystem execution tool. |
 | [codesenberg/bombardier](https://github.com/codesenberg/bombardier) | 7k | 331 | 2026-12-16T23:59:44Z |  Fast cross-platform HTTP benchmarking tool. |
 | [apecloud/kubeblocks](https://github.com/apecloud/kubeblocks) | 3k | 291 | 2026-12-15T09:32:17Z |  KubeBlocks is an open-source control plane that runs and manages databases, message queues and other data infrastructure on K8s. |
-| [garethgeorge/backrest](https://github.com/garethgeorge/backrest) | 8k | 277 | 2026-12-17T01:49:13Z |  Web-based UI and orchestrator for restic backup. |
-| [go-sonic/sonic](https://github.com/go-sonic/sonic) | 2k | 253 | 2026-12-16T01:57:03Z |  Sonic is a Go Blogging Platform. Simple and Powerful. |
-| [txn2/kubefwd](https://github.com/txn2/kubefwd) | 4k | 238 | 2026-12-15T17:23:20Z |  Bulk Kubernetes port forwarding with unique IPs per service for local development. |
+| [garethgeorge/backrest](https://github.com/garethgeorge/backrest) | 8k | 277 | 2026-12-18T01:15:32Z |  Web-based UI and orchestrator for restic backup. |
+| [go-sonic/sonic](https://github.com/go-sonic/sonic) | 2k | 253 | 2026-12-17T11:14:42Z |  Sonic is a Go Blogging Platform. Simple and Powerful. |
+| [txn2/kubefwd](https://github.com/txn2/kubefwd) | 4k | 238 | 2026-12-17T20:41:17Z |  Bulk Kubernetes port forwarding with unique IPs per service for local development. |
 | [documize/community](https://github.com/documize/community) | 2k | 236 | 2026-12-09T17:06:39Z |  Modern wiki software that integrates data from SaaS tools. |
 | [gaia-pipeline/gaia](https://github.com/gaia-pipeline/gaia) | 5k | 235 | 2026-12-12T18:22:46Z |  Build powerful pipelines in any programming language. |
 | [mehrdadrad/mylg](https://github.com/mehrdadrad/mylg) | 3k | 233 | 2026-12-16T23:26:03Z |  Command Line Network Diagnostic tool written in Go. |
 | [VerizonDigital/vflow](https://github.com/VerizonDigital/vflow) | 1k | 232 | 2026-12-11T21:24:28Z |  High-performance, scalable and reliable IPFIX, sFlow and Netflow collector. |
 | [taubyte/tau](https://github.com/taubyte/tau) | 5k | 223 | 2026-12-17T02:03:44Z |  Easily build Cloud Computing Platforms with features like Serverless WebAssembly Functions, Frontend Hosting, CI/CD, Object Storage, K/V Database, and Pub-Sub Messaging. |
-| [root-gg/plik](https://github.com/root-gg/plik) | 2k | 211 | 2026-12-17T02:49:24Z |  Plik is a temporary file upload system (Wetransfer like) in Go. |
+| [root-gg/plik](https://github.com/root-gg/plik) | 2k | 211 | 2026-12-18T01:56:15Z |  Plik is a temporary file upload system (Wetransfer like) in Go. |
 | [gabrie30/ghorg](https://github.com/gabrie30/ghorg) | 2k | 193 | 2026-12-15T06:50:26Z |  Quickly clone an entire org/users repositories into one directory - Supports GitHub, GitLab, Gitea, and Bitbucket. |
 | [sanathp/statusok](https://github.com/sanathp/statusok) | 2k | 191 | 2026-12-08T16:13:30Z |  Monitor your Website and REST APIs.Get Notified through Slack, E-mail when your server is down or response time is more than expected. |
 | [ajvb/kala](https://github.com/ajvb/kala) | 2k | 187 | 2026-12-04T02:00:38Z |  Simplistic, modern, and performant job scheduler. |
@@ -264,8 +264,8 @@ Where to discover new Go libraries.
 | [sanbornm/go-selfupdate](https://github.com/sanbornm/go-selfupdate) | 2k | 182 | 2026-12-13T23:15:16Z |  Enable your Go applications to self update. |
 | [rlmcpherson/s3gof3r](https://github.com/rlmcpherson/s3gof3r) | 1k | 180 | 2026-11-19T19:01:26Z |  Small utility/library optimized for high speed transfer of large objects into and out of Amazon S3. |
 | [scaleway/scaleway-cli](https://github.com/scaleway/scaleway-cli) | 1k | 180 | 2026-12-09T23:01:14Z |  Manage BareMetal Servers from Command Line (as easily as with Docker). |
-| [offen/docker-volume-backup](https://github.com/offen/docker-volume-backup) | 4k | 171 | 2026-12-17T00:54:47Z |  Backup Docker volumes locally or to any S3, WebDAV, Azure Blob Storage, Dropbox or SSH compatible storage. |
-| [Forceu/gokapi](https://github.com/Forceu/gokapi) | 3k | 167 | 2026-12-16T19:18:18Z |  Lightweight server to share files, which expire after a set amount of downloads or days. Similar to Firefox Send, but without public upload. |
+| [offen/docker-volume-backup](https://github.com/offen/docker-volume-backup) | 4k | 171 | 2026-12-17T22:36:16Z |  Backup Docker volumes locally or to any S3, WebDAV, Azure Blob Storage, Dropbox or SSH compatible storage. |
+| [Forceu/gokapi](https://github.com/Forceu/gokapi) | 3k | 167 | 2026-12-17T16:17:15Z |  Lightweight server to share files, which expire after a set amount of downloads or days. Similar to Firefox Send, but without public upload. |
 | [gocircuit/circuit](https://github.com/gocircuit/circuit) | 2k | 165 | 2026-12-10T22:45:24Z |  Circuit is a programmable platform-as-a-service (PaaS) and/or Infrastructure-as-a-Service (IaaS), for management, discovery, synchronization and orchestration of services and hosts comprising cloud applications. |
 | [updatecli/updatecli](https://github.com/updatecli/updatecli) | 1k | 164 | 2026-12-16T18:31:59Z |  A universal declarative update policy engine. |
 | [msoap/shell2http](https://github.com/msoap/shell2http) | 2k | 152 | 2026-11-30T01:37:23Z |  Executing shell commands via http server (for prototyping or remote control). |
@@ -273,12 +273,12 @@ Where to discover new Go libraries.
 | [Humpheh/goboy](https://github.com/Humpheh/goboy) | 3k | 119 | 2026-11-19T20:36:05Z |  Nintendo Game Boy Color emulator written in Go. |
 | [yunabe/lgo](https://github.com/yunabe/lgo) | 2k | 117 | 2026-12-16T22:06:18Z |  Interactive Go programming with Jupyter. It supports code completion, code inspection and 100% Go compatibility. |
 | [KusionStack/kusion](https://github.com/KusionStack/kusion) | 1k | 110 | 2026-12-08T07:25:55Z |  A unified programmable configuration techstack to deliver modern app in 'platform as code' and 'infra as code' approach. |
-| [ovh/utask](https://github.com/ovh/utask) | 1k | 107 | 2026-12-16T22:27:04Z |  Automation engine that models and executes business processes declared in yaml. |
-| [PlakarKorp/plakar](https://github.com/PlakarKorp/plakar) | 3k | 106 | 2026-12-14T15:11:04Z |  An encrypted, deduplicated, verifiable, and scalable backup engine with no vendor lock-in. |
+| [ovh/utask](https://github.com/ovh/utask) | 1k | 107 | 2026-12-18T02:57:32Z |  Automation engine that models and executes business processes declared in yaml. |
+| [PlakarKorp/plakar](https://github.com/PlakarKorp/plakar) | 3k | 106 | 2026-12-17T16:34:33Z |  An encrypted, deduplicated, verifiable, and scalable backup engine with no vendor lock-in. |
 | [buger/gor](https://github.com/buger/gor) | 19k | 104 | 2026-12-16T22:27:36Z |  Http traffic replication tool, for replaying traffic from production to stage/dev environments in real-time. |
 | [meloalright/guora](https://github.com/meloalright/guora) | 671 | 101 | 2026-11-19T21:56:39Z |  A self-hosted Quora like web application written in Go. |
 | [abahmed/kwatch](https://github.com/abahmed/kwatch) | 1k | 87 | 2026-12-10T17:45:44Z |  Monitor & detect crashes in your Kubernetes(K8s) cluster instantly. |
-| [brandonyoungdev/tldx](https://github.com/brandonyoungdev/tldx) | 2k | 86 | 2026-12-14T09:46:00Z |  Bulk domain availability checker using RDAP, DNS, and WHOIS fallback with keyword permutation generation. |
+| [brandonyoungdev/tldx](https://github.com/brandonyoungdev/tldx) | 2k | 86 | 2026-12-17T16:25:44Z |  Bulk domain availability checker using RDAP, DNS, and WHOIS fallback with keyword permutation generation. |
 | [jenkins-zh/jenkins-cli](https://github.com/jenkins-zh/jenkins-cli) | 429 | 84 | 2026-12-17T00:54:30Z |  Jenkins CLI allows you manage your Jenkins as an easy way. |
 | [xuri/aurora](https://github.com/xuri/aurora) | 599 | 83 | 2026-12-17T01:15:41Z |  Cross-platform web-based Beanstalkd queue server console. |
 | [kubenetworks/kubevpn](https://github.com/kubenetworks/kubevpn) | 1k | 77 | 2026-12-08T16:18:47Z |  KubeVPN offers a Cloud-Native Dev Environment that seamlessly connects to your Kubernetes cluster network. |
@@ -290,7 +290,7 @@ Where to discover new Go libraries.
 | [TimothyYe/skm](https://github.com/TimothyYe/skm) | 1k | 61 | 2026-12-15T11:07:54Z |  SKM is a simple and powerful SSH Keys Manager, it helps you to manage your multiple SSH keys easily! |
 | [ekkinox/yai](https://github.com/ekkinox/yai) | 864 | 60 | 2026-12-13T14:15:57Z |  AI powered terminal assistant. |
 | [oxyno-zeta/s3-proxy](https://github.com/oxyno-zeta/s3-proxy) | 501 | 59 | 2026-12-13T07:40:51Z |  S3 Proxy with GET, PUT and DELETE methods and authentication (OpenID Connect and Basic Auth). |
-| [containers/podman-tui](https://github.com/containers/podman-tui) | 1k | 57 | 2026-12-16T23:13:29Z |  Terminal UI for Podman management. |
+| [containers/podman-tui](https://github.com/containers/podman-tui) | 1k | 58 | 2026-12-17T15:22:22Z |  Terminal UI for Podman management. |
 | [janpfeifer/gonb](https://github.com/janpfeifer/gonb) | 1k | 57 | 2026-12-16T07:45:04Z |  Interactive Go programming with Jupyter Notebooks (also works in VSCode, Binder and Google's Colab). |
 | [jeffail/leaps](https://github.com/jeffail/leaps) | 752 | 55 | 2026-12-04T02:49:23Z |  Pair programming service using Operational Transforms. |
 | [SpatiumPortae/portal](https://github.com/SpatiumPortae/portal) | 2k | 55 | 2026-12-09T01:59:09Z |  Portal is a quick and easy command-line file transfer utility from any computer to another. |
@@ -303,21 +303,21 @@ Where to discover new Go libraries.
 | [mkchoi212/fac](https://github.com/mkchoi212/fac) | 2k | 50 | 2026-12-07T03:27:04Z |  Command-line user interface to fix git merge conflicts. |
 | [edwingeng/hotswap](https://github.com/edwingeng/hotswap) | 424 | 49 | 2026-12-15T08:17:58Z |  A complete solution to reload your go code without restarting your server, interrupting or blocking any ongoing procedure. |
 | [dikhan/terraform-provider-openapi](https://github.com/dikhan/terraform-provider-openapi) | 282 | 47 | 2026-12-11T00:46:45Z |  Terraform provider plugin that dynamically configures itself at runtime based on an OpenAPI document (formerly known as swagger file) containing the definitions of the APIs exposed. |
-| [chapar-rest/chapar](https://github.com/chapar-rest/chapar) | 763 | 45 | 2026-12-17T00:42:19Z |  Chapar is a cross-platform Postman alternative built with go, aims to help developers to test their api endpoints. it support http and grpc protocols. |
+| [chapar-rest/chapar](https://github.com/chapar-rest/chapar) | 765 | 45 | 2026-12-17T18:53:56Z |  Chapar is a cross-platform Postman alternative built with go, aims to help developers to test their api endpoints. it support http and grpc protocols. |
 | [liudng/dogo](https://github.com/liudng/dogo) | 275 | 44 | 2026-10-06T08:14:05Z |  Monitoring changes in the source file and automatically compile and run (restart). |
+| [heymaikol/network-doctor](https://github.com/heymaikol/network-doctor) | 463 | 41 | 2026-12-17T22:18:45Z |  Cross-platform terminal application for diagnosing DNS, TCP, TLS, HTTP, proxy, and path-MTU failures. |
 | [appleboy/drone-scp](https://github.com/appleboy/drone-scp) | 175 | 41 | 2026-11-08T16:39:08Z |  Copy files and artifacts via SSH using a binary, docker or Drone CI. |
-| [heymaikol/network-doctor](https://github.com/heymaikol/network-doctor) | 461 | 41 | 2026-12-16T09:36:37Z |  Cross-platform terminal application for diagnosing DNS, TCP, TLS, HTTP, proxy, and path-MTU failures. |
 | [bengadbois/pewpew](https://github.com/bengadbois/pewpew) | 459 | 40 | 2026-12-16T22:04:51Z |  Flexible HTTP command line stress tester. |
 | [rafael-santiago/cherry](https://github.com/rafael-santiago/cherry) | 299 | 40 | 2026-12-01T12:12:46Z |  Tiny webchat server in Go. |
 | [rogerwelin/cassowary](https://github.com/rogerwelin/cassowary) | 812 | 39 | 2026-12-10T16:01:24Z |  Modern cross-platform HTTP load-testing tool written in Go. |
 | [ahmetalpbalkan/govvv](https://github.com/ahmetalpbalkan/govvv) | 538 | 39 | 2026-11-19T20:05:26Z |  “go build” wrapper to easily add version information into Go binaries. |
 | [bluetuith-org/bluetuith](https://github.com/bluetuith-org/bluetuith) | 1k | 37 | 2026-12-09T23:43:40Z |  TUI Bluetooth manager for Linux. |
 | [scryinfo/dp](https://github.com/scryinfo/dp) | 77 | 36 | 2026-06-29T08:30:38Z |  Through SDK for data exchange with blockchain, developers can get easy access to DAPP development. |
+| [sortie-ai/sortie](https://github.com/sortie-ai/sortie) | 248 | 34 | 2026-12-17T20:59:38Z |  Turn tracker tickets into autonomous coding agent sessions. |
 | [ddosify/alaz](https://github.com/ddosify/alaz) | 707 | 34 | 2026-12-11T07:04:52Z |  Effortless, Low-Overhead, eBPF-based Kubernetes Monitoring. |
-| [sortie-ai/sortie](https://github.com/sortie-ai/sortie) | 246 | 33 | 2026-12-16T04:07:22Z |  Turn tracker tickets into autonomous coding agent sessions. |
+| [Cepat-Kilat-Teknologi/snmp-olt-zte](https://github.com/Cepat-Kilat-Teknologi/snmp-olt-zte) | 47 | 32 | 2026-12-17T16:35:18Z |  REST API for monitoring ZTE C320 and C300 GPON OLTs over SNMP. |
 | [inconshreveable/gonative](https://github.com/inconshreveable/gonative) | 337 | 31 | 2026-10-21T05:22:43Z |  Tool which creates a build of Go that can cross compile to all platforms while still using the Cgo-enabled versions of the stdlib packages. |
-| [Cepat-Kilat-Teknologi/snmp-olt-zte](https://github.com/Cepat-Kilat-Teknologi/snmp-olt-zte) | 47 | 31 | 2026-12-15T03:46:31Z |  REST API for monitoring ZTE C320 and C300 GPON OLTs over SNMP. |
-| [mulgadc/spinifex](https://github.com/mulgadc/spinifex) | 456 | 30 | 2026-12-15T12:09:53Z |  Self-hosted, AWS-compatible cloud platform providing EC2, EBS, S3, VPC and IAM APIs for bare-metal, edge and on-premises infrastructure. |
+| [mulgadc/spinifex](https://github.com/mulgadc/spinifex) | 457 | 30 | 2026-12-17T11:11:05Z |  Self-hosted, AWS-compatible cloud platform providing EC2, EBS, S3, VPC and IAM APIs for bare-metal, edge and on-premises infrastructure. |
 | [leancodebox/GooseForum](https://github.com/leancodebox/GooseForum) | 154 | 29 | 2026-12-09T08:02:09Z |  Self-hosted forum platform built with Go, Vue, and Tailwind CSS. |
 | [shurcooL/Go-Package-Store](https://github.com/shurcooL/Go-Package-Store) | 890 | 28 | 2026-11-25T07:27:12Z |  App that displays updates for the Go packages in your GOPATH. |
 | [go-furnace/go-furnace](https://github.com/go-furnace/go-furnace) | 99 | 28 | 2026-04-13T17:35:22Z |  Hosting solution written in Go. Deploy your Application with ease on AWS, GCP or DigitalOcean. |
@@ -334,9 +334,9 @@ Where to discover new Go libraries.
 | [mehrdadrad/tcpdog](https://github.com/mehrdadrad/tcpdog) | 263 | 22 | 2026-10-07T00:16:28Z |  eBPF based TCP observability. |
 | [sirnewton01/godbg](https://github.com/sirnewton01/godbg) | 224 | 22 | 2026-12-04T17:03:46Z |  Web-based gdb front-end application. |
 | [ozankasikci/dockerfile-generator](https://github.com/ozankasikci/dockerfile-generator) | 186 | 21 | 2026-09-24T12:04:54Z |  A go library and an executable that produces valid Dockerfiles using various input channels. |
-| [xitonix/trubka](https://github.com/xitonix/trubka) | 337 | 20 | 2026-11-19T21:27:21Z |  A CLI tool to manage and troubleshoot Apache Kafka clusters with the ability of generically publishing/consuming protocol buffer and plain text events to/from Kafka. |
 | [glsec/glsec](https://github.com/glsec/glsec) | 28 | 20 | 2026-12-07T16:03:31Z |  Static security linter for GitLab CI/CD pipelines (.gitlab-ci.yml). |
 | [jkaninda/goma-gateway](https://github.com/jkaninda/goma-gateway) | 187 | 19 | 2026-11-26T00:41:53Z |  A Lightweight API Gateway and Reverse Proxy with declarative config, robust middleware, and support for REST, GraphQL, TCP, UDP, and gRPC. |
+| [xitonix/trubka](https://github.com/xitonix/trubka) | 336 | 19 | 2026-12-17T22:58:41Z |  A CLI tool to manage and troubleshoot Apache Kafka clusters with the ability of generically publishing/consuming protocol buffer and plain text events to/from Kafka. |
 | [s0rg/crawley](https://github.com/s0rg/crawley) | 341 | 19 | 2026-12-07T00:55:46Z |  Web scraper/crawler for cli. |
 | [dnnrly/abbreviate](https://github.com/dnnrly/abbreviate) | 222 | 19 | 2026-09-24T09:50:57Z |  abbreviate is a tool turning long strings in to shorter ones with configurable separators, for example to embed branch names in to deployment stack IDs. |
 | [lingrino/vaku](https://github.com/lingrino/vaku) | 161 | 18 | 2026-12-05T03:10:36Z |  CLI & API for folder-based functions in Vault like copy, move, and search. |
@@ -359,7 +359,7 @@ Where to discover new Go libraries.
 | [Knuspii/CrunchyCleaner](https://github.com/Knuspii/CrunchyCleaner) | 197 | 9 | 2026-12-16T23:02:27Z |  A lightweight, software cache cleanup tool for Windows & Linux. |
 | [tejo/boxed](https://github.com/tejo/boxed) | 78 | 9 | 2025-02-11T21:31:47Z |  Dropbox based blog engine. |
 | [x1unix/docker-go-mingw](https://github.com/x1unix/docker-go-mingw) | 56 | 8 | 2026-09-21T15:40:26Z |  Docker image for building Go binaries for Windows with MinGW toolchain. |
-| [amigoer/mq-studio](https://github.com/amigoer/mq-studio) | 110 | 8 | 2026-12-13T14:06:54Z |  Cross-platform desktop client for managing and monitoring RocketMQ, RabbitMQ, Kafka, Pulsar, Redis Stream, MQTT, NATS, and ActiveMQ clusters. |
+| [amigoer/mq-studio](https://github.com/amigoer/mq-studio) | 111 | 8 | 2026-12-17T06:27:22Z |  Cross-platform desktop client for managing and monitoring RocketMQ, RabbitMQ, Kafka, Pulsar, Redis Stream, MQTT, NATS, and ActiveMQ clusters. |
 | [yaronsumel/grapes](https://github.com/yaronsumel/grapes) | 171 | 8 | 2026-11-01T22:19:10Z |  Lightweight tool designed to distribute commands over ssh with ease. |
 | [chrislusf/seaweedfs](https://github.com/chrislusf/seaweedfs) | 47 | 7 | 2026-12-12T02:13:49Z |  Fast, Simple and Scalable Distributed File System with O(1) disk seek. |
 | [s0rg/decompose](https://github.com/s0rg/decompose) | 144 | 7 | 2026-11-27T11:48:19Z |  tool to generate and process Docker containers connections graphs. |
@@ -400,86 +400,87 @@ Where to discover new Go libraries.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [grafana/k6](https://github.com/grafana/k6) | 33k | 2k | 2026-12-17T03:41:39Z |  A modern load testing tool, using Go and JavaScript. |
-| [visualfc/liteide](https://github.com/visualfc/liteide) | 8k | 987 | 2026-12-17T03:33:24Z |  LiteIDE is a simple, open source, cross-platform Go IDE. |
-| [ccfos/nightingale](https://github.com/ccfos/nightingale) | 14k | 2k | 2026-12-17T03:24:49Z |  Self-hosted monitoring and alerting platform for metrics, logs, and databases. |
-| [lima-vm/lima](https://github.com/lima-vm/lima) | 23k | 1k | 2026-12-17T03:20:44Z |  Linux virtual machines with a focus on running containers and local VM workloads. |
-| [schollz/croc](https://github.com/schollz/croc) | 41k | 2k | 2026-12-17T03:09:45Z |  Easily and securely send files or folders from one computer to another. |
-| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 128k | 45k | 2026-12-17T03:01:59Z |  Container Cluster Manager from Google. |
-| [containous/traefik](https://github.com/containous/traefik) | 66k | 6k | 2026-12-17T02:55:55Z |  Reverse proxy and load balancer with support for multiple backends. |
-| [kubernetes/minikube](https://github.com/kubernetes/minikube) | 32k | 5k | 2026-12-17T02:52:53Z |  Run Kubernetes locally. |
-| [root-gg/plik](https://github.com/root-gg/plik) | 2k | 211 | 2026-12-17T02:49:24Z |  Plik is a temporary file upload system (Wetransfer like) in Go. |
+| [ovh/utask](https://github.com/ovh/utask) | 1k | 107 | 2026-12-18T02:57:32Z |  Automation engine that models and executes business processes declared in yaml. |
+| [go-gitea/gitea](https://github.com/go-gitea/gitea) | 60k | 8k | 2026-12-18T02:51:00Z |  Fork of Gogs, entirely community driven. |
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 128k | 45k | 2026-12-18T02:41:18Z |  Container Cluster Manager from Google. |
+| [peak/s5cmd](https://github.com/peak/s5cmd) | 4k | 349 | 2026-12-18T02:38:12Z |  Blazing fast S3 and local filesystem execution tool. |
+| [restic/restic](https://github.com/restic/restic) | 38k | 2k | 2026-12-18T02:28:54Z |  De-duplicating backup program. |
+| [schollz/croc](https://github.com/schollz/croc) | 41k | 2k | 2026-12-18T02:24:36Z |  Easily and securely send files or folders from one computer to another. |
+| [ccfos/nightingale](https://github.com/ccfos/nightingale) | 14k | 2k | 2026-12-18T02:17:28Z |  Self-hosted monitoring and alerting platform for metrics, logs, and databases. |
+| [k3s-io/k3s](https://github.com/k3s-io/k3s) | 35k | 3k | 2026-12-18T02:13:31Z |  Lightweight Kubernetes. |
+| [abiosoft/colima](https://github.com/abiosoft/colima) | 32k | 662 | 2026-12-18T02:04:20Z |  Container runtimes on macOS (and Linux) with minimal setup. |
+| [root-gg/plik](https://github.com/root-gg/plik) | 2k | 211 | 2026-12-18T01:56:15Z |  Plik is a temporary file upload system (Wetransfer like) in Go. |
+| [containous/traefik](https://github.com/containous/traefik) | 66k | 6k | 2026-12-18T01:51:41Z |  Reverse proxy and load balancer with support for multiple backends. |
+| [google/ko](https://github.com/google/ko) | 9k | 465 | 2026-12-18T01:42:05Z |  Command line tool for building and deploying Go applications on Kubernetes |
+| [tsenart/vegeta](https://github.com/tsenart/vegeta) | 25k | 1k | 2026-12-18T01:36:19Z |  HTTP load testing tool and library. It's over 9000! |
+| [garethgeorge/backrest](https://github.com/garethgeorge/backrest) | 8k | 277 | 2026-12-18T01:15:32Z |  Web-based UI and orchestrator for restic backup. |
+| [fleetdm/fleet](https://github.com/fleetdm/fleet) | 7k | 1k | 2026-12-18T01:07:31Z |  Lightweight, programmable telemetry for servers and workstations. |
+| [Netflix/chaosmonkey](https://github.com/Netflix/chaosmonkey) | 17k | 1k | 2026-12-18T00:49:46Z |  A resiliency tool that helps applications tolerate random instance failures. |
+| [lima-vm/lima](https://github.com/lima-vm/lima) | 23k | 1k | 2026-12-18T00:31:36Z |  Linux virtual machines with a focus on running containers and local VM workloads. |
+| [kubeshark/kubeshark](https://github.com/kubeshark/kubeshark) | 12k | 564 | 2026-12-18T00:25:43Z |  API traffic analyzer for Kubernetes, inspired by Wireshark, purposely built for Kubernetes. |
+| [kubernetes/minikube](https://github.com/kubernetes/minikube) | 32k | 5k | 2026-12-18T00:24:37Z |  Run Kubernetes locally. |
+| [mitchellh/packer](https://github.com/mitchellh/packer) | 16k | 3k | 2026-12-17T23:54:44Z |  Packer is a tool for creating identical machine images for multiple platforms from a single source configuration. |
+| [k3d-io/k3d](https://github.com/k3d-io/k3d) | 7k | 555 | 2026-12-17T23:24:13Z |  Little helper to run CNCF's k3s in Docker. |
+| [moby/moby](https://github.com/moby/moby) | 72k | 19k | 2026-12-17T23:18:20Z |  Collaborative project for the container ecosystem to assemble container-based systems. |
+| [xitonix/trubka](https://github.com/xitonix/trubka) | 336 | 19 | 2026-12-17T22:58:41Z |  A CLI tool to manage and troubleshoot Apache Kafka clusters with the ability of generically publishing/consuming protocol buffer and plain text events to/from Kafka. |
+| [offen/docker-volume-backup](https://github.com/offen/docker-volume-backup) | 4k | 171 | 2026-12-17T22:36:16Z |  Backup Docker volumes locally or to any S3, WebDAV, Azure Blob Storage, Dropbox or SSH compatible storage. |
+| [heymaikol/network-doctor](https://github.com/heymaikol/network-doctor) | 463 | 41 | 2026-12-17T22:18:45Z |  Cross-platform terminal application for diagnosing DNS, TCP, TLS, HTTP, proxy, and path-MTU failures. |
+| [kubevela/kubevela](https://github.com/kubevela/kubevela) | 8k | 1k | 2026-12-17T22:13:01Z |  Cloud native application delivery. |
+| [derailed/k9s](https://github.com/derailed/k9s) | 35k | 2k | 2026-12-17T21:45:04Z |  Kubernetes CLI to manage your clusters in style. |
+| [k0sproject/k0s](https://github.com/k0sproject/k0s) | 7k | 555 | 2026-12-17T21:15:04Z |  Zero Friction Kubernetes distribution. |
+| [sortie-ai/sortie](https://github.com/sortie-ai/sortie) | 248 | 34 | 2026-12-17T20:59:38Z |  Turn tracker tickets into autonomous coding agent sessions. |
+| [stefanprodan/podinfo](https://github.com/stefanprodan/podinfo) | 6k | 2k | 2026-12-17T20:54:51Z |  Podinfo is a tiny web application made with Go that showcases best practices of running microservices in Kubernetes. Podinfo is used by CNCF projects like Flux and Flagger for end-to-end testing and workshops. |
+| [txn2/kubefwd](https://github.com/txn2/kubefwd) | 4k | 238 | 2026-12-17T20:41:17Z |  Bulk Kubernetes port forwarding with unique IPs per service for local development. |
+| [rakyll/hey](https://github.com/rakyll/hey) | 21k | 1k | 2026-12-17T20:39:10Z |  Hey is a tiny program that sends some load to a web application. |
+| [flannel-io/flannel](https://github.com/flannel-io/flannel) | 10k | 3k | 2026-12-17T20:38:17Z |  Flannel is a network fabric for containers, designed for Kubernetes. |
+| [shopify/toxiproxy](https://github.com/shopify/toxiproxy) | 13k | 532 | 2026-12-17T20:29:22Z |  Proxy to simulate network and system conditions for automated tests. |
+| [boyter/scc](https://github.com/boyter/scc) | 9k | 374 | 2026-12-17T20:19:32Z |  Sloc Cloc and Code, a very fast accurate code counter with complexity calculations and COCOMO estimates. |
+| [chapar-rest/chapar](https://github.com/chapar-rest/chapar) | 765 | 45 | 2026-12-17T18:53:56Z |  Chapar is a cross-platform Postman alternative built with go, aims to help developers to test their api endpoints. it support http and grpc protocols. |
+| [pomerium/pomerium](https://github.com/pomerium/pomerium) | 5k | 381 | 2026-12-17T18:41:20Z |  Pomerium is an identity-aware access proxy. |
+| [grafana/k6](https://github.com/grafana/k6) | 33k | 2k | 2026-12-17T17:50:12Z |  A modern load testing tool, using Go and JavaScript. |
+| [Cepat-Kilat-Teknologi/snmp-olt-zte](https://github.com/Cepat-Kilat-Teknologi/snmp-olt-zte) | 47 | 32 | 2026-12-17T16:35:18Z |  REST API for monitoring ZTE C320 and C300 GPON OLTs over SNMP. |
+| [PlakarKorp/plakar](https://github.com/PlakarKorp/plakar) | 3k | 106 | 2026-12-17T16:34:33Z |  An encrypted, deduplicated, verifiable, and scalable backup engine with no vendor lock-in. |
+| [brandonyoungdev/tldx](https://github.com/brandonyoungdev/tldx) | 2k | 86 | 2026-12-17T16:25:44Z |  Bulk domain availability checker using RDAP, DNS, and WHOIS fallback with keyword permutation generation. |
+| [Forceu/gokapi](https://github.com/Forceu/gokapi) | 3k | 167 | 2026-12-17T16:17:15Z |  Lightweight server to share files, which expire after a set amount of downloads or days. Similar to Firefox Send, but without public upload. |
+| [containers/podman-tui](https://github.com/containers/podman-tui) | 1k | 58 | 2026-12-17T15:22:22Z |  Terminal UI for Podman management. |
+| [kubernetes-sigs/kind](https://github.com/kubernetes-sigs/kind) | 16k | 2k | 2026-12-17T13:56:38Z |  Kubernetes IN Docker - local clusters for testing Kubernetes. |
+| [0xERR0R/blocky](https://github.com/0xERR0R/blocky) | 7k | 354 | 2026-12-17T12:42:11Z |  Fast and lightweight DNS proxy as ad-blocker for local network with many features. |
+| [go-sonic/sonic](https://github.com/go-sonic/sonic) | 2k | 253 | 2026-12-17T11:14:42Z |  Sonic is a Go Blogging Platform. Simple and Powerful. |
+| [mulgadc/spinifex](https://github.com/mulgadc/spinifex) | 457 | 30 | 2026-12-17T11:11:05Z |  Self-hosted, AWS-compatible cloud platform providing EC2, EBS, S3, VPC and IAM APIs for bare-metal, edge and on-premises infrastructure. |
+| [juicedata/juicefs](https://github.com/juicedata/juicefs) | 15k | 1k | 2026-12-17T09:36:45Z |  Distributed POSIX file system built on top of Redis and AWS S3. |
+| [amigoer/mq-studio](https://github.com/amigoer/mq-studio) | 111 | 8 | 2026-12-17T06:27:22Z |  Cross-platform desktop client for managing and monitoring RocketMQ, RabbitMQ, Kafka, Pulsar, Redis Stream, MQTT, NATS, and ActiveMQ clusters. |
+| [fogleman/nes](https://github.com/fogleman/nes) | 6k | 530 | 2026-12-17T04:10:14Z |  Nintendo Entertainment System (NES) emulator written in Go. |
+| [visualfc/liteide](https://github.com/visualfc/liteide) | 8k | 986 | 2026-12-17T03:33:24Z |  LiteIDE is a simple, open source, cross-platform Go IDE. |
 | [kelseyhightower/confd](https://github.com/kelseyhightower/confd) | 8k | 1k | 2026-12-17T02:48:27Z |  Manage local application configuration files using templates and data from etcd or consul. |
-| [k3d-io/k3d](https://github.com/k3d-io/k3d) | 7k | 556 | 2026-12-17T02:41:58Z |  Little helper to run CNCF's k3s in Docker. |
-| [abiosoft/colima](https://github.com/abiosoft/colima) | 32k | 663 | 2026-12-17T02:36:15Z |  Container runtimes on macOS (and Linux) with minimal setup. |
-| [k3s-io/k3s](https://github.com/k3s-io/k3s) | 35k | 3k | 2026-12-17T02:22:01Z |  Lightweight Kubernetes. |
-| [juicedata/juicefs](https://github.com/juicedata/juicefs) | 15k | 1k | 2026-12-17T02:11:03Z |  Distributed POSIX file system built on top of Redis and AWS S3. |
-| [moby/moby](https://github.com/moby/moby) | 72k | 19k | 2026-12-17T02:05:47Z |  Collaborative project for the container ecosystem to assemble container-based systems. |
 | [taubyte/tau](https://github.com/taubyte/tau) | 5k | 223 | 2026-12-17T02:03:44Z |  Easily build Cloud Computing Platforms with features like Serverless WebAssembly Functions, Frontend Hosting, CI/CD, Object Storage, K/V Database, and Pub-Sub Messaging. |
-| [go-gitea/gitea](https://github.com/go-gitea/gitea) | 60k | 8k | 2026-12-17T01:54:59Z |  Fork of Gogs, entirely community driven. |
-| [garethgeorge/backrest](https://github.com/garethgeorge/backrest) | 8k | 277 | 2026-12-17T01:49:13Z |  Web-based UI and orchestrator for restic backup. |
-| [tsenart/vegeta](https://github.com/tsenart/vegeta) | 25k | 1k | 2026-12-17T01:28:18Z |  HTTP load testing tool and library. It's over 9000! |
-| [kubernetes-sigs/kind](https://github.com/kubernetes-sigs/kind) | 16k | 2k | 2026-12-17T01:28:02Z |  Kubernetes IN Docker - local clusters for testing Kubernetes. |
-| [restic/restic](https://github.com/restic/restic) | 38k | 2k | 2026-12-17T01:26:21Z |  De-duplicating backup program. |
-| [0xERR0R/blocky](https://github.com/0xERR0R/blocky) | 7k | 354 | 2026-12-17T01:19:25Z |  Fast and lightweight DNS proxy as ad-blocker for local network with many features. |
 | [xuri/aurora](https://github.com/xuri/aurora) | 599 | 83 | 2026-12-17T01:15:41Z |  Cross-platform web-based Beanstalkd queue server console. |
-| [google/ko](https://github.com/google/ko) | 9k | 465 | 2026-12-17T01:13:50Z |  Command line tool for building and deploying Go applications on Kubernetes |
-| [offen/docker-volume-backup](https://github.com/offen/docker-volume-backup) | 4k | 171 | 2026-12-17T00:54:47Z |  Backup Docker volumes locally or to any S3, WebDAV, Azure Blob Storage, Dropbox or SSH compatible storage. |
 | [jenkins-zh/jenkins-cli](https://github.com/jenkins-zh/jenkins-cli) | 429 | 84 | 2026-12-17T00:54:30Z |  Jenkins CLI allows you manage your Jenkins as an easy way. |
-| [chapar-rest/chapar](https://github.com/chapar-rest/chapar) | 763 | 45 | 2026-12-17T00:42:19Z |  Chapar is a cross-platform Postman alternative built with go, aims to help developers to test their api endpoints. it support http and grpc protocols. |
-| [peak/s5cmd](https://github.com/peak/s5cmd) | 4k | 349 | 2026-12-17T00:17:04Z |  Blazing fast S3 and local filesystem execution tool. |
-| [ddosify/ddosify](https://github.com/ddosify/ddosify) | 9k | 382 | 2026-12-17T00:03:26Z |  High-performance load testing tool, written in Golang. |
-| [rakyll/hey](https://github.com/rakyll/hey) | 21k | 1k | 2026-12-16T23:59:54Z |  Hey is a tiny program that sends some load to a web application. |
+| [ddosify/ddosify](https://github.com/ddosify/ddosify) | 9k | 381 | 2026-12-17T00:03:26Z |  High-performance load testing tool, written in Golang. |
 | [codesenberg/bombardier](https://github.com/codesenberg/bombardier) | 7k | 331 | 2026-12-16T23:59:44Z |  Fast cross-platform HTTP benchmarking tool. |
 | [gilbertchen/duplicacy](https://github.com/gilbertchen/duplicacy) | 6k | 359 | 2026-12-16T23:59:36Z |  A cross-platform network and cloud backup tool based on the idea of lock-free deduplication. |
-| [kubevela/kubevela](https://github.com/kubevela/kubevela) | 8k | 1k | 2026-12-16T23:49:22Z |  Cloud native application delivery. |
 | [onllm-dev/onWatch](https://github.com/onllm-dev/onWatch) | 785 | 75 | 2026-12-16T23:30:11Z |  Monitor AI API quotas across providers locally with historical tracking, alerts, and a web dashboard to avoid surprise throttling and budget overruns. |
-| [derailed/k9s](https://github.com/derailed/k9s) | 35k | 2k | 2026-12-16T23:27:25Z |  Kubernetes CLI to manage your clusters in style. |
 | [mehrdadrad/mylg](https://github.com/mehrdadrad/mylg) | 3k | 233 | 2026-12-16T23:26:03Z |  Command Line Network Diagnostic tool written in Go. |
-| [containers/podman-tui](https://github.com/containers/podman-tui) | 1k | 57 | 2026-12-16T23:13:29Z |  Terminal UI for Podman management. |
 | [Knuspii/CrunchyCleaner](https://github.com/Knuspii/CrunchyCleaner) | 197 | 9 | 2026-12-16T23:02:27Z |  A lightweight, software cache cleanup tool for Windows & Linux. |
-| [fleetdm/fleet](https://github.com/fleetdm/fleet) | 7k | 1k | 2026-12-16T22:42:18Z |  Lightweight, programmable telemetry for servers and workstations. |
 | [buger/gor](https://github.com/buger/gor) | 19k | 104 | 2026-12-16T22:27:36Z |  Http traffic replication tool, for replaying traffic from production to stage/dev environments in real-time. |
-| [ovh/utask](https://github.com/ovh/utask) | 1k | 107 | 2026-12-16T22:27:04Z |  Automation engine that models and executes business processes declared in yaml. |
-| [Netflix/chaosmonkey](https://github.com/Netflix/chaosmonkey) | 17k | 1k | 2026-12-16T22:24:41Z |  A resiliency tool that helps applications tolerate random instance failures. |
-| [kubeshark/kubeshark](https://github.com/kubeshark/kubeshark) | 12k | 564 | 2026-12-16T22:10:57Z |  API traffic analyzer for Kubernetes, inspired by Wireshark, purposely built for Kubernetes. |
 | [yunabe/lgo](https://github.com/yunabe/lgo) | 2k | 117 | 2026-12-16T22:06:18Z |  Interactive Go programming with Jupyter. It supports code completion, code inspection and 100% Go compatibility. |
 | [bengadbois/pewpew](https://github.com/bengadbois/pewpew) | 459 | 40 | 2026-12-16T22:04:51Z |  Flexible HTTP command line stress tester. |
-| [shopify/toxiproxy](https://github.com/shopify/toxiproxy) | 13k | 530 | 2026-12-16T22:02:16Z |  Proxy to simulate network and system conditions for automated tests. |
-| [k0sproject/k0s](https://github.com/k0sproject/k0s) | 7k | 553 | 2026-12-16T21:53:03Z |  Zero Friction Kubernetes distribution. |
-| [mitchellh/packer](https://github.com/mitchellh/packer) | 16k | 3k | 2026-12-16T21:29:53Z |  Packer is a tool for creating identical machine images for multiple platforms from a single source configuration. |
-| [stefanprodan/podinfo](https://github.com/stefanprodan/podinfo) | 6k | 2k | 2026-12-16T20:45:43Z |  Podinfo is a tiny web application made with Go that showcases best practices of running microservices in Kubernetes. Podinfo is used by CNCF projects like Flux and Flagger for end-to-end testing and workshops. |
-| [boyter/scc](https://github.com/boyter/scc) | 9k | 374 | 2026-12-16T20:02:09Z |  Sloc Cloc and Code, a very fast accurate code counter with complexity calculations and COCOMO estimates. |
-| [Forceu/gokapi](https://github.com/Forceu/gokapi) | 3k | 167 | 2026-12-16T19:18:18Z |  Lightweight server to share files, which expire after a set amount of downloads or days. Similar to Firefox Send, but without public upload. |
 | [moovweb/gvm](https://github.com/moovweb/gvm) | 12k | 585 | 2026-12-16T18:46:04Z |  GVM provides an interface to manage Go versions. |
 | [updatecli/updatecli](https://github.com/updatecli/updatecli) | 1k | 164 | 2026-12-16T18:31:59Z |  A universal declarative update policy engine. |
-| [pomerium/pomerium](https://github.com/pomerium/pomerium) | 5k | 381 | 2026-12-16T13:53:17Z |  Pomerium is an identity-aware access proxy. |
-| [heymaikol/network-doctor](https://github.com/heymaikol/network-doctor) | 461 | 41 | 2026-12-16T09:36:37Z |  Cross-platform terminal application for diagnosing DNS, TCP, TLS, HTTP, proxy, and path-MTU failures. |
 | [janpfeifer/gonb](https://github.com/janpfeifer/gonb) | 1k | 57 | 2026-12-16T07:45:04Z |  Interactive Go programming with Jupyter Notebooks (also works in VSCode, Binder and Google's Colab). |
-| [sortie-ai/sortie](https://github.com/sortie-ai/sortie) | 246 | 33 | 2026-12-16T04:07:22Z |  Turn tracker tickets into autonomous coding agent sessions. |
 | [pipe-cd/pipecd](https://github.com/pipe-cd/pipecd) | 1k | 418 | 2026-12-16T03:36:29Z |  A GitOps-style continuous delivery platform that provides consistent deployment and operations experience for any applications. |
-| [go-sonic/sonic](https://github.com/go-sonic/sonic) | 2k | 253 | 2026-12-16T01:57:03Z |  Sonic is a Go Blogging Platform. Simple and Powerful. |
-| [fogleman/nes](https://github.com/fogleman/nes) | 6k | 530 | 2026-12-15T18:46:17Z |  Nintendo Entertainment System (NES) emulator written in Go. |
-| [txn2/kubefwd](https://github.com/txn2/kubefwd) | 4k | 238 | 2026-12-15T17:23:20Z |  Bulk Kubernetes port forwarding with unique IPs per service for local development. |
 | [elC0mpa/aws-doctor](https://github.com/elC0mpa/aws-doctor) | 441 | 24 | 2026-12-15T15:22:16Z |  Diagnose AWS costs, detect idle resources, and optimize cloud spending directly from your terminal 🩺 ☁️. |
-| [flannel-io/flannel](https://github.com/flannel-io/flannel) | 10k | 3k | 2026-12-15T14:23:03Z |  Flannel is a network fabric for containers, designed for Kubernetes. |
 | [pointlander/peg](https://github.com/pointlander/peg) | 1k | 126 | 2026-12-15T12:19:19Z |  Peg, Parsing Expression Grammar, is an implementation of a Packrat parser generator. |
-| [mulgadc/spinifex](https://github.com/mulgadc/spinifex) | 456 | 30 | 2026-12-15T12:09:53Z |  Self-hosted, AWS-compatible cloud platform providing EC2, EBS, S3, VPC and IAM APIs for bare-metal, edge and on-premises infrastructure. |
 | [TimothyYe/skm](https://github.com/TimothyYe/skm) | 1k | 61 | 2026-12-15T11:07:54Z |  SKM is a simple and powerful SSH Keys Manager, it helps you to manage your multiple SSH keys easily! |
 | [apecloud/kubeblocks](https://github.com/apecloud/kubeblocks) | 3k | 291 | 2026-12-15T09:32:17Z |  KubeBlocks is an open-source control plane that runs and manages databases, message queues and other data infrastructure on K8s. |
 | [edwingeng/hotswap](https://github.com/edwingeng/hotswap) | 424 | 49 | 2026-12-15T08:17:58Z |  A complete solution to reload your go code without restarting your server, interrupting or blocking any ongoing procedure. |
 | [gabrie30/ghorg](https://github.com/gabrie30/ghorg) | 2k | 193 | 2026-12-15T06:50:26Z |  Quickly clone an entire org/users repositories into one directory - Supports GitHub, GitLab, Gitea, and Bitbucket. |
-| [Cepat-Kilat-Teknologi/snmp-olt-zte](https://github.com/Cepat-Kilat-Teknologi/snmp-olt-zte) | 47 | 31 | 2026-12-15T03:46:31Z |  REST API for monitoring ZTE C320 and C300 GPON OLTs over SNMP. |
 | [balerter/balerter](https://github.com/balerter/balerter) | 305 | 18 | 2026-12-14T23:05:26Z |  A self-hosted script-based alerting manager. |
 | [bitfield/script](https://github.com/bitfield/script) | 7k | 370 | 2026-12-14T17:35:44Z |  Making it easy to write shell-like scripts in Go for DevOps and system administration tasks. |
-| [PlakarKorp/plakar](https://github.com/PlakarKorp/plakar) | 3k | 106 | 2026-12-14T15:11:04Z |  An encrypted, deduplicated, verifiable, and scalable backup engine with no vendor lock-in. |
-| [brandonyoungdev/tldx](https://github.com/brandonyoungdev/tldx) | 2k | 86 | 2026-12-14T09:46:00Z |  Bulk domain availability checker using RDAP, DNS, and WHOIS fallback with keyword permutation generation. |
 | [apeironlab/go-smart-proxy](https://github.com/apeironlab/go-smart-proxy) | 1 | 0 | 2026-12-14T08:07:57Z |  Local HTTP and SOCKS5 proxy that routes by network, destination rules and proxy chains, built for working behind NTLM proxies. |
 | [yusufcanb/tlm](https://github.com/yusufcanb/tlm) | 1k | 54 | 2026-12-14T00:18:19Z |  Local cli copilot, powered by CodeLLaMa |
 | [sanbornm/go-selfupdate](https://github.com/sanbornm/go-selfupdate) | 2k | 182 | 2026-12-13T23:15:16Z |  Enable your Go applications to self update. |
 | [aptly-dev/aptly](https://github.com/aptly-dev/aptly) | 3k | 442 | 2026-12-13T20:22:12Z |  aptly is a Debian repository management tool. |
 | [ekkinox/yai](https://github.com/ekkinox/yai) | 864 | 60 | 2026-12-13T14:15:57Z |  AI powered terminal assistant. |
-| [amigoer/mq-studio](https://github.com/amigoer/mq-studio) | 110 | 8 | 2026-12-13T14:06:54Z |  Cross-platform desktop client for managing and monitoring RocketMQ, RabbitMQ, Kafka, Pulsar, Redis Stream, MQTT, NATS, and ActiveMQ clusters. |
 | [oxyno-zeta/s3-proxy](https://github.com/oxyno-zeta/s3-proxy) | 501 | 59 | 2026-12-13T07:40:51Z |  S3 Proxy with GET, PUT and DELETE methods and authentication (OpenID Connect and Basic Auth). |
 | [tylertreat/Comcast](https://github.com/tylertreat/Comcast) | 11k | 375 | 2026-12-13T07:26:50Z |  Simulate bad network connections. |
 | [aynaash/NextDeploy](https://github.com/aynaash/NextDeploy) | 13 | 1 | 2026-12-12T20:01:53Z |  Self-hosted deployment tool for Next.js apps on a Linux server, AWS Lambda or Cloudflare Workers. |
@@ -506,7 +507,7 @@ Where to discover new Go libraries.
 | [jonradoff/lightcms](https://github.com/jonradoff/lightcms) | 38 | 7 | 2026-12-08T11:18:05Z |  Self-hosted content management system with static page generation, role-based access control, and an MCP server for agent-driven content operations. |
 | [KusionStack/kusion](https://github.com/KusionStack/kusion) | 1k | 110 | 2026-12-08T07:25:55Z |  A unified programmable configuration techstack to deliver modern app in 'platform as code' and 'infra as code' approach. |
 | [Code-Hex/Neo-cowsay](https://github.com/Code-Hex/Neo-cowsay) | 347 | 26 | 2026-12-08T07:05:18Z |  🐮 cowsay is reborn. for a New Era. |
-| [odeke-em/drive](https://github.com/odeke-em/drive) | 7k | 424 | 2026-12-08T02:32:38Z |  Google Drive client for the commandline. |
+| [odeke-em/drive](https://github.com/odeke-em/drive) | 7k | 425 | 2026-12-08T02:32:38Z |  Google Drive client for the commandline. |
 | [glsec/glsec](https://github.com/glsec/glsec) | 28 | 20 | 2026-12-07T16:03:31Z |  Static security linter for GitLab CI/CD pipelines (.gitlab-ci.yml). |
 | [mkchoi212/fac](https://github.com/mkchoi212/fac) | 2k | 50 | 2026-12-07T03:27:04Z |  Command-line user interface to fix git merge conflicts. |
 | [get-woke/woke](https://github.com/get-woke/woke) | 515 | 63 | 2026-12-07T02:48:09Z |  Detect non-inclusive language in your source code. |
@@ -537,7 +538,6 @@ Where to discover new Go libraries.
 | [thestrukture/ide](https://github.com/thestrukture/ide) | 361 | 23 | 2026-11-24T22:16:37Z |  Browser accessible IDE. Designed for Go with Go. |
 | [meloalright/guora](https://github.com/meloalright/guora) | 671 | 101 | 2026-11-19T21:56:39Z |  A self-hosted Quora like web application written in Go. |
 | [moshebe/gebug](https://github.com/moshebe/gebug) | 631 | 17 | 2026-11-19T21:54:50Z |  A tool that makes debugging of Dockerized Go applications super easy by enabling Debugger and Hot-Reload features, seamlessly. |
-| [xitonix/trubka](https://github.com/xitonix/trubka) | 337 | 20 | 2026-11-19T21:27:21Z |  A CLI tool to manage and troubleshoot Apache Kafka clusters with the ability of generically publishing/consuming protocol buffer and plain text events to/from Kafka. |
 | [xwjdsh/manssh](https://github.com/xwjdsh/manssh) | 307 | 25 | 2026-11-19T20:39:50Z |  manssh is a command line tool for managing your ssh alias config easily. |
 | [Humpheh/goboy](https://github.com/Humpheh/goboy) | 3k | 119 | 2026-11-19T20:36:05Z |  Nintendo Game Boy Color emulator written in Go. |
 | [appleboy/easyssh-proxy](https://github.com/appleboy/easyssh-proxy) | 348 | 65 | 2026-11-19T20:22:00Z |  Golang package for easy remote execution through SSH and SCP downloading via `ProxyCommand`. |

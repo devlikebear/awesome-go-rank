@@ -6,8 +6,8 @@ Plugin for text editors and IDEs.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [fatih/vim-go](https://github.com/fatih/vim-go) | 16k | 1k | 2026-12-16T22:01:53Z |  Go development plugin for Vim. |
-| [golang/tools](https://github.com/golang/tools/blob/master/gopls/README.md) | 8k | 2k | 2026-12-16T12:27:39Z | features to Vim/Neovim. |
+| [fatih/vim-go](https://github.com/fatih/vim-go) | 16k | 1k | 2026-12-17T05:27:19Z |  Go development plugin for Vim. |
+| [golang/tools](https://github.com/golang/tools/blob/master/gopls/README.md) | 8k | 2k | 2026-12-17T16:33:28Z | features to Vim/Neovim. |
 | [nsf/gocode](https://github.com/nsf/gocode) | 5k | 646 | 2026-12-16T23:25:10Z |  Autocompletion daemon for the Go programming language. |
 | [golang/vscode-go](https://github.com/golang/vscode-go) | 4k | 933 | 2026-12-16T20:58:47Z |  Extension for Visual Studio Code (VS Code) which provides support for the Go language. |
 | [DisposaBoy/GoSublime](https://github.com/DisposaBoy/GoSublime) | 3k | 291 | 2026-11-19T18:40:28Z |  Golang plugin collection for the text editor SublimeText 3 providing code completion and other IDE-like features. |
@@ -22,8 +22,8 @@ Plugin for text editors and IDEs.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [golang/tools](https://github.com/golang/tools/blob/master/gopls/README.md) | 8k | 2k | 2026-12-16T12:27:39Z | features to Vim/Neovim. |
-| [fatih/vim-go](https://github.com/fatih/vim-go) | 16k | 1k | 2026-12-16T22:01:53Z |  Go development plugin for Vim. |
+| [golang/tools](https://github.com/golang/tools/blob/master/gopls/README.md) | 8k | 2k | 2026-12-17T16:33:28Z | features to Vim/Neovim. |
+| [fatih/vim-go](https://github.com/fatih/vim-go) | 16k | 1k | 2026-12-17T05:27:19Z |  Go development plugin for Vim. |
 | [golang/vscode-go](https://github.com/golang/vscode-go) | 4k | 933 | 2026-12-16T20:58:47Z |  Extension for Visual Studio Code (VS Code) which provides support for the Go language. |
 | [nsf/gocode](https://github.com/nsf/gocode) | 5k | 646 | 2026-12-16T23:25:10Z |  Autocompletion daemon for the Go programming language. |
 | [DisposaBoy/GoSublime](https://github.com/DisposaBoy/GoSublime) | 3k | 291 | 2026-11-19T18:40:28Z |  Golang plugin collection for the text editor SublimeText 3 providing code completion and other IDE-like features. |
@@ -38,10 +38,10 @@ Plugin for text editors and IDEs.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [golang/tools](https://github.com/golang/tools/blob/master/gopls/README.md) | 8k | 2k | 2026-12-17T16:33:28Z | features to Vim/Neovim. |
+| [fatih/vim-go](https://github.com/fatih/vim-go) | 16k | 1k | 2026-12-17T05:27:19Z |  Go development plugin for Vim. |
 | [nsf/gocode](https://github.com/nsf/gocode) | 5k | 646 | 2026-12-16T23:25:10Z |  Autocompletion daemon for the Go programming language. |
-| [fatih/vim-go](https://github.com/fatih/vim-go) | 16k | 1k | 2026-12-16T22:01:53Z |  Go development plugin for Vim. |
 | [golang/vscode-go](https://github.com/golang/vscode-go) | 4k | 933 | 2026-12-16T20:58:47Z |  Extension for Visual Studio Code (VS Code) which provides support for the Go language. |
-| [golang/tools](https://github.com/golang/tools/blob/master/gopls/README.md) | 8k | 2k | 2026-12-16T12:27:39Z | features to Vim/Neovim. |
 | [incu6us/goimports-reviser](https://github.com/incu6us/goimports-reviser) | 721 | 82 | 2026-12-11T21:10:52Z |  Formatting tool for imports. |
 | [dominikh/go-mode.el](https://github.com/dominikh/go-mode.el) | 1k | 212 | 2026-12-09T12:29:48Z |  Go mode for GNU/Emacs. |
 | [DisposaBoy/GoSublime](https://github.com/DisposaBoy/GoSublime) | 3k | 291 | 2026-11-19T18:40:28Z |  Golang plugin collection for the text editor SublimeText 3 providing code completion and other IDE-like features. |
