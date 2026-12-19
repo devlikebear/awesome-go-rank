@@ -6,27 +6,27 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [redis/go-redis](https://github.com/redis/go-redis) | 22k | 3k | 2026-12-17T08:55:43Z |  Redis client for Golang. |
-| [go-sql-driver/mysql](https://github.com/go-sql-driver/mysql) | 15k | 2k | 2026-12-17T06:25:40Z |  MySQL driver for Go. |
-| [google/cayley](https://github.com/google/cayley) | 15k | 1k | 2026-12-16T16:27:56Z |  Graph database with support for multiple backends. |
-| [jackc/pgx](https://github.com/jackc/pgx) | 15k | 1k | 2026-12-18T01:28:25Z |  PostgreSQL driver supporting features beyond those exposed by database/sql. |
-| [lib/pq](https://github.com/lib/pq) | 10k | 970 | 2026-12-13T01:26:02Z |  Pure Go Postgres driver for database/sql. |
+| [redis/go-redis](https://github.com/redis/go-redis) | 22k | 3k | 2026-12-19T02:28:40Z |  Redis client for Golang. |
+| [go-sql-driver/mysql](https://github.com/go-sql-driver/mysql) | 15k | 2k | 2026-12-19T01:33:18Z |  MySQL driver for Go. |
+| [google/cayley](https://github.com/google/cayley) | 15k | 1k | 2026-12-19T02:30:49Z |  Graph database with support for multiple backends. |
+| [jackc/pgx](https://github.com/jackc/pgx) | 15k | 1k | 2026-12-19T02:09:56Z |  PostgreSQL driver supporting features beyond those exposed by database/sql. |
+| [lib/pq](https://github.com/lib/pq) | 10k | 969 | 2026-12-13T01:26:02Z |  Pure Go Postgres driver for database/sql. |
 | [gomodule/redigo](https://github.com/gomodule/redigo) | 10k | 1k | 2026-12-17T05:34:54Z |  Redigo is a Go client for the Redis database. |
 | [mattn/go-sqlite3](https://github.com/mattn/go-sqlite3) | 9k | 1k | 2026-12-17T23:40:46Z |  SQLite3 driver for go that uses database/sql. |
-| [mongodb/mongo-go-driver](https://github.com/mongodb/mongo-go-driver) | 9k | 951 | 2026-12-16T22:31:43Z |  Official MongoDB driver for the Go language. |
+| [mongodb/mongo-go-driver](https://github.com/mongodb/mongo-go-driver) | 9k | 952 | 2026-12-16T22:31:43Z |  Official MongoDB driver for the Go language. |
 | [olivere/elastic](https://github.com/olivere/elastic) | 7k | 1k | 2026-12-17T00:53:10Z |  Elasticsearch client for Go. |
 | [vcaesar/riot](https://github.com/vcaesar/riot) | 6k | 465 | 2026-12-14T07:56:19Z |  Simple and fast text and vector index engine. |
-| [elastic/go-elasticsearch](https://github.com/elastic/go-elasticsearch) | 6k | 647 | 2026-12-13T01:25:42Z |  Official Elasticsearch client for Go. |
-| [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go/) | 3k | 761 | 2026-12-17T18:56:41Z |  ClickHouse SQL client for Go with a `database/sql` compatibility. |
-| [sourcegraph/zoekt](https://github.com/sourcegraph/zoekt) | 2k | 274 | 2026-12-17T06:15:56Z |  Fast trigram based code search. |
+| [elastic/go-elasticsearch](https://github.com/elastic/go-elasticsearch) | 6k | 647 | 2026-12-18T15:10:24Z |  Official Elasticsearch client for Go. |
+| [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go/) | 3k | 762 | 2026-12-17T18:56:41Z |  ClickHouse SQL client for Go with a `database/sql` compatibility. |
+| [sourcegraph/zoekt](https://github.com/sourcegraph/zoekt) | 2k | 274 | 2026-12-18T11:28:01Z |  Fast trigram based code search. |
 | [globalsign/mgo](https://github.com/globalsign/mgo) | 2k | 220 | 2026-12-14T12:09:20Z |  (unmaintained) MongoDB driver for the Go language that implements a rich and well tested selection of features under a very simple API following standard Go idioms. |
-| [bradfitz/gomemcache](https://github.com/bradfitz/gomemcache/) | 2k | 478 | 2026-12-13T01:31:44Z |  memcache client library for the Go programming language. |
-| [denisenkom/go-mssqldb](https://github.com/denisenkom/go-mssqldb) | 2k | 550 | 2026-12-13T01:23:15Z |  Microsoft MSSQL driver for Go. |
-| [dancannon/gorethink](https://github.com/dancannon/gorethink) | 2k | 178 | 2026-11-20T09:08:49Z |  Go language driver for RethinkDB. |
-| [georgysavva/scany](https://github.com/georgysavva/scany) | 2k | 76 | 2026-12-13T12:41:30Z | query results easily. |
+| [bradfitz/gomemcache](https://github.com/bradfitz/gomemcache/) | 2k | 476 | 2026-12-13T01:31:44Z |  memcache client library for the Go programming language. |
+| [denisenkom/go-mssqldb](https://github.com/denisenkom/go-mssqldb) | 2k | 549 | 2026-12-18T22:36:20Z |  Microsoft MSSQL driver for Go. |
+| [dancannon/gorethink](https://github.com/dancannon/gorethink) | 2k | 179 | 2026-11-20T09:08:49Z |  Go language driver for RethinkDB. |
+| [georgysavva/scany](https://github.com/georgysavva/scany) | 2k | 76 | 2026-12-18T21:43:11Z | query results easily. |
 | [qiniu/qmgo](https://github.com/qiniu/qmgo) | 1k | 151 | 2026-11-24T10:34:13Z |  The MongoDB driver for Go. It‘s based on official MongoDB driver but easier to use like Mgo. |
 | [cch123/elasticsql](https://github.com/cch123/elasticsql) | 1k | 198 | 2026-11-24T13:56:17Z |  Convert sql to elasticsearch dsl in Go. |
-| [ncruces/go-sqlite3](https://github.com/ncruces/go-sqlite3) | 1k | 44 | 2026-12-12T16:55:55Z |  This Go module is compatible with the database/sql driver. It allows embedding SQLite into your application, provides direct access to its C API, supports SQLite VFS, and also includes a GORM driver. |
+| [ncruces/go-sqlite3](https://github.com/ncruces/go-sqlite3) | 1k | 44 | 2026-12-18T22:30:08Z |  This Go module is compatible with the database/sql driver. It allows embedding SQLite into your application, provides direct access to its C API, supports SQLite VFS, and also includes a GORM driver. |
 | [mattbaird/elastigo](https://github.com/mattbaird/elastigo) | 938 | 234 | 2026-11-19T18:51:24Z |  Elasticsearch client library. |
 | [philippgille/gokv](https://github.com/philippgille/gokv) | 828 | 75 | 2026-12-17T16:46:57Z |  Simple key-value store abstraction and implementations for Go (Redis, Consul, etcd, bbolt, BadgerDB, LevelDB, Memcached, DynamoDB, S3, PostgreSQL, MongoDB, CockroachDB and many more). |
 | [skizzehq/skizze](https://github.com/skizzehq/skizze) | 773 | 60 | 2026-10-29T15:48:15Z |  A probabilistic data structure service and storage. |
@@ -38,11 +38,11 @@
 | [aerospike/aerospike-client-go](https://github.com/aerospike/aerospike-client-go) | 459 | 213 | 2026-11-19T19:17:51Z |  Aerospike client in Go language. |
 | [bsm/redeo](https://github.com/bsm/redeo) | 444 | 35 | 2026-10-08T13:26:16Z |  Redis-protocol compatible TCP servers/services. |
 | [avito-tech/go-transaction-manager](https://github.com/avito-tech/go-transaction-manager) | 428 | 25 | 2026-12-02T20:38:13Z |  Transaction manager with multiple adapters (sql, sqlx, gorm, mongo, ...) controls transaction boundaries. |
-| [microsoft/go-mssqldb](https://github.com/microsoft/go-mssqldb) | 424 | 125 | 2026-12-17T16:49:58Z |  Microsoft's official Go driver for SQL Server, Azure SQL, Azure Synapse, SQL database in Fabric, and Fabric Data Warehouse. Supports Azure AD, Always Encrypted, bulk operations. |
+| [microsoft/go-mssqldb](https://github.com/microsoft/go-mssqldb) | 424 | 127 | 2026-12-17T16:49:58Z |  Microsoft's official Go driver for SQL Server, Azure SQL, Azure Synapse, SQL database in Fabric, and Fabric Data Warehouse. Supports Azure AD, Always Encrypted, bulk operations. |
 | [jmcvetta/neoism](https://github.com/jmcvetta/neoism) | 387 | 53 | 2026-11-19T18:48:33Z |  Neo4j client for Golang. |
 | [couchbase/gocb](https://github.com/couchbase/gocb) | 375 | 116 | 2026-12-15T18:11:17Z |  Official Couchbase Go SDK. |
 | [VinGarcia/ksql](https://github.com/VinGarcia/ksql) | 360 | 23 | 2026-11-19T21:58:43Z |  A Simple and Powerful Golang SQL Library. |
-| [go-kivik/kivik](https://github.com/go-kivik/kivik) | 346 | 43 | 2026-11-06T13:12:26Z |  Kivik provides a common Go and GopherJS client library for CouchDB, PouchDB, and similar databases. |
+| [go-kivik/kivik](https://github.com/go-kivik/kivik) | 347 | 43 | 2026-12-18T09:58:01Z |  Kivik provides a common Go and GopherJS client library for CouchDB, PouchDB, and similar databases. |
 | [nitishm/go-rejson](https://github.com/nitishm/go-rejson) | 339 | 46 | 2026-11-19T20:55:17Z |  Golang client for redislabs' ReJSON module using Redigo golang client. Store and manipulate structs as JSON objects in redis with ease. |
 | [couchbase/go-couchbase](https://github.com/couchbase/go-couchbase) | 321 | 88 | 2026-10-26T03:58:11Z |  Couchbase client in Go. |
 | [surrealdb/surrealdb.go](https://github.com/surrealdb/surrealdb.go) | 319 | 85 | 2026-12-17T00:04:03Z |  SurrealDB Driver for Go. |
@@ -77,36 +77,36 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [redis/go-redis](https://github.com/redis/go-redis) | 22k | 3k | 2026-12-17T08:55:43Z |  Redis client for Golang. |
-| [go-sql-driver/mysql](https://github.com/go-sql-driver/mysql) | 15k | 2k | 2026-12-17T06:25:40Z |  MySQL driver for Go. |
-| [jackc/pgx](https://github.com/jackc/pgx) | 15k | 1k | 2026-12-18T01:28:25Z |  PostgreSQL driver supporting features beyond those exposed by database/sql. |
-| [google/cayley](https://github.com/google/cayley) | 15k | 1k | 2026-12-16T16:27:56Z |  Graph database with support for multiple backends. |
+| [redis/go-redis](https://github.com/redis/go-redis) | 22k | 3k | 2026-12-19T02:28:40Z |  Redis client for Golang. |
+| [go-sql-driver/mysql](https://github.com/go-sql-driver/mysql) | 15k | 2k | 2026-12-19T01:33:18Z |  MySQL driver for Go. |
+| [jackc/pgx](https://github.com/jackc/pgx) | 15k | 1k | 2026-12-19T02:09:56Z |  PostgreSQL driver supporting features beyond those exposed by database/sql. |
+| [google/cayley](https://github.com/google/cayley) | 15k | 1k | 2026-12-19T02:30:49Z |  Graph database with support for multiple backends. |
 | [gomodule/redigo](https://github.com/gomodule/redigo) | 10k | 1k | 2026-12-17T05:34:54Z |  Redigo is a Go client for the Redis database. |
 | [mattn/go-sqlite3](https://github.com/mattn/go-sqlite3) | 9k | 1k | 2026-12-17T23:40:46Z |  SQLite3 driver for go that uses database/sql. |
 | [olivere/elastic](https://github.com/olivere/elastic) | 7k | 1k | 2026-12-17T00:53:10Z |  Elasticsearch client for Go. |
-| [lib/pq](https://github.com/lib/pq) | 10k | 970 | 2026-12-13T01:26:02Z |  Pure Go Postgres driver for database/sql. |
-| [mongodb/mongo-go-driver](https://github.com/mongodb/mongo-go-driver) | 9k | 951 | 2026-12-16T22:31:43Z |  Official MongoDB driver for the Go language. |
-| [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go/) | 3k | 761 | 2026-12-17T18:56:41Z |  ClickHouse SQL client for Go with a `database/sql` compatibility. |
-| [elastic/go-elasticsearch](https://github.com/elastic/go-elasticsearch) | 6k | 647 | 2026-12-13T01:25:42Z |  Official Elasticsearch client for Go. |
-| [denisenkom/go-mssqldb](https://github.com/denisenkom/go-mssqldb) | 2k | 550 | 2026-12-13T01:23:15Z |  Microsoft MSSQL driver for Go. |
-| [bradfitz/gomemcache](https://github.com/bradfitz/gomemcache/) | 2k | 478 | 2026-12-13T01:31:44Z |  memcache client library for the Go programming language. |
+| [lib/pq](https://github.com/lib/pq) | 10k | 969 | 2026-12-13T01:26:02Z |  Pure Go Postgres driver for database/sql. |
+| [mongodb/mongo-go-driver](https://github.com/mongodb/mongo-go-driver) | 9k | 952 | 2026-12-16T22:31:43Z |  Official MongoDB driver for the Go language. |
+| [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go/) | 3k | 762 | 2026-12-17T18:56:41Z |  ClickHouse SQL client for Go with a `database/sql` compatibility. |
+| [elastic/go-elasticsearch](https://github.com/elastic/go-elasticsearch) | 6k | 647 | 2026-12-18T15:10:24Z |  Official Elasticsearch client for Go. |
+| [denisenkom/go-mssqldb](https://github.com/denisenkom/go-mssqldb) | 2k | 549 | 2026-12-18T22:36:20Z |  Microsoft MSSQL driver for Go. |
+| [bradfitz/gomemcache](https://github.com/bradfitz/gomemcache/) | 2k | 476 | 2026-12-13T01:31:44Z |  memcache client library for the Go programming language. |
 | [vcaesar/riot](https://github.com/vcaesar/riot) | 6k | 465 | 2026-12-14T07:56:19Z |  Simple and fast text and vector index engine. |
-| [sourcegraph/zoekt](https://github.com/sourcegraph/zoekt) | 2k | 274 | 2026-12-17T06:15:56Z |  Fast trigram based code search. |
+| [sourcegraph/zoekt](https://github.com/sourcegraph/zoekt) | 2k | 274 | 2026-12-18T11:28:01Z |  Fast trigram based code search. |
 | [mattbaird/elastigo](https://github.com/mattbaird/elastigo) | 938 | 234 | 2026-11-19T18:51:24Z |  Elasticsearch client library. |
 | [globalsign/mgo](https://github.com/globalsign/mgo) | 2k | 220 | 2026-12-14T12:09:20Z |  (unmaintained) MongoDB driver for the Go language that implements a rich and well tested selection of features under a very simple API following standard Go idioms. |
 | [aerospike/aerospike-client-go](https://github.com/aerospike/aerospike-client-go) | 459 | 213 | 2026-11-19T19:17:51Z |  Aerospike client in Go language. |
 | [mattn/go-oci8](https://github.com/mattn/go-oci8) | 633 | 212 | 2026-12-07T02:03:34Z |  Oracle driver for go that uses database/sql. |
 | [cch123/elasticsql](https://github.com/cch123/elasticsql) | 1k | 198 | 2026-11-24T13:56:17Z |  Convert sql to elasticsearch dsl in Go. |
-| [dancannon/gorethink](https://github.com/dancannon/gorethink) | 2k | 178 | 2026-11-20T09:08:49Z |  Go language driver for RethinkDB. |
+| [dancannon/gorethink](https://github.com/dancannon/gorethink) | 2k | 179 | 2026-11-20T09:08:49Z |  Go language driver for RethinkDB. |
 | [qiniu/qmgo](https://github.com/qiniu/qmgo) | 1k | 151 | 2026-11-24T10:34:13Z |  The MongoDB driver for Go. It‘s based on official MongoDB driver but easier to use like Mgo. |
 | [godror/godror](https://github.com/godror/godror) | 602 | 129 | 2026-12-17T07:36:51Z |  Oracle driver for Go, using the ODPI-C driver. |
 | [ydb-platform/ydb-go-sdk](https://github.com/ydb-platform/ydb-go-sdk) | 184 | 128 | 2026-11-27T10:56:13Z |  native and database/sql driver YDB (Yandex Database). |
-| [microsoft/go-mssqldb](https://github.com/microsoft/go-mssqldb) | 424 | 125 | 2026-12-17T16:49:58Z |  Microsoft's official Go driver for SQL Server, Azure SQL, Azure Synapse, SQL database in Fabric, and Fabric Data Warehouse. Supports Azure AD, Always Encrypted, bulk operations. |
+| [microsoft/go-mssqldb](https://github.com/microsoft/go-mssqldb) | 424 | 127 | 2026-12-17T16:49:58Z |  Microsoft's official Go driver for SQL Server, Azure SQL, Azure Synapse, SQL database in Fabric, and Fabric Data Warehouse. Supports Azure AD, Always Encrypted, bulk operations. |
 | [couchbase/gocb](https://github.com/couchbase/gocb) | 375 | 116 | 2026-12-15T18:11:17Z |  Official Couchbase Go SDK. |
 | [couchbase/go-couchbase](https://github.com/couchbase/go-couchbase) | 321 | 88 | 2026-10-26T03:58:11Z |  Couchbase client in Go. |
 | [nakagami/firebirdsql](https://github.com/nakagami/firebirdsql) | 269 | 85 | 2026-11-15T05:42:23Z |  Firebird RDBMS SQL driver for Go. |
 | [surrealdb/surrealdb.go](https://github.com/surrealdb/surrealdb.go) | 319 | 85 | 2026-12-17T00:04:03Z |  SurrealDB Driver for Go. |
-| [georgysavva/scany](https://github.com/georgysavva/scany) | 2k | 76 | 2026-12-13T12:41:30Z | query results easily. |
+| [georgysavva/scany](https://github.com/georgysavva/scany) | 2k | 76 | 2026-12-18T21:43:11Z | query results easily. |
 | [philippgille/gokv](https://github.com/philippgille/gokv) | 828 | 75 | 2026-12-17T16:46:57Z |  Simple key-value store abstraction and implementations for Go (Redis, Consul, etcd, bbolt, BadgerDB, LevelDB, Memcached, DynamoDB, S3, PostgreSQL, MongoDB, CockroachDB and many more). |
 | [skizzehq/skizze](https://github.com/skizzehq/skizze) | 773 | 60 | 2026-10-29T15:48:15Z |  A probabilistic data structure service and storage. |
 | [kamva/mgm](https://github.com/kamva/mgm) | 764 | 60 | 2026-12-10T02:24:57Z |  MongoDB model-based ODM for Go (based on official MongoDB driver). |
@@ -114,8 +114,8 @@
 | [qustavo/sqlhooks](https://github.com/qustavo/sqlhooks) | 674 | 47 | 2026-12-08T11:14:04Z |  Attach hooks to any database/sql driver. |
 | [minus5/gofreetds](https://github.com/minus5/gofreetds) | 114 | 47 | 2026-06-19T20:04:39Z |  Microsoft MSSQL driver. Go wrapper over [FreeTDS](https://www.freetds.org). |
 | [nitishm/go-rejson](https://github.com/nitishm/go-rejson) | 339 | 46 | 2026-11-19T20:55:17Z |  Golang client for redislabs' ReJSON module using Redigo golang client. Store and manipulate structs as JSON objects in redis with ease. |
-| [ncruces/go-sqlite3](https://github.com/ncruces/go-sqlite3) | 1k | 44 | 2026-12-12T16:55:55Z |  This Go module is compatible with the database/sql driver. It allows embedding SQLite into your application, provides direct access to its C API, supports SQLite VFS, and also includes a GORM driver. |
-| [go-kivik/kivik](https://github.com/go-kivik/kivik) | 346 | 43 | 2026-11-06T13:12:26Z |  Kivik provides a common Go and GopherJS client library for CouchDB, PouchDB, and similar databases. |
+| [ncruces/go-sqlite3](https://github.com/ncruces/go-sqlite3) | 1k | 44 | 2026-12-18T22:30:08Z |  This Go module is compatible with the database/sql driver. It allows embedding SQLite into your application, provides direct access to its C API, supports SQLite VFS, and also includes a GORM driver. |
+| [go-kivik/kivik](https://github.com/go-kivik/kivik) | 347 | 43 | 2026-12-18T09:58:01Z |  Kivik provides a common Go and GopherJS client library for CouchDB, PouchDB, and similar databases. |
 | [mattn/go-adodb](https://github.com/mattn/go-adodb) | 154 | 39 | 2026-08-05T20:15:26Z |  Microsoft ActiveX Object DataBase driver for go that uses database/sql. |
 | [rqlite/gorqlite](https://github.com/rqlite/gorqlite) | 189 | 38 | 2026-12-06T03:15:54Z |  A Go client for rqlite, providing easy-to-use abstractions for working with the rqlite API. |
 | [apache/calcite-avatica-go](https://github.com/apache/calcite-avatica-go) | 126 | 36 | 2026-10-25T22:19:01Z |  Apache Avatica/Phoenix SQL driver for database/sql. |
@@ -148,30 +148,31 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [jackc/pgx](https://github.com/jackc/pgx) | 15k | 1k | 2026-12-18T01:28:25Z |  PostgreSQL driver supporting features beyond those exposed by database/sql. |
+| [google/cayley](https://github.com/google/cayley) | 15k | 1k | 2026-12-19T02:30:49Z |  Graph database with support for multiple backends. |
+| [redis/go-redis](https://github.com/redis/go-redis) | 22k | 3k | 2026-12-19T02:28:40Z |  Redis client for Golang. |
+| [jackc/pgx](https://github.com/jackc/pgx) | 15k | 1k | 2026-12-19T02:09:56Z |  PostgreSQL driver supporting features beyond those exposed by database/sql. |
+| [go-sql-driver/mysql](https://github.com/go-sql-driver/mysql) | 15k | 2k | 2026-12-19T01:33:18Z |  MySQL driver for Go. |
+| [denisenkom/go-mssqldb](https://github.com/denisenkom/go-mssqldb) | 2k | 549 | 2026-12-18T22:36:20Z |  Microsoft MSSQL driver for Go. |
+| [ncruces/go-sqlite3](https://github.com/ncruces/go-sqlite3) | 1k | 44 | 2026-12-18T22:30:08Z |  This Go module is compatible with the database/sql driver. It allows embedding SQLite into your application, provides direct access to its C API, supports SQLite VFS, and also includes a GORM driver. |
+| [georgysavva/scany](https://github.com/georgysavva/scany) | 2k | 76 | 2026-12-18T21:43:11Z | query results easily. |
+| [elastic/go-elasticsearch](https://github.com/elastic/go-elasticsearch) | 6k | 647 | 2026-12-18T15:10:24Z |  Official Elasticsearch client for Go. |
+| [sourcegraph/zoekt](https://github.com/sourcegraph/zoekt) | 2k | 274 | 2026-12-18T11:28:01Z |  Fast trigram based code search. |
+| [go-kivik/kivik](https://github.com/go-kivik/kivik) | 347 | 43 | 2026-12-18T09:58:01Z |  Kivik provides a common Go and GopherJS client library for CouchDB, PouchDB, and similar databases. |
 | [mattn/go-sqlite3](https://github.com/mattn/go-sqlite3) | 9k | 1k | 2026-12-17T23:40:46Z |  SQLite3 driver for go that uses database/sql. |
-| [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go/) | 3k | 761 | 2026-12-17T18:56:41Z |  ClickHouse SQL client for Go with a `database/sql` compatibility. |
-| [microsoft/go-mssqldb](https://github.com/microsoft/go-mssqldb) | 424 | 125 | 2026-12-17T16:49:58Z |  Microsoft's official Go driver for SQL Server, Azure SQL, Azure Synapse, SQL database in Fabric, and Fabric Data Warehouse. Supports Azure AD, Always Encrypted, bulk operations. |
+| [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-go/) | 3k | 762 | 2026-12-17T18:56:41Z |  ClickHouse SQL client for Go with a `database/sql` compatibility. |
+| [microsoft/go-mssqldb](https://github.com/microsoft/go-mssqldb) | 424 | 127 | 2026-12-17T16:49:58Z |  Microsoft's official Go driver for SQL Server, Azure SQL, Azure Synapse, SQL database in Fabric, and Fabric Data Warehouse. Supports Azure AD, Always Encrypted, bulk operations. |
 | [philippgille/gokv](https://github.com/philippgille/gokv) | 828 | 75 | 2026-12-17T16:46:57Z |  Simple key-value store abstraction and implementations for Go (Redis, Consul, etcd, bbolt, BadgerDB, LevelDB, Memcached, DynamoDB, S3, PostgreSQL, MongoDB, CockroachDB and many more). |
-| [redis/go-redis](https://github.com/redis/go-redis) | 22k | 3k | 2026-12-17T08:55:43Z |  Redis client for Golang. |
 | [godror/godror](https://github.com/godror/godror) | 602 | 129 | 2026-12-17T07:36:51Z |  Oracle driver for Go, using the ODPI-C driver. |
-| [go-sql-driver/mysql](https://github.com/go-sql-driver/mysql) | 15k | 2k | 2026-12-17T06:25:40Z |  MySQL driver for Go. |
-| [sourcegraph/zoekt](https://github.com/sourcegraph/zoekt) | 2k | 274 | 2026-12-17T06:15:56Z |  Fast trigram based code search. |
 | [gomodule/redigo](https://github.com/gomodule/redigo) | 10k | 1k | 2026-12-17T05:34:54Z |  Redigo is a Go client for the Redis database. |
 | [defcronyke/godscache](https://github.com/defcronyke/godscache) | 10 | 2 | 2026-12-17T01:12:15Z |  A wrapper for the Google Cloud Platform Go Datastore package that adds caching using memcached. |
 | [olivere/elastic](https://github.com/olivere/elastic) | 7k | 1k | 2026-12-17T00:53:10Z |  Elasticsearch client for Go. |
 | [surrealdb/surrealdb.go](https://github.com/surrealdb/surrealdb.go) | 319 | 85 | 2026-12-17T00:04:03Z |  SurrealDB Driver for Go. |
-| [mongodb/mongo-go-driver](https://github.com/mongodb/mongo-go-driver) | 9k | 951 | 2026-12-16T22:31:43Z |  Official MongoDB driver for the Go language. |
-| [google/cayley](https://github.com/google/cayley) | 15k | 1k | 2026-12-16T16:27:56Z |  Graph database with support for multiple backends. |
+| [mongodb/mongo-go-driver](https://github.com/mongodb/mongo-go-driver) | 9k | 952 | 2026-12-16T22:31:43Z |  Official MongoDB driver for the Go language. |
 | [couchbase/gocb](https://github.com/couchbase/gocb) | 375 | 116 | 2026-12-15T18:11:17Z |  Official Couchbase Go SDK. |
 | [globalsign/mgo](https://github.com/globalsign/mgo) | 2k | 220 | 2026-12-14T12:09:20Z |  (unmaintained) MongoDB driver for the Go language that implements a rich and well tested selection of features under a very simple API following standard Go idioms. |
 | [vcaesar/riot](https://github.com/vcaesar/riot) | 6k | 465 | 2026-12-14T07:56:19Z |  Simple and fast text and vector index engine. |
-| [georgysavva/scany](https://github.com/georgysavva/scany) | 2k | 76 | 2026-12-13T12:41:30Z | query results easily. |
-| [bradfitz/gomemcache](https://github.com/bradfitz/gomemcache/) | 2k | 478 | 2026-12-13T01:31:44Z |  memcache client library for the Go programming language. |
-| [lib/pq](https://github.com/lib/pq) | 10k | 970 | 2026-12-13T01:26:02Z |  Pure Go Postgres driver for database/sql. |
-| [elastic/go-elasticsearch](https://github.com/elastic/go-elasticsearch) | 6k | 647 | 2026-12-13T01:25:42Z |  Official Elasticsearch client for Go. |
-| [denisenkom/go-mssqldb](https://github.com/denisenkom/go-mssqldb) | 2k | 550 | 2026-12-13T01:23:15Z |  Microsoft MSSQL driver for Go. |
-| [ncruces/go-sqlite3](https://github.com/ncruces/go-sqlite3) | 1k | 44 | 2026-12-12T16:55:55Z |  This Go module is compatible with the database/sql driver. It allows embedding SQLite into your application, provides direct access to its C API, supports SQLite VFS, and also includes a GORM driver. |
+| [bradfitz/gomemcache](https://github.com/bradfitz/gomemcache/) | 2k | 476 | 2026-12-13T01:31:44Z |  memcache client library for the Go programming language. |
+| [lib/pq](https://github.com/lib/pq) | 10k | 969 | 2026-12-13T01:26:02Z |  Pure Go Postgres driver for database/sql. |
 | [kamva/mgm](https://github.com/kamva/mgm) | 764 | 60 | 2026-12-10T02:24:57Z |  MongoDB model-based ODM for Go (based on official MongoDB driver). |
 | [metalfm/transactor](https://github.com/metalfm/transactor) | 9 | 0 | 2026-12-09T08:29:57Z |  Type-safe transaction boundary abstraction with adapters for database/sql, sqlx, and pgx. |
 | [qustavo/sqlhooks](https://github.com/qustavo/sqlhooks) | 674 | 47 | 2026-12-08T11:14:04Z |  Attach hooks to any database/sql driver. |
@@ -184,7 +185,7 @@
 | [cch123/elasticsql](https://github.com/cch123/elasticsql) | 1k | 198 | 2026-11-24T13:56:17Z |  Convert sql to elasticsearch dsl in Go. |
 | [qiniu/qmgo](https://github.com/qiniu/qmgo) | 1k | 151 | 2026-11-24T10:34:13Z |  The MongoDB driver for Go. It‘s based on official MongoDB driver but easier to use like Mgo. |
 | [viant/dsc](https://github.com/viant/dsc) | 38 | 11 | 2026-11-21T22:29:08Z |  Datastore connectivity for SQL, NoSQL, structured files. |
-| [dancannon/gorethink](https://github.com/dancannon/gorethink) | 2k | 178 | 2026-11-20T09:08:49Z |  Go language driver for RethinkDB. |
+| [dancannon/gorethink](https://github.com/dancannon/gorethink) | 2k | 179 | 2026-11-20T09:08:49Z |  Go language driver for RethinkDB. |
 | [VinGarcia/ksql](https://github.com/VinGarcia/ksql) | 360 | 23 | 2026-11-19T21:58:43Z |  A Simple and Powerful Golang SQL Library. |
 | [nitishm/go-rejson](https://github.com/nitishm/go-rejson) | 339 | 46 | 2026-11-19T20:55:17Z |  Golang client for redislabs' ReJSON module using Redigo golang client. Store and manipulate structs as JSON objects in redis with ease. |
 | [aerospike/aerospike-client-go](https://github.com/aerospike/aerospike-client-go) | 459 | 213 | 2026-11-19T19:17:51Z |  Aerospike client in Go language. |
@@ -193,7 +194,6 @@
 | [piaohao/godis](https://github.com/piaohao/godis) | 111 | 18 | 2026-11-18T06:33:08Z |  redis client implement by golang, inspired by jedis. |
 | [nakagami/firebirdsql](https://github.com/nakagami/firebirdsql) | 269 | 85 | 2026-11-15T05:42:23Z |  Firebird RDBMS SQL driver for Go. |
 | [dal-go/dalgo](https://github.com/dal-go/dalgo) | 26 | 0 | 2026-11-12T15:48:34Z |  Database abstraction layer with one API for records, queries and transactions across SQL and NoSQL backends, including Firestore, SQLite, filesystem and in-memory adapters. |
-| [go-kivik/kivik](https://github.com/go-kivik/kivik) | 346 | 43 | 2026-11-06T13:12:26Z |  Kivik provides a common Go and GopherJS client library for CouchDB, PouchDB, and similar databases. |
 | [skizzehq/skizze](https://github.com/skizzehq/skizze) | 773 | 60 | 2026-10-29T15:48:15Z |  A probabilistic data structure service and storage. |
 | [couchbase/go-couchbase](https://github.com/couchbase/go-couchbase) | 321 | 88 | 2026-10-26T03:58:11Z |  Couchbase client in Go. |
 | [apache/calcite-avatica-go](https://github.com/apache/calcite-avatica-go) | 126 | 36 | 2026-10-25T22:19:01Z |  Apache Avatica/Phoenix SQL driver for database/sql. |

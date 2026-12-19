@@ -6,8 +6,8 @@ Libraries for working with Microsoft Word.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [xuri/excelize](https://github.com/xuri/excelize) | 21k | 2k | 2026-12-17T22:26:47Z |  Golang library for reading and writing Microsoft Excel&trade; (XLSX) files. |
-| [tealeg/xlsx](https://github.com/tealeg/xlsx) | 6k | 811 | 2026-12-16T23:25:16Z |  Library to simplify reading the XML format used by recent version of Microsoft Excel in Go programs. |
+| [xuri/excelize](https://github.com/xuri/excelize) | 21k | 2k | 2026-12-19T02:03:29Z |  Golang library for reading and writing Microsoft Excel&trade; (XLSX) files. |
+| [tealeg/xlsx](https://github.com/tealeg/xlsx) | 6k | 810 | 2026-12-18T22:00:00Z |  Library to simplify reading the XML format used by recent version of Microsoft Excel in Go programs. |
 | [unidoc/unioffice](https://github.com/unidoc/unioffice) | 5k | 507 | 2026-12-12T03:55:09Z |  Pure go library for creating and processing Office Word (.docx), Excel (.xlsx) and Powerpoint (.pptx) documents. |
 | [gomutex/godocx](https://github.com/gomutex/godocx) | 277 | 47 | 2026-12-17T03:18:46Z |  Library for reading and writing Microsoft Word (Docx) files. |
 | [szyhf/go-excel](https://github.com/szyhf/go-excel) | 197 | 39 | 2026-12-15T05:59:36Z |  A simple and light reader to read a relate-db-like excel as a table. |
@@ -19,8 +19,8 @@ Libraries for working with Microsoft Word.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [xuri/excelize](https://github.com/xuri/excelize) | 21k | 2k | 2026-12-17T22:26:47Z |  Golang library for reading and writing Microsoft Excel&trade; (XLSX) files. |
-| [tealeg/xlsx](https://github.com/tealeg/xlsx) | 6k | 811 | 2026-12-16T23:25:16Z |  Library to simplify reading the XML format used by recent version of Microsoft Excel in Go programs. |
+| [xuri/excelize](https://github.com/xuri/excelize) | 21k | 2k | 2026-12-19T02:03:29Z |  Golang library for reading and writing Microsoft Excel&trade; (XLSX) files. |
+| [tealeg/xlsx](https://github.com/tealeg/xlsx) | 6k | 810 | 2026-12-18T22:00:00Z |  Library to simplify reading the XML format used by recent version of Microsoft Excel in Go programs. |
 | [unidoc/unioffice](https://github.com/unidoc/unioffice) | 5k | 507 | 2026-12-12T03:55:09Z |  Pure go library for creating and processing Office Word (.docx), Excel (.xlsx) and Powerpoint (.pptx) documents. |
 | [gomutex/godocx](https://github.com/gomutex/godocx) | 277 | 47 | 2026-12-17T03:18:46Z |  Library for reading and writing Microsoft Word (Docx) files. |
 | [szyhf/go-excel](https://github.com/szyhf/go-excel) | 197 | 39 | 2026-12-15T05:59:36Z |  A simple and light reader to read a relate-db-like excel as a table. |
@@ -32,9 +32,9 @@ Libraries for working with Microsoft Word.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [xuri/excelize](https://github.com/xuri/excelize) | 21k | 2k | 2026-12-17T22:26:47Z |  Golang library for reading and writing Microsoft Excel&trade; (XLSX) files. |
+| [xuri/excelize](https://github.com/xuri/excelize) | 21k | 2k | 2026-12-19T02:03:29Z |  Golang library for reading and writing Microsoft Excel&trade; (XLSX) files. |
+| [tealeg/xlsx](https://github.com/tealeg/xlsx) | 6k | 810 | 2026-12-18T22:00:00Z |  Library to simplify reading the XML format used by recent version of Microsoft Excel in Go programs. |
 | [gomutex/godocx](https://github.com/gomutex/godocx) | 277 | 47 | 2026-12-17T03:18:46Z |  Library for reading and writing Microsoft Word (Docx) files. |
-| [tealeg/xlsx](https://github.com/tealeg/xlsx) | 6k | 811 | 2026-12-16T23:25:16Z |  Library to simplify reading the XML format used by recent version of Microsoft Excel in Go programs. |
 | [szyhf/go-excel](https://github.com/szyhf/go-excel) | 197 | 39 | 2026-12-15T05:59:36Z |  A simple and light reader to read a relate-db-like excel as a table. |
 | [unidoc/unioffice](https://github.com/unidoc/unioffice) | 5k | 507 | 2026-12-12T03:55:09Z |  Pure go library for creating and processing Office Word (.docx), Excel (.xlsx) and Powerpoint (.pptx) documents. |
 | [plandem/xlsx](https://github.com/plandem/xlsx) | 176 | 23 | 2026-12-03T03:19:12Z |  Fast and safe way to read/update your existing Microsoft Excel files in Go programs. |

@@ -6,28 +6,28 @@ Libraries for building standard or basic Command Line applications.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) | 46k | 2k | 2026-12-18T02:19:01Z |  Go framework to build terminal apps, based on The Elm Architecture. |
-| [spf13/cobra](https://github.com/spf13/cobra) | 45k | 3k | 2026-12-17T22:49:21Z |  Commander for modern Go CLI interactions. |
-| [urfave/cli](https://github.com/urfave/cli) | 24k | 2k | 2026-12-17T19:57:42Z |  Simple, fast, and fun package for building command line apps in Go (formerly codegangsta/cli). |
-| [charmbracelet/vhs](https://github.com/charmbracelet/vhs) | 22k | 517 | 2026-12-18T00:16:12Z |  Your CLI home video recorder - generate terminal GIFs from code for documentation and tutorials. |
-| [antonmedv/fx](https://github.com/antonmedv/fx) | 21k | 512 | 2026-12-17T20:51:02Z |  Terminal JSON viewer & processor. |
-| [yaronn/blessed-contrib](https://github.com/yaronn/blessed-contrib) | 16k | 833 | 2026-12-17T00:46:21Z | . |
-| [gizak/termui](https://github.com/gizak/termui) | 14k | 818 | 2026-12-17T04:25:45Z | . |
-| [charmbracelet/lipgloss](https://github.com/charmbracelet/lipgloss) | 12k | 544 | 2026-12-17T14:36:47Z |  Declaratively define styles for color, format and layout in the terminal. |
+| [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) | 46k | 2k | 2026-12-19T02:36:55Z |  Go framework to build terminal apps, based on The Elm Architecture. |
+| [spf13/cobra](https://github.com/spf13/cobra) | 45k | 3k | 2026-12-19T02:14:38Z |  Commander for modern Go CLI interactions. |
+| [urfave/cli](https://github.com/urfave/cli) | 24k | 2k | 2026-12-19T01:42:15Z |  Simple, fast, and fun package for building command line apps in Go (formerly codegangsta/cli). |
+| [charmbracelet/vhs](https://github.com/charmbracelet/vhs) | 22k | 517 | 2026-12-19T02:32:50Z |  Your CLI home video recorder - generate terminal GIFs from code for documentation and tutorials. |
+| [antonmedv/fx](https://github.com/antonmedv/fx) | 21k | 513 | 2026-12-19T01:50:56Z |  Terminal JSON viewer & processor. |
+| [yaronn/blessed-contrib](https://github.com/yaronn/blessed-contrib) | 16k | 833 | 2026-12-18T19:54:29Z | . |
+| [gizak/termui](https://github.com/gizak/termui) | 14k | 818 | 2026-12-19T00:58:25Z | . |
+| [charmbracelet/lipgloss](https://github.com/charmbracelet/lipgloss) | 12k | 546 | 2026-12-19T02:10:05Z |  Declaratively define styles for color, format and layout in the terminal. |
 | [jonathanslenders/python-prompt-toolkit](https://github.com/jonathanslenders/python-prompt-toolkit) | 11k | 865 | 2026-12-17T21:00:55Z | . |
-| [jroimartin/gocui](https://github.com/jroimartin/gocui) | 11k | 647 | 2026-12-17T14:37:39Z |  Minimalist Go library aimed at creating Console User Interfaces. |
-| [charmbracelet/bubbles](https://github.com/charmbracelet/bubbles) | 9k | 514 | 2026-12-18T00:20:50Z |  TUI components for bubbletea. |
-| [charmbracelet/huh](https://github.com/charmbracelet/huh) | 7k | 296 | 2026-12-16T08:04:49Z |  Lightweight library for building interactive forms and prompts in the terminal. |
-| [elves/elvish](https://github.com/elves/elvish) | 6k | 333 | 2026-12-16T23:24:37Z |  An expressive programming language and a versatile interactive shell. |
-| [pterm/pterm](https://github.com/pterm/pterm) | 6k | 234 | 2026-12-17T06:03:26Z |  A library to beautify console output on every platform with many combinable components. |
+| [jroimartin/gocui](https://github.com/jroimartin/gocui) | 11k | 647 | 2026-12-18T22:35:44Z |  Minimalist Go library aimed at creating Console User Interfaces. |
+| [charmbracelet/bubbles](https://github.com/charmbracelet/bubbles) | 9k | 513 | 2026-12-18T22:28:56Z |  TUI components for bubbletea. |
+| [charmbracelet/huh](https://github.com/charmbracelet/huh) | 7k | 295 | 2026-12-18T18:42:45Z |  Lightweight library for building interactive forms and prompts in the terminal. |
+| [elves/elvish](https://github.com/elves/elvish) | 6k | 333 | 2026-12-18T22:28:01Z |  An expressive programming language and a versatile interactive shell. |
+| [pterm/pterm](https://github.com/pterm/pterm) | 6k | 233 | 2026-12-18T22:29:24Z |  A library to beautify console output on every platform with many combinable components. |
 | [nsf/termbox-go](https://github.com/nsf/termbox-go) | 5k | 372 | 2026-12-13T19:44:35Z |  Termbox is a library for creating cross-platform text-based interfaces. |
 | [schollz/progressbar](https://github.com/schollz/progressbar) | 5k | 269 | 2026-12-15T03:51:41Z |  Basic thread-safe progress bar that works in every OS. |
-| [charmbracelet/glamour](https://github.com/charmbracelet/glamour) | 4k | 431 | 2026-12-17T15:50:40Z |  Stylesheet-based markdown rendering for terminal applications. |
-| [alecthomas/kingpin](https://github.com/alecthomas/kingpin) | 4k | 283 | 2026-12-02T10:32:55Z |  Command line and flag parser supporting sub commands (superseded by `kong`). |
+| [charmbracelet/glamour](https://github.com/charmbracelet/glamour) | 4k | 434 | 2026-12-18T09:17:58Z |  Stylesheet-based markdown rendering for terminal applications. |
+| [alecthomas/kingpin](https://github.com/alecthomas/kingpin) | 4k | 284 | 2026-12-02T10:32:55Z |  Command line and flag parser supporting sub commands (superseded by `kong`). |
 | [alecthomas/kong](https://github.com/alecthomas/kong) | 3k | 227 | 2026-12-17T14:55:38Z |  Command-line parser with support for arbitrarily complex command-line structures (successor to `kingpin`). |
 | [guptarohit/asciigraph](https://github.com/guptarohit/asciigraph) | 3k | 127 | 2026-12-13T11:50:19Z |  Go package to make lightweight ASCII line graph ╭┈╯ in command line apps with no other dependencies. |
-| [dnote/dnote](https://github.com/dnote/dnote) | 3k | 126 | 2026-12-17T06:34:49Z |  A simple command line notebook with multi-device sync. |
-| [spf13/pflag](https://github.com/spf13/pflag) | 3k | 495 | 2026-12-16T09:18:58Z |  Drop-in replacement for Go's flag package, implementing POSIX/GNU-style --flags. |
+| [dnote/dnote](https://github.com/dnote/dnote) | 3k | 125 | 2026-12-17T06:34:49Z |  A simple command line notebook with multi-device sync. |
+| [spf13/pflag](https://github.com/spf13/pflag) | 3k | 493 | 2026-12-16T09:18:58Z |  Drop-in replacement for Go's flag package, implementing POSIX/GNU-style --flags. |
 | [jessevdk/go-flags](https://github.com/jessevdk/go-flags) | 3k | 329 | 2026-12-15T12:37:42Z |  go command line option parser. |
 | [briandowns/spinner](https://github.com/briandowns/spinner) | 3k | 134 | 2026-12-11T21:28:38Z |  Go package to easily provide a terminal spinner with options. |
 | [vbauerster/mpb](https://github.com/vbauerster/mpb) | 3k | 132 | 2026-12-12T20:02:48Z |  Multi progress bar for terminal applications. |
@@ -38,7 +38,7 @@ Libraries for building standard or basic Command Line applications.
 | [gosuri/uilive](https://github.com/gosuri/uilive) | 2k | 90 | 2026-12-15T03:26:10Z |  Library for updating terminal output in real time. |
 | [gookit/color](https://github.com/gookit/color) | 2k | 105 | 2026-12-17T08:21:25Z |  Terminal color rendering tool library, support 16 colors, 256 colors, RGB color rendering output, compatible with Windows. |
 | [nanovms/ops](https://github.com/nanovms/ops) | 2k | 150 | 2026-12-14T05:46:42Z |  Unikernel Builder/Orchestrator. |
-| [rsteube/carapace](https://github.com/rsteube/carapace) | 2k | 44 | 2026-12-17T07:27:46Z |  Command argument completion generator for spf13/cobra. |
+| [rsteube/carapace](https://github.com/rsteube/carapace) | 2k | 44 | 2026-12-18T16:40:57Z |  Command argument completion generator for spf13/cobra. |
 | [logrusorgru/aurora](https://github.com/logrusorgru/aurora) | 1k | 54 | 2026-11-20T02:42:13Z |  ANSI terminal colors that support fmt.Printf/Sprintf. |
 | [peterh/liner](https://github.com/peterh/liner) | 1k | 137 | 2026-12-15T03:26:14Z |  Go readline-like library for command-line interfaces. |
 | [posener/complete](https://github.com/posener/complete) | 958 | 72 | 2026-11-19T20:27:18Z |  Write bash completions in Go + Go command bash completion. |
@@ -50,7 +50,7 @@ Libraries for building standard or basic Command Line applications.
 | [mkideal/cli](https://github.com/mkideal/cli) | 722 | 42 | 2026-11-26T08:02:55Z |  Feature-rich and easy to use command-line package based on golang struct tags. |
 | [box-cli-maker/box-cli-maker](https://github.com/box-cli-maker/box-cli-maker) | 672 | 26 | 2026-12-13T22:19:37Z |  Render highly customizable boxes in the terminal. |
 | [akamensky/argparse](https://github.com/akamensky/argparse) | 637 | 63 | 2026-12-12T04:19:10Z |  Command line argument parser inspired by Python's argparse module. |
-| [labstack/gommon](https://github.com/labstack/gommon/tree/master/color) | 598 | 107 | 2026-12-13T12:33:21Z |  Style terminal text. |
+| [labstack/gommon](https://github.com/labstack/gommon/tree/master/color) | 598 | 106 | 2026-12-13T12:33:21Z |  Style terminal text. |
 | [Evertras/bubble-table](https://github.com/Evertras/bubble-table) | 575 | 37 | 2026-12-14T12:08:06Z |  An interactive table component for bubbletea. |
 | [alexeyco/simpletable](https://github.com/alexeyco/simpletable) | 555 | 33 | 2026-12-08T12:20:23Z |  Simple tables in a terminal with Go. |
 | [grindlemire/go-tui](https://github.com/grindlemire/go-tui) | 459 | 18 | 2026-12-16T21:43:59Z |  A declarative terminal UI framework with templ-like templates, flexbox layout, and a language server for editor support. |
@@ -96,7 +96,7 @@ Libraries for building standard or basic Command Line applications.
 | [iyashjayesh/goscaf](https://github.com/iyashjayesh/goscaf) | 31 | 3 | 2026-08-22T03:23:31Z |  goscaf generates opinionated, production-quality Go project boilerplate via an interactive CLI. Stop copy-pasting skeleton code between projects. |
 | [abusomani/go-palette](https://github.com/abusomani/go-palette) | 20 | 2 | 2025-07-20T10:36:52Z |  Go library that provides elegant and convenient style definitions using ANSI colors. Fully compatible & wraps the [fmt library](https://pkg.go.dev/fmt) for nice terminal layouts. |
 | [workanator/go-ataman](https://github.com/workanator/go-ataman) | 20 | 3 | 2025-09-06T04:42:23Z |  Go library for rendering ANSI colored text templates in terminals. |
-| [agmonetti/lazyteams](https://github.com/agmonetti/lazyteams) | 19 | 1 | 2026-12-17T00:16:04Z |  Keyboard-driven terminal user interface for Microsoft Teams. |
+| [agmonetti/lazyteams](https://github.com/agmonetti/lazyteams) | 19 | 2 | 2026-12-17T00:16:04Z |  Keyboard-driven terminal user interface for Microsoft Teams. |
 | [leodido/structcli](https://github.com/leodido/structcli) | 18 | 1 | 2026-08-12T19:11:51Z |  Eliminate Cobra boilerplate: build powerful, feature-rich CLIs declaratively from Go structs. |
 | [bobg/subcmd](https://github.com/bobg/subcmd) | 16 | 0 | 2026-12-06T07:54:34Z |  Another approach to parsing and running subcommands. Works alongside the standard `flag` package. |
 | [amjadjibon/memsh](https://github.com/amjadjibon/memsh) | 15 | 1 | 2026-11-05T15:10:19Z |  Virtual bash shell in Go: executes shell commands against an in-memory filesystem (afero), with WASM plugin support and an embeddable HTTP server. |
@@ -116,26 +116,26 @@ Libraries for building standard or basic Command Line applications.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [spf13/cobra](https://github.com/spf13/cobra) | 45k | 3k | 2026-12-17T22:49:21Z |  Commander for modern Go CLI interactions. |
-| [urfave/cli](https://github.com/urfave/cli) | 24k | 2k | 2026-12-17T19:57:42Z |  Simple, fast, and fun package for building command line apps in Go (formerly codegangsta/cli). |
-| [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) | 46k | 2k | 2026-12-18T02:19:01Z |  Go framework to build terminal apps, based on The Elm Architecture. |
+| [spf13/cobra](https://github.com/spf13/cobra) | 45k | 3k | 2026-12-19T02:14:38Z |  Commander for modern Go CLI interactions. |
+| [urfave/cli](https://github.com/urfave/cli) | 24k | 2k | 2026-12-19T01:42:15Z |  Simple, fast, and fun package for building command line apps in Go (formerly codegangsta/cli). |
+| [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) | 46k | 2k | 2026-12-19T02:36:55Z |  Go framework to build terminal apps, based on The Elm Architecture. |
 | [jonathanslenders/python-prompt-toolkit](https://github.com/jonathanslenders/python-prompt-toolkit) | 11k | 865 | 2026-12-17T21:00:55Z | . |
-| [yaronn/blessed-contrib](https://github.com/yaronn/blessed-contrib) | 16k | 833 | 2026-12-17T00:46:21Z | . |
-| [gizak/termui](https://github.com/gizak/termui) | 14k | 818 | 2026-12-17T04:25:45Z | . |
-| [jroimartin/gocui](https://github.com/jroimartin/gocui) | 11k | 647 | 2026-12-17T14:37:39Z |  Minimalist Go library aimed at creating Console User Interfaces. |
-| [charmbracelet/lipgloss](https://github.com/charmbracelet/lipgloss) | 12k | 544 | 2026-12-17T14:36:47Z |  Declaratively define styles for color, format and layout in the terminal. |
-| [charmbracelet/vhs](https://github.com/charmbracelet/vhs) | 22k | 517 | 2026-12-18T00:16:12Z |  Your CLI home video recorder - generate terminal GIFs from code for documentation and tutorials. |
-| [charmbracelet/bubbles](https://github.com/charmbracelet/bubbles) | 9k | 514 | 2026-12-18T00:20:50Z |  TUI components for bubbletea. |
-| [antonmedv/fx](https://github.com/antonmedv/fx) | 21k | 512 | 2026-12-17T20:51:02Z |  Terminal JSON viewer & processor. |
-| [spf13/pflag](https://github.com/spf13/pflag) | 3k | 495 | 2026-12-16T09:18:58Z |  Drop-in replacement for Go's flag package, implementing POSIX/GNU-style --flags. |
-| [charmbracelet/glamour](https://github.com/charmbracelet/glamour) | 4k | 431 | 2026-12-17T15:50:40Z |  Stylesheet-based markdown rendering for terminal applications. |
+| [yaronn/blessed-contrib](https://github.com/yaronn/blessed-contrib) | 16k | 833 | 2026-12-18T19:54:29Z | . |
+| [gizak/termui](https://github.com/gizak/termui) | 14k | 818 | 2026-12-19T00:58:25Z | . |
+| [jroimartin/gocui](https://github.com/jroimartin/gocui) | 11k | 647 | 2026-12-18T22:35:44Z |  Minimalist Go library aimed at creating Console User Interfaces. |
+| [charmbracelet/lipgloss](https://github.com/charmbracelet/lipgloss) | 12k | 546 | 2026-12-19T02:10:05Z |  Declaratively define styles for color, format and layout in the terminal. |
+| [charmbracelet/vhs](https://github.com/charmbracelet/vhs) | 22k | 517 | 2026-12-19T02:32:50Z |  Your CLI home video recorder - generate terminal GIFs from code for documentation and tutorials. |
+| [antonmedv/fx](https://github.com/antonmedv/fx) | 21k | 513 | 2026-12-19T01:50:56Z |  Terminal JSON viewer & processor. |
+| [charmbracelet/bubbles](https://github.com/charmbracelet/bubbles) | 9k | 513 | 2026-12-18T22:28:56Z |  TUI components for bubbletea. |
+| [spf13/pflag](https://github.com/spf13/pflag) | 3k | 493 | 2026-12-16T09:18:58Z |  Drop-in replacement for Go's flag package, implementing POSIX/GNU-style --flags. |
+| [charmbracelet/glamour](https://github.com/charmbracelet/glamour) | 4k | 434 | 2026-12-18T09:17:58Z |  Stylesheet-based markdown rendering for terminal applications. |
 | [nsf/termbox-go](https://github.com/nsf/termbox-go) | 5k | 372 | 2026-12-13T19:44:35Z |  Termbox is a library for creating cross-platform text-based interfaces. |
-| [elves/elvish](https://github.com/elves/elvish) | 6k | 333 | 2026-12-16T23:24:37Z |  An expressive programming language and a versatile interactive shell. |
+| [elves/elvish](https://github.com/elves/elvish) | 6k | 333 | 2026-12-18T22:28:01Z |  An expressive programming language and a versatile interactive shell. |
 | [jessevdk/go-flags](https://github.com/jessevdk/go-flags) | 3k | 329 | 2026-12-15T12:37:42Z |  go command line option parser. |
-| [charmbracelet/huh](https://github.com/charmbracelet/huh) | 7k | 296 | 2026-12-16T08:04:49Z |  Lightweight library for building interactive forms and prompts in the terminal. |
-| [alecthomas/kingpin](https://github.com/alecthomas/kingpin) | 4k | 283 | 2026-12-02T10:32:55Z |  Command line and flag parser supporting sub commands (superseded by `kong`). |
+| [charmbracelet/huh](https://github.com/charmbracelet/huh) | 7k | 295 | 2026-12-18T18:42:45Z |  Lightweight library for building interactive forms and prompts in the terminal. |
+| [alecthomas/kingpin](https://github.com/alecthomas/kingpin) | 4k | 284 | 2026-12-02T10:32:55Z |  Command line and flag parser supporting sub commands (superseded by `kong`). |
 | [schollz/progressbar](https://github.com/schollz/progressbar) | 5k | 269 | 2026-12-15T03:51:41Z |  Basic thread-safe progress bar that works in every OS. |
-| [pterm/pterm](https://github.com/pterm/pterm) | 6k | 234 | 2026-12-17T06:03:26Z |  A library to beautify console output on every platform with many combinable components. |
+| [pterm/pterm](https://github.com/pterm/pterm) | 6k | 233 | 2026-12-18T22:29:24Z |  A library to beautify console output on every platform with many combinable components. |
 | [alecthomas/kong](https://github.com/alecthomas/kong) | 3k | 227 | 2026-12-17T14:55:38Z |  Command-line parser with support for arbitrarily complex command-line structures (successor to `kingpin`). |
 | [rsteube/carapace-bin](https://github.com/rsteube/carapace-bin) | 2k | 170 | 2026-12-17T09:00:16Z |  Multi-shell multi-command argument completer. |
 | [nanovms/ops](https://github.com/nanovms/ops) | 2k | 150 | 2026-12-14T05:46:42Z |  Unikernel Builder/Orchestrator. |
@@ -143,12 +143,12 @@ Libraries for building standard or basic Command Line applications.
 | [briandowns/spinner](https://github.com/briandowns/spinner) | 3k | 134 | 2026-12-11T21:28:38Z |  Go package to easily provide a terminal spinner with options. |
 | [vbauerster/mpb](https://github.com/vbauerster/mpb) | 3k | 132 | 2026-12-12T20:02:48Z |  Multi progress bar for terminal applications. |
 | [guptarohit/asciigraph](https://github.com/guptarohit/asciigraph) | 3k | 127 | 2026-12-13T11:50:19Z |  Go package to make lightweight ASCII line graph ╭┈╯ in command line apps with no other dependencies. |
-| [dnote/dnote](https://github.com/dnote/dnote) | 3k | 126 | 2026-12-17T06:34:49Z |  A simple command line notebook with multi-device sync. |
+| [dnote/dnote](https://github.com/dnote/dnote) | 3k | 125 | 2026-12-17T06:34:49Z |  A simple command line notebook with multi-device sync. |
 | [alexflint/go-arg](https://github.com/alexflint/go-arg) | 2k | 124 | 2026-12-08T16:03:06Z |  Struct-based argument parsing in Go. |
 | [gosuri/uiprogress](https://github.com/gosuri/uiprogress) | 2k | 122 | 2026-12-14T19:18:49Z |  Flexible library to render progress bars in terminal applications. |
 | [mattn/go-isatty](https://github.com/mattn/go-isatty) | 928 | 122 | 2026-12-13T01:41:27Z |  isatty for golang. |
 | [muesli/termenv](https://github.com/muesli/termenv) | 2k | 110 | 2026-12-17T12:35:45Z |  Advanced ANSI style & color support for your terminal applications. |
-| [labstack/gommon](https://github.com/labstack/gommon/tree/master/color) | 598 | 107 | 2026-12-13T12:33:21Z |  Style terminal text. |
+| [labstack/gommon](https://github.com/labstack/gommon/tree/master/color) | 598 | 106 | 2026-12-13T12:33:21Z |  Style terminal text. |
 | [gookit/color](https://github.com/gookit/color) | 2k | 105 | 2026-12-17T08:21:25Z |  Terminal color rendering tool library, support 16 colors, 256 colors, RGB color rendering output, compatible with Windows. |
 | [mattn/go-colorable](https://github.com/mattn/go-colorable) | 820 | 101 | 2026-12-04T09:37:02Z |  Colorable writer for windows. |
 | [gosuri/uilive](https://github.com/gosuri/uilive) | 2k | 90 | 2026-12-15T03:26:10Z |  Library for updating terminal output in real time. |
@@ -156,7 +156,7 @@ Libraries for building standard or basic Command Line applications.
 | [akamensky/argparse](https://github.com/akamensky/argparse) | 637 | 63 | 2026-12-12T04:19:10Z |  Command line argument parser inspired by Python's argparse module. |
 | [jawher/mow.cli](https://github.com/jawher/mow.cli) | 882 | 59 | 2026-11-19T19:25:40Z |  Go library for building CLI applications with sophisticated flag and argument parsing and validation. |
 | [logrusorgru/aurora](https://github.com/logrusorgru/aurora) | 1k | 54 | 2026-11-20T02:42:13Z |  ANSI terminal colors that support fmt.Printf/Sprintf. |
-| [rsteube/carapace](https://github.com/rsteube/carapace) | 2k | 44 | 2026-12-17T07:27:46Z |  Command argument completion generator for spf13/cobra. |
+| [rsteube/carapace](https://github.com/rsteube/carapace) | 2k | 44 | 2026-12-18T16:40:57Z |  Command argument completion generator for spf13/cobra. |
 | [mkideal/cli](https://github.com/mkideal/cli) | 722 | 42 | 2026-11-26T08:02:55Z |  Feature-rich and easy to use command-line package based on golang struct tags. |
 | [Evertras/bubble-table](https://github.com/Evertras/bubble-table) | 575 | 37 | 2026-12-14T12:08:06Z |  An interactive table component for bubbletea. |
 | [octago/sflags](https://github.com/octago/sflags) | 168 | 36 | 2026-10-10T22:31:33Z |  Struct based flags generator for flag, urfave/cli, pflag, cobra, kingpin, and other libraries. |
@@ -197,25 +197,25 @@ Libraries for building standard or basic Command Line applications.
 | [posener/cmd](https://github.com/posener/cmd) | 47 | 3 | 2026-02-22T21:05:27Z |  Extends the standard `flag` package to support sub commands and more in idiomatic way. |
 | [jxskiss/mcli](https://github.com/jxskiss/mcli) | 47 | 3 | 2026-11-07T12:41:07Z |  A minimal but very powerful cli library for Go. |
 | [cristalhq/acmd](https://github.com/cristalhq/acmd) | 160 | 3 | 2026-12-17T16:35:40Z |  Simple, useful, and opinionated CLI package in Go. |
-| [rainu/go-command-chain](https://github.com/rainu/go-command-chain) | 71 | 3 | 2026-04-02T08:40:04Z |  A go library for configure and run command chains - such as pipelining in unix shells. |
 | [workanator/go-ataman](https://github.com/workanator/go-ataman) | 20 | 3 | 2025-09-06T04:42:23Z |  Go library for rendering ANSI colored text templates in terminals. |
+| [rainu/go-command-chain](https://github.com/rainu/go-command-chain) | 71 | 3 | 2026-04-02T08:40:04Z |  A go library for configure and run command chains - such as pipelining in unix shells. |
 | [iyashjayesh/goscaf](https://github.com/iyashjayesh/goscaf) | 31 | 3 | 2026-08-22T03:23:31Z |  goscaf generates opinionated, production-quality Go project boilerplate via an interactive CLI. Stop copy-pasting skeleton code between projects. |
 | [phoenix-tui/phoenix](https://github.com/phoenix-tui/phoenix) | 48 | 2 | 2026-11-07T16:46:20Z |  High-performance TUI framework with Elm-inspired architecture, perfect Unicode rendering, and zero-allocation event system. |
 | [tech-thinker/gozen](https://github.com/tech-thinker/gozen) | 4 | 2 | 2026-10-14T08:46:28Z |  gozen is a simplified golang MVC framework to generate projects and components with Support of REST, gRPC etc. Higly customizable and easy to add any api layer or worker. |
 | [wzshiming/ctc](https://github.com/wzshiming/ctc) | 56 | 2 | 2026-12-06T03:16:15Z |  The non-invasive cross-platform terminal color library does not need to modify the Print method. |
+| [agmonetti/lazyteams](https://github.com/agmonetti/lazyteams) | 19 | 2 | 2026-12-17T00:16:04Z |  Keyboard-driven terminal user interface for Microsoft Teams. |
 | [abusomani/go-palette](https://github.com/abusomani/go-palette) | 20 | 2 | 2025-07-20T10:36:52Z |  Go library that provides elegant and convenient style definitions using ANSI colors. Fully compatible & wraps the [fmt library](https://pkg.go.dev/fmt) for nice terminal layouts. |
 | [lazynop/lazyenv](https://github.com/lazynop/lazyenv) | 70 | 1 | 2026-12-03T08:34:20Z |  TUI for browsing, comparing, and editing .env files. |
 | [napalu/goopt](https://github.com/napalu/goopt) | 5 | 1 | 2026-07-06T09:12:11Z |  A declarative, struct-tag based CLI framework for Go, with a broad feature set such as hierarchical commands/flags, i18n, shell completion, and validation. |
-| [agmonetti/lazyteams](https://github.com/agmonetti/lazyteams) | 19 | 1 | 2026-12-17T00:16:04Z |  Keyboard-driven terminal user interface for Microsoft Teams. |
 | [leodido/structcli](https://github.com/leodido/structcli) | 18 | 1 | 2026-08-12T19:11:51Z |  Eliminate Cobra boilerplate: build powerful, feature-rich CLIs declaratively from Go structs. |
 | [GiGurra/boa](https://github.com/GiGurra/boa) | 48 | 1 | 2026-08-29T17:24:03Z |  Declarative flags, env vars, validation, and config files from struct tags. Built on cobra. |
 | [amjadjibon/memsh](https://github.com/amjadjibon/memsh) | 15 | 1 | 2026-11-05T15:10:19Z |  Virtual bash shell in Go: executes shell commands against an in-memory filesystem (afero), with WASM plugin support and an embeddable HTTP server. |
 | [agilira/flash-flags](https://github.com/agilira/flash-flags) | 12 | 1 | 2026-09-20T17:24:27Z |  Ultra-fast, zero-dependency, POSIX-compliant flag parsing library that can be used as drop-in stdlib replacement with security hardening. |
 | [ramayac/GoPOSIX](https://github.com/ramayac/GoPOSIX) | 11 | 1 | 2026-11-18T17:08:29Z |  A Go-native, single-binary multicall with 77 POSIX tools and >97% BusyBox test compatibility. |
-| [steevin/neuron-cli](https://github.com/steevin/neuron-cli) | 8 | 0 | 2026-09-10T14:36:01Z |  A local-first, Obsidian-compatible terminal knowledge manager. |
-| [agilira/orpheus](https://github.com/agilira/orpheus) | 34 | 0 | 2026-10-07T21:46:58Z |  CLI framework with security hardening, plugin storage system, and production observability features. |
-| [alfiankan/crab-config-files-templating](https://github.com/alfiankan/crab-config-files-templating) | 8 | 0 | 2025-01-24T14:02:23Z |  Dynamic configuration file templating tool for kubernetes manifest or general configuration files. |
 | [jon-codes/getopt](https://github.com/jon-codes/getopt) | 9 | 0 | 2026-09-19T19:53:59Z |  An accurate Go `getopt`, validated against the GNU libc implementation. |
+| [steevin/neuron-cli](https://github.com/steevin/neuron-cli) | 8 | 0 | 2026-09-10T14:36:01Z |  A local-first, Obsidian-compatible terminal knowledge manager. |
+| [alfiankan/crab-config-files-templating](https://github.com/alfiankan/crab-config-files-templating) | 8 | 0 | 2025-01-24T14:02:23Z |  Dynamic configuration file templating tool for kubernetes manifest or general configuration files. |
+| [agilira/orpheus](https://github.com/agilira/orpheus) | 34 | 0 | 2026-10-07T21:46:58Z |  CLI framework with security hardening, plugin storage system, and production observability features. |
 | [bobg/subcmd](https://github.com/bobg/subcmd) | 16 | 0 | 2026-12-06T07:54:34Z |  Another approach to parsing and running subcommands. Works alongside the standard `flag` package. |
 | [tech-thinker/eyez](https://github.com/tech-thinker/eyez) | 4 | 0 | 2026-12-08T17:41:29Z |  eyez is a handy CLI tool that lets you view images directly in your terminal, with support for most terminal emulators. |
 | [SalvucciFacundo/go-arch](https://github.com/SalvucciFacundo/go-arch) | 4 | 0 | 2026-09-09T11:19:53Z |  CLI tool for scaffolding Go applications with Minimalist, Standard, and Hexagonal architecture patterns. |
@@ -226,31 +226,31 @@ Libraries for building standard or basic Command Line applications.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) | 46k | 2k | 2026-12-18T02:19:01Z |  Go framework to build terminal apps, based on The Elm Architecture. |
-| [charmbracelet/bubbles](https://github.com/charmbracelet/bubbles) | 9k | 514 | 2026-12-18T00:20:50Z |  TUI components for bubbletea. |
-| [charmbracelet/vhs](https://github.com/charmbracelet/vhs) | 22k | 517 | 2026-12-18T00:16:12Z |  Your CLI home video recorder - generate terminal GIFs from code for documentation and tutorials. |
-| [spf13/cobra](https://github.com/spf13/cobra) | 45k | 3k | 2026-12-17T22:49:21Z |  Commander for modern Go CLI interactions. |
+| [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) | 46k | 2k | 2026-12-19T02:36:55Z |  Go framework to build terminal apps, based on The Elm Architecture. |
+| [charmbracelet/vhs](https://github.com/charmbracelet/vhs) | 22k | 517 | 2026-12-19T02:32:50Z |  Your CLI home video recorder - generate terminal GIFs from code for documentation and tutorials. |
+| [spf13/cobra](https://github.com/spf13/cobra) | 45k | 3k | 2026-12-19T02:14:38Z |  Commander for modern Go CLI interactions. |
+| [charmbracelet/lipgloss](https://github.com/charmbracelet/lipgloss) | 12k | 546 | 2026-12-19T02:10:05Z |  Declaratively define styles for color, format and layout in the terminal. |
+| [antonmedv/fx](https://github.com/antonmedv/fx) | 21k | 513 | 2026-12-19T01:50:56Z |  Terminal JSON viewer & processor. |
+| [urfave/cli](https://github.com/urfave/cli) | 24k | 2k | 2026-12-19T01:42:15Z |  Simple, fast, and fun package for building command line apps in Go (formerly codegangsta/cli). |
+| [gizak/termui](https://github.com/gizak/termui) | 14k | 818 | 2026-12-19T00:58:25Z | . |
+| [jroimartin/gocui](https://github.com/jroimartin/gocui) | 11k | 647 | 2026-12-18T22:35:44Z |  Minimalist Go library aimed at creating Console User Interfaces. |
+| [pterm/pterm](https://github.com/pterm/pterm) | 6k | 233 | 2026-12-18T22:29:24Z |  A library to beautify console output on every platform with many combinable components. |
+| [charmbracelet/bubbles](https://github.com/charmbracelet/bubbles) | 9k | 513 | 2026-12-18T22:28:56Z |  TUI components for bubbletea. |
+| [elves/elvish](https://github.com/elves/elvish) | 6k | 333 | 2026-12-18T22:28:01Z |  An expressive programming language and a versatile interactive shell. |
+| [yaronn/blessed-contrib](https://github.com/yaronn/blessed-contrib) | 16k | 833 | 2026-12-18T19:54:29Z | . |
+| [charmbracelet/huh](https://github.com/charmbracelet/huh) | 7k | 295 | 2026-12-18T18:42:45Z |  Lightweight library for building interactive forms and prompts in the terminal. |
+| [rsteube/carapace](https://github.com/rsteube/carapace) | 2k | 44 | 2026-12-18T16:40:57Z |  Command argument completion generator for spf13/cobra. |
+| [charmbracelet/glamour](https://github.com/charmbracelet/glamour) | 4k | 434 | 2026-12-18T09:17:58Z |  Stylesheet-based markdown rendering for terminal applications. |
 | [jonathanslenders/python-prompt-toolkit](https://github.com/jonathanslenders/python-prompt-toolkit) | 11k | 865 | 2026-12-17T21:00:55Z | . |
-| [antonmedv/fx](https://github.com/antonmedv/fx) | 21k | 512 | 2026-12-17T20:51:02Z |  Terminal JSON viewer & processor. |
-| [urfave/cli](https://github.com/urfave/cli) | 24k | 2k | 2026-12-17T19:57:42Z |  Simple, fast, and fun package for building command line apps in Go (formerly codegangsta/cli). |
 | [cristalhq/acmd](https://github.com/cristalhq/acmd) | 160 | 3 | 2026-12-17T16:35:40Z |  Simple, useful, and opinionated CLI package in Go. |
-| [charmbracelet/glamour](https://github.com/charmbracelet/glamour) | 4k | 431 | 2026-12-17T15:50:40Z |  Stylesheet-based markdown rendering for terminal applications. |
 | [alecthomas/kong](https://github.com/alecthomas/kong) | 3k | 227 | 2026-12-17T14:55:38Z |  Command-line parser with support for arbitrarily complex command-line structures (successor to `kingpin`). |
-| [jroimartin/gocui](https://github.com/jroimartin/gocui) | 11k | 647 | 2026-12-17T14:37:39Z |  Minimalist Go library aimed at creating Console User Interfaces. |
-| [charmbracelet/lipgloss](https://github.com/charmbracelet/lipgloss) | 12k | 544 | 2026-12-17T14:36:47Z |  Declaratively define styles for color, format and layout in the terminal. |
 | [muesli/termenv](https://github.com/muesli/termenv) | 2k | 110 | 2026-12-17T12:35:45Z |  Advanced ANSI style & color support for your terminal applications. |
 | [rsteube/carapace-bin](https://github.com/rsteube/carapace-bin) | 2k | 170 | 2026-12-17T09:00:16Z |  Multi-shell multi-command argument completer. |
 | [gookit/color](https://github.com/gookit/color) | 2k | 105 | 2026-12-17T08:21:25Z |  Terminal color rendering tool library, support 16 colors, 256 colors, RGB color rendering output, compatible with Windows. |
-| [rsteube/carapace](https://github.com/rsteube/carapace) | 2k | 44 | 2026-12-17T07:27:46Z |  Command argument completion generator for spf13/cobra. |
-| [dnote/dnote](https://github.com/dnote/dnote) | 3k | 126 | 2026-12-17T06:34:49Z |  A simple command line notebook with multi-device sync. |
-| [pterm/pterm](https://github.com/pterm/pterm) | 6k | 234 | 2026-12-17T06:03:26Z |  A library to beautify console output on every platform with many combinable components. |
-| [gizak/termui](https://github.com/gizak/termui) | 14k | 818 | 2026-12-17T04:25:45Z | . |
-| [yaronn/blessed-contrib](https://github.com/yaronn/blessed-contrib) | 16k | 833 | 2026-12-17T00:46:21Z | . |
-| [agmonetti/lazyteams](https://github.com/agmonetti/lazyteams) | 19 | 1 | 2026-12-17T00:16:04Z |  Keyboard-driven terminal user interface for Microsoft Teams. |
-| [elves/elvish](https://github.com/elves/elvish) | 6k | 333 | 2026-12-16T23:24:37Z |  An expressive programming language and a versatile interactive shell. |
+| [dnote/dnote](https://github.com/dnote/dnote) | 3k | 125 | 2026-12-17T06:34:49Z |  A simple command line notebook with multi-device sync. |
+| [agmonetti/lazyteams](https://github.com/agmonetti/lazyteams) | 19 | 2 | 2026-12-17T00:16:04Z |  Keyboard-driven terminal user interface for Microsoft Teams. |
 | [grindlemire/go-tui](https://github.com/grindlemire/go-tui) | 459 | 18 | 2026-12-16T21:43:59Z |  A declarative terminal UI framework with templ-like templates, flexbox layout, and a language server for editor support. |
-| [spf13/pflag](https://github.com/spf13/pflag) | 3k | 495 | 2026-12-16T09:18:58Z |  Drop-in replacement for Go's flag package, implementing POSIX/GNU-style --flags. |
-| [charmbracelet/huh](https://github.com/charmbracelet/huh) | 7k | 296 | 2026-12-16T08:04:49Z |  Lightweight library for building interactive forms and prompts in the terminal. |
+| [spf13/pflag](https://github.com/spf13/pflag) | 3k | 493 | 2026-12-16T09:18:58Z |  Drop-in replacement for Go's flag package, implementing POSIX/GNU-style --flags. |
 | [jessevdk/go-flags](https://github.com/jessevdk/go-flags) | 3k | 329 | 2026-12-15T12:37:42Z |  go command line option parser. |
 | [schollz/progressbar](https://github.com/schollz/progressbar) | 5k | 269 | 2026-12-15T03:51:41Z |  Basic thread-safe progress bar that works in every OS. |
 | [peterh/liner](https://github.com/peterh/liner) | 1k | 137 | 2026-12-15T03:26:14Z |  Go readline-like library for command-line interfaces. |
@@ -261,7 +261,7 @@ Libraries for building standard or basic Command Line applications.
 | [nanovms/ops](https://github.com/nanovms/ops) | 2k | 150 | 2026-12-14T05:46:42Z |  Unikernel Builder/Orchestrator. |
 | [box-cli-maker/box-cli-maker](https://github.com/box-cli-maker/box-cli-maker) | 672 | 26 | 2026-12-13T22:19:37Z |  Render highly customizable boxes in the terminal. |
 | [nsf/termbox-go](https://github.com/nsf/termbox-go) | 5k | 372 | 2026-12-13T19:44:35Z |  Termbox is a library for creating cross-platform text-based interfaces. |
-| [labstack/gommon](https://github.com/labstack/gommon/tree/master/color) | 598 | 107 | 2026-12-13T12:33:21Z |  Style terminal text. |
+| [labstack/gommon](https://github.com/labstack/gommon/tree/master/color) | 598 | 106 | 2026-12-13T12:33:21Z |  Style terminal text. |
 | [guptarohit/asciigraph](https://github.com/guptarohit/asciigraph) | 3k | 127 | 2026-12-13T11:50:19Z |  Go package to make lightweight ASCII line graph ╭┈╯ in command line apps with no other dependencies. |
 | [mattn/go-isatty](https://github.com/mattn/go-isatty) | 928 | 122 | 2026-12-13T01:41:27Z |  isatty for golang. |
 | [integrii/flaggy](https://github.com/integrii/flaggy) | 954 | 32 | 2026-12-12T20:10:39Z |  A robust and idiomatic flags package with excellent subcommand support. |
@@ -281,7 +281,7 @@ Libraries for building standard or basic Command Line applications.
 | [bcdxn/opencli](https://github.com/bcdxn/opencli) | 49 | 5 | 2026-12-05T00:50:53Z |  OpenAPI-style specification for CLIs; define your interface in a language-agnostic document to generate documentation and framework boilerplate code. |
 | [mattn/go-colorable](https://github.com/mattn/go-colorable) | 820 | 101 | 2026-12-04T09:37:02Z |  Colorable writer for windows. |
 | [lazynop/lazyenv](https://github.com/lazynop/lazyenv) | 70 | 1 | 2026-12-03T08:34:20Z |  TUI for browsing, comparing, and editing .env files. |
-| [alecthomas/kingpin](https://github.com/alecthomas/kingpin) | 4k | 283 | 2026-12-02T10:32:55Z |  Command line and flag parser supporting sub commands (superseded by `kong`). |
+| [alecthomas/kingpin](https://github.com/alecthomas/kingpin) | 4k | 284 | 2026-12-02T10:32:55Z |  Command line and flag parser supporting sub commands (superseded by `kong`). |
 | [dixonwille/wmenu](https://github.com/dixonwille/wmenu) | 229 | 21 | 2026-11-30T15:41:20Z |  Easy to use menu structure for cli applications that prompt users to make choices. |
 | [rsteube/carapace-spec](https://github.com/rsteube/carapace-spec) | 37 | 7 | 2026-11-30T10:25:22Z |  Define simple completions using a spec file. |
 | [hedzr/cmdr](https://github.com/hedzr/cmdr) | 143 | 11 | 2026-11-30T09:13:51Z |  A POSIX/GNU style, getopt-like command-line UI Go library. |

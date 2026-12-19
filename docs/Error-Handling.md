@@ -11,8 +11,8 @@ Libraries for handling errors.
 | [rotisserie/eris](https://github.com/rotisserie/eris) | 2k | 59 | 2026-12-13T02:10:16Z |  A better way to handle, trace, and log errors in Go. Compatible with the standard error library and github.com/pkg/errors. |
 | [joomcode/errorx](https://github.com/joomcode/errorx) | 1k | 31 | 2026-12-14T06:40:03Z |  A feature rich error package with stack traces, composition of errors and more. |
 | [uber-go/multierr](https://github.com/uber-go/multierr) | 1k | 50 | 2026-12-18T00:41:37Z |  Package for representing a list of errors as a single error. |
-| [ztrue/tracerr](https://github.com/ztrue/tracerr) | 1k | 43 | 2026-11-19T21:16:17Z |  Golang errors with stack trace and source fragments. |
-| [samber/oops](https://github.com/samber/oops) | 999 | 47 | 2026-12-04T22:06:32Z |  Error handling with context, stack trace and source fragments. |
+| [ztrue/tracerr](https://github.com/ztrue/tracerr) | 1k | 43 | 2026-12-18T19:22:11Z |  Golang errors with stack trace and source fragments. |
+| [samber/oops](https://github.com/samber/oops) | 998 | 47 | 2026-12-18T22:29:29Z |  Error handling with context, stack trace and source fragments. |
 | [snwfdhmp/errlog](https://github.com/snwfdhmp/errlog) | 458 | 20 | 2026-11-19T21:16:58Z |  Hackable package that determines responsible source code for an error (and some other fast-debugging features). Pluggable to any logger in-place. |
 | [emperror/emperror](https://github.com/emperror/emperror) | 396 | 18 | 2026-11-29T00:42:09Z |  Error handling tools and best practices for Go libraries and applications. |
 | [Southclaws/fault](https://github.com/Southclaws/fault) | 306 | 7 | 2026-11-19T22:36:53Z |  An ergonomic mechanism for wrapping errors in order to facilitate structured metadata and context for error values. |
@@ -35,8 +35,8 @@ Libraries for handling errors.
 | [cockroachdb/errors](https://github.com/cockroachdb/errors) | 2k | 81 | 2026-12-18T00:59:44Z |  Go error library with error portability over the network. |
 | [rotisserie/eris](https://github.com/rotisserie/eris) | 2k | 59 | 2026-12-13T02:10:16Z |  A better way to handle, trace, and log errors in Go. Compatible with the standard error library and github.com/pkg/errors. |
 | [uber-go/multierr](https://github.com/uber-go/multierr) | 1k | 50 | 2026-12-18T00:41:37Z |  Package for representing a list of errors as a single error. |
-| [samber/oops](https://github.com/samber/oops) | 999 | 47 | 2026-12-04T22:06:32Z |  Error handling with context, stack trace and source fragments. |
-| [ztrue/tracerr](https://github.com/ztrue/tracerr) | 1k | 43 | 2026-11-19T21:16:17Z |  Golang errors with stack trace and source fragments. |
+| [samber/oops](https://github.com/samber/oops) | 998 | 47 | 2026-12-18T22:29:29Z |  Error handling with context, stack trace and source fragments. |
+| [ztrue/tracerr](https://github.com/ztrue/tracerr) | 1k | 43 | 2026-12-18T19:22:11Z |  Golang errors with stack trace and source fragments. |
 | [joomcode/errorx](https://github.com/joomcode/errorx) | 1k | 31 | 2026-12-14T06:40:03Z |  A feature rich error package with stack traces, composition of errors and more. |
 | [snwfdhmp/errlog](https://github.com/snwfdhmp/errlog) | 458 | 20 | 2026-11-19T21:16:58Z |  Hackable package that determines responsible source code for an error (and some other fast-debugging features). Pluggable to any logger in-place. |
 | [emperror/emperror](https://github.com/emperror/emperror) | 396 | 18 | 2026-11-29T00:42:09Z |  Error handling tools and best practices for Go libraries and applications. |
@@ -56,17 +56,17 @@ Libraries for handling errors.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [samber/oops](https://github.com/samber/oops) | 998 | 47 | 2026-12-18T22:29:29Z |  Error handling with context, stack trace and source fragments. |
+| [ztrue/tracerr](https://github.com/ztrue/tracerr) | 1k | 43 | 2026-12-18T19:22:11Z |  Golang errors with stack trace and source fragments. |
 | [cockroachdb/errors](https://github.com/cockroachdb/errors) | 2k | 81 | 2026-12-18T00:59:44Z |  Go error library with error portability over the network. |
 | [uber-go/multierr](https://github.com/uber-go/multierr) | 1k | 50 | 2026-12-18T00:41:37Z |  Package for representing a list of errors as a single error. |
 | [joomcode/errorx](https://github.com/joomcode/errorx) | 1k | 31 | 2026-12-14T06:40:03Z |  A feature rich error package with stack traces, composition of errors and more. |
 | [rotisserie/eris](https://github.com/rotisserie/eris) | 2k | 59 | 2026-12-13T02:10:16Z |  A better way to handle, trace, and log errors in Go. Compatible with the standard error library and github.com/pkg/errors. |
 | [rbrahul/exception](https://github.com/rbrahul/exception) | 39 | 3 | 2026-12-11T04:28:11Z |  A simple utility package for exception handling with try-catch in Golang. |
 | [hashicorp/go-multierror](https://github.com/hashicorp/go-multierror) | 3k | 148 | 2026-12-10T23:21:34Z |  Go (golang) package for representing a list of errors as a single error. |
-| [samber/oops](https://github.com/samber/oops) | 999 | 47 | 2026-12-04T22:06:32Z |  Error handling with context, stack trace and source fragments. |
 | [emperror/emperror](https://github.com/emperror/emperror) | 396 | 18 | 2026-11-29T00:42:09Z |  Error handling tools and best practices for Go libraries and applications. |
 | [Southclaws/fault](https://github.com/Southclaws/fault) | 306 | 7 | 2026-11-19T22:36:53Z |  An ergonomic mechanism for wrapping errors in order to facilitate structured metadata and context for error values. |
 | [snwfdhmp/errlog](https://github.com/snwfdhmp/errlog) | 458 | 20 | 2026-11-19T21:16:58Z |  Hackable package that determines responsible source code for an error (and some other fast-debugging features). Pluggable to any logger in-place. |
-| [ztrue/tracerr](https://github.com/ztrue/tracerr) | 1k | 43 | 2026-11-19T21:16:17Z |  Golang errors with stack trace and source fragments. |
 | [psyb0t/ctxerrors](https://github.com/psyb0t/ctxerrors) | 1 | 0 | 2026-11-10T05:31:41Z |  Wrap errors with the file, line, and function name of each call site. |
 | [emperror/errors](https://github.com/emperror/errors) | 203 | 13 | 2026-11-02T00:53:51Z |  Drop-in replacement for the standard library errors package and github.com/pkg/errors. Provides various error handling primitives. |
 | [aisbergg/go-bruh](https://github.com/aisbergg/go-bruh) | 3 | 0 | 2026-10-25T01:52:58Z |  Error handling with stack traces, custom formatting, and observability integration. |

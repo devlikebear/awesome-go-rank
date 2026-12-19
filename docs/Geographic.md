@@ -13,7 +13,7 @@ Geographic tools and servers
 | [paulmach/osm](https://github.com/paulmach/osm) | 470 | 58 | 2026-12-09T01:55:22Z |  Library for reading, writing and working with OpenStreetMap data and APIs. |
 | [uber/h3-go](https://github.com/uber/h3-go) | 463 | 75 | 2026-12-15T16:09:16Z |  Go bindings for H3, a hierarchical hexagonal geospatial indexing system. |
 | [airbusgeo/godal](https://github.com/airbusgeo/godal) | 184 | 38 | 2026-11-30T00:29:52Z |  Go wrapper for GDAL. |
-| [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) | 179 | 40 | 2026-12-10T23:58:37Z |  simplesfeatures is a 2D geometry library that provides Go types that model geometries, as well as algorithms that operate on them. |
+| [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) | 179 | 39 | 2026-12-10T23:58:37Z |  simplesfeatures is a 2D geometry library that provides Go types that model geometries, as well as algorithms that operate on them. |
 | [wroge/wgs84](https://github.com/wroge/wgs84) | 142 | 20 | 2026-12-06T12:19:55Z |  Library for Coordinate Conversion and Transformation (ETRS89, OSGB36, NAD83, RGF93, Web Mercator, UTM). |
 | [hishamkaram/geoserver](https://github.com/hishamkaram/geoserver) | 94 | 22 | 2026-07-27T06:00:10Z |  geoserver Is a Go Package For Manipulating a GeoServer Instance via the GeoServer REST API. |
 | [maguro/pbf](https://github.com/maguro/pbf) | 57 | 11 | 2026-12-01T03:20:10Z |  OpenStreetMap PBF golang encoder/decoder. |
@@ -35,7 +35,7 @@ Geographic tools and servers
 | [spatial-go/geoos](https://github.com/spatial-go/geoos) | 532 | 108 | 2026-11-19T22:10:10Z |  A library provides spatial data and geometric algorithms. |
 | [uber/h3-go](https://github.com/uber/h3-go) | 463 | 75 | 2026-12-15T16:09:16Z |  Go bindings for H3, a hierarchical hexagonal geospatial indexing system. |
 | [paulmach/osm](https://github.com/paulmach/osm) | 470 | 58 | 2026-12-09T01:55:22Z |  Library for reading, writing and working with OpenStreetMap data and APIs. |
-| [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) | 179 | 40 | 2026-12-10T23:58:37Z |  simplesfeatures is a 2D geometry library that provides Go types that model geometries, as well as algorithms that operate on them. |
+| [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) | 179 | 39 | 2026-12-10T23:58:37Z |  simplesfeatures is a 2D geometry library that provides Go types that model geometries, as well as algorithms that operate on them. |
 | [airbusgeo/godal](https://github.com/airbusgeo/godal) | 184 | 38 | 2026-11-30T00:29:52Z |  Go wrapper for GDAL. |
 | [hishamkaram/geoserver](https://github.com/hishamkaram/geoserver) | 94 | 22 | 2026-07-27T06:00:10Z |  geoserver Is a Go Package For Manipulating a GeoServer Instance via the GeoServer REST API. |
 | [wroge/wgs84](https://github.com/wroge/wgs84) | 142 | 20 | 2026-12-06T12:19:55Z |  Library for Coordinate Conversion and Transformation (ETRS89, OSGB36, NAD83, RGF93, Web Mercator, UTM). |
@@ -57,7 +57,7 @@ Geographic tools and servers
 | [uber/h3-go](https://github.com/uber/h3-go) | 463 | 75 | 2026-12-15T16:09:16Z |  Go bindings for H3, a hierarchical hexagonal geospatial indexing system. |
 | [golang/geo](https://github.com/golang/geo) | 2k | 207 | 2026-12-15T14:23:06Z |  S2 geometry library in Go. |
 | [AlexG695/geo-engine-go](https://github.com/AlexG695/geo-engine-go) | 1 | 0 | 2026-12-13T11:46:42Z |  Official Go SDK for GeoEngine, offering high-performance geospatial data ingestion with single-digit millisecond latency. |
-| [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) | 179 | 40 | 2026-12-10T23:58:37Z |  simplesfeatures is a 2D geometry library that provides Go types that model geometries, as well as algorithms that operate on them. |
+| [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) | 179 | 39 | 2026-12-10T23:58:37Z |  simplesfeatures is a 2D geometry library that provides Go types that model geometries, as well as algorithms that operate on them. |
 | [paulmach/osm](https://github.com/paulmach/osm) | 470 | 58 | 2026-12-09T01:55:22Z |  Library for reading, writing and working with OpenStreetMap data and APIs. |
 | [wroge/wgs84](https://github.com/wroge/wgs84) | 142 | 20 | 2026-12-06T12:19:55Z |  Library for Coordinate Conversion and Transformation (ETRS89, OSGB36, NAD83, RGF93, Web Mercator, UTM). |
 | [maguro/pbf](https://github.com/maguro/pbf) | 57 | 11 | 2026-12-01T03:20:10Z |  OpenStreetMap PBF golang encoder/decoder. |
