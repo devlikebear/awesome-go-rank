@@ -6,28 +6,28 @@ Full stack web frameworks.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [gin-gonic/gin](https://github.com/gin-gonic/gin) | 90k | 9k | 2026-12-18T22:33:55Z |  Gin is a web framework written in Go! It features a martini-like API with much better performance, up to 40 times faster. If you need performance and good productivity. |
-| [gofiber/fiber](https://github.com/gofiber/fiber) | 41k | 2k | 2026-12-19T02:34:35Z |  An Express.js inspired web framework build on Fasthttp. |
-| [labstack/echo](https://github.com/labstack/echo) | 33k | 3k | 2026-12-19T02:26:01Z |  High performance, minimalist Go web framework. |
-| [beego/beego](https://github.com/beego/beego) | 32k | 6k | 2026-12-19T01:52:49Z |  beego is an open-source, high-performance web framework for the Go programming language. |
-| [go-chi/chi](https://github.com/go-chi/chi) | 23k | 1k | 2026-12-19T02:53:18Z |  Small, fast and expressive HTTP router built on net/context. |
-| [gorilla/mux](https://github.com/gorilla/mux) | 22k | 2k | 2026-12-19T01:01:23Z |  Powerful URL router and dispatcher for golang. |
-| [gofr-dev/gofr](https://github.com/gofr-dev/gofr) | 21k | 2k | 2026-12-19T01:52:20Z |  Gofr is an opinionated microservice development framework. |
-| [julienschmidt/httprouter](https://github.com/julienschmidt/httprouter) | 17k | 1k | 2026-12-18T22:33:57Z |  High performance router. Use this and the standard http handlers to form a very high performance web framework. |
-| [gogf/gf](https://github.com/gogf/gf) | 13k | 2k | 2026-12-19T01:23:50Z |  GoFrame is a modular, powerful, high-performance and enterprise-class application development framework of Golang. |
-| [revel/revel](https://github.com/revel/revel) | 13k | 1k | 2026-12-13T17:24:02Z |  High-productivity web framework for the Go language. |
+| [gin-gonic/gin](https://github.com/gin-gonic/gin) | 90k | 9k | 2026-12-20T02:19:17Z |  Gin is a web framework written in Go! It features a martini-like API with much better performance, up to 40 times faster. If you need performance and good productivity. |
+| [gofiber/fiber](https://github.com/gofiber/fiber) | 41k | 2k | 2026-12-20T01:23:56Z |  An Express.js inspired web framework build on Fasthttp. |
+| [labstack/echo](https://github.com/labstack/echo) | 33k | 3k | 2026-12-19T22:31:22Z |  High performance, minimalist Go web framework. |
+| [beego/beego](https://github.com/beego/beego) | 32k | 6k | 2026-12-19T13:28:35Z |  beego is an open-source, high-performance web framework for the Go programming language. |
+| [go-chi/chi](https://github.com/go-chi/chi) | 23k | 1k | 2026-12-19T22:10:29Z |  Small, fast and expressive HTTP router built on net/context. |
+| [gorilla/mux](https://github.com/gorilla/mux) | 22k | 2k | 2026-12-19T15:43:31Z |  Powerful URL router and dispatcher for golang. |
+| [gofr-dev/gofr](https://github.com/gofr-dev/gofr) | 21k | 2k | 2026-12-19T18:56:23Z |  Gofr is an opinionated microservice development framework. |
+| [julienschmidt/httprouter](https://github.com/julienschmidt/httprouter) | 17k | 1k | 2026-12-19T23:32:54Z |  High performance router. Use this and the standard http handlers to form a very high performance web framework. |
+| [gogf/gf](https://github.com/gogf/gf) | 13k | 2k | 2026-12-19T07:34:52Z |  GoFrame is a modular, powerful, high-performance and enterprise-class application development framework of Golang. |
+| [revel/revel](https://github.com/revel/revel) | 13k | 1k | 2026-12-19T22:11:07Z |  High-productivity web framework for the Go language. |
 | [urfave/negroni](https://github.com/urfave/negroni) | 8k | 571 | 2026-12-17T00:53:18Z |  Idiomatic HTTP middleware for Golang. |
-| [cloudwego/hertz](https://github.com/cloudwego/hertz) | 7k | 657 | 2026-12-18T14:06:29Z |  A high-performance and strong-extensibility Go HTTP framework that helps developers build microservices. |
-| [goadesign/goa](https://github.com/goadesign/goa) | 6k | 583 | 2026-12-16T09:05:24Z |  Goa provides a holistic approach for developing remote APIs and microservices in Go. |
+| [cloudwego/hertz](https://github.com/cloudwego/hertz) | 7k | 657 | 2026-12-19T14:25:45Z |  A high-performance and strong-extensibility Go HTTP framework that helps developers build microservices. |
+| [goadesign/goa](https://github.com/goadesign/goa) | 6k | 583 | 2026-12-19T17:04:26Z |  Goa provides a holistic approach for developing remote APIs and microservices in Go. |
 | [goravel/goravel](https://github.com/goravel/goravel) | 5k | 280 | 2026-12-18T17:10:38Z |  A Laravel-inspired web framework with ORM, authentication, queue, task scheduling, and more built-in features. |
-| [danielgtaylor/huma](https://github.com/danielgtaylor/huma/) | 5k | 312 | 2026-12-19T02:39:06Z |  Framework for modern REST/GraphQL APIs with built-in OpenAPI 3, generated documentation, and a CLI. |
+| [danielgtaylor/huma](https://github.com/danielgtaylor/huma/) | 5k | 313 | 2026-12-19T18:48:05Z |  Framework for modern REST/GraphQL APIs with built-in OpenAPI 3, generated documentation, and a CLI. |
 | [justinas/alice](https://github.com/justinas/alice) | 3k | 148 | 2026-12-12T11:07:32Z |  Painless middleware chaining for Go. |
 | [rs/cors](https://github.com/rs/cors) | 3k | 242 | 2026-12-18T21:43:40Z |  Easily add CORS capabilities to your API. |
-| [didip/tollbooth](https://github.com/didip/tollbooth) | 3k | 206 | 2026-12-09T16:57:51Z |  Rate limit HTTP request handler. |
+| [didip/tollbooth](https://github.com/didip/tollbooth) | 3k | 206 | 2026-12-19T14:53:01Z |  Rate limit HTTP request handler. |
 | [ulule/limiter](https://github.com/ulule/limiter) | 2k | 164 | 2026-12-14T06:48:12Z |  Dead simple rate limit middleware for Go. |
-| [unrolled/render](https://github.com/unrolled/render) | 2k | 158 | 2026-12-19T01:35:45Z |  Go package for easily rendering JSON, XML, and HTML template responses. |
-| [axadrn/shadcn-templ](https://github.com/axadrn/shadcn-templ) | 2k | 105 | 2026-12-18T21:54:29Z |  Unofficial shadcn/ui port for Go and templ: accessible UI components with CLI and registry. |
-| [go-goyave/goyave](https://github.com/go-goyave/goyave) | 2k | 87 | 2026-12-11T02:41:52Z |  Feature-complete REST API framework aimed at clean code and fast development, with powerful built-in functionalities. |
+| [unrolled/render](https://github.com/unrolled/render) | 2k | 158 | 2026-12-19T14:54:18Z |  Go package for easily rendering JSON, XML, and HTML template responses. |
+| [axadrn/shadcn-templ](https://github.com/axadrn/shadcn-templ) | 2k | 105 | 2026-12-19T10:48:47Z |  Unofficial shadcn/ui port for Go and templ: accessible UI components with CLI and registry. |
+| [go-goyave/goyave](https://github.com/go-goyave/goyave) | 2k | 88 | 2026-12-11T02:41:52Z |  Feature-complete REST API framework aimed at clean code and fast development, with powerful built-in functionalities. |
 | [go-fuego/fuego](https://github.com/go-fuego/fuego) | 2k | 133 | 2026-12-16T09:43:12Z |  The framework for busy Go developers! Web framework generating OpenAPI 3 spec from source code. |
 | [gocraft/web](https://github.com/gocraft/web) | 2k | 116 | 2026-11-19T19:06:00Z |  Mux and middleware package in Go. |
 | [savsgio/atreugo](https://github.com/savsgio/atreugo) | 1k | 76 | 2026-12-13T03:47:09Z |  High performance and extensible micro web framework with zero memory allocations in hot paths. |
@@ -44,7 +44,7 @@ Full stack web frameworks.
 | [i-love-flamingo/flamingo](https://github.com/i-love-flamingo/flamingo) | 562 | 70 | 2026-12-01T07:31:37Z |  Framework for pluggable web projects. Including a concept for modules and offering features for DI, Configareas, i18n, template engines, graphql, observability, security, events, routing & reverse routing etc. |
 | [github/go-fault](https://github.com/github/go-fault) | 556 | 24 | 2026-11-03T05:57:51Z |  Fault injection middleware for Go. |
 | [xujiajun/gorouter](https://github.com/xujiajun/gorouter) | 523 | 69 | 2026-11-24T12:06:24Z |  A simple and fast HTTP router for Go. |
-| [go-ozzo/ozzo-routing](https://github.com/go-ozzo/ozzo-routing) | 453 | 49 | 2026-12-17T08:48:15Z |  An extremely fast Go (golang) HTTP router that supports regular expression route matching. Comes with full support for building RESTful APIs. |
+| [go-ozzo/ozzo-routing](https://github.com/go-ozzo/ozzo-routing) | 452 | 49 | 2026-12-19T14:53:21Z |  An extremely fast Go (golang) HTTP router that supports regular expression route matching. Comes with full support for building RESTful APIs. |
 | [go-playground/lars](https://github.com/go-playground/lars) | 383 | 23 | 2026-11-14T20:42:41Z |  Is a lightweight, fast and extensible zero allocation HTTP router for Go used to create customizable frameworks. |
 | [uadmin/uadmin](https://github.com/uadmin/uadmin) | 357 | 59 | 2026-12-07T21:59:43Z |  Fully featured web framework for Golang, inspired by Django. |
 | [VividCortex/siesta](https://github.com/VividCortex/siesta) | 347 | 14 | 2026-05-06T20:22:12Z |  Composable framework to write middleware and handlers. |
@@ -52,7 +52,7 @@ Full stack web frameworks.
 | [xxjwxc/ginrpc](https://github.com/xxjwxc/ginrpc) | 303 | 38 | 2026-11-19T21:26:39Z |  Gin parameter automatic binding tool,gin rpc tools. |
 | [carbocation/interpose](https://github.com/carbocation/interpose) | 290 | 16 | 2026-11-13T00:55:40Z |  Minimalist net/http middleware for golang. |
 | [husobee/vestigo](https://github.com/husobee/vestigo) | 264 | 30 | 2026-10-20T03:51:52Z |  Performant, stand-alone, HTTP compliant URL Router for go web applications. |
-| [thedevsaddam/renderer](https://github.com/thedevsaddam/renderer) | 260 | 28 | 2026-10-22T09:22:01Z |  Simple, lightweight and faster response (JSON, JSONP, XML, YAML, HTML, File) rendering package for Go. |
+| [thedevsaddam/renderer](https://github.com/thedevsaddam/renderer) | 261 | 28 | 2026-12-20T00:08:17Z |  Simple, lightweight and faster response (JSON, JSONP, XML, YAML, HTML, File) rendering package for Go. |
 | [mbvlabs/andurel](https://github.com/mbvlabs/andurel) | 229 | 9 | 2026-12-09T12:56:07Z |  Rails-inspired full-stack Go web framework with scaffolding, database tooling, and server-rendered or Inertia frontends. |
 | [stephens2424/muxchain](https://github.com/stephens2424/muxchain) | 205 | 9 | 2026-07-29T21:26:56Z |  Lightweight middleware for net/http. |
 | [gowww/router](https://github.com/gowww/router) | 185 | 13 | 2026-11-03T22:47:43Z |  Lightning fast HTTP router fully compatible with the net/http.Handler interface. |
@@ -112,32 +112,32 @@ Full stack web frameworks.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [gin-gonic/gin](https://github.com/gin-gonic/gin) | 90k | 9k | 2026-12-18T22:33:55Z |  Gin is a web framework written in Go! It features a martini-like API with much better performance, up to 40 times faster. If you need performance and good productivity. |
-| [beego/beego](https://github.com/beego/beego) | 32k | 6k | 2026-12-19T01:52:49Z |  beego is an open-source, high-performance web framework for the Go programming language. |
-| [labstack/echo](https://github.com/labstack/echo) | 33k | 3k | 2026-12-19T02:26:01Z |  High performance, minimalist Go web framework. |
-| [gofiber/fiber](https://github.com/gofiber/fiber) | 41k | 2k | 2026-12-19T02:34:35Z |  An Express.js inspired web framework build on Fasthttp. |
-| [gorilla/mux](https://github.com/gorilla/mux) | 22k | 2k | 2026-12-19T01:01:23Z |  Powerful URL router and dispatcher for golang. |
-| [gofr-dev/gofr](https://github.com/gofr-dev/gofr) | 21k | 2k | 2026-12-19T01:52:20Z |  Gofr is an opinionated microservice development framework. |
-| [gogf/gf](https://github.com/gogf/gf) | 13k | 2k | 2026-12-19T01:23:50Z |  GoFrame is a modular, powerful, high-performance and enterprise-class application development framework of Golang. |
-| [julienschmidt/httprouter](https://github.com/julienschmidt/httprouter) | 17k | 1k | 2026-12-18T22:33:57Z |  High performance router. Use this and the standard http handlers to form a very high performance web framework. |
-| [go-chi/chi](https://github.com/go-chi/chi) | 23k | 1k | 2026-12-19T02:53:18Z |  Small, fast and expressive HTTP router built on net/context. |
-| [revel/revel](https://github.com/revel/revel) | 13k | 1k | 2026-12-13T17:24:02Z |  High-productivity web framework for the Go language. |
-| [cloudwego/hertz](https://github.com/cloudwego/hertz) | 7k | 657 | 2026-12-18T14:06:29Z |  A high-performance and strong-extensibility Go HTTP framework that helps developers build microservices. |
-| [goadesign/goa](https://github.com/goadesign/goa) | 6k | 583 | 2026-12-16T09:05:24Z |  Goa provides a holistic approach for developing remote APIs and microservices in Go. |
+| [gin-gonic/gin](https://github.com/gin-gonic/gin) | 90k | 9k | 2026-12-20T02:19:17Z |  Gin is a web framework written in Go! It features a martini-like API with much better performance, up to 40 times faster. If you need performance and good productivity. |
+| [beego/beego](https://github.com/beego/beego) | 32k | 6k | 2026-12-19T13:28:35Z |  beego is an open-source, high-performance web framework for the Go programming language. |
+| [labstack/echo](https://github.com/labstack/echo) | 33k | 3k | 2026-12-19T22:31:22Z |  High performance, minimalist Go web framework. |
+| [gofiber/fiber](https://github.com/gofiber/fiber) | 41k | 2k | 2026-12-20T01:23:56Z |  An Express.js inspired web framework build on Fasthttp. |
+| [gorilla/mux](https://github.com/gorilla/mux) | 22k | 2k | 2026-12-19T15:43:31Z |  Powerful URL router and dispatcher for golang. |
+| [gofr-dev/gofr](https://github.com/gofr-dev/gofr) | 21k | 2k | 2026-12-19T18:56:23Z |  Gofr is an opinionated microservice development framework. |
+| [gogf/gf](https://github.com/gogf/gf) | 13k | 2k | 2026-12-19T07:34:52Z |  GoFrame is a modular, powerful, high-performance and enterprise-class application development framework of Golang. |
+| [julienschmidt/httprouter](https://github.com/julienschmidt/httprouter) | 17k | 1k | 2026-12-19T23:32:54Z |  High performance router. Use this and the standard http handlers to form a very high performance web framework. |
+| [go-chi/chi](https://github.com/go-chi/chi) | 23k | 1k | 2026-12-19T22:10:29Z |  Small, fast and expressive HTTP router built on net/context. |
+| [revel/revel](https://github.com/revel/revel) | 13k | 1k | 2026-12-19T22:11:07Z |  High-productivity web framework for the Go language. |
+| [cloudwego/hertz](https://github.com/cloudwego/hertz) | 7k | 657 | 2026-12-19T14:25:45Z |  A high-performance and strong-extensibility Go HTTP framework that helps developers build microservices. |
+| [goadesign/goa](https://github.com/goadesign/goa) | 6k | 583 | 2026-12-19T17:04:26Z |  Goa provides a holistic approach for developing remote APIs and microservices in Go. |
 | [urfave/negroni](https://github.com/urfave/negroni) | 8k | 571 | 2026-12-17T00:53:18Z |  Idiomatic HTTP middleware for Golang. |
-| [danielgtaylor/huma](https://github.com/danielgtaylor/huma/) | 5k | 312 | 2026-12-19T02:39:06Z |  Framework for modern REST/GraphQL APIs with built-in OpenAPI 3, generated documentation, and a CLI. |
+| [danielgtaylor/huma](https://github.com/danielgtaylor/huma/) | 5k | 313 | 2026-12-19T18:48:05Z |  Framework for modern REST/GraphQL APIs with built-in OpenAPI 3, generated documentation, and a CLI. |
 | [goravel/goravel](https://github.com/goravel/goravel) | 5k | 280 | 2026-12-18T17:10:38Z |  A Laravel-inspired web framework with ORM, authentication, queue, task scheduling, and more built-in features. |
 | [rs/cors](https://github.com/rs/cors) | 3k | 242 | 2026-12-18T21:43:40Z |  Easily add CORS capabilities to your API. |
-| [didip/tollbooth](https://github.com/didip/tollbooth) | 3k | 206 | 2026-12-09T16:57:51Z |  Rate limit HTTP request handler. |
+| [didip/tollbooth](https://github.com/didip/tollbooth) | 3k | 206 | 2026-12-19T14:53:01Z |  Rate limit HTTP request handler. |
 | [ulule/limiter](https://github.com/ulule/limiter) | 2k | 164 | 2026-12-14T06:48:12Z |  Dead simple rate limit middleware for Go. |
-| [unrolled/render](https://github.com/unrolled/render) | 2k | 158 | 2026-12-19T01:35:45Z |  Go package for easily rendering JSON, XML, and HTML template responses. |
+| [unrolled/render](https://github.com/unrolled/render) | 2k | 158 | 2026-12-19T14:54:18Z |  Go package for easily rendering JSON, XML, and HTML template responses. |
 | [justinas/alice](https://github.com/justinas/alice) | 3k | 148 | 2026-12-12T11:07:32Z |  Painless middleware chaining for Go. |
 | [go-fuego/fuego](https://github.com/go-fuego/fuego) | 2k | 133 | 2026-12-16T09:43:12Z |  The framework for busy Go developers! Web framework generating OpenAPI 3 spec from source code. |
 | [gocraft/web](https://github.com/gocraft/web) | 2k | 116 | 2026-11-19T19:06:00Z |  Mux and middleware package in Go. |
-| [axadrn/shadcn-templ](https://github.com/axadrn/shadcn-templ) | 2k | 105 | 2026-12-18T21:54:29Z |  Unofficial shadcn/ui port for Go and templ: accessible UI components with CLI and registry. |
+| [axadrn/shadcn-templ](https://github.com/axadrn/shadcn-templ) | 2k | 105 | 2026-12-19T10:48:47Z |  Unofficial shadcn/ui port for Go and templ: accessible UI components with CLI and registry. |
 | [go-zoo/bone](https://github.com/go-zoo/bone) | 1k | 100 | 2026-12-14T12:34:49Z |  Lightning Fast HTTP Multiplexer. |
 | [i-love-flamingo/flamingo-commerce](https://github.com/i-love-flamingo/flamingo-commerce) | 597 | 96 | 2026-12-18T02:03:26Z |  Providing e-commerce features using clean architecture like DDD and ports and adapters, that you can use to build flexible e-commerce applications. |
-| [go-goyave/goyave](https://github.com/go-goyave/goyave) | 2k | 87 | 2026-12-11T02:41:52Z |  Feature-complete REST API framework aimed at clean code and fast development, with powerful built-in functionalities. |
+| [go-goyave/goyave](https://github.com/go-goyave/goyave) | 2k | 88 | 2026-12-11T02:41:52Z |  Feature-complete REST API framework aimed at clean code and fast development, with powerful built-in functionalities. |
 | [buaazp/fasthttprouter](https://github.com/buaazp/fasthttprouter) | 867 | 87 | 2026-11-24T06:58:29Z |  High performance router forked from `httprouter`. The first router fit for `fasthttp`. |
 | [savsgio/atreugo](https://github.com/savsgio/atreugo) | 1k | 76 | 2026-12-13T03:47:09Z |  High performance and extensible micro web framework with zero memory allocations in hot paths. |
 | [i-love-flamingo/flamingo](https://github.com/i-love-flamingo/flamingo) | 562 | 70 | 2026-12-01T07:31:37Z |  Framework for pluggable web projects. Including a concept for modules and offering features for DI, Configareas, i18n, template engines, graphql, observability, security, events, routing & reverse routing etc. |
@@ -150,12 +150,12 @@ Full stack web frameworks.
 | [fastschema/fastschema](https://github.com/fastschema/fastschema) | 576 | 57 | 2026-12-02T09:55:37Z |  A flexible Go web framework and Headless CMS. |
 | [rookie-ninja/rk-boot](https://github.com/rookie-ninja/rk-boot) | 565 | 56 | 2026-12-02T04:14:50Z |  A bootstrapper library for building enterprise go microservice with Gin and gRPC quickly and easily. |
 | [thoas/stats](https://github.com/thoas/stats) | 594 | 50 | 2026-11-26T10:58:01Z |  Go middleware that stores various information about your web application. |
-| [go-ozzo/ozzo-routing](https://github.com/go-ozzo/ozzo-routing) | 453 | 49 | 2026-12-17T08:48:15Z |  An extremely fast Go (golang) HTTP router that supports regular expression route matching. Comes with full support for building RESTful APIs. |
+| [go-ozzo/ozzo-routing](https://github.com/go-ozzo/ozzo-routing) | 452 | 49 | 2026-12-19T14:53:21Z |  An extremely fast Go (golang) HTTP router that supports regular expression route matching. Comes with full support for building RESTful APIs. |
 | [xxjwxc/ginrpc](https://github.com/xxjwxc/ginrpc) | 303 | 38 | 2026-11-19T21:26:39Z |  Gin parameter automatic binding tool,gin rpc tools. |
 | [naughtygopher/webgo](https://github.com/naughtygopher/webgo) | 309 | 34 | 2026-10-30T12:41:47Z |  A micro-framework to build web apps with handler chaining, middleware, and context injection. With standard library-compliant HTTP handlers (i.e., `http.HandlerFunc`).. |
 | [ankorstore/yokai](https://github.com/ankorstore/yokai) | 838 | 33 | 2026-12-02T18:32:42Z |  Simple, modular, and observable Go framework for backend applications. |
 | [husobee/vestigo](https://github.com/husobee/vestigo) | 264 | 30 | 2026-10-20T03:51:52Z |  Performant, stand-alone, HTTP compliant URL Router for go web applications. |
-| [thedevsaddam/renderer](https://github.com/thedevsaddam/renderer) | 260 | 28 | 2026-10-22T09:22:01Z |  Simple, lightweight and faster response (JSON, JSONP, XML, YAML, HTML, File) rendering package for Go. |
+| [thedevsaddam/renderer](https://github.com/thedevsaddam/renderer) | 261 | 28 | 2026-12-20T00:08:17Z |  Simple, lightweight and faster response (JSON, JSONP, XML, YAML, HTML, File) rendering package for Go. |
 | [sebest/xff](https://github.com/sebest/xff) | 99 | 27 | 2026-09-08T06:37:17Z |  Handle `X-Forwarded-For` header and friends. |
 | [github/go-fault](https://github.com/github/go-fault) | 556 | 24 | 2026-11-03T05:57:51Z |  Fault injection middleware for Go. |
 | [hidevopsio/hiboot](https://github.com/hidevopsio/hiboot) | 179 | 24 | 2026-11-04T04:16:41Z |  hiboot is a high performance web application framework with auto configuration and dependency injection support. |
@@ -218,38 +218,39 @@ Full stack web frameworks.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [go-chi/chi](https://github.com/go-chi/chi) | 23k | 1k | 2026-12-19T02:53:18Z |  Small, fast and expressive HTTP router built on net/context. |
-| [danielgtaylor/huma](https://github.com/danielgtaylor/huma/) | 5k | 312 | 2026-12-19T02:39:06Z |  Framework for modern REST/GraphQL APIs with built-in OpenAPI 3, generated documentation, and a CLI. |
-| [gofiber/fiber](https://github.com/gofiber/fiber) | 41k | 2k | 2026-12-19T02:34:35Z |  An Express.js inspired web framework build on Fasthttp. |
-| [labstack/echo](https://github.com/labstack/echo) | 33k | 3k | 2026-12-19T02:26:01Z |  High performance, minimalist Go web framework. |
-| [beego/beego](https://github.com/beego/beego) | 32k | 6k | 2026-12-19T01:52:49Z |  beego is an open-source, high-performance web framework for the Go programming language. |
-| [gofr-dev/gofr](https://github.com/gofr-dev/gofr) | 21k | 2k | 2026-12-19T01:52:20Z |  Gofr is an opinionated microservice development framework. |
-| [unrolled/render](https://github.com/unrolled/render) | 2k | 158 | 2026-12-19T01:35:45Z |  Go package for easily rendering JSON, XML, and HTML template responses. |
-| [gogf/gf](https://github.com/gogf/gf) | 13k | 2k | 2026-12-19T01:23:50Z |  GoFrame is a modular, powerful, high-performance and enterprise-class application development framework of Golang. |
-| [gorilla/mux](https://github.com/gorilla/mux) | 22k | 2k | 2026-12-19T01:01:23Z |  Powerful URL router and dispatcher for golang. |
-| [julienschmidt/httprouter](https://github.com/julienschmidt/httprouter) | 17k | 1k | 2026-12-18T22:33:57Z |  High performance router. Use this and the standard http handlers to form a very high performance web framework. |
-| [gin-gonic/gin](https://github.com/gin-gonic/gin) | 90k | 9k | 2026-12-18T22:33:55Z |  Gin is a web framework written in Go! It features a martini-like API with much better performance, up to 40 times faster. If you need performance and good productivity. |
-| [axadrn/shadcn-templ](https://github.com/axadrn/shadcn-templ) | 2k | 105 | 2026-12-18T21:54:29Z |  Unofficial shadcn/ui port for Go and templ: accessible UI components with CLI and registry. |
+| [gin-gonic/gin](https://github.com/gin-gonic/gin) | 90k | 9k | 2026-12-20T02:19:17Z |  Gin is a web framework written in Go! It features a martini-like API with much better performance, up to 40 times faster. If you need performance and good productivity. |
+| [gofiber/fiber](https://github.com/gofiber/fiber) | 41k | 2k | 2026-12-20T01:23:56Z |  An Express.js inspired web framework build on Fasthttp. |
+| [thedevsaddam/renderer](https://github.com/thedevsaddam/renderer) | 261 | 28 | 2026-12-20T00:08:17Z |  Simple, lightweight and faster response (JSON, JSONP, XML, YAML, HTML, File) rendering package for Go. |
+| [julienschmidt/httprouter](https://github.com/julienschmidt/httprouter) | 17k | 1k | 2026-12-19T23:32:54Z |  High performance router. Use this and the standard http handlers to form a very high performance web framework. |
+| [labstack/echo](https://github.com/labstack/echo) | 33k | 3k | 2026-12-19T22:31:22Z |  High performance, minimalist Go web framework. |
+| [revel/revel](https://github.com/revel/revel) | 13k | 1k | 2026-12-19T22:11:07Z |  High-productivity web framework for the Go language. |
+| [go-chi/chi](https://github.com/go-chi/chi) | 23k | 1k | 2026-12-19T22:10:29Z |  Small, fast and expressive HTTP router built on net/context. |
+| [gofr-dev/gofr](https://github.com/gofr-dev/gofr) | 21k | 2k | 2026-12-19T18:56:23Z |  Gofr is an opinionated microservice development framework. |
+| [danielgtaylor/huma](https://github.com/danielgtaylor/huma/) | 5k | 313 | 2026-12-19T18:48:05Z |  Framework for modern REST/GraphQL APIs with built-in OpenAPI 3, generated documentation, and a CLI. |
+| [goadesign/goa](https://github.com/goadesign/goa) | 6k | 583 | 2026-12-19T17:04:26Z |  Goa provides a holistic approach for developing remote APIs and microservices in Go. |
+| [gorilla/mux](https://github.com/gorilla/mux) | 22k | 2k | 2026-12-19T15:43:31Z |  Powerful URL router and dispatcher for golang. |
+| [unrolled/render](https://github.com/unrolled/render) | 2k | 158 | 2026-12-19T14:54:18Z |  Go package for easily rendering JSON, XML, and HTML template responses. |
+| [go-ozzo/ozzo-routing](https://github.com/go-ozzo/ozzo-routing) | 452 | 49 | 2026-12-19T14:53:21Z |  An extremely fast Go (golang) HTTP router that supports regular expression route matching. Comes with full support for building RESTful APIs. |
+| [didip/tollbooth](https://github.com/didip/tollbooth) | 3k | 206 | 2026-12-19T14:53:01Z |  Rate limit HTTP request handler. |
+| [cloudwego/hertz](https://github.com/cloudwego/hertz) | 7k | 657 | 2026-12-19T14:25:45Z |  A high-performance and strong-extensibility Go HTTP framework that helps developers build microservices. |
+| [beego/beego](https://github.com/beego/beego) | 32k | 6k | 2026-12-19T13:28:35Z |  beego is an open-source, high-performance web framework for the Go programming language. |
+| [axadrn/shadcn-templ](https://github.com/axadrn/shadcn-templ) | 2k | 105 | 2026-12-19T10:48:47Z |  Unofficial shadcn/ui port for Go and templ: accessible UI components with CLI and registry. |
+| [gogf/gf](https://github.com/gogf/gf) | 13k | 2k | 2026-12-19T07:34:52Z |  GoFrame is a modular, powerful, high-performance and enterprise-class application development framework of Golang. |
 | [rs/cors](https://github.com/rs/cors) | 3k | 242 | 2026-12-18T21:43:40Z |  Easily add CORS capabilities to your API. |
 | [goravel/goravel](https://github.com/goravel/goravel) | 5k | 280 | 2026-12-18T17:10:38Z |  A Laravel-inspired web framework with ORM, authentication, queue, task scheduling, and more built-in features. |
-| [cloudwego/hertz](https://github.com/cloudwego/hertz) | 7k | 657 | 2026-12-18T14:06:29Z |  A high-performance and strong-extensibility Go HTTP framework that helps developers build microservices. |
 | [AliRizaAynaci/gorl](https://github.com/AliRizaAynaci/gorl) | 151 | 5 | 2026-12-18T04:01:24Z |  Modular rate limiter with in-memory and atomic Redis Lua backends, four algorithms, and HTTP/Gin/Fiber/Echo middleware. |
 | [i-love-flamingo/flamingo-commerce](https://github.com/i-love-flamingo/flamingo-commerce) | 597 | 96 | 2026-12-18T02:03:26Z |  Providing e-commerce features using clean architecture like DDD and ports and adapters, that you can use to build flexible e-commerce applications. |
-| [go-ozzo/ozzo-routing](https://github.com/go-ozzo/ozzo-routing) | 453 | 49 | 2026-12-17T08:48:15Z |  An extremely fast Go (golang) HTTP router that supports regular expression route matching. Comes with full support for building RESTful APIs. |
 | [urfave/negroni](https://github.com/urfave/negroni) | 8k | 571 | 2026-12-17T00:53:18Z |  Idiomatic HTTP middleware for Golang. |
 | [go-fuego/fuego](https://github.com/go-fuego/fuego) | 2k | 133 | 2026-12-16T09:43:12Z |  The framework for busy Go developers! Web framework generating OpenAPI 3 spec from source code. |
-| [goadesign/goa](https://github.com/goadesign/goa) | 6k | 583 | 2026-12-16T09:05:24Z |  Goa provides a holistic approach for developing remote APIs and microservices in Go. |
 | [vardius/gorouter](https://github.com/vardius/gorouter) | 155 | 17 | 2026-12-16T03:23:44Z |  GoRouter is a Server/API micro framework, HTTP request router, multiplexer, mux that provides request router with middleware supporting `net/context`. |
 | [go-zoo/bone](https://github.com/go-zoo/bone) | 1k | 100 | 2026-12-14T12:34:49Z |  Lightning Fast HTTP Multiplexer. |
 | [ulule/limiter](https://github.com/ulule/limiter) | 2k | 164 | 2026-12-14T06:48:12Z |  Dead simple rate limit middleware for Go. |
 | [araihu/goshtoso](https://github.com/araihu/goshtoso) | 26 | 0 | 2026-12-14T02:07:07Z |  Server-rendered UI components for Go applications, built with templ, Tailwind CSS, HTMX, and Alpine.js. |
-| [revel/revel](https://github.com/revel/revel) | 13k | 1k | 2026-12-13T17:24:02Z |  High-productivity web framework for the Go language. |
 | [savsgio/atreugo](https://github.com/savsgio/atreugo) | 1k | 76 | 2026-12-13T03:47:09Z |  High performance and extensible micro web framework with zero memory allocations in hot paths. |
 | [doors-dev/doors](https://github.com/doors-dev/doors) | 123 | 5 | 2026-12-12T17:57:50Z |  Server-driven framework for building stateful, reactive web applications entirely in Go. |
 | [justinas/alice](https://github.com/justinas/alice) | 3k | 148 | 2026-12-12T11:07:32Z |  Painless middleware chaining for Go. |
-| [go-goyave/goyave](https://github.com/go-goyave/goyave) | 2k | 87 | 2026-12-11T02:41:52Z |  Feature-complete REST API framework aimed at clean code and fast development, with powerful built-in functionalities. |
+| [go-goyave/goyave](https://github.com/go-goyave/goyave) | 2k | 88 | 2026-12-11T02:41:52Z |  Feature-complete REST API framework aimed at clean code and fast development, with powerful built-in functionalities. |
 | [donseba/go-router](https://github.com/donseba/go-router) | 2 | 0 | 2026-12-10T15:56:35Z |  Router on top of net/http's ServeMux with named routes, groups, mounts, host routing and middleware. |
-| [didip/tollbooth](https://github.com/didip/tollbooth) | 3k | 206 | 2026-12-09T16:57:51Z |  Rate limit HTTP request handler. |
 | [lemmego/lemmego](https://github.com/lemmego/lemmego) | 0 | 0 | 2026-12-09T14:21:30Z |  Full-stack web framework with router, ORM, migrations, auth, queues, mail and Inertia support. |
 | [mbvlabs/andurel](https://github.com/mbvlabs/andurel) | 229 | 9 | 2026-12-09T12:56:07Z |  Rails-inspired full-stack Go web framework with scaffolding, database tooling, and server-rendered or Inertia frontends. |
 | [togo-framework/togo](https://github.com/togo-framework/togo) | 10 | 0 | 2026-12-08T03:33:11Z |  Full-stack framework that ships your Go backend and React frontend as a single binary; a Laravel-artisan-grade CLI. |
@@ -292,7 +293,6 @@ Full stack web frameworks.
 | [bmf-san/goblin](https://github.com/bmf-san/goblin) | 82 | 8 | 2026-10-26T01:47:26Z |  A golang http router based on trie tree. |
 | [fox-toolkit/fox](https://github.com/fox-toolkit/fox) | 14 | 0 | 2026-10-24T18:44:37Z |  A high-performance HTTP router for building reverse proxies and API gateways, with first-class support for mutating routes at runtime. |
 | [rluders/httpsuite](https://github.com/rluders/httpsuite) | 43 | 1 | 2026-10-23T22:20:01Z |  HTTP request parsing and RFC 9457 problem responses for Go, with a stdlib-only core and optional validation. |
-| [thedevsaddam/renderer](https://github.com/thedevsaddam/renderer) | 260 | 28 | 2026-10-22T09:22:01Z |  Simple, lightweight and faster response (JSON, JSONP, XML, YAML, HTML, File) rendering package for Go. |
 | [husobee/vestigo](https://github.com/husobee/vestigo) | 264 | 30 | 2026-10-20T03:51:52Z |  Performant, stand-alone, HTTP compliant URL Router for go web applications. |
 | [vroomy/apex](https://github.com/vroomy/apex) | 4 | 1 | 2026-10-19T23:11:53Z |  High-performance, zero-allocation HTTP router with trie-based routing and SIMD-accelerated path matching. |
 | [philippgille/ln-paywall](https://github.com/philippgille/ln-paywall) | 157 | 8 | 2026-10-07T10:54:14Z |  Go middleware for monetizing APIs on a per-request basis with the Lightning Network (Bitcoin). |

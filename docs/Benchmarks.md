@@ -8,8 +8,8 @@
 |------------|-------|-------|--------------|-------------|
 | [smallnest/go-web-framework-benchmark](https://github.com/smallnest/go-web-framework-benchmark) | 2k | 224 | 2026-12-18T22:33:21Z |  Go web framework benchmark. |
 | [julienschmidt/go-http-routing-benchmark](https://github.com/julienschmidt/go-http-routing-benchmark) | 2k | 242 | 2026-11-19T19:07:21Z |  Go HTTP request router benchmark and comparison. |
-| [alecthomas/go_serialization_benchmarks](https://github.com/alecthomas/go_serialization_benchmarks) | 2k | 162 | 2026-12-01T08:36:26Z |  Benchmarks of Go serialization methods. |
-| [atemerev/skynet](https://github.com/atemerev/skynet) | 1k | 119 | 2026-12-05T22:46:19Z |  Skynet 1M threads microbenchmark. |
+| [alecthomas/go_serialization_benchmarks](https://github.com/alecthomas/go_serialization_benchmarks) | 2k | 161 | 2026-12-01T08:36:26Z |  Benchmarks of Go serialization methods. |
+| [atemerev/skynet](https://github.com/atemerev/skynet) | 1k | 119 | 2026-12-19T17:14:03Z |  Skynet 1M threads microbenchmark. |
 | [fawick/speedtest-resize](https://github.com/fawick/speedtest-resize) | 242 | 17 | 2026-12-09T07:50:38Z |  Compare various Image resize algorithms for the Go language. |
 | [tylertreat/go-benchmarks](https://github.com/tylertreat/go-benchmarks) | 148 | 23 | 2026-12-17T02:44:11Z |  Few miscellaneous Go microbenchmarks. Compare some language features to alternative approaches. |
 | [SimonWaldherr/golang-benchmarks](https://github.com/SimonWaldherr/golang-benchmarks) | 144 | 18 | 2026-11-10T20:26:52Z |  a collection of golang benchmarks. |
@@ -28,8 +28,8 @@
 |------------|-------|-------|--------------|-------------|
 | [julienschmidt/go-http-routing-benchmark](https://github.com/julienschmidt/go-http-routing-benchmark) | 2k | 242 | 2026-11-19T19:07:21Z |  Go HTTP request router benchmark and comparison. |
 | [smallnest/go-web-framework-benchmark](https://github.com/smallnest/go-web-framework-benchmark) | 2k | 224 | 2026-12-18T22:33:21Z |  Go web framework benchmark. |
-| [alecthomas/go_serialization_benchmarks](https://github.com/alecthomas/go_serialization_benchmarks) | 2k | 162 | 2026-12-01T08:36:26Z |  Benchmarks of Go serialization methods. |
-| [atemerev/skynet](https://github.com/atemerev/skynet) | 1k | 119 | 2026-12-05T22:46:19Z |  Skynet 1M threads microbenchmark. |
+| [alecthomas/go_serialization_benchmarks](https://github.com/alecthomas/go_serialization_benchmarks) | 2k | 161 | 2026-12-01T08:36:26Z |  Benchmarks of Go serialization methods. |
+| [atemerev/skynet](https://github.com/atemerev/skynet) | 1k | 119 | 2026-12-19T17:14:03Z |  Skynet 1M threads microbenchmark. |
 | [tylertreat/go-benchmarks](https://github.com/tylertreat/go-benchmarks) | 148 | 23 | 2026-12-17T02:44:11Z |  Few miscellaneous Go microbenchmarks. Compare some language features to alternative approaches. |
 | [davecheney/autobench](https://github.com/davecheney/autobench) | 100 | 22 | 2026-10-24T17:51:08Z |  Framework to compare the performance between different Go versions. |
 | [SimonWaldherr/golang-benchmarks](https://github.com/SimonWaldherr/golang-benchmarks) | 144 | 18 | 2026-11-10T20:26:52Z |  a collection of golang benchmarks. |
@@ -46,13 +46,13 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [atemerev/skynet](https://github.com/atemerev/skynet) | 1k | 119 | 2026-12-19T17:14:03Z |  Skynet 1M threads microbenchmark. |
 | [smallnest/go-web-framework-benchmark](https://github.com/smallnest/go-web-framework-benchmark) | 2k | 224 | 2026-12-18T22:33:21Z |  Go web framework benchmark. |
 | [tylertreat/go-benchmarks](https://github.com/tylertreat/go-benchmarks) | 148 | 23 | 2026-12-17T02:44:11Z |  Few miscellaneous Go microbenchmarks. Compare some language features to alternative approaches. |
 | [feyeleanor/GoSpeed](https://github.com/feyeleanor/GoSpeed) | 131 | 7 | 2026-12-16T02:39:00Z |  Go micro-benchmarks for calculating the speed of language constructs. |
 | [fawick/speedtest-resize](https://github.com/fawick/speedtest-resize) | 242 | 17 | 2026-12-09T07:50:38Z |  Compare various Image resize algorithms for the Go language. |
-| [atemerev/skynet](https://github.com/atemerev/skynet) | 1k | 119 | 2026-12-05T22:46:19Z |  Skynet 1M threads microbenchmark. |
 | [goptics/vizb](https://github.com/goptics/vizb) | 92 | 11 | 2026-12-04T09:30:35Z |  A CLI tool to visualize Go benchmark data in 4D. |
-| [alecthomas/go_serialization_benchmarks](https://github.com/alecthomas/go_serialization_benchmarks) | 2k | 162 | 2026-12-01T08:36:26Z |  Benchmarks of Go serialization methods. |
+| [alecthomas/go_serialization_benchmarks](https://github.com/alecthomas/go_serialization_benchmarks) | 2k | 161 | 2026-12-01T08:36:26Z |  Benchmarks of Go serialization methods. |
 | [julienschmidt/go-http-routing-benchmark](https://github.com/julienschmidt/go-http-routing-benchmark) | 2k | 242 | 2026-11-19T19:07:21Z |  Go HTTP request router benchmark and comparison. |
 | [SimonWaldherr/golang-benchmarks](https://github.com/SimonWaldherr/golang-benchmarks) | 144 | 18 | 2026-11-10T20:26:52Z |  a collection of golang benchmarks. |
 | [davecheney/autobench](https://github.com/davecheney/autobench) | 100 | 22 | 2026-10-24T17:51:08Z |  Framework to compare the performance between different Go versions. |

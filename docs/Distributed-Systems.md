@@ -6,38 +6,38 @@ Packages that help with building Distributed Systems.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [tal-tech/go-zero](https://github.com/tal-tech/go-zero) | 33k | 4k | 2026-12-19T02:05:41Z |  A web and rpc framework. It's born to ensure the stability of the busy sites with resilient design. Builtin goctl greatly improves the development productivity. |
+| [tal-tech/go-zero](https://github.com/tal-tech/go-zero) | 33k | 4k | 2026-12-20T02:09:35Z |  A web and rpc framework. It's born to ensure the stability of the busy sites with resilient design. Builtin goctl greatly improves the development productivity. |
 | [go-kit/kit](https://github.com/go-kit/kit) | 27k | 2k | 2026-12-18T02:15:18Z |  Microservice toolkit with support for service discovery, load balancing, pluggable transports, request tracking, etc. |
-| [go-kratos/kratos](https://github.com/go-kratos/kratos) | 26k | 4k | 2026-12-19T02:19:57Z |  A modular-designed and easy-to-use microservices framework in Go. |
-| [grpc/grpc-go](https://github.com/grpc/grpc-go) | 23k | 5k | 2026-12-19T02:29:24Z |  The Go language implementation of gRPC. HTTP/2 based RPC. |
+| [go-kratos/kratos](https://github.com/go-kratos/kratos) | 26k | 4k | 2026-12-19T16:35:38Z |  A modular-designed and easy-to-use microservices framework in Go. |
+| [grpc/grpc-go](https://github.com/grpc/grpc-go) | 23k | 5k | 2026-12-19T07:26:15Z |  The Go language implementation of gRPC. HTTP/2 based RPC. |
 | [micro/go-micro](https://github.com/micro/go-micro) | 23k | 2k | 2026-12-19T01:49:43Z |  A distributed systems development framework. |
-| [nats-io/nats-server](https://github.com/nats-io/nats-server) | 21k | 2k | 2026-12-19T01:39:28Z |  NATS is a simple, secure, and performant communications system for digital systems, services, and devices. |
-| [zeromq/libzmq](https://github.com/zeromq/libzmq) | 11k | 3k | 2026-12-18T20:07:49Z | ). |
-| [hashicorp/raft](https://github.com/hashicorp/raft) | 9k | 1k | 2026-12-16T15:14:56Z |  Golang implementation of the Raft consensus protocol, by HashiCorp. |
-| [smallnest/rpcx](https://github.com/smallnest/rpcx) | 8k | 1k | 2026-12-17T01:54:55Z |  Distributed pluggable RPC service framework like alibaba Dubbo. |
-| [cloudwego/kitex](https://github.com/cloudwego/kitex) | 8k | 932 | 2026-12-16T05:39:27Z |  A high-performance and strong-extensibility Golang RPC framework that helps developers build microservices. If the performance and extensibility are the main concerns when you develop microservices, Kitex can be a good choice. |
+| [nats-io/nats-server](https://github.com/nats-io/nats-server) | 21k | 2k | 2026-12-19T20:27:23Z |  NATS is a simple, secure, and performant communications system for digital systems, services, and devices. |
+| [zeromq/libzmq](https://github.com/zeromq/libzmq) | 11k | 3k | 2026-12-19T17:28:18Z | ). |
+| [hashicorp/raft](https://github.com/hashicorp/raft) | 9k | 1k | 2026-12-19T15:02:16Z |  Golang implementation of the Raft consensus protocol, by HashiCorp. |
+| [smallnest/rpcx](https://github.com/smallnest/rpcx) | 8k | 1k | 2026-12-19T15:36:07Z |  Distributed pluggable RPC service framework like alibaba Dubbo. |
+| [cloudwego/kitex](https://github.com/cloudwego/kitex) | 8k | 932 | 2026-12-19T22:53:06Z |  A high-performance and strong-extensibility Golang RPC framework that helps developers build microservices. If the performance and extensibility are the main concerns when you develop microservices, Kitex can be a good choice. |
 | [luraproject/lura](https://github.com/luraproject/lura) | 7k | 584 | 2026-12-17T17:34:57Z |  Ultra performant API Gateway framework with middlewares. |
-| [anacrolix/torrent](https://github.com/anacrolix/torrent) | 6k | 727 | 2026-12-18T20:35:22Z |  BitTorrent client package. |
+| [anacrolix/torrent](https://github.com/anacrolix/torrent) | 6k | 726 | 2026-12-19T06:52:49Z |  BitTorrent client package. |
 | [lni/dragonboat](https://github.com/lni/dragonboat) | 5k | 576 | 2026-12-14T15:34:27Z |  A feature complete and high performance multi-group Raft library in Go. |
 | [ktr0731/evans](https://github.com/ktr0731/evans) | 4k | 193 | 2026-12-13T11:15:21Z |  Evans: more expressive universal gRPC client. |
 | [emitter-io/emitter](https://github.com/emitter-io/emitter) | 4k | 357 | 2026-11-19T20:12:13Z |  High performance, distributed, secure and low latency publish-subscribe platform built with MQTT, Websockets and love. |
 | [chrislusf/gleam](https://github.com/chrislusf/gleam) | 4k | 291 | 2026-12-14T12:04:37Z |  Fast and scalable distributed map/reduce system written in pure Go and Luajit, combining Go's high concurrency with Luajit's high performance, runs standalone or distributed. |
-| [dragonflyoss/Dragonfly2](https://github.com/dragonflyoss/Dragonfly2) | 3k | 450 | 2026-12-18T18:17:50Z |  Provide efficient, stable and secure file distribution and image acceleration based on p2p technology to be the best practice and standard solution in cloud native architectures. |
-| [chrislusf/glow](https://github.com/chrislusf/glow) | 3k | 247 | 2026-11-28T22:22:37Z |  Easy-to-Use scalable distributed big data processing, Map-Reduce, DAG execution, all in pure Go. |
-| [zhufuyi/sponge](https://github.com/zhufuyi/sponge) | 3k | 271 | 2026-12-13T19:23:48Z |  A distributed development framework that integrates automatic code generation, gin and grpc frameworks, base development frameworks. |
-| [liftbridge-io/liftbridge](https://github.com/liftbridge-io/liftbridge) | 3k | 121 | 2026-12-14T07:23:17Z |  Lightweight, fault-tolerant message streams for NATS. |
-| [oras-project/oras](https://github.com/oras-project/oras) | 3k | 323 | 2026-12-18T18:33:14Z |  CLI and library for OCI Artifacts in container registries. |
+| [dragonflyoss/Dragonfly2](https://github.com/dragonflyoss/Dragonfly2) | 3k | 450 | 2026-12-19T11:58:06Z |  Provide efficient, stable and secure file distribution and image acceleration based on p2p technology to be the best practice and standard solution in cloud native architectures. |
+| [chrislusf/glow](https://github.com/chrislusf/glow) | 3k | 247 | 2026-12-19T14:49:34Z |  Easy-to-Use scalable distributed big data processing, Map-Reduce, DAG execution, all in pure Go. |
+| [zhufuyi/sponge](https://github.com/zhufuyi/sponge) | 3k | 271 | 2026-12-19T19:53:05Z |  A distributed development framework that integrates automatic code generation, gin and grpc frameworks, base development frameworks. |
+| [liftbridge-io/liftbridge](https://github.com/liftbridge-io/liftbridge) | 3k | 121 | 2026-12-19T11:42:32Z |  Lightweight, fault-tolerant message streams for NATS. |
+| [oras-project/oras](https://github.com/oras-project/oras) | 3k | 325 | 2026-12-19T16:23:20Z |  CLI and library for OCI Artifacts in container registries. |
 | [go-eagle/eagle](https://github.com/go-eagle/eagle) | 2k | 257 | 2026-12-12T15:55:37Z |  A Go framework for the API or Microservice with handy scaffolding tools. |
-| [mochi-co/mqtt](https://github.com/mochi-co/mqtt) | 2k | 342 | 2026-12-18T22:35:17Z |  Fully spec compliant, embeddable high-performance MQTT v5/v3 broker for IoT, smarthome, and pubsub. |
-| [bsm/redislock](https://github.com/bsm/redislock) | 2k | 168 | 2026-12-14T12:07:26Z |  Simplified distributed locking implementation using Redis. |
-| [k8gb-io/k8gb](https://github.com/k8gb-io/k8gb) | 1k | 176 | 2026-12-18T23:59:37Z |  A cloud native Kubernetes Global Balancer. |
+| [mochi-co/mqtt](https://github.com/mochi-co/mqtt) | 2k | 342 | 2026-12-19T13:04:22Z |  Fully spec compliant, embeddable high-performance MQTT v5/v3 broker for IoT, smarthome, and pubsub. |
+| [bsm/redislock](https://github.com/bsm/redislock) | 2k | 166 | 2026-12-14T12:07:26Z |  Simplified distributed locking implementation using Redis. |
+| [k8gb-io/k8gb](https://github.com/k8gb-io/k8gb) | 1k | 176 | 2026-12-19T21:59:36Z |  A cloud native Kubernetes Global Balancer. |
 | [hprose/hprose-golang](https://github.com/hprose/hprose-golang) | 1k | 197 | 2026-11-30T05:19:34Z |  Very newbility RPC Library, support 25+ languages now. |
 | [trpc-group/trpc-go](https://github.com/trpc-group/trpc-go) | 1k | 145 | 2026-12-17T10:13:45Z |  The Go language implementation of tRPC, which is a pluggable, high-performance RPC framework. |
 | [etcd-io/raft](https://github.com/etcd-io/raft) | 1k | 300 | 2026-12-18T09:08:59Z |  Go implementation of the Raft consensus protocol, by CoreOS. |
 | [unionj-cloud/go-doudou](https://github.com/unionj-cloud/go-doudou) | 1k | 195 | 2026-11-19T22:08:28Z |  A gossip protocol and OpenAPI 3.0 spec based decentralized microservice framework. Built-in go-doudou cli focusing on low-code and rapid dev can power up your productivity. |
 | [cenkalti/rain](https://github.com/cenkalti/rain) | 1k | 85 | 2026-12-18T12:39:46Z |  BitTorrent client and library. |
 | [lesismal/arpc](https://github.com/lesismal/arpc) | 1k | 79 | 2026-12-03T05:24:28Z |  More effective network communication, support two-way-calling, notify, broadcast. |
-| [temporalio/sdk-go](https://github.com/temporalio/sdk-go) | 1k | 389 | 2026-12-18T02:58:37Z |  Durable execution system for making code fault-tolerant and simple. |
+| [temporalio/sdk-go](https://github.com/temporalio/sdk-go) | 1k | 391 | 2026-12-18T02:58:37Z |  Durable execution system for making code fault-tolerant and simple. |
 | [alibaba/opentelemetry-go-auto-instrumentation](https://github.com/alibaba/opentelemetry-go-auto-instrumentation) | 911 | 132 | 2026-12-13T17:12:45Z |  OpenTelemetry Compile-Time Instrumentation for Golang. |
 | [buraksezer/consistent](https://github.com/buraksezer/consistent) | 789 | 81 | 2026-11-24T11:41:27Z |  Consistent hashing with bounded loads. |
 | [valyala/gorpc](https://github.com/valyala/gorpc) | 709 | 97 | 2026-11-19T19:24:06Z |  Simple, fast and scalable RPC library for high load. |
@@ -53,7 +53,7 @@ Packages that help with building Distributed Systems.
 | [edwingeng/doublejump](https://github.com/edwingeng/doublejump) | 110 | 14 | 2026-11-14T13:56:43Z |  A revamped Google's jump consistent hash. |
 | [jexia/semaphore](https://github.com/jexia/semaphore) | 96 | 17 | 2026-09-07T07:07:13Z |  A straightforward (micro) service orchestrator. |
 | [cmd-stream/cmd-stream-go](https://github.com/cmd-stream/cmd-stream-go) | 95 | 6 | 2026-12-05T05:08:37Z |  High-performance distributed command pattern library for Go. |
-| [Deln0r/ygo](https://github.com/Deln0r/ygo) | 94 | 13 | 2026-12-13T20:11:49Z |  Pure Go port of the Yjs CRDT, wire-compatible with JavaScript yjs clients. |
+| [Deln0r/ygo](https://github.com/Deln0r/ygo) | 94 | 13 | 2026-12-19T09:30:20Z |  Pure Go port of the Yjs CRDT, wire-compatible with JavaScript yjs clients. |
 | [dotchain/dot](https://github.com/dotchain/dot/) | 89 | 8 | 2026-09-24T09:49:33Z |  distributed sync using operational transformation/OT. |
 | [capillariesio/capillaries](https://github.com/capillariesio/capillaries) | 73 | 7 | 2026-12-14T23:56:17Z |  distributed batch data processing framework. |
 | [vectaport/flowgraph](https://github.com/vectaport/flowgraph) | 68 | 9 | 2026-10-18T12:42:56Z |  flow-based programming package. |
@@ -77,37 +77,37 @@ Packages that help with building Distributed Systems.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [grpc/grpc-go](https://github.com/grpc/grpc-go) | 23k | 5k | 2026-12-19T02:29:24Z |  The Go language implementation of gRPC. HTTP/2 based RPC. |
-| [tal-tech/go-zero](https://github.com/tal-tech/go-zero) | 33k | 4k | 2026-12-19T02:05:41Z |  A web and rpc framework. It's born to ensure the stability of the busy sites with resilient design. Builtin goctl greatly improves the development productivity. |
-| [go-kratos/kratos](https://github.com/go-kratos/kratos) | 26k | 4k | 2026-12-19T02:19:57Z |  A modular-designed and easy-to-use microservices framework in Go. |
-| [zeromq/libzmq](https://github.com/zeromq/libzmq) | 11k | 3k | 2026-12-18T20:07:49Z | ). |
+| [grpc/grpc-go](https://github.com/grpc/grpc-go) | 23k | 5k | 2026-12-19T07:26:15Z |  The Go language implementation of gRPC. HTTP/2 based RPC. |
+| [tal-tech/go-zero](https://github.com/tal-tech/go-zero) | 33k | 4k | 2026-12-20T02:09:35Z |  A web and rpc framework. It's born to ensure the stability of the busy sites with resilient design. Builtin goctl greatly improves the development productivity. |
+| [go-kratos/kratos](https://github.com/go-kratos/kratos) | 26k | 4k | 2026-12-19T16:35:38Z |  A modular-designed and easy-to-use microservices framework in Go. |
+| [zeromq/libzmq](https://github.com/zeromq/libzmq) | 11k | 3k | 2026-12-19T17:28:18Z | ). |
 | [micro/go-micro](https://github.com/micro/go-micro) | 23k | 2k | 2026-12-19T01:49:43Z |  A distributed systems development framework. |
 | [go-kit/kit](https://github.com/go-kit/kit) | 27k | 2k | 2026-12-18T02:15:18Z |  Microservice toolkit with support for service discovery, load balancing, pluggable transports, request tracking, etc. |
-| [nats-io/nats-server](https://github.com/nats-io/nats-server) | 21k | 2k | 2026-12-19T01:39:28Z |  NATS is a simple, secure, and performant communications system for digital systems, services, and devices. |
-| [smallnest/rpcx](https://github.com/smallnest/rpcx) | 8k | 1k | 2026-12-17T01:54:55Z |  Distributed pluggable RPC service framework like alibaba Dubbo. |
-| [hashicorp/raft](https://github.com/hashicorp/raft) | 9k | 1k | 2026-12-16T15:14:56Z |  Golang implementation of the Raft consensus protocol, by HashiCorp. |
-| [cloudwego/kitex](https://github.com/cloudwego/kitex) | 8k | 932 | 2026-12-16T05:39:27Z |  A high-performance and strong-extensibility Golang RPC framework that helps developers build microservices. If the performance and extensibility are the main concerns when you develop microservices, Kitex can be a good choice. |
-| [anacrolix/torrent](https://github.com/anacrolix/torrent) | 6k | 727 | 2026-12-18T20:35:22Z |  BitTorrent client package. |
+| [nats-io/nats-server](https://github.com/nats-io/nats-server) | 21k | 2k | 2026-12-19T20:27:23Z |  NATS is a simple, secure, and performant communications system for digital systems, services, and devices. |
+| [smallnest/rpcx](https://github.com/smallnest/rpcx) | 8k | 1k | 2026-12-19T15:36:07Z |  Distributed pluggable RPC service framework like alibaba Dubbo. |
+| [hashicorp/raft](https://github.com/hashicorp/raft) | 9k | 1k | 2026-12-19T15:02:16Z |  Golang implementation of the Raft consensus protocol, by HashiCorp. |
+| [cloudwego/kitex](https://github.com/cloudwego/kitex) | 8k | 932 | 2026-12-19T22:53:06Z |  A high-performance and strong-extensibility Golang RPC framework that helps developers build microservices. If the performance and extensibility are the main concerns when you develop microservices, Kitex can be a good choice. |
+| [anacrolix/torrent](https://github.com/anacrolix/torrent) | 6k | 726 | 2026-12-19T06:52:49Z |  BitTorrent client package. |
 | [luraproject/lura](https://github.com/luraproject/lura) | 7k | 584 | 2026-12-17T17:34:57Z |  Ultra performant API Gateway framework with middlewares. |
 | [lni/dragonboat](https://github.com/lni/dragonboat) | 5k | 576 | 2026-12-14T15:34:27Z |  A feature complete and high performance multi-group Raft library in Go. |
-| [dragonflyoss/Dragonfly2](https://github.com/dragonflyoss/Dragonfly2) | 3k | 450 | 2026-12-18T18:17:50Z |  Provide efficient, stable and secure file distribution and image acceleration based on p2p technology to be the best practice and standard solution in cloud native architectures. |
-| [temporalio/sdk-go](https://github.com/temporalio/sdk-go) | 1k | 389 | 2026-12-18T02:58:37Z |  Durable execution system for making code fault-tolerant and simple. |
+| [dragonflyoss/Dragonfly2](https://github.com/dragonflyoss/Dragonfly2) | 3k | 450 | 2026-12-19T11:58:06Z |  Provide efficient, stable and secure file distribution and image acceleration based on p2p technology to be the best practice and standard solution in cloud native architectures. |
+| [temporalio/sdk-go](https://github.com/temporalio/sdk-go) | 1k | 391 | 2026-12-18T02:58:37Z |  Durable execution system for making code fault-tolerant and simple. |
 | [emitter-io/emitter](https://github.com/emitter-io/emitter) | 4k | 357 | 2026-11-19T20:12:13Z |  High performance, distributed, secure and low latency publish-subscribe platform built with MQTT, Websockets and love. |
-| [mochi-co/mqtt](https://github.com/mochi-co/mqtt) | 2k | 342 | 2026-12-18T22:35:17Z |  Fully spec compliant, embeddable high-performance MQTT v5/v3 broker for IoT, smarthome, and pubsub. |
-| [oras-project/oras](https://github.com/oras-project/oras) | 3k | 323 | 2026-12-18T18:33:14Z |  CLI and library for OCI Artifacts in container registries. |
+| [mochi-co/mqtt](https://github.com/mochi-co/mqtt) | 2k | 342 | 2026-12-19T13:04:22Z |  Fully spec compliant, embeddable high-performance MQTT v5/v3 broker for IoT, smarthome, and pubsub. |
+| [oras-project/oras](https://github.com/oras-project/oras) | 3k | 325 | 2026-12-19T16:23:20Z |  CLI and library for OCI Artifacts in container registries. |
 | [etcd-io/raft](https://github.com/etcd-io/raft) | 1k | 300 | 2026-12-18T09:08:59Z |  Go implementation of the Raft consensus protocol, by CoreOS. |
 | [chrislusf/gleam](https://github.com/chrislusf/gleam) | 4k | 291 | 2026-12-14T12:04:37Z |  Fast and scalable distributed map/reduce system written in pure Go and Luajit, combining Go's high concurrency with Luajit's high performance, runs standalone or distributed. |
-| [zhufuyi/sponge](https://github.com/zhufuyi/sponge) | 3k | 271 | 2026-12-13T19:23:48Z |  A distributed development framework that integrates automatic code generation, gin and grpc frameworks, base development frameworks. |
+| [zhufuyi/sponge](https://github.com/zhufuyi/sponge) | 3k | 271 | 2026-12-19T19:53:05Z |  A distributed development framework that integrates automatic code generation, gin and grpc frameworks, base development frameworks. |
 | [go-eagle/eagle](https://github.com/go-eagle/eagle) | 2k | 257 | 2026-12-12T15:55:37Z |  A Go framework for the API or Microservice with handy scaffolding tools. |
-| [chrislusf/glow](https://github.com/chrislusf/glow) | 3k | 247 | 2026-11-28T22:22:37Z |  Easy-to-Use scalable distributed big data processing, Map-Reduce, DAG execution, all in pure Go. |
+| [chrislusf/glow](https://github.com/chrislusf/glow) | 3k | 247 | 2026-12-19T14:49:34Z |  Easy-to-Use scalable distributed big data processing, Map-Reduce, DAG execution, all in pure Go. |
 | [hprose/hprose-golang](https://github.com/hprose/hprose-golang) | 1k | 197 | 2026-11-30T05:19:34Z |  Very newbility RPC Library, support 25+ languages now. |
 | [unionj-cloud/go-doudou](https://github.com/unionj-cloud/go-doudou) | 1k | 195 | 2026-11-19T22:08:28Z |  A gossip protocol and OpenAPI 3.0 spec based decentralized microservice framework. Built-in go-doudou cli focusing on low-code and rapid dev can power up your productivity. |
 | [ktr0731/evans](https://github.com/ktr0731/evans) | 4k | 193 | 2026-12-13T11:15:21Z |  Evans: more expressive universal gRPC client. |
-| [k8gb-io/k8gb](https://github.com/k8gb-io/k8gb) | 1k | 176 | 2026-12-18T23:59:37Z |  A cloud native Kubernetes Global Balancer. |
-| [bsm/redislock](https://github.com/bsm/redislock) | 2k | 168 | 2026-12-14T12:07:26Z |  Simplified distributed locking implementation using Redis. |
+| [k8gb-io/k8gb](https://github.com/k8gb-io/k8gb) | 1k | 176 | 2026-12-19T21:59:36Z |  A cloud native Kubernetes Global Balancer. |
+| [bsm/redislock](https://github.com/bsm/redislock) | 2k | 166 | 2026-12-14T12:07:26Z |  Simplified distributed locking implementation using Redis. |
 | [trpc-group/trpc-go](https://github.com/trpc-group/trpc-go) | 1k | 145 | 2026-12-17T10:13:45Z |  The Go language implementation of tRPC, which is a pluggable, high-performance RPC framework. |
 | [alibaba/opentelemetry-go-auto-instrumentation](https://github.com/alibaba/opentelemetry-go-auto-instrumentation) | 911 | 132 | 2026-12-13T17:12:45Z |  OpenTelemetry Compile-Time Instrumentation for Golang. |
-| [liftbridge-io/liftbridge](https://github.com/liftbridge-io/liftbridge) | 3k | 121 | 2026-12-14T07:23:17Z |  Lightweight, fault-tolerant message streams for NATS. |
+| [liftbridge-io/liftbridge](https://github.com/liftbridge-io/liftbridge) | 3k | 121 | 2026-12-19T11:42:32Z |  Lightweight, fault-tolerant message streams for NATS. |
 | [ybbus/jsonrpc](https://github.com/ybbus/jsonrpc) | 372 | 97 | 2026-11-19T20:13:03Z |  JSON-RPC 2.0 HTTP client implementation. |
 | [valyala/gorpc](https://github.com/valyala/gorpc) | 709 | 97 | 2026-11-19T19:24:06Z |  Simple, fast and scalable RPC library for high load. |
 | [cenkalti/rain](https://github.com/cenkalti/rain) | 1k | 85 | 2026-12-18T12:39:46Z |  BitTorrent client and library. |
@@ -124,7 +124,7 @@ Packages that help with building Distributed Systems.
 | [jexia/semaphore](https://github.com/jexia/semaphore) | 96 | 17 | 2026-09-07T07:07:13Z |  A straightforward (micro) service orchestrator. |
 | [edwingeng/doublejump](https://github.com/edwingeng/doublejump) | 110 | 14 | 2026-11-14T13:56:43Z |  A revamped Google's jump consistent hash. |
 | [sanketplus/go-mysql-lock](https://github.com/sanketplus/go-mysql-lock) | 67 | 13 | 2026-07-15T13:43:34Z |  MySQL based distributed lock. |
-| [Deln0r/ygo](https://github.com/Deln0r/ygo) | 94 | 13 | 2026-12-13T20:11:49Z |  Pure Go port of the Yjs CRDT, wire-compatible with JavaScript yjs clients. |
+| [Deln0r/ygo](https://github.com/Deln0r/ygo) | 94 | 13 | 2026-12-19T09:30:20Z |  Pure Go port of the Yjs CRDT, wire-compatible with JavaScript yjs clients. |
 | [vectaport/flowgraph](https://github.com/vectaport/flowgraph) | 68 | 9 | 2026-10-18T12:42:56Z |  flow-based programming package. |
 | [dotchain/dot](https://github.com/dotchain/dot/) | 89 | 8 | 2026-09-24T09:49:33Z |  distributed sync using operational transformation/OT. |
 | [vadiminshakov/committer](https://github.com/vadiminshakov/committer) | 45 | 8 | 2026-10-18T14:07:16Z |  A distributed transactions management system (2PC/3PC implementation). |
@@ -148,34 +148,35 @@ Packages that help with building Distributed Systems.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [grpc/grpc-go](https://github.com/grpc/grpc-go) | 23k | 5k | 2026-12-19T02:29:24Z |  The Go language implementation of gRPC. HTTP/2 based RPC. |
-| [go-kratos/kratos](https://github.com/go-kratos/kratos) | 26k | 4k | 2026-12-19T02:19:57Z |  A modular-designed and easy-to-use microservices framework in Go. |
-| [tal-tech/go-zero](https://github.com/tal-tech/go-zero) | 33k | 4k | 2026-12-19T02:05:41Z |  A web and rpc framework. It's born to ensure the stability of the busy sites with resilient design. Builtin goctl greatly improves the development productivity. |
+| [tal-tech/go-zero](https://github.com/tal-tech/go-zero) | 33k | 4k | 2026-12-20T02:09:35Z |  A web and rpc framework. It's born to ensure the stability of the busy sites with resilient design. Builtin goctl greatly improves the development productivity. |
+| [cloudwego/kitex](https://github.com/cloudwego/kitex) | 8k | 932 | 2026-12-19T22:53:06Z |  A high-performance and strong-extensibility Golang RPC framework that helps developers build microservices. If the performance and extensibility are the main concerns when you develop microservices, Kitex can be a good choice. |
+| [k8gb-io/k8gb](https://github.com/k8gb-io/k8gb) | 1k | 176 | 2026-12-19T21:59:36Z |  A cloud native Kubernetes Global Balancer. |
+| [nats-io/nats-server](https://github.com/nats-io/nats-server) | 21k | 2k | 2026-12-19T20:27:23Z |  NATS is a simple, secure, and performant communications system for digital systems, services, and devices. |
+| [zhufuyi/sponge](https://github.com/zhufuyi/sponge) | 3k | 271 | 2026-12-19T19:53:05Z |  A distributed development framework that integrates automatic code generation, gin and grpc frameworks, base development frameworks. |
+| [zeromq/libzmq](https://github.com/zeromq/libzmq) | 11k | 3k | 2026-12-19T17:28:18Z | ). |
+| [go-kratos/kratos](https://github.com/go-kratos/kratos) | 26k | 4k | 2026-12-19T16:35:38Z |  A modular-designed and easy-to-use microservices framework in Go. |
+| [oras-project/oras](https://github.com/oras-project/oras) | 3k | 325 | 2026-12-19T16:23:20Z |  CLI and library for OCI Artifacts in container registries. |
+| [smallnest/rpcx](https://github.com/smallnest/rpcx) | 8k | 1k | 2026-12-19T15:36:07Z |  Distributed pluggable RPC service framework like alibaba Dubbo. |
+| [hashicorp/raft](https://github.com/hashicorp/raft) | 9k | 1k | 2026-12-19T15:02:16Z |  Golang implementation of the Raft consensus protocol, by HashiCorp. |
+| [chrislusf/glow](https://github.com/chrislusf/glow) | 3k | 247 | 2026-12-19T14:49:34Z |  Easy-to-Use scalable distributed big data processing, Map-Reduce, DAG execution, all in pure Go. |
+| [mochi-co/mqtt](https://github.com/mochi-co/mqtt) | 2k | 342 | 2026-12-19T13:04:22Z |  Fully spec compliant, embeddable high-performance MQTT v5/v3 broker for IoT, smarthome, and pubsub. |
+| [dragonflyoss/Dragonfly2](https://github.com/dragonflyoss/Dragonfly2) | 3k | 450 | 2026-12-19T11:58:06Z |  Provide efficient, stable and secure file distribution and image acceleration based on p2p technology to be the best practice and standard solution in cloud native architectures. |
+| [liftbridge-io/liftbridge](https://github.com/liftbridge-io/liftbridge) | 3k | 121 | 2026-12-19T11:42:32Z |  Lightweight, fault-tolerant message streams for NATS. |
+| [Deln0r/ygo](https://github.com/Deln0r/ygo) | 94 | 13 | 2026-12-19T09:30:20Z |  Pure Go port of the Yjs CRDT, wire-compatible with JavaScript yjs clients. |
+| [grpc/grpc-go](https://github.com/grpc/grpc-go) | 23k | 5k | 2026-12-19T07:26:15Z |  The Go language implementation of gRPC. HTTP/2 based RPC. |
+| [anacrolix/torrent](https://github.com/anacrolix/torrent) | 6k | 726 | 2026-12-19T06:52:49Z |  BitTorrent client package. |
 | [micro/go-micro](https://github.com/micro/go-micro) | 23k | 2k | 2026-12-19T01:49:43Z |  A distributed systems development framework. |
-| [nats-io/nats-server](https://github.com/nats-io/nats-server) | 21k | 2k | 2026-12-19T01:39:28Z |  NATS is a simple, secure, and performant communications system for digital systems, services, and devices. |
-| [k8gb-io/k8gb](https://github.com/k8gb-io/k8gb) | 1k | 176 | 2026-12-18T23:59:37Z |  A cloud native Kubernetes Global Balancer. |
-| [mochi-co/mqtt](https://github.com/mochi-co/mqtt) | 2k | 342 | 2026-12-18T22:35:17Z |  Fully spec compliant, embeddable high-performance MQTT v5/v3 broker for IoT, smarthome, and pubsub. |
-| [anacrolix/torrent](https://github.com/anacrolix/torrent) | 6k | 727 | 2026-12-18T20:35:22Z |  BitTorrent client package. |
-| [zeromq/libzmq](https://github.com/zeromq/libzmq) | 11k | 3k | 2026-12-18T20:07:49Z | ). |
-| [oras-project/oras](https://github.com/oras-project/oras) | 3k | 323 | 2026-12-18T18:33:14Z |  CLI and library for OCI Artifacts in container registries. |
-| [dragonflyoss/Dragonfly2](https://github.com/dragonflyoss/Dragonfly2) | 3k | 450 | 2026-12-18T18:17:50Z |  Provide efficient, stable and secure file distribution and image acceleration based on p2p technology to be the best practice and standard solution in cloud native architectures. |
 | [cenkalti/rain](https://github.com/cenkalti/rain) | 1k | 85 | 2026-12-18T12:39:46Z |  BitTorrent client and library. |
 | [etcd-io/raft](https://github.com/etcd-io/raft) | 1k | 300 | 2026-12-18T09:08:59Z |  Go implementation of the Raft consensus protocol, by CoreOS. |
-| [temporalio/sdk-go](https://github.com/temporalio/sdk-go) | 1k | 389 | 2026-12-18T02:58:37Z |  Durable execution system for making code fault-tolerant and simple. |
+| [temporalio/sdk-go](https://github.com/temporalio/sdk-go) | 1k | 391 | 2026-12-18T02:58:37Z |  Durable execution system for making code fault-tolerant and simple. |
 | [go-kit/kit](https://github.com/go-kit/kit) | 27k | 2k | 2026-12-18T02:15:18Z |  Microservice toolkit with support for service discovery, load balancing, pluggable transports, request tracking, etc. |
 | [luraproject/lura](https://github.com/luraproject/lura) | 7k | 584 | 2026-12-17T17:34:57Z |  Ultra performant API Gateway framework with middlewares. |
 | [trpc-group/trpc-go](https://github.com/trpc-group/trpc-go) | 1k | 145 | 2026-12-17T10:13:45Z |  The Go language implementation of tRPC, which is a pluggable, high-performance RPC framework. |
-| [smallnest/rpcx](https://github.com/smallnest/rpcx) | 8k | 1k | 2026-12-17T01:54:55Z |  Distributed pluggable RPC service framework like alibaba Dubbo. |
 | [digota/digota](https://github.com/digota/digota) | 520 | 84 | 2026-12-16T18:39:53Z |  grpc ecommerce microservice. |
-| [hashicorp/raft](https://github.com/hashicorp/raft) | 9k | 1k | 2026-12-16T15:14:56Z |  Golang implementation of the Raft consensus protocol, by HashiCorp. |
-| [cloudwego/kitex](https://github.com/cloudwego/kitex) | 8k | 932 | 2026-12-16T05:39:27Z |  A high-performance and strong-extensibility Golang RPC framework that helps developers build microservices. If the performance and extensibility are the main concerns when you develop microservices, Kitex can be a good choice. |
 | [capillariesio/capillaries](https://github.com/capillariesio/capillaries) | 73 | 7 | 2026-12-14T23:56:17Z |  distributed batch data processing framework. |
 | [lni/dragonboat](https://github.com/lni/dragonboat) | 5k | 576 | 2026-12-14T15:34:27Z |  A feature complete and high performance multi-group Raft library in Go. |
-| [bsm/redislock](https://github.com/bsm/redislock) | 2k | 168 | 2026-12-14T12:07:26Z |  Simplified distributed locking implementation using Redis. |
+| [bsm/redislock](https://github.com/bsm/redislock) | 2k | 166 | 2026-12-14T12:07:26Z |  Simplified distributed locking implementation using Redis. |
 | [chrislusf/gleam](https://github.com/chrislusf/gleam) | 4k | 291 | 2026-12-14T12:04:37Z |  Fast and scalable distributed map/reduce system written in pure Go and Luajit, combining Go's high concurrency with Luajit's high performance, runs standalone or distributed. |
-| [liftbridge-io/liftbridge](https://github.com/liftbridge-io/liftbridge) | 3k | 121 | 2026-12-14T07:23:17Z |  Lightweight, fault-tolerant message streams for NATS. |
-| [Deln0r/ygo](https://github.com/Deln0r/ygo) | 94 | 13 | 2026-12-13T20:11:49Z |  Pure Go port of the Yjs CRDT, wire-compatible with JavaScript yjs clients. |
-| [zhufuyi/sponge](https://github.com/zhufuyi/sponge) | 3k | 271 | 2026-12-13T19:23:48Z |  A distributed development framework that integrates automatic code generation, gin and grpc frameworks, base development frameworks. |
 | [alibaba/opentelemetry-go-auto-instrumentation](https://github.com/alibaba/opentelemetry-go-auto-instrumentation) | 911 | 132 | 2026-12-13T17:12:45Z |  OpenTelemetry Compile-Time Instrumentation for Golang. |
 | [ktr0731/evans](https://github.com/ktr0731/evans) | 4k | 193 | 2026-12-13T11:15:21Z |  Evans: more expressive universal gRPC client. |
 | [go-eagle/eagle](https://github.com/go-eagle/eagle) | 2k | 257 | 2026-12-12T15:55:37Z |  A Go framework for the API or Microservice with handy scaffolding tools. |
@@ -187,7 +188,6 @@ Packages that help with building Distributed Systems.
 | [oagudo/outbox](https://github.com/oagudo/outbox) | 140 | 6 | 2026-12-01T05:36:12Z |  Lightweight library for the transactional outbox pattern in Go, not tied to any specific relational database or broker. |
 | [z5labs/bedrock](https://github.com/z5labs/bedrock) | 18 | 1 | 2026-11-30T22:17:02Z |  Provides a minimal, modular and composable foundation for quickly developing services and more use case specific frameworks in Go. |
 | [hprose/hprose-golang](https://github.com/hprose/hprose-golang) | 1k | 197 | 2026-11-30T05:19:34Z |  Very newbility RPC Library, support 25+ languages now. |
-| [chrislusf/glow](https://github.com/chrislusf/glow) | 3k | 247 | 2026-11-28T22:22:37Z |  Easy-to-Use scalable distributed big data processing, Map-Reduce, DAG execution, all in pure Go. |
 | [buraksezer/consistent](https://github.com/buraksezer/consistent) | 789 | 81 | 2026-11-24T11:41:27Z |  Consistent hashing with bounded loads. |
 | [unionj-cloud/go-doudou](https://github.com/unionj-cloud/go-doudou) | 1k | 195 | 2026-11-19T22:08:28Z |  A gossip protocol and OpenAPI 3.0 spec based decentralized microservice framework. Built-in go-doudou cli focusing on low-code and rapid dev can power up your productivity. |
 | [AppsFlyer/go-sundheit](https://github.com/AppsFlyer/go-sundheit) | 561 | 32 | 2026-11-19T21:20:58Z |  A library built to provide support for defining async service health checks for golang services. |

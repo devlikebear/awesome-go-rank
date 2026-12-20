@@ -6,16 +6,16 @@ Libraries and tools for templating and lexing.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [a-h/templ](https://github.com/a-h/templ) | 11k | 385 | 2026-12-18T22:34:26Z |  A HTML templating language that has great developer tooling. |
+| [a-h/templ](https://github.com/a-h/templ) | 11k | 385 | 2026-12-19T23:51:23Z |  A HTML templating language that has great developer tooling. |
 | [valyala/quicktemplate](https://github.com/valyala/quicktemplate) | 3k | 144 | 2026-12-18T22:34:15Z |  Fast, powerful, yet easy to use template engine. Converts templates into Go code and then compiles it. |
-| [flosch/pongo2](https://github.com/flosch/pongo2) | 3k | 297 | 2026-12-17T00:24:48Z |  Django-like template-engine for Go. |
+| [flosch/pongo2](https://github.com/flosch/pongo2) | 3k | 297 | 2026-12-19T04:31:47Z |  Django-like template-engine for Go. |
 | [johnfercher/maroto](https://github.com/johnfercher/maroto) | 3k | 266 | 2026-12-18T06:15:22Z |  A maroto way to create PDFs. Maroto is inspired in Bootstrap and uses gofpdf. Fast and simple. |
 | [CloudyKit/jet](https://github.com/CloudyKit/jet) | 1k | 119 | 2026-12-12T14:08:02Z |  Jet template engine. |
 | [valyala/fasttemplate](https://github.com/valyala/fasttemplate) | 919 | 84 | 2026-11-19T19:41:10Z |  Simple and fast template engine. Substitutes template placeholders up to 10x faster than [text/template](https://golang.org/pkg/text/template/). |
 | [sipin/gorazor](https://github.com/sipin/gorazor) | 885 | 87 | 2026-12-04T23:54:18Z |  Razor view engine for Golang. |
 | [benbjohnson/ego](https://github.com/benbjohnson/ego) | 589 | 39 | 2026-11-26T19:05:58Z |  Lightweight templating language that lets you write templates in Go. Templates are translated into Go and compiled. |
 | [foolin/goview](https://github.com/foolin/goview) | 465 | 39 | 2026-12-15T14:23:48Z |  Goview is a lightweight, minimalist and idiomatic template library based on golang html/template for building Go web application. |
-| [osteele/liquid](https://github.com/osteele/liquid) | 365 | 75 | 2026-12-18T10:45:53Z |  Go implementation of Shopify Liquid templates. |
+| [osteele/liquid](https://github.com/osteele/liquid) | 366 | 76 | 2026-12-19T08:39:32Z |  Go implementation of Shopify Liquid templates. |
 | [go-sprout/sprout](https://github.com/go-sprout/sprout) | 233 | 16 | 2026-12-07T22:22:01Z |  Useful template functions for Go templates. |
 | [robfig/soy](https://github.com/robfig/soy) | 176 | 39 | 2026-10-07T04:37:39Z |  Closure templates (aka Soy templates) for Go, following the [official spec](https://developers.google.com/closure/templates/). |
 | [boxesandglue/bagme](https://github.com/boxesandglue/bagme) | 116 | 4 | 2026-11-10T17:30:16Z |  HTML/CSS to PDF rendering with TeX-quality typesetting in pure Go. |
@@ -30,14 +30,14 @@ Libraries and tools for templating and lexing.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [a-h/templ](https://github.com/a-h/templ) | 11k | 385 | 2026-12-18T22:34:26Z |  A HTML templating language that has great developer tooling. |
-| [flosch/pongo2](https://github.com/flosch/pongo2) | 3k | 297 | 2026-12-17T00:24:48Z |  Django-like template-engine for Go. |
+| [a-h/templ](https://github.com/a-h/templ) | 11k | 385 | 2026-12-19T23:51:23Z |  A HTML templating language that has great developer tooling. |
+| [flosch/pongo2](https://github.com/flosch/pongo2) | 3k | 297 | 2026-12-19T04:31:47Z |  Django-like template-engine for Go. |
 | [johnfercher/maroto](https://github.com/johnfercher/maroto) | 3k | 266 | 2026-12-18T06:15:22Z |  A maroto way to create PDFs. Maroto is inspired in Bootstrap and uses gofpdf. Fast and simple. |
 | [valyala/quicktemplate](https://github.com/valyala/quicktemplate) | 3k | 144 | 2026-12-18T22:34:15Z |  Fast, powerful, yet easy to use template engine. Converts templates into Go code and then compiles it. |
 | [CloudyKit/jet](https://github.com/CloudyKit/jet) | 1k | 119 | 2026-12-12T14:08:02Z |  Jet template engine. |
 | [sipin/gorazor](https://github.com/sipin/gorazor) | 885 | 87 | 2026-12-04T23:54:18Z |  Razor view engine for Golang. |
 | [valyala/fasttemplate](https://github.com/valyala/fasttemplate) | 919 | 84 | 2026-11-19T19:41:10Z |  Simple and fast template engine. Substitutes template placeholders up to 10x faster than [text/template](https://golang.org/pkg/text/template/). |
-| [osteele/liquid](https://github.com/osteele/liquid) | 365 | 75 | 2026-12-18T10:45:53Z |  Go implementation of Shopify Liquid templates. |
+| [osteele/liquid](https://github.com/osteele/liquid) | 366 | 76 | 2026-12-19T08:39:32Z |  Go implementation of Shopify Liquid templates. |
 | [foolin/goview](https://github.com/foolin/goview) | 465 | 39 | 2026-12-15T14:23:48Z |  Goview is a lightweight, minimalist and idiomatic template library based on golang html/template for building Go web application. |
 | [benbjohnson/ego](https://github.com/benbjohnson/ego) | 589 | 39 | 2026-11-26T19:05:58Z |  Lightweight templating language that lets you write templates in Go. Templates are translated into Go and compiled. |
 | [robfig/soy](https://github.com/robfig/soy) | 176 | 39 | 2026-10-07T04:37:39Z |  Closure templates (aka Soy templates) for Go, following the [official spec](https://developers.google.com/closure/templates/). |
@@ -54,11 +54,11 @@ Libraries and tools for templating and lexing.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [a-h/templ](https://github.com/a-h/templ) | 11k | 385 | 2026-12-18T22:34:26Z |  A HTML templating language that has great developer tooling. |
+| [a-h/templ](https://github.com/a-h/templ) | 11k | 385 | 2026-12-19T23:51:23Z |  A HTML templating language that has great developer tooling. |
+| [osteele/liquid](https://github.com/osteele/liquid) | 366 | 76 | 2026-12-19T08:39:32Z |  Go implementation of Shopify Liquid templates. |
+| [flosch/pongo2](https://github.com/flosch/pongo2) | 3k | 297 | 2026-12-19T04:31:47Z |  Django-like template-engine for Go. |
 | [valyala/quicktemplate](https://github.com/valyala/quicktemplate) | 3k | 144 | 2026-12-18T22:34:15Z |  Fast, powerful, yet easy to use template engine. Converts templates into Go code and then compiles it. |
-| [osteele/liquid](https://github.com/osteele/liquid) | 365 | 75 | 2026-12-18T10:45:53Z |  Go implementation of Shopify Liquid templates. |
 | [johnfercher/maroto](https://github.com/johnfercher/maroto) | 3k | 266 | 2026-12-18T06:15:22Z |  A maroto way to create PDFs. Maroto is inspired in Bootstrap and uses gofpdf. Fast and simple. |
-| [flosch/pongo2](https://github.com/flosch/pongo2) | 3k | 297 | 2026-12-17T00:24:48Z |  Django-like template-engine for Go. |
 | [foolin/goview](https://github.com/foolin/goview) | 465 | 39 | 2026-12-15T14:23:48Z |  Goview is a lightweight, minimalist and idiomatic template library based on golang html/template for building Go web application. |
 | [donseba/go-partial](https://github.com/donseba/go-partial) | 25 | 1 | 2026-12-14T20:28:43Z |  Render full pages or targeted partials from one html/template tree, for htmx, Turbo and Unpoly. |
 | [CloudyKit/jet](https://github.com/CloudyKit/jet) | 1k | 119 | 2026-12-12T14:08:02Z |  Jet template engine. |
