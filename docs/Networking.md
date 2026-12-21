@@ -6,29 +6,29 @@ Libraries for making HTTP requests.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [valyala/fasthttp](https://github.com/valyala/fasthttp) | 24k | 2k | 2026-12-19T14:54:23Z |  Package fasthttp is a fast HTTP implementation for Go, up to 10 times faster than net/http. |
-| [cloudflare/cloudflared](https://github.com/cloudflare/cloudflared) | 17k | 2k | 2026-12-19T23:51:38Z |  Cloudflare Tunnel client (formerly Argo Tunnel). |
-| [pions/webrtc](https://github.com/pions/webrtc) | 17k | 2k | 2026-12-20T01:52:00Z |  A pure Go implementation of the WebRTC API. |
-| [lucas-clemente/quic-go](https://github.com/lucas-clemente/quic-go) | 12k | 2k | 2026-12-19T21:59:55Z |  An implementation of the QUIC protocol in pure Go. |
-| [go-resty/resty](https://github.com/go-resty/resty) | 12k | 850 | 2026-12-19T22:10:18Z |  Simple HTTP and REST client for Go inspired by Ruby rest-client. |
-| [panjf2000/gnet](https://github.com/panjf2000/gnet) | 11k | 1k | 2026-12-20T02:02:30Z |  `gnet` is a high-performance, lightweight, non-blocking, event-driven networking framework written in pure Go. |
+| [valyala/fasthttp](https://github.com/valyala/fasthttp) | 24k | 2k | 2026-12-20T17:21:36Z |  Package fasthttp is a fast HTTP implementation for Go, up to 10 times faster than net/http. |
+| [cloudflare/cloudflared](https://github.com/cloudflare/cloudflared) | 17k | 2k | 2026-12-21T02:49:16Z |  Cloudflare Tunnel client (formerly Argo Tunnel). |
+| [pions/webrtc](https://github.com/pions/webrtc) | 17k | 2k | 2026-12-20T18:42:11Z |  A pure Go implementation of the WebRTC API. |
+| [lucas-clemente/quic-go](https://github.com/lucas-clemente/quic-go) | 12k | 2k | 2026-12-20T16:11:15Z |  An implementation of the QUIC protocol in pure Go. |
+| [go-resty/resty](https://github.com/go-resty/resty) | 12k | 850 | 2026-12-20T10:39:04Z |  Simple HTTP and REST client for Go inspired by Ruby rest-client. |
+| [panjf2000/gnet](https://github.com/panjf2000/gnet) | 11k | 1k | 2026-12-20T16:10:59Z |  `gnet` is a high-performance, lightweight, non-blocking, event-driven networking framework written in pure Go. |
 | [miekg/dns](https://github.com/miekg/dns) | 9k | 1k | 2026-12-19T05:16:37Z |  Go library for working with DNS. |
 | [google/gopacket](https://github.com/google/gopacket) | 7k | 1k | 2026-12-18T16:56:52Z |  Go library for packet processing with libpcap bindings. |
 | [elazarl/goproxy](https://github.com/elazarl/goproxy) | 7k | 1k | 2026-12-19T05:41:46Z |  A library to create a customized HTTP/HTTPS proxy server using Go. |
-| [xjasonlyu/tun2socks](https://github.com/xjasonlyu/tun2socks) | 6k | 653 | 2026-12-19T18:18:54Z |  A pure go implementation of tun2socks powered by [gVisor](https://gvisor.dev/) TCP/IP stack. |
-| [imroc/req](https://github.com/imroc/req) | 5k | 424 | 2026-12-19T11:16:57Z |  Simple Go HTTP client with Black Magic (Less code and More efficiency). |
-| [cloudwego/netpoll](https://github.com/cloudwego/netpoll) | 5k | 502 | 2026-12-20T02:02:38Z |  A high-performance non-blocking I/O networking framework, which focused on RPC scenarios, developed by ByteDance. |
-| [xtaci/kcp-go](https://github.com/xtaci/kcp-go) | 5k | 815 | 2026-12-19T11:02:03Z |  KCP - Fast and Reliable ARQ Protocol. |
-| [gliderlabs/ssh](https://github.com/gliderlabs/ssh) | 4k | 517 | 2026-12-18T15:51:05Z |  Higher-level API for building SSH servers (wraps crypto/ssh). |
-| [gchaincl/httplab](https://github.com/gchaincl/httplab) | 4k | 122 | 2026-12-16T23:26:23Z |  HTTPLabs let you inspect HTTP requests and forge responses. |
-| [osrg/gobgp](https://github.com/osrg/gobgp) | 4k | 863 | 2026-12-19T00:29:46Z |  BGP implemented in the Go Programming Language. |
+| [xjasonlyu/tun2socks](https://github.com/xjasonlyu/tun2socks) | 6k | 654 | 2026-12-20T08:36:18Z |  A pure go implementation of tun2socks powered by [gVisor](https://gvisor.dev/) TCP/IP stack. |
+| [imroc/req](https://github.com/imroc/req) | 5k | 424 | 2026-12-20T16:30:44Z |  Simple Go HTTP client with Black Magic (Less code and More efficiency). |
+| [cloudwego/netpoll](https://github.com/cloudwego/netpoll) | 5k | 502 | 2026-12-20T16:33:14Z |  A high-performance non-blocking I/O networking framework, which focused on RPC scenarios, developed by ByteDance. |
+| [xtaci/kcp-go](https://github.com/xtaci/kcp-go) | 5k | 815 | 2026-12-20T15:58:29Z |  KCP - Fast and Reliable ARQ Protocol. |
+| [gliderlabs/ssh](https://github.com/gliderlabs/ssh) | 4k | 517 | 2026-12-20T03:12:56Z |  Higher-level API for building SSH servers (wraps crypto/ssh). |
+| [gchaincl/httplab](https://github.com/gchaincl/httplab) | 4k | 122 | 2026-12-20T10:16:40Z |  HTTPLabs let you inspect HTTP requests and forge responses. |
+| [osrg/gobgp](https://github.com/osrg/gobgp) | 4k | 864 | 2026-12-20T03:11:19Z |  BGP implemented in the Go Programming Language. |
 | [fortio/fortio](https://github.com/fortio/fortio) | 4k | 289 | 2026-12-17T13:08:42Z |  Load testing library and command line tool, advanced echo server and web UI. Allows to specify a set query-per-second load and record latency histograms and other useful stats and graph them. Tcp, Http, gRPC. |
-| [gojektech/heimdall](https://github.com/gojektech/heimdall) | 3k | 209 | 2026-12-14T12:07:25Z |  An enhanced http client with retry and hystrix capabilities. |
+| [gojektech/heimdall](https://github.com/gojektech/heimdall) | 3k | 209 | 2026-12-20T06:52:25Z |  An enhanced http client with retry and hystrix capabilities. |
 | [lesismal/nbio](https://github.com/lesismal/nbio) | 3k | 185 | 2026-12-18T22:29:10Z |  Pure Go 1000k+ connections solution, support tls/http1.x/websocket and basically compatible with net/http, with high-performance and low memory cost, non-blocking, event-driven, easy-to-use. |
 | [hashicorp/go-retryablehttp](https://github.com/hashicorp/go-retryablehttp) | 2k | 313 | 2026-12-13T12:40:48Z |  Retryable HTTP client in Go. |
 | [levigross/grequests](https://github.com/levigross/grequests) | 2k | 133 | 2026-12-14T12:07:20Z |  A Go "clone" of the great and famous Requests library. |
 | [songgao/water](https://github.com/songgao/water) | 2k | 324 | 2026-12-17T02:40:19Z |  Simple TUN/TAP library. |
-| [bogdanfinn/tls-client](https://github.com/bogdanfinn/tls-client) | 2k | 324 | 2026-12-18T14:08:43Z |  net/http.Client like HTTP Client with options to select specific client TLS Fingerprints to use for requests. |
+| [bogdanfinn/tls-client](https://github.com/bogdanfinn/tls-client) | 2k | 324 | 2026-12-20T13:28:33Z |  net/http.Client like HTTP Client with options to select specific client TLS Fingerprints to use for requests. |
 | [hashicorp/go-getter](https://github.com/hashicorp/go-getter) | 2k | 282 | 2026-12-18T22:31:21Z |  Go library for downloading files or directories from various sources using a URL. |
 | [lxzan/gws](https://github.com/lxzan/gws) | 2k | 124 | 2026-12-18T22:30:41Z |  High-Performance WebSocket Server & Client With AsyncIO Supporting . |
 | [Allenxuxu/gev](https://github.com/Allenxuxu/gev) | 2k | 195 | 2026-11-19T21:31:11Z |  gev is a lightweight, fast non-blocking TCP network library based on Reactor mode. |
@@ -56,11 +56,11 @@ Libraries for making HTTP requests.
 | [akrennmair/gopcap](https://github.com/akrennmair/gopcap) | 488 | 144 | 2026-12-11T15:36:45Z |  Go wrapper for libpcap. |
 | [masterzen/winrm](https://github.com/masterzen/winrm) | 484 | 147 | 2026-12-10T08:55:29Z |  Go WinRM client to remotely execute commands on Windows machines. |
 | [fclairamb/ftpserverlib](https://github.com/fclairamb/ftpserverlib) | 481 | 112 | 2026-12-13T11:27:30Z |  Fully featured FTP server library. |
-| [Noooste/azuretls-client](https://github.com/Noooste/azuretls-client) | 474 | 65 | 2026-12-18T13:53:54Z |  An easy-to-use HTTP client 100% in Go to spoof TLS/JA3 and HTTP2 fingerprint. |
+| [Noooste/azuretls-client](https://github.com/Noooste/azuretls-client) | 474 | 64 | 2026-12-18T13:53:54Z |  An easy-to-use HTTP client 100% in Go to spoof TLS/JA3 and HTTP2 fingerprint. |
 | [hashicorp/go-cleanhttp](https://github.com/hashicorp/go-cleanhttp) | 449 | 42 | 2026-12-16T14:28:50Z |  Get easily stdlib HTTP client, which does not share any state with other clients. |
 | [mdlayher/arp](https://github.com/mdlayher/arp) | 393 | 75 | 2026-12-16T04:20:21Z |  Package arp implements the ARP protocol, as described in RFC 826. |
 | [mosajjal/dnsmonster](https://github.com/mosajjal/dnsmonster) | 365 | 58 | 2026-12-08T06:33:22Z |  Passive DNS Capture/Monitoring Framework. |
-| [NodePassProject/nodepass](https://github.com/NodePassProject/nodepass) | 304 | 46 | 2026-12-19T22:19:29Z |  A secure, efficient TCP/UDP tunneling solution that delivers fast, reliable access across network restrictions using pre-established TCP/QUIC/WebSocket or HTTP/2 connections. |
+| [NodePassProject/nodepass](https://github.com/NodePassProject/nodepass) | 303 | 45 | 2026-12-20T18:08:38Z |  A secure, efficient TCP/UDP tunneling solution that delivers fast, reliable access across network restrictions using pre-established TCP/QUIC/WebSocket or HTTP/2 connections. |
 | [monaco-io/request](https://github.com/monaco-io/request) | 294 | 29 | 2026-12-09T01:55:52Z |  HTTP client for golang. If you have experience about axios or requests, you will love it. No 3rd dependency. |
 | [mdlayher/ethernet](https://github.com/mdlayher/ethernet) | 290 | 42 | 2026-12-16T04:20:24Z |  Package ethernet implements marshaling and unmarshalling of IEEE 802.3 Ethernet II frames and IEEE 802.1Q VLAN tags. |
 | [bhope/hedge](https://github.com/bhope/hedge) | 289 | 11 | 2026-12-06T20:20:33Z |  Adaptive hedged requests for Go. Cuts p99 latency with zero configuration, based on Google's "The Tail at Scale" paper. |
@@ -73,7 +73,7 @@ Libraries for making HTTP requests.
 | [lim-yoona/tcpack](https://github.com/lim-yoona/tcpack) | 164 | 1 | 2026-06-11T11:52:08Z |  tcpack is an application protocol based on TCP to Pack and Unpack bytes stream in go program. |
 | [xfxdev/xtcp](https://github.com/xfxdev/xtcp) | 159 | 31 | 2026-12-04T08:15:46Z |  TCP Server Framework with simultaneous full duplex communication, graceful shutdown, and custom protocol. |
 | [zubairhamed/canopus](https://github.com/zubairhamed/canopus) | 156 | 39 | 2026-03-19T10:00:02Z |  CoAP Client/Server implementation (RFC 7252). |
-| [c-robinson/iplib](https://github.com/c-robinson/iplib) | 153 | 26 | 2026-11-14T13:53:53Z |  Library for working with IP addresses (net.IP, net.IPNet), inspired by python [ipaddress](https://docs.python.org/3/library/ipaddress.html) and ruby [ipaddr](https://ruby-doc.org/stdlib-2.5.1/libdoc/ipaddr/rdoc/IPAddr.html) |
+| [c-robinson/iplib](https://github.com/c-robinson/iplib) | 154 | 26 | 2026-12-20T03:25:47Z |  Library for working with IP addresses (net.IP, net.IPNet), inspired by python [ipaddress](https://docs.python.org/3/library/ipaddress.html) and ruby [ipaddr](https://ruby-doc.org/stdlib-2.5.1/libdoc/ipaddr/rdoc/IPAddr.html) |
 | [eduardonunesp/sslb](https://github.com/eduardonunesp/sslb) | 152 | 26 | 2026-06-25T04:33:13Z |  It's a Super Simples Load Balancer, just a little project to achieve some kind of performance. |
 | [opus-domini/fast-shot](https://github.com/opus-domini/fast-shot) | 128 | 11 | 2026-12-04T09:33:42Z |  Hit your API targets with rapid-fire precision using Go's fastest and simple HTTP Client. |
 | [jimlambrt/gldap](https://github.com/jimlambrt/gldap) | 122 | 7 | 2026-07-22T12:22:18Z |  gldap provides an ldap server implementation and you provide handlers for its ldap operations. |
@@ -91,7 +91,7 @@ Libraries for making HTTP requests.
 | [ybbus/httpretry](https://github.com/ybbus/httpretry) | 56 | 7 | 2026-07-10T21:50:01Z |  Enriches the default go HTTP client with retry functionality. |
 | [ian-kent/linkio](https://github.com/ian-kent/linkio) | 53 | 8 | 2026-05-10T17:46:08Z |  Network link speed simulation for Reader/Writer interfaces. |
 | [ddo/rq](https://github.com/ddo/rq) | 52 | 5 | 2026-03-28T04:47:01Z |  A nicer interface for golang stdlib HTTP client. |
-| [OpenPrinting/goipp](https://github.com/OpenPrinting/goipp) | 46 | 16 | 2026-12-19T01:25:58Z |  Pure Go implementation of the Internet Printing Protocol (IPP, RFC 8010). |
+| [OpenPrinting/goipp](https://github.com/OpenPrinting/goipp) | 46 | 17 | 2026-12-19T01:25:58Z |  Pure Go implementation of the Internet Printing Protocol (IPP, RFC 8010). |
 | [rezmoss/axios4go](https://github.com/rezmoss/axios4go) | 39 | 9 | 2026-11-27T11:50:07Z |  A Go HTTP client library inspired by Axios, providing a simple and intuitive API for making HTTP requests. |
 | [wzshiming/httpproxy](https://github.com/wzshiming/httpproxy) | 33 | 8 | 2026-11-26T00:41:30Z |  HTTP proxy handler and dialer. |
 | [yermakovsa/failnext](https://github.com/yermakovsa/failnext) | 32 | 4 | 2026-12-18T13:23:20Z |  HTTP transport for client-side failover across priority-ordered endpoints. |
@@ -131,31 +131,31 @@ Libraries for making HTTP requests.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [pions/webrtc](https://github.com/pions/webrtc) | 17k | 2k | 2026-12-20T01:52:00Z |  A pure Go implementation of the WebRTC API. |
-| [valyala/fasthttp](https://github.com/valyala/fasthttp) | 24k | 2k | 2026-12-19T14:54:23Z |  Package fasthttp is a fast HTTP implementation for Go, up to 10 times faster than net/http. |
-| [lucas-clemente/quic-go](https://github.com/lucas-clemente/quic-go) | 12k | 2k | 2026-12-19T21:59:55Z |  An implementation of the QUIC protocol in pure Go. |
-| [cloudflare/cloudflared](https://github.com/cloudflare/cloudflared) | 17k | 2k | 2026-12-19T23:51:38Z |  Cloudflare Tunnel client (formerly Argo Tunnel). |
+| [pions/webrtc](https://github.com/pions/webrtc) | 17k | 2k | 2026-12-20T18:42:11Z |  A pure Go implementation of the WebRTC API. |
+| [valyala/fasthttp](https://github.com/valyala/fasthttp) | 24k | 2k | 2026-12-20T17:21:36Z |  Package fasthttp is a fast HTTP implementation for Go, up to 10 times faster than net/http. |
+| [lucas-clemente/quic-go](https://github.com/lucas-clemente/quic-go) | 12k | 2k | 2026-12-20T16:11:15Z |  An implementation of the QUIC protocol in pure Go. |
+| [cloudflare/cloudflared](https://github.com/cloudflare/cloudflared) | 17k | 2k | 2026-12-21T02:49:16Z |  Cloudflare Tunnel client (formerly Argo Tunnel). |
 | [miekg/dns](https://github.com/miekg/dns) | 9k | 1k | 2026-12-19T05:16:37Z |  Go library for working with DNS. |
 | [elazarl/goproxy](https://github.com/elazarl/goproxy) | 7k | 1k | 2026-12-19T05:41:46Z |  A library to create a customized HTTP/HTTPS proxy server using Go. |
 | [google/gopacket](https://github.com/google/gopacket) | 7k | 1k | 2026-12-18T16:56:52Z |  Go library for packet processing with libpcap bindings. |
-| [panjf2000/gnet](https://github.com/panjf2000/gnet) | 11k | 1k | 2026-12-20T02:02:30Z |  `gnet` is a high-performance, lightweight, non-blocking, event-driven networking framework written in pure Go. |
-| [osrg/gobgp](https://github.com/osrg/gobgp) | 4k | 863 | 2026-12-19T00:29:46Z |  BGP implemented in the Go Programming Language. |
-| [go-resty/resty](https://github.com/go-resty/resty) | 12k | 850 | 2026-12-19T22:10:18Z |  Simple HTTP and REST client for Go inspired by Ruby rest-client. |
-| [xtaci/kcp-go](https://github.com/xtaci/kcp-go) | 5k | 815 | 2026-12-19T11:02:03Z |  KCP - Fast and Reliable ARQ Protocol. |
-| [xjasonlyu/tun2socks](https://github.com/xjasonlyu/tun2socks) | 6k | 653 | 2026-12-19T18:18:54Z |  A pure go implementation of tun2socks powered by [gVisor](https://gvisor.dev/) TCP/IP stack. |
-| [gliderlabs/ssh](https://github.com/gliderlabs/ssh) | 4k | 517 | 2026-12-18T15:51:05Z |  Higher-level API for building SSH servers (wraps crypto/ssh). |
-| [cloudwego/netpoll](https://github.com/cloudwego/netpoll) | 5k | 502 | 2026-12-20T02:02:38Z |  A high-performance non-blocking I/O networking framework, which focused on RPC scenarios, developed by ByteDance. |
-| [imroc/req](https://github.com/imroc/req) | 5k | 424 | 2026-12-19T11:16:57Z |  Simple Go HTTP client with Black Magic (Less code and More efficiency). |
+| [panjf2000/gnet](https://github.com/panjf2000/gnet) | 11k | 1k | 2026-12-20T16:10:59Z |  `gnet` is a high-performance, lightweight, non-blocking, event-driven networking framework written in pure Go. |
+| [osrg/gobgp](https://github.com/osrg/gobgp) | 4k | 864 | 2026-12-20T03:11:19Z |  BGP implemented in the Go Programming Language. |
+| [go-resty/resty](https://github.com/go-resty/resty) | 12k | 850 | 2026-12-20T10:39:04Z |  Simple HTTP and REST client for Go inspired by Ruby rest-client. |
+| [xtaci/kcp-go](https://github.com/xtaci/kcp-go) | 5k | 815 | 2026-12-20T15:58:29Z |  KCP - Fast and Reliable ARQ Protocol. |
+| [xjasonlyu/tun2socks](https://github.com/xjasonlyu/tun2socks) | 6k | 654 | 2026-12-20T08:36:18Z |  A pure go implementation of tun2socks powered by [gVisor](https://gvisor.dev/) TCP/IP stack. |
+| [gliderlabs/ssh](https://github.com/gliderlabs/ssh) | 4k | 517 | 2026-12-20T03:12:56Z |  Higher-level API for building SSH servers (wraps crypto/ssh). |
+| [cloudwego/netpoll](https://github.com/cloudwego/netpoll) | 5k | 502 | 2026-12-20T16:33:14Z |  A high-performance non-blocking I/O networking framework, which focused on RPC scenarios, developed by ByteDance. |
+| [imroc/req](https://github.com/imroc/req) | 5k | 424 | 2026-12-20T16:30:44Z |  Simple Go HTTP client with Black Magic (Less code and More efficiency). |
 | [pkg/sftp](https://github.com/pkg/sftp) | 2k | 417 | 2026-12-19T02:30:01Z |  Package sftp implements the SSH File Transfer Protocol as described in <https://filezilla-project.org/specs/draft-ietf-secsh-filexfer-02.txt>. |
 | [jlaffaye/ftp](https://github.com/jlaffaye/ftp) | 1k | 390 | 2026-12-18T22:28:19Z |  Package ftp implements a FTP client as described in [RFC 959](https://tools.ietf.org/html/rfc959). |
-| [bogdanfinn/tls-client](https://github.com/bogdanfinn/tls-client) | 2k | 324 | 2026-12-18T14:08:43Z |  net/http.Client like HTTP Client with options to select specific client TLS Fingerprints to use for requests. |
+| [bogdanfinn/tls-client](https://github.com/bogdanfinn/tls-client) | 2k | 324 | 2026-12-20T13:28:33Z |  net/http.Client like HTTP Client with options to select specific client TLS Fingerprints to use for requests. |
 | [songgao/water](https://github.com/songgao/water) | 2k | 324 | 2026-12-17T02:40:19Z |  Simple TUN/TAP library. |
 | [hashicorp/go-retryablehttp](https://github.com/hashicorp/go-retryablehttp) | 2k | 313 | 2026-12-13T12:40:48Z |  Retryable HTTP client in Go. |
 | [fortio/fortio](https://github.com/fortio/fortio) | 4k | 289 | 2026-12-17T13:08:42Z |  Load testing library and command line tool, advanced echo server and web UI. Allows to specify a set query-per-second load and record latency histograms and other useful stats and graph them. Tcp, Http, gRPC. |
 | [hashicorp/go-getter](https://github.com/hashicorp/go-getter) | 2k | 282 | 2026-12-18T22:31:21Z |  Go library for downloading files or directories from various sources using a URL. |
 | [hashicorp/mdns](https://github.com/hashicorp/mdns) | 1k | 227 | 2026-12-15T13:34:43Z |  Simple mDNS (Multicast DNS) client/server library in Golang. |
 | [DrmagicE/gmqtt](https://github.com/DrmagicE/gmqtt) | 1k | 216 | 2026-12-19T03:33:14Z |  Gmqtt is a flexible, high-performance MQTT broker library that fully implements the MQTT protocol V3.1.1. |
-| [gojektech/heimdall](https://github.com/gojektech/heimdall) | 3k | 209 | 2026-12-14T12:07:25Z |  An enhanced http client with retry and hystrix capabilities. |
+| [gojektech/heimdall](https://github.com/gojektech/heimdall) | 3k | 209 | 2026-12-20T06:52:25Z |  An enhanced http client with retry and hystrix capabilities. |
 | [Allenxuxu/gev](https://github.com/Allenxuxu/gev) | 2k | 195 | 2026-11-19T21:31:11Z |  gev is a lightweight, fast non-blocking TCP network library based on Reactor mode. |
 | [lesismal/nbio](https://github.com/lesismal/nbio) | 3k | 185 | 2026-12-18T22:29:10Z |  Pure Go 1000k+ connections solution, support tls/http1.x/websocket and basically compatible with net/http, with high-performance and low memory cost, non-blocking, event-driven, easy-to-use. |
 | [intel-go/nff-go](https://github.com/intel-go/nff-go) | 1k | 159 | 2026-12-11T15:26:59Z |  Framework for rapid development of performant network functions for cloud and bare-metal (former YANFF). |
@@ -168,7 +168,7 @@ Libraries for making HTTP requests.
 | [google/gnxi](https://github.com/google/gnxi) | 288 | 132 | 2026-11-19T07:45:07Z |  A collection of tools for Network Management that use the gNMI and gNOI protocols. |
 | [ccding/go-stun](https://github.com/ccding/go-stun) | 721 | 127 | 2026-12-02T10:58:39Z |  Go implementation of the STUN client (RFC 3489 and RFC 5389). |
 | [lxzan/gws](https://github.com/lxzan/gws) | 2k | 124 | 2026-12-18T22:30:41Z |  High-Performance WebSocket Server & Client With AsyncIO Supporting . |
-| [gchaincl/httplab](https://github.com/gchaincl/httplab) | 4k | 122 | 2026-12-16T23:26:23Z |  HTTPLabs let you inspect HTTP requests and forge responses. |
+| [gchaincl/httplab](https://github.com/gchaincl/httplab) | 4k | 122 | 2026-12-20T10:16:40Z |  HTTPLabs let you inspect HTTP requests and forge responses. |
 | [dghubble/sling](https://github.com/dghubble/sling) | 2k | 121 | 2026-12-19T06:43:12Z |  Sling is a Go HTTP client library for creating and sending API requests. |
 | [fclairamb/ftpserverlib](https://github.com/fclairamb/ftpserverlib) | 481 | 112 | 2026-12-13T11:27:30Z |  Fully featured FTP server library. |
 | [yl2chen/cidranger](https://github.com/yl2chen/cidranger) | 968 | 108 | 2026-12-01T11:39:54Z |  Fast IP to CIDR lookup for Go. |
@@ -180,13 +180,13 @@ Libraries for making HTTP requests.
 | [mdlayher/arp](https://github.com/mdlayher/arp) | 393 | 75 | 2026-12-16T04:20:21Z |  Package arp implements the ARP protocol, as described in RFC 826. |
 | [sethgrid/pester](https://github.com/sethgrid/pester) | 652 | 68 | 2026-12-11T07:50:46Z |  Go HTTP client calls with retries, backoff, and concurrency. |
 | [carlmjohnson/requests](https://github.com/carlmjohnson/requests) | 2k | 65 | 2026-12-18T22:33:37Z |  HTTP requests for Gophers. Uses context.Context and doesn't hide the underlying net/http.Client, making it compatible with standard Go APIs. Also includes testing tools. |
-| [Noooste/azuretls-client](https://github.com/Noooste/azuretls-client) | 474 | 65 | 2026-12-18T13:53:54Z |  An easy-to-use HTTP client 100% in Go to spoof TLS/JA3 and HTTP2 fingerprint. |
+| [Noooste/azuretls-client](https://github.com/Noooste/azuretls-client) | 474 | 64 | 2026-12-18T13:53:54Z |  An easy-to-use HTTP client 100% in Go to spoof TLS/JA3 and HTTP2 fingerprint. |
 | [h2non/gentleman](https://github.com/h2non/gentleman) | 1k | 60 | 2026-12-14T03:13:37Z |  Full-featured plugin-driven HTTP client library. |
 | [schollz/peerdiscovery](https://github.com/schollz/peerdiscovery) | 680 | 58 | 2026-12-16T11:14:16Z |  Pure Go library for cross-platform local peer discovery using UDP multicast. |
 | [mosajjal/dnsmonster](https://github.com/mosajjal/dnsmonster) | 365 | 58 | 2026-12-08T06:33:22Z |  Passive DNS Capture/Monitoring Framework. |
 | [go-rtc/stun](https://github.com/go-rtc/stun) | 489 | 53 | 2026-11-19T19:58:20Z |  Go implementation of RFC 5389 STUN protocol. |
-| [NodePassProject/nodepass](https://github.com/NodePassProject/nodepass) | 304 | 46 | 2026-12-19T22:19:29Z |  A secure, efficient TCP/UDP tunneling solution that delivers fast, reliable access across network restrictions using pre-established TCP/QUIC/WebSocket or HTTP/2 connections. |
 | [jeroenrinzema/psql-wire](https://github.com/jeroenrinzema/psql-wire) | 243 | 46 | 2026-12-12T19:13:58Z |  PostgreSQL server wire protocol. Build your own server and start serving connections.. |
+| [NodePassProject/nodepass](https://github.com/NodePassProject/nodepass) | 303 | 45 | 2026-12-20T18:08:38Z |  A secure, efficient TCP/UDP tunneling solution that delivers fast, reliable access across network restrictions using pre-established TCP/QUIC/WebSocket or HTTP/2 connections. |
 | [hashicorp/go-cleanhttp](https://github.com/hashicorp/go-cleanhttp) | 449 | 42 | 2026-12-16T14:28:50Z |  Get easily stdlib HTTP client, which does not share any state with other clients. |
 | [mdlayher/ethernet](https://github.com/mdlayher/ethernet) | 290 | 42 | 2026-12-16T04:20:24Z |  Package ethernet implements marshaling and unmarshalling of IEEE 802.3 Ethernet II frames and IEEE 802.1Q VLAN tags. |
 | [zubairhamed/canopus](https://github.com/zubairhamed/canopus) | 156 | 39 | 2026-03-19T10:00:02Z |  CoAP Client/Server implementation (RFC 7252). |
@@ -196,11 +196,11 @@ Libraries for making HTTP requests.
 | [xfxdev/xtcp](https://github.com/xfxdev/xtcp) | 159 | 31 | 2026-12-04T08:15:46Z |  TCP Server Framework with simultaneous full duplex communication, graceful shutdown, and custom protocol. |
 | [udhos/jazigo](https://github.com/udhos/jazigo) | 230 | 30 | 2026-06-25T12:59:26Z |  Jazigo is a tool written in Go for retrieving configuration for multiple network devices. |
 | [monaco-io/request](https://github.com/monaco-io/request) | 294 | 29 | 2026-12-09T01:55:52Z |  HTTP client for golang. If you have experience about axios or requests, you will love it. No 3rd dependency. |
-| [c-robinson/iplib](https://github.com/c-robinson/iplib) | 153 | 26 | 2026-11-14T13:53:53Z |  Library for working with IP addresses (net.IP, net.IPNet), inspired by python [ipaddress](https://docs.python.org/3/library/ipaddress.html) and ruby [ipaddr](https://ruby-doc.org/stdlib-2.5.1/libdoc/ipaddr/rdoc/IPAddr.html) |
+| [c-robinson/iplib](https://github.com/c-robinson/iplib) | 154 | 26 | 2026-12-20T03:25:47Z |  Library for working with IP addresses (net.IP, net.IPNet), inspired by python [ipaddress](https://docs.python.org/3/library/ipaddress.html) and ruby [ipaddr](https://ruby-doc.org/stdlib-2.5.1/libdoc/ipaddr/rdoc/IPAddr.html) |
 | [eduardonunesp/sslb](https://github.com/eduardonunesp/sslb) | 152 | 26 | 2026-06-25T04:33:13Z |  It's a Super Simples Load Balancer, just a little project to achieve some kind of performance. |
 | [bozd4g/go-http-client](https://github.com/bozd4g/go-http-client) | 85 | 17 | 2026-11-07T13:38:22Z |  Make http calls simply and easily. |
+| [OpenPrinting/goipp](https://github.com/OpenPrinting/goipp) | 46 | 17 | 2026-12-19T01:25:58Z |  Pure Go implementation of the Internet Printing Protocol (IPP, RFC 8010). |
 | [gaissmai/bart](https://github.com/gaissmai/bart) | 182 | 17 | 2026-12-16T02:23:36Z |  Package bart provides a Balanced-Routing-Table (BART) for very fast IP to CIDR lookups and more. |
-| [OpenPrinting/goipp](https://github.com/OpenPrinting/goipp) | 46 | 16 | 2026-12-19T01:25:58Z |  Pure Go implementation of the Internet Printing Protocol (IPP, RFC 8010). |
 | [mdlayher/dhcp6](https://github.com/mdlayher/dhcp6) | 80 | 15 | 2026-04-26T06:23:31Z |  Package dhcp6 implements a DHCPv6 server, as described in RFC 3315. |
 | [aybabtme/portproxy](https://github.com/aybabtme/portproxy) | 58 | 14 | 2025-03-08T17:00:57Z |  Simple TCP proxy which adds CORS support to API's which don't support it. |
 | [bhope/hedge](https://github.com/bhope/hedge) | 289 | 11 | 2026-12-06T20:20:33Z |  Adaptive hedged requests for Go. Cuts p99 latency with zero configuration, based on Google's "The Tail at Scale" paper. |
@@ -256,25 +256,30 @@ Libraries for making HTTP requests.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [cloudwego/netpoll](https://github.com/cloudwego/netpoll) | 5k | 502 | 2026-12-20T02:02:38Z |  A high-performance non-blocking I/O networking framework, which focused on RPC scenarios, developed by ByteDance. |
-| [panjf2000/gnet](https://github.com/panjf2000/gnet) | 11k | 1k | 2026-12-20T02:02:30Z |  `gnet` is a high-performance, lightweight, non-blocking, event-driven networking framework written in pure Go. |
-| [pions/webrtc](https://github.com/pions/webrtc) | 17k | 2k | 2026-12-20T01:52:00Z |  A pure Go implementation of the WebRTC API. |
-| [cloudflare/cloudflared](https://github.com/cloudflare/cloudflared) | 17k | 2k | 2026-12-19T23:51:38Z |  Cloudflare Tunnel client (formerly Argo Tunnel). |
-| [NodePassProject/nodepass](https://github.com/NodePassProject/nodepass) | 304 | 46 | 2026-12-19T22:19:29Z |  A secure, efficient TCP/UDP tunneling solution that delivers fast, reliable access across network restrictions using pre-established TCP/QUIC/WebSocket or HTTP/2 connections. |
-| [go-resty/resty](https://github.com/go-resty/resty) | 12k | 850 | 2026-12-19T22:10:18Z |  Simple HTTP and REST client for Go inspired by Ruby rest-client. |
-| [lucas-clemente/quic-go](https://github.com/lucas-clemente/quic-go) | 12k | 2k | 2026-12-19T21:59:55Z |  An implementation of the QUIC protocol in pure Go. |
-| [xjasonlyu/tun2socks](https://github.com/xjasonlyu/tun2socks) | 6k | 653 | 2026-12-19T18:18:54Z |  A pure go implementation of tun2socks powered by [gVisor](https://gvisor.dev/) TCP/IP stack. |
-| [valyala/fasthttp](https://github.com/valyala/fasthttp) | 24k | 2k | 2026-12-19T14:54:23Z |  Package fasthttp is a fast HTTP implementation for Go, up to 10 times faster than net/http. |
+| [cloudflare/cloudflared](https://github.com/cloudflare/cloudflared) | 17k | 2k | 2026-12-21T02:49:16Z |  Cloudflare Tunnel client (formerly Argo Tunnel). |
+| [pions/webrtc](https://github.com/pions/webrtc) | 17k | 2k | 2026-12-20T18:42:11Z |  A pure Go implementation of the WebRTC API. |
+| [NodePassProject/nodepass](https://github.com/NodePassProject/nodepass) | 303 | 45 | 2026-12-20T18:08:38Z |  A secure, efficient TCP/UDP tunneling solution that delivers fast, reliable access across network restrictions using pre-established TCP/QUIC/WebSocket or HTTP/2 connections. |
+| [valyala/fasthttp](https://github.com/valyala/fasthttp) | 24k | 2k | 2026-12-20T17:21:36Z |  Package fasthttp is a fast HTTP implementation for Go, up to 10 times faster than net/http. |
+| [cloudwego/netpoll](https://github.com/cloudwego/netpoll) | 5k | 502 | 2026-12-20T16:33:14Z |  A high-performance non-blocking I/O networking framework, which focused on RPC scenarios, developed by ByteDance. |
+| [imroc/req](https://github.com/imroc/req) | 5k | 424 | 2026-12-20T16:30:44Z |  Simple Go HTTP client with Black Magic (Less code and More efficiency). |
+| [lucas-clemente/quic-go](https://github.com/lucas-clemente/quic-go) | 12k | 2k | 2026-12-20T16:11:15Z |  An implementation of the QUIC protocol in pure Go. |
+| [panjf2000/gnet](https://github.com/panjf2000/gnet) | 11k | 1k | 2026-12-20T16:10:59Z |  `gnet` is a high-performance, lightweight, non-blocking, event-driven networking framework written in pure Go. |
+| [xtaci/kcp-go](https://github.com/xtaci/kcp-go) | 5k | 815 | 2026-12-20T15:58:29Z |  KCP - Fast and Reliable ARQ Protocol. |
+| [bogdanfinn/tls-client](https://github.com/bogdanfinn/tls-client) | 2k | 324 | 2026-12-20T13:28:33Z |  net/http.Client like HTTP Client with options to select specific client TLS Fingerprints to use for requests. |
+| [go-resty/resty](https://github.com/go-resty/resty) | 12k | 850 | 2026-12-20T10:39:04Z |  Simple HTTP and REST client for Go inspired by Ruby rest-client. |
+| [gchaincl/httplab](https://github.com/gchaincl/httplab) | 4k | 122 | 2026-12-20T10:16:40Z |  HTTPLabs let you inspect HTTP requests and forge responses. |
+| [xjasonlyu/tun2socks](https://github.com/xjasonlyu/tun2socks) | 6k | 654 | 2026-12-20T08:36:18Z |  A pure go implementation of tun2socks powered by [gVisor](https://gvisor.dev/) TCP/IP stack. |
+| [gojektech/heimdall](https://github.com/gojektech/heimdall) | 3k | 209 | 2026-12-20T06:52:25Z |  An enhanced http client with retry and hystrix capabilities. |
+| [c-robinson/iplib](https://github.com/c-robinson/iplib) | 154 | 26 | 2026-12-20T03:25:47Z |  Library for working with IP addresses (net.IP, net.IPNet), inspired by python [ipaddress](https://docs.python.org/3/library/ipaddress.html) and ruby [ipaddr](https://ruby-doc.org/stdlib-2.5.1/libdoc/ipaddr/rdoc/IPAddr.html) |
+| [gliderlabs/ssh](https://github.com/gliderlabs/ssh) | 4k | 517 | 2026-12-20T03:12:56Z |  Higher-level API for building SSH servers (wraps crypto/ssh). |
+| [osrg/gobgp](https://github.com/osrg/gobgp) | 4k | 864 | 2026-12-20T03:11:19Z |  BGP implemented in the Go Programming Language. |
 | [cavaliercoder/grab](https://github.com/cavaliercoder/grab) | 1k | 148 | 2026-12-19T13:12:05Z |  Go package for managing file downloads. |
-| [imroc/req](https://github.com/imroc/req) | 5k | 424 | 2026-12-19T11:16:57Z |  Simple Go HTTP client with Black Magic (Less code and More efficiency). |
-| [xtaci/kcp-go](https://github.com/xtaci/kcp-go) | 5k | 815 | 2026-12-19T11:02:03Z |  KCP - Fast and Reliable ARQ Protocol. |
 | [dghubble/sling](https://github.com/dghubble/sling) | 2k | 121 | 2026-12-19T06:43:12Z |  Sling is a Go HTTP client library for creating and sending API requests. |
 | [elazarl/goproxy](https://github.com/elazarl/goproxy) | 7k | 1k | 2026-12-19T05:41:46Z |  A library to create a customized HTTP/HTTPS proxy server using Go. |
 | [miekg/dns](https://github.com/miekg/dns) | 9k | 1k | 2026-12-19T05:16:37Z |  Go library for working with DNS. |
 | [DrmagicE/gmqtt](https://github.com/DrmagicE/gmqtt) | 1k | 216 | 2026-12-19T03:33:14Z |  Gmqtt is a flexible, high-performance MQTT broker library that fully implements the MQTT protocol V3.1.1. |
 | [pkg/sftp](https://github.com/pkg/sftp) | 2k | 417 | 2026-12-19T02:30:01Z |  Package sftp implements the SSH File Transfer Protocol as described in <https://filezilla-project.org/specs/draft-ietf-secsh-filexfer-02.txt>. |
-| [OpenPrinting/goipp](https://github.com/OpenPrinting/goipp) | 46 | 16 | 2026-12-19T01:25:58Z |  Pure Go implementation of the Internet Printing Protocol (IPP, RFC 8010). |
-| [osrg/gobgp](https://github.com/osrg/gobgp) | 4k | 863 | 2026-12-19T00:29:46Z |  BGP implemented in the Go Programming Language. |
+| [OpenPrinting/goipp](https://github.com/OpenPrinting/goipp) | 46 | 17 | 2026-12-19T01:25:58Z |  Pure Go implementation of the Internet Printing Protocol (IPP, RFC 8010). |
 | [xuemian168/domain-scanner](https://github.com/xuemian168/domain-scanner) | 627 | 88 | 2026-12-18T23:33:14Z |  Bulk domain availability checker that queries registries over RDAP, with DNS and WHOIS fallbacks, from the command line or a local web UI. |
 | [yahoo/vssh](https://github.com/yahoo/vssh) | 986 | 88 | 2026-12-18T22:37:01Z |  Go library for building network and server automation over SSH protocol. |
 | [carlmjohnson/requests](https://github.com/carlmjohnson/requests) | 2k | 65 | 2026-12-18T22:33:37Z |  HTTP requests for Gophers. Uses context.Context and doesn't hide the underlying net/http.Client, making it compatible with standard Go APIs. Also includes testing tools. |
@@ -283,14 +288,11 @@ Libraries for making HTTP requests.
 | [lesismal/nbio](https://github.com/lesismal/nbio) | 3k | 185 | 2026-12-18T22:29:10Z |  Pure Go 1000k+ connections solution, support tls/http1.x/websocket and basically compatible with net/http, with high-performance and low memory cost, non-blocking, event-driven, easy-to-use. |
 | [jlaffaye/ftp](https://github.com/jlaffaye/ftp) | 1k | 390 | 2026-12-18T22:28:19Z |  Package ftp implements a FTP client as described in [RFC 959](https://tools.ietf.org/html/rfc959). |
 | [google/gopacket](https://github.com/google/gopacket) | 7k | 1k | 2026-12-18T16:56:52Z |  Go library for packet processing with libpcap bindings. |
-| [gliderlabs/ssh](https://github.com/gliderlabs/ssh) | 4k | 517 | 2026-12-18T15:51:05Z |  Higher-level API for building SSH servers (wraps crypto/ssh). |
-| [bogdanfinn/tls-client](https://github.com/bogdanfinn/tls-client) | 2k | 324 | 2026-12-18T14:08:43Z |  net/http.Client like HTTP Client with options to select specific client TLS Fingerprints to use for requests. |
-| [Noooste/azuretls-client](https://github.com/Noooste/azuretls-client) | 474 | 65 | 2026-12-18T13:53:54Z |  An easy-to-use HTTP client 100% in Go to spoof TLS/JA3 and HTTP2 fingerprint. |
+| [Noooste/azuretls-client](https://github.com/Noooste/azuretls-client) | 474 | 64 | 2026-12-18T13:53:54Z |  An easy-to-use HTTP client 100% in Go to spoof TLS/JA3 and HTTP2 fingerprint. |
 | [yermakovsa/failnext](https://github.com/yermakovsa/failnext) | 32 | 4 | 2026-12-18T13:23:20Z |  HTTP transport for client-side failover across priority-ordered endpoints. |
 | [fortio/fortio](https://github.com/fortio/fortio) | 4k | 289 | 2026-12-17T13:08:42Z |  Load testing library and command line tool, advanced echo server and web UI. Allows to specify a set query-per-second load and record latency histograms and other useful stats and graph them. Tcp, Http, gRPC. |
 | [Cepat-Kilat-Teknologi/go-routeros](https://github.com/Cepat-Kilat-Teknologi/go-routeros) | 4 | 0 | 2026-12-17T10:09:52Z |  Client for the MikroTik RouterOS REST API and API protocol. |
 | [songgao/water](https://github.com/songgao/water) | 2k | 324 | 2026-12-17T02:40:19Z |  Simple TUN/TAP library. |
-| [gchaincl/httplab](https://github.com/gchaincl/httplab) | 4k | 122 | 2026-12-16T23:26:23Z |  HTTPLabs let you inspect HTTP requests and forge responses. |
 | [hashicorp/go-cleanhttp](https://github.com/hashicorp/go-cleanhttp) | 449 | 42 | 2026-12-16T14:28:50Z |  Get easily stdlib HTTP client, which does not share any state with other clients. |
 | [schollz/peerdiscovery](https://github.com/schollz/peerdiscovery) | 680 | 58 | 2026-12-16T11:14:16Z |  Pure Go library for cross-platform local peer discovery using UDP multicast. |
 | [null-enjoyer/maws](https://github.com/null-enjoyer/maws) | 10 | 0 | 2026-12-16T08:53:33Z |  High-performance, low-memory WebSockets in pure Go, with native epoll support, net/http integration and permessage-deflate. |
@@ -299,7 +301,6 @@ Libraries for making HTTP requests.
 | [gaissmai/bart](https://github.com/gaissmai/bart) | 182 | 17 | 2026-12-16T02:23:36Z |  Package bart provides a Balanced-Routing-Table (BART) for very fast IP to CIDR lookups and more. |
 | [semihalev/sdns](https://github.com/semihalev/sdns) | 1k | 76 | 2026-12-15T20:49:15Z |  A high-performance, recursive DNS resolver server with DNSSEC support, focused on preserving privacy. |
 | [hashicorp/mdns](https://github.com/hashicorp/mdns) | 1k | 227 | 2026-12-15T13:34:43Z |  Simple mDNS (Multicast DNS) client/server library in Golang. |
-| [gojektech/heimdall](https://github.com/gojektech/heimdall) | 3k | 209 | 2026-12-14T12:07:25Z |  An enhanced http client with retry and hystrix capabilities. |
 | [levigross/grequests](https://github.com/levigross/grequests) | 2k | 133 | 2026-12-14T12:07:20Z |  A Go "clone" of the great and famous Requests library. |
 | [h2non/gentleman](https://github.com/h2non/gentleman) | 1k | 60 | 2026-12-14T03:13:37Z |  Full-featured plugin-driven HTTP client library. |
 | [hashicorp/go-retryablehttp](https://github.com/hashicorp/go-retryablehttp) | 2k | 313 | 2026-12-13T12:40:48Z |  Retryable HTTP client in Go. |
@@ -337,7 +338,6 @@ Libraries for making HTTP requests.
 | [go-rtc/stun](https://github.com/go-rtc/stun) | 489 | 53 | 2026-11-19T19:58:20Z |  Go implementation of RFC 5389 STUN protocol. |
 | [fanux/lhttp](https://github.com/fanux/lhttp) | 687 | 135 | 2026-11-19T19:49:54Z |  Powerful websocket framework, build your IM server more easily. |
 | [google/gnxi](https://github.com/google/gnxi) | 288 | 132 | 2026-11-19T07:45:07Z |  A collection of tools for Network Management that use the gNMI and gNOI protocols. |
-| [c-robinson/iplib](https://github.com/c-robinson/iplib) | 153 | 26 | 2026-11-14T13:53:53Z |  Library for working with IP addresses (net.IP, net.IPNet), inspired by python [ipaddress](https://docs.python.org/3/library/ipaddress.html) and ruby [ipaddr](https://ruby-doc.org/stdlib-2.5.1/libdoc/ipaddr/rdoc/IPAddr.html) |
 | [psyb0t/docker-proxq](https://github.com/psyb0t/docker-proxq) | 2 | 0 | 2026-11-12T00:35:42Z |  Asynchronous reverse proxy that queues each request in Redis and returns a job ID to poll for the response, with path-prefix routing, retries, and caching. |
 | [bozd4g/go-http-client](https://github.com/bozd4g/go-http-client) | 85 | 17 | 2026-11-07T13:38:22Z |  Make http calls simply and easily. |
 | [soniah/gosnmp](https://github.com/soniah/gosnmp) | 1 | 0 | 2026-10-23T07:17:08Z |  Native Go library for performing SNMP actions. |
