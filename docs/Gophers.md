@@ -6,7 +6,7 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [MariaLetta/free-gophers-pack](https://github.com/MariaLetta/free-gophers-pack) | 4k | 224 | 2026-12-16T22:08:55Z |  Gopher graphics pack by Maria Letta with illustrations and emotional characters in vector and raster. |
+| [MariaLetta/free-gophers-pack](https://github.com/MariaLetta/free-gophers-pack) | 4k | 224 | 2026-12-21T10:47:55Z |  Gopher graphics pack by Maria Letta with illustrations and emotional characters in vector and raster. |
 | [egonelbre/gophers](https://github.com/egonelbre/gophers) | 4k | 180 | 2026-12-20T04:27:39Z |  Free gophers. |
 | [ashleymcnamara/gophers](https://github.com/ashleymcnamara/gophers) | 3k | 141 | 2026-12-20T04:30:06Z |  Gopher artworks by Ashley McNamara. |
 | [matryer/gopherize.me](https://github.com/matryer/gopherize.me) | 759 | 58 | 2026-11-19T20:18:59Z |  Gopherize yourself. |
@@ -22,7 +22,7 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [MariaLetta/free-gophers-pack](https://github.com/MariaLetta/free-gophers-pack) | 4k | 224 | 2026-12-16T22:08:55Z |  Gopher graphics pack by Maria Letta with illustrations and emotional characters in vector and raster. |
+| [MariaLetta/free-gophers-pack](https://github.com/MariaLetta/free-gophers-pack) | 4k | 224 | 2026-12-21T10:47:55Z |  Gopher graphics pack by Maria Letta with illustrations and emotional characters in vector and raster. |
 | [egonelbre/gophers](https://github.com/egonelbre/gophers) | 4k | 180 | 2026-12-20T04:27:39Z |  Free gophers. |
 | [ashleymcnamara/gophers](https://github.com/ashleymcnamara/gophers) | 3k | 141 | 2026-12-20T04:30:06Z |  Gopher artworks by Ashley McNamara. |
 | [matryer/gopherize.me](https://github.com/matryer/gopherize.me) | 759 | 58 | 2026-11-19T20:18:59Z |  Gopherize yourself. |
@@ -38,9 +38,9 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [MariaLetta/free-gophers-pack](https://github.com/MariaLetta/free-gophers-pack) | 4k | 224 | 2026-12-21T10:47:55Z |  Gopher graphics pack by Maria Letta with illustrations and emotional characters in vector and raster. |
 | [ashleymcnamara/gophers](https://github.com/ashleymcnamara/gophers) | 3k | 141 | 2026-12-20T04:30:06Z |  Gopher artworks by Ashley McNamara. |
 | [egonelbre/gophers](https://github.com/egonelbre/gophers) | 4k | 180 | 2026-12-20T04:27:39Z |  Free gophers. |
-| [MariaLetta/free-gophers-pack](https://github.com/MariaLetta/free-gophers-pack) | 4k | 224 | 2026-12-16T22:08:55Z |  Gopher graphics pack by Maria Letta with illustrations and emotional characters in vector and raster. |
 | [shalakhin/gophericons](https://github.com/shalakhin/gophericons) | 627 | 29 | 2026-12-15T19:11:34Z |  |
 | [tenntenn/gopher-stickers](https://github.com/tenntenn/gopher-stickers) | 605 | 32 | 2026-12-03T11:01:08Z |  |
 | [matryer/gopherize.me](https://github.com/matryer/gopherize.me) | 759 | 58 | 2026-11-19T20:18:59Z |  Gopherize yourself. |
