@@ -6,18 +6,18 @@ Packages for accounting and finance.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 701 | 2026-12-22T02:10:48Z |  Arbitrary-precision fixed-point decimal numbers. |
-| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 701 | 2026-12-22T02:10:48Z | and int64, including Weight and Length. |
+| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 702 | 2026-12-22T14:12:40Z |  Arbitrary-precision fixed-point decimal numbers. |
+| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 702 | 2026-12-22T14:12:40Z | and int64, including Weight and Length. |
 | [achannarasappa/ticker](https://github.com/achannarasappa/ticker) | 6k | 347 | 2026-12-21T17:34:02Z |  Terminal stock watcher and stock position tracker. |
-| [cinar/indicator](https://github.com/cinar/indicator) | 2k | 292 | 2026-12-21T23:23:30Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
-| [rhymond/go-money](https://github.com/rhymond/go-money) | 2k | 168 | 2026-12-21T20:18:57Z |  Implementation of Fowler's Money pattern. |
-| [c9s/bbgo](https://github.com/c9s/bbgo) | 2k | 391 | 2026-12-21T06:45:47Z |  A crypto trading bot framework written in Go. Including common crypto exchange API, standard indicators, back-testing and many built-in strategies. |
-| [formancehq/ledger](https://github.com/formancehq/ledger) | 2k | 242 | 2026-12-22T03:10:03Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
+| [cinar/indicator](https://github.com/cinar/indicator) | 2k | 292 | 2026-12-23T03:40:33Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
+| [rhymond/go-money](https://github.com/rhymond/go-money) | 2k | 168 | 2026-12-22T08:09:53Z |  Implementation of Fowler's Money pattern. |
+| [c9s/bbgo](https://github.com/c9s/bbgo) | 2k | 391 | 2026-12-23T03:06:16Z |  A crypto trading bot framework written in Go. Including common crypto exchange API, standard indicators, back-testing and many built-in strategies. |
+| [formancehq/ledger](https://github.com/formancehq/ledger) | 2k | 242 | 2026-12-23T00:26:52Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
 | [leekchan/accounting](https://github.com/leekchan/accounting) | 909 | 77 | 2026-12-19T14:53:45Z |  money and currency formatting for golang. |
 | [sdcoffey/techan](https://github.com/sdcoffey/techan) | 906 | 155 | 2026-12-06T03:30:32Z |  Technical analysis library with advanced market analysis and trading strategies. |
 | [bojanz/currency](https://github.com/bojanz/currency) | 644 | 61 | 2026-12-07T22:22:06Z |  Handles currency amounts, provides currency information and formatting. |
-| [moov-io/ach](https://github.com/moov-io/ach) | 577 | 232 | 2026-12-18T22:10:13Z |  A reader, writer, and validator for Automated Clearing House (ACH) files. |
-| [i25959341/orderbook](https://github.com/i25959341/orderbook) | 556 | 166 | 2026-12-15T13:34:21Z |  Matching Engine for Limit Order Book in Golang. |
+| [moov-io/ach](https://github.com/moov-io/ach) | 578 | 233 | 2026-12-22T23:07:07Z |  A reader, writer, and validator for Automated Clearing House (ACH) files. |
+| [i25959341/orderbook](https://github.com/i25959341/orderbook) | 555 | 166 | 2026-12-23T03:05:51Z |  Matching Engine for Limit Order Book in Golang. |
 | [invopop/gobl](https://github.com/invopop/gobl) | 325 | 95 | 2026-12-18T14:58:02Z |  Invoice and billing document framework. JSON Schema based. Automates tax calculations and validation, with tooling to convert into global formats. |
 | [govalues/decimal](https://github.com/govalues/decimal) | 251 | 26 | 2026-10-19T18:44:57Z |  Immutable decimal numbers with panic-free arithmetic. |
 | [quagmt/udecimal](https://github.com/quagmt/udecimal) | 204 | 21 | 2026-12-20T11:43:31Z |  High performance, high precision, zero allocation fixed-point decimal library for financial applications. |
@@ -35,7 +35,7 @@ Packages for accounting and finance.
 | [tigusigalpa/okx-go](https://github.com/tigusigalpa/okx-go) | 36 | 5 | 2026-11-30T08:43:27Z |  Go client for OKX v5 API with 335 REST endpoints, 53 WebSocket channels, generics support and auto-reconnect. |
 | [nikolaydubina/fpdecimal](https://github.com/nikolaydubina/fpdecimal) | 34 | 2 | 2026-11-03T10:57:31Z |  Fast and precise serialization and arithmetic for small fixed-point decimals |
 | [pieterclaerhout/go-finance](https://github.com/pieterclaerhout/go-finance) | 32 | 6 | 2026-08-24T07:08:35Z |  Module to fetch exchange rates, check VAT numbers via VIES and check IBAN bank account numbers. |
-| [intrepidkarthi/orderbook](https://github.com/intrepidkarthi/orderbook) | 32 | 11 | 2026-12-19T14:37:20Z |  Embeddable limit order book and matching engine with integer-exact pricing, a single-writer core, and write-ahead-log crash recovery. |
+| [intrepidkarthi/orderbook](https://github.com/intrepidkarthi/orderbook) | 32 | 11 | 2026-12-22T07:06:27Z |  Embeddable limit order book and matching engine with integer-exact pricing, a single-writer core, and write-ahead-log crash recovery. |
 | [tigusigalpa/telegram-wallet-go](https://github.com/tigusigalpa/telegram-wallet-go) | 26 | 0 | 2026-11-20T09:06:43Z |  Go client for Telegram Wallet Pay API with HMAC-SHA256 webhook verification, middleware for net/http, Gin, and Echo. |
 | [tigusigalpa/bitget-go](https://github.com/tigusigalpa/bitget-go) | 25 | 0 | 2026-11-20T09:06:31Z |  Go client for Bitget UTA API v3 with typed models, string-based prices, auto-reconnecting WebSocket, and demo trading. |
 | [tigusigalpa/glassnode-go](https://github.com/tigusigalpa/glassnode-go) | 23 | 1 | 2026-11-08T20:22:47Z |  Go client for Glassnode Basic API with 25 metric categories, typed structs, bulk endpoints, Point-in-Time data, and zero dependencies. |
@@ -52,15 +52,15 @@ Packages for accounting and finance.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 701 | 2026-12-22T02:10:48Z | and int64, including Weight and Length. |
-| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 701 | 2026-12-22T02:10:48Z |  Arbitrary-precision fixed-point decimal numbers. |
-| [c9s/bbgo](https://github.com/c9s/bbgo) | 2k | 391 | 2026-12-21T06:45:47Z |  A crypto trading bot framework written in Go. Including common crypto exchange API, standard indicators, back-testing and many built-in strategies. |
+| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 702 | 2026-12-22T14:12:40Z | and int64, including Weight and Length. |
+| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 702 | 2026-12-22T14:12:40Z |  Arbitrary-precision fixed-point decimal numbers. |
+| [c9s/bbgo](https://github.com/c9s/bbgo) | 2k | 391 | 2026-12-23T03:06:16Z |  A crypto trading bot framework written in Go. Including common crypto exchange API, standard indicators, back-testing and many built-in strategies. |
 | [achannarasappa/ticker](https://github.com/achannarasappa/ticker) | 6k | 347 | 2026-12-21T17:34:02Z |  Terminal stock watcher and stock position tracker. |
-| [cinar/indicator](https://github.com/cinar/indicator) | 2k | 292 | 2026-12-21T23:23:30Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
-| [formancehq/ledger](https://github.com/formancehq/ledger) | 2k | 242 | 2026-12-22T03:10:03Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
-| [moov-io/ach](https://github.com/moov-io/ach) | 577 | 232 | 2026-12-18T22:10:13Z |  A reader, writer, and validator for Automated Clearing House (ACH) files. |
-| [rhymond/go-money](https://github.com/rhymond/go-money) | 2k | 168 | 2026-12-21T20:18:57Z |  Implementation of Fowler's Money pattern. |
-| [i25959341/orderbook](https://github.com/i25959341/orderbook) | 556 | 166 | 2026-12-15T13:34:21Z |  Matching Engine for Limit Order Book in Golang. |
+| [cinar/indicator](https://github.com/cinar/indicator) | 2k | 292 | 2026-12-23T03:40:33Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
+| [formancehq/ledger](https://github.com/formancehq/ledger) | 2k | 242 | 2026-12-23T00:26:52Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
+| [moov-io/ach](https://github.com/moov-io/ach) | 578 | 233 | 2026-12-22T23:07:07Z |  A reader, writer, and validator for Automated Clearing House (ACH) files. |
+| [rhymond/go-money](https://github.com/rhymond/go-money) | 2k | 168 | 2026-12-22T08:09:53Z |  Implementation of Fowler's Money pattern. |
+| [i25959341/orderbook](https://github.com/i25959341/orderbook) | 555 | 166 | 2026-12-23T03:05:51Z |  Matching Engine for Limit Order Book in Golang. |
 | [sdcoffey/techan](https://github.com/sdcoffey/techan) | 906 | 155 | 2026-12-06T03:30:32Z |  Technical analysis library with advanced market analysis and trading strategies. |
 | [invopop/gobl](https://github.com/invopop/gobl) | 325 | 95 | 2026-12-18T14:58:02Z |  Invoice and billing document framework. JSON Schema based. Automates tax calculations and validation, with tooling to convert into global formats. |
 | [leekchan/accounting](https://github.com/leekchan/accounting) | 909 | 77 | 2026-12-19T14:53:45Z |  money and currency formatting for golang. |
@@ -71,7 +71,7 @@ Packages for accounting and finance.
 | [quagmt/udecimal](https://github.com/quagmt/udecimal) | 204 | 21 | 2026-12-20T11:43:31Z |  High performance, high precision, zero allocation fixed-point decimal library for financial applications. |
 | [claygod/transaction](https://github.com/claygod/transaction) | 137 | 16 | 2026-12-07T22:28:26Z |  Embedded transactional database of accounts, running in multithreaded mode. |
 | [dannyvankooten/vat](https://github.com/dannyvankooten/vat) | 119 | 15 | 2026-11-20T09:08:02Z |  VAT number validation & EU VAT rates. |
-| [intrepidkarthi/orderbook](https://github.com/intrepidkarthi/orderbook) | 32 | 11 | 2026-12-19T14:37:20Z |  Embeddable limit order book and matching engine with integer-exact pricing, a single-writer core, and write-ahead-log crash recovery. |
+| [intrepidkarthi/orderbook](https://github.com/intrepidkarthi/orderbook) | 32 | 11 | 2026-12-22T07:06:27Z |  Embeddable limit order book and matching engine with integer-exact pricing, a single-writer core, and write-ahead-log crash recovery. |
 | [naughtygopher/currency](https://github.com/naughtygopher/currency) | 63 | 9 | 2026-12-07T22:23:29Z |  High performant & accurate currency computation package. |
 | [matm/go-nowpayments](https://github.com/matm/go-nowpayments) | 5 | 9 | 2026-03-04T22:22:08Z |  Library for the crypto NOWPayments API. |
 | [govalues/money](https://github.com/govalues/money) | 57 | 7 | 2026-10-19T18:44:54Z |  Immutable monetary amounts and exchange rates with panic-free arithmetic. |
@@ -98,22 +98,22 @@ Packages for accounting and finance.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [formancehq/ledger](https://github.com/formancehq/ledger) | 2k | 242 | 2026-12-22T03:10:03Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
-| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 701 | 2026-12-22T02:10:48Z |  Arbitrary-precision fixed-point decimal numbers. |
-| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 701 | 2026-12-22T02:10:48Z | and int64, including Weight and Length. |
-| [cinar/indicator](https://github.com/cinar/indicator) | 2k | 292 | 2026-12-21T23:23:30Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
-| [rhymond/go-money](https://github.com/rhymond/go-money) | 2k | 168 | 2026-12-21T20:18:57Z |  Implementation of Fowler's Money pattern. |
+| [cinar/indicator](https://github.com/cinar/indicator) | 2k | 292 | 2026-12-23T03:40:33Z |  Technical analysis library providing financial indicators, strategies, and backtesting framework. |
+| [c9s/bbgo](https://github.com/c9s/bbgo) | 2k | 391 | 2026-12-23T03:06:16Z |  A crypto trading bot framework written in Go. Including common crypto exchange API, standard indicators, back-testing and many built-in strategies. |
+| [i25959341/orderbook](https://github.com/i25959341/orderbook) | 555 | 166 | 2026-12-23T03:05:51Z |  Matching Engine for Limit Order Book in Golang. |
+| [formancehq/ledger](https://github.com/formancehq/ledger) | 2k | 242 | 2026-12-23T00:26:52Z |  A programmable financial ledger that provides a foundation for money-moving applications. |
+| [moov-io/ach](https://github.com/moov-io/ach) | 578 | 233 | 2026-12-22T23:07:07Z |  A reader, writer, and validator for Automated Clearing House (ACH) files. |
+| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 702 | 2026-12-22T14:12:40Z |  Arbitrary-precision fixed-point decimal numbers. |
+| [shopspring/decimal](https://github.com/shopspring/decimal) | 8k | 702 | 2026-12-22T14:12:40Z | and int64, including Weight and Length. |
+| [rhymond/go-money](https://github.com/rhymond/go-money) | 2k | 168 | 2026-12-22T08:09:53Z |  Implementation of Fowler's Money pattern. |
+| [intrepidkarthi/orderbook](https://github.com/intrepidkarthi/orderbook) | 32 | 11 | 2026-12-22T07:06:27Z |  Embeddable limit order book and matching engine with integer-exact pricing, a single-writer core, and write-ahead-log crash recovery. |
 | [achannarasappa/ticker](https://github.com/achannarasappa/ticker) | 6k | 347 | 2026-12-21T17:34:02Z |  Terminal stock watcher and stock position tracker. |
 | [jokruger/dec128](https://github.com/jokruger/dec128) | 56 | 1 | 2026-12-21T07:53:00Z |  High performance 128-bit fixed-point decimal numbers. |
-| [c9s/bbgo](https://github.com/c9s/bbgo) | 2k | 391 | 2026-12-21T06:45:47Z |  A crypto trading bot framework written in Go. Including common crypto exchange API, standard indicators, back-testing and many built-in strategies. |
 | [quagmt/udecimal](https://github.com/quagmt/udecimal) | 204 | 21 | 2026-12-20T11:43:31Z |  High performance, high precision, zero allocation fixed-point decimal library for financial applications. |
 | [leekchan/accounting](https://github.com/leekchan/accounting) | 909 | 77 | 2026-12-19T14:53:45Z |  money and currency formatting for golang. |
-| [intrepidkarthi/orderbook](https://github.com/intrepidkarthi/orderbook) | 32 | 11 | 2026-12-19T14:37:20Z |  Embeddable limit order book and matching engine with integer-exact pricing, a single-writer core, and write-ahead-log crash recovery. |
-| [moov-io/ach](https://github.com/moov-io/ach) | 577 | 232 | 2026-12-18T22:10:13Z |  A reader, writer, and validator for Automated Clearing House (ACH) files. |
 | [invopop/gobl](https://github.com/invopop/gobl) | 325 | 95 | 2026-12-18T14:58:02Z |  Invoice and billing document framework. JSON Schema based. Automates tax calculations and validation, with tooling to convert into global formats. |
 | [carvalab/openbymadata](https://github.com/carvalab/openbymadata) | 6 | 0 | 2026-12-17T16:16:38Z |  Client for the BYMA (Buenos Aires stock exchange) Open Data API with stocks, CEDEARs, bonds, options, quotes and historical OHLCV. |
 | [osauer/canary](https://github.com/osauer/canary) | 15 | 2 | 2026-12-15T16:18:10Z |  Clean-room client for the Interactive Brokers TWS socket protocol, in pkg/ibkr. |
-| [i25959341/orderbook](https://github.com/i25959341/orderbook) | 556 | 166 | 2026-12-15T13:34:21Z |  Matching Engine for Limit Order Book in Golang. |
 | [alpeb/go-finance](https://github.com/alpeb/go-finance) | 194 | 28 | 2026-12-09T14:53:46Z |  Library of financial functions for time value of money (annuities), cash flow, interest rate conversions, bonds and depreciation calculations. |
 | [claygod/transaction](https://github.com/claygod/transaction) | 137 | 16 | 2026-12-07T22:28:26Z |  Embedded transactional database of accounts, running in multithreaded mode. |
 | [naughtygopher/currency](https://github.com/naughtygopher/currency) | 63 | 9 | 2026-12-07T22:23:29Z |  High performant & accurate currency computation package. |

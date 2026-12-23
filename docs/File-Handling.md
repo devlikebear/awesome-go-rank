@@ -6,14 +6,14 @@ Libraries for handling files and file systems.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-22T04:17:38Z | ). |
-| [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu) | 9k | 661 | 2026-12-21T23:22:06Z |  PDF processor. |
+| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-23T03:13:51Z | ). |
+| [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu) | 9k | 661 | 2026-12-22T16:02:19Z |  PDF processor. |
 | [spf13/afero](https://github.com/spf13/afero) | 7k | 622 | 2026-12-22T00:29:03Z |  FileSystem Abstraction System for Go. |
-| [dundee/gdu](https://github.com/dundee/gdu) | 6k | 284 | 2026-12-22T03:40:31Z |  Disk usage analyzer with console interface. |
+| [dundee/gdu](https://github.com/dundee/gdu) | 6k | 285 | 2026-12-22T08:21:52Z |  Disk usage analyzer with console interface. |
 | [todotxt/todo.txt](https://github.com/todotxt/todo.txt) | 3k | 136 | 2026-12-21T03:13:48Z | . |
 | [SebastiaanKlippert/go-wkhtmltopdf](https://github.com/SebastiaanKlippert/go-wkhtmltopdf) | 1k | 160 | 2026-12-15T12:18:40Z |  A package to convert an HTML template to a PDF file. |
 | [rjeczalik/notify](https://github.com/rjeczalik/notify) | 938 | 146 | 2026-12-16T03:52:51Z |  File system event notification library with simple API, similar to os/signal. |
-| [otiai10/copy](https://github.com/otiai10/copy) | 773 | 123 | 2026-11-19T20:36:58Z |  Copy directory recursively. |
+| [otiai10/copy](https://github.com/otiai10/copy) | 773 | 122 | 2026-11-19T20:36:58Z |  Copy directory recursively. |
 | [no-src/gofs](https://github.com/no-src/gofs) | 527 | 41 | 2026-12-15T11:50:47Z |  A cross-platform real-time file synchronization tool out of the box. |
 | [viant/afs](https://github.com/viant/afs) | 422 | 41 | 2026-12-18T16:20:28Z |  Abstract File Storage (mem, scp, zip, tar, cloud: s3, gs) for Go. |
 | [C2FO/vfs](https://github.com/C2FO/vfs) | 372 | 34 | 2026-12-11T21:38:06Z |  A pluggable, extensible, and opinionated set of filesystem functionality for Go across a number of filesystem types such as os, S3, and GCS. |
@@ -36,20 +36,20 @@ Libraries for handling files and file systems.
 | [lzambarda/goflat](https://github.com/lzambarda/goflat) | 10 | 0 | 2026-05-09T02:35:43Z |  Context-aware generic flat file marshaler/unmarshaler. |
 | [abemedia/go-cabinet](https://github.com/abemedia/go-cabinet) | 4 | 2 | 2026-11-10T19:01:25Z |  Read, write and extract Microsoft Cabinet (.cab) files, with MSZIP and LZX compression and io/fs support. |
 | [voidrab/gopdfrab](https://github.com/voidrab/gopdfrab) | 3 | 1 | 2026-12-16T18:38:25Z |  PDF/A processing for Go. |
-| [Sriram-PR/go-ignore](https://github.com/Sriram-PR/go-ignore) | 0 | 2 | 2026-11-09T00:49:41Z |  Match paths against .gitignore rules and walk a tree the way git does, checked against git check-ignore. |
+| [Sriram-PR/go-ignore](https://github.com/Sriram-PR/go-ignore) | 1 | 2 | 2026-12-23T00:48:44Z |  Match paths against .gitignore rules and walk a tree the way git does, checked against git check-ignore. |
 
 ### Ranked by Forks
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-22T04:17:38Z | ). |
-| [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu) | 9k | 661 | 2026-12-21T23:22:06Z |  PDF processor. |
+| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-23T03:13:51Z | ). |
+| [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu) | 9k | 661 | 2026-12-22T16:02:19Z |  PDF processor. |
 | [spf13/afero](https://github.com/spf13/afero) | 7k | 622 | 2026-12-22T00:29:03Z |  FileSystem Abstraction System for Go. |
-| [dundee/gdu](https://github.com/dundee/gdu) | 6k | 284 | 2026-12-22T03:40:31Z |  Disk usage analyzer with console interface. |
+| [dundee/gdu](https://github.com/dundee/gdu) | 6k | 285 | 2026-12-22T08:21:52Z |  Disk usage analyzer with console interface. |
 | [SebastiaanKlippert/go-wkhtmltopdf](https://github.com/SebastiaanKlippert/go-wkhtmltopdf) | 1k | 160 | 2026-12-15T12:18:40Z |  A package to convert an HTML template to a PDF file. |
 | [rjeczalik/notify](https://github.com/rjeczalik/notify) | 938 | 146 | 2026-12-16T03:52:51Z |  File system event notification library with simple API, similar to os/signal. |
 | [todotxt/todo.txt](https://github.com/todotxt/todo.txt) | 3k | 136 | 2026-12-21T03:13:48Z | . |
-| [otiai10/copy](https://github.com/otiai10/copy) | 773 | 123 | 2026-11-19T20:36:58Z |  Copy directory recursively. |
+| [otiai10/copy](https://github.com/otiai10/copy) | 773 | 122 | 2026-11-19T20:36:58Z |  Copy directory recursively. |
 | [barasher/go-exiftool](https://github.com/barasher/go-exiftool) | 299 | 48 | 2026-12-15T13:41:35Z |  Go bindings for ExifTool, the well-known library used to extract as much metadata as possible (EXIF, IPTC, ...) from files (pictures, PDF, office, ...). |
 | [kdomanski/iso9660](https://github.com/kdomanski/iso9660) | 287 | 46 | 2026-11-09T23:00:27Z |  A package for reading and creating ISO9660 disk images |
 | [no-src/gofs](https://github.com/no-src/gofs) | 527 | 41 | 2026-12-15T11:50:47Z |  A cross-platform real-time file synchronization tool out of the box. |
@@ -70,7 +70,7 @@ Libraries for handling files and file systems.
 | [jonchun/pathtype](https://github.com/jonchun/pathtype) | 14 | 4 | 2026-07-03T02:55:03Z |  Treat paths as their own type instead of using strings. |
 | [adelowo/gulter](https://github.com/adelowo/gulter) | 73 | 3 | 2026-10-19T21:25:22Z |  A simple HTTP middleware to automatically handle all your file upload needs |
 | [abemedia/go-cabinet](https://github.com/abemedia/go-cabinet) | 4 | 2 | 2026-11-10T19:01:25Z |  Read, write and extract Microsoft Cabinet (.cab) files, with MSZIP and LZX compression and io/fs support. |
-| [Sriram-PR/go-ignore](https://github.com/Sriram-PR/go-ignore) | 0 | 2 | 2026-11-09T00:49:41Z |  Match paths against .gitignore rules and walk a tree the way git does, checked against git check-ignore. |
+| [Sriram-PR/go-ignore](https://github.com/Sriram-PR/go-ignore) | 1 | 2 | 2026-12-23T00:48:44Z |  Match paths against .gitignore rules and walk a tree the way git does, checked against git check-ignore. |
 | [voidrab/gopdfrab](https://github.com/voidrab/gopdfrab) | 3 | 1 | 2026-12-16T18:38:25Z |  PDF/A processing for Go. |
 | [lzambarda/goflat](https://github.com/lzambarda/goflat) | 10 | 0 | 2026-05-09T02:35:43Z |  Context-aware generic flat file marshaler/unmarshaler. |
 
@@ -78,10 +78,11 @@ Libraries for handling files and file systems.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-22T04:17:38Z | ). |
-| [dundee/gdu](https://github.com/dundee/gdu) | 6k | 284 | 2026-12-22T03:40:31Z |  Disk usage analyzer with console interface. |
+| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-23T03:13:51Z | ). |
+| [Sriram-PR/go-ignore](https://github.com/Sriram-PR/go-ignore) | 1 | 2 | 2026-12-23T00:48:44Z |  Match paths against .gitignore rules and walk a tree the way git does, checked against git check-ignore. |
+| [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu) | 9k | 661 | 2026-12-22T16:02:19Z |  PDF processor. |
+| [dundee/gdu](https://github.com/dundee/gdu) | 6k | 285 | 2026-12-22T08:21:52Z |  Disk usage analyzer with console interface. |
 | [spf13/afero](https://github.com/spf13/afero) | 7k | 622 | 2026-12-22T00:29:03Z |  FileSystem Abstraction System for Go. |
-| [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu) | 9k | 661 | 2026-12-21T23:22:06Z |  PDF processor. |
 | [coregx/gxpdf](https://github.com/coregx/gxpdf) | 59 | 11 | 2026-12-21T22:45:14Z |  Modern full-lifecycle PDF library for Go — parse, extract tables, generate, and sign documents with zero CGO dependencies. |
 | [todotxt/todo.txt](https://github.com/todotxt/todo.txt) | 3k | 136 | 2026-12-21T03:13:48Z | . |
 | [viant/afs](https://github.com/viant/afs) | 422 | 41 | 2026-12-18T16:20:28Z |  Abstract File Storage (mem, scp, zip, tar, cloud: s3, gs) for Go. |
@@ -92,10 +93,9 @@ Libraries for handling files and file systems.
 | [no-src/gofs](https://github.com/no-src/gofs) | 527 | 41 | 2026-12-15T11:50:47Z |  A cross-platform real-time file synchronization tool out of the box. |
 | [C2FO/vfs](https://github.com/C2FO/vfs) | 372 | 34 | 2026-12-11T21:38:06Z |  A pluggable, extensible, and opinionated set of filesystem functionality for Go across a number of filesystem types such as os, S3, and GCS. |
 | [1set/gut](https://github.com/1set/gut) | 28 | 8 | 2026-11-21T22:35:38Z |  Simple and reliable package for file operations like copy/move/diff/list on files, directories and symbolic links. |
-| [otiai10/copy](https://github.com/otiai10/copy) | 773 | 123 | 2026-11-19T20:36:58Z |  Copy directory recursively. |
+| [otiai10/copy](https://github.com/otiai10/copy) | 773 | 122 | 2026-11-19T20:36:58Z |  Copy directory recursively. |
 | [abemedia/go-cabinet](https://github.com/abemedia/go-cabinet) | 4 | 2 | 2026-11-10T19:01:25Z |  Read, write and extract Microsoft Cabinet (.cab) files, with MSZIP and LZX compression and io/fs support. |
 | [kdomanski/iso9660](https://github.com/kdomanski/iso9660) | 287 | 46 | 2026-11-09T23:00:27Z |  A package for reading and creating ISO9660 disk images |
-| [Sriram-PR/go-ignore](https://github.com/Sriram-PR/go-ignore) | 0 | 2 | 2026-11-09T00:49:41Z |  Match paths against .gitignore rules and walk a tree the way git does, checked against git check-ignore. |
 | [qmuntal/opc](https://github.com/qmuntal/opc) | 81 | 7 | 2026-11-06T13:09:27Z |  Load Open Packaging Conventions (OPC) files for Go. |
 | [artonge/go-csv-tag](https://github.com/artonge/go-csv-tag) | 130 | 33 | 2026-10-25T14:24:56Z |  Load csv file using tag. |
 | [adelowo/gulter](https://github.com/adelowo/gulter) | 73 | 3 | 2026-10-19T21:25:22Z |  A simple HTTP middleware to automatically handle all your file upload needs |
