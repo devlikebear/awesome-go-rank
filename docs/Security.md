@@ -6,24 +6,24 @@ Libraries that are used to help make your application more secure.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [FiloSottile/age](https://github.com/FiloSottile/age) | 25k | 718 | 2026-12-23T01:58:45Z |  A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. |
-| [google/osv-scanner](https://github.com/google/osv-scanner) | 12k | 918 | 2026-12-23T02:21:28Z |  Vulnerability scanner written in Go which uses the data provided by OSV. |
-| [go-acme/lego](https://github.com/go-acme/lego) | 10k | 1k | 2026-12-22T17:59:50Z |  Pure Go ACME client library and CLI tool (for use with Let's Encrypt). |
+| [FiloSottile/age](https://github.com/FiloSottile/age) | 25k | 718 | 2026-12-24T02:45:28Z |  A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. |
+| [google/osv-scanner](https://github.com/google/osv-scanner) | 12k | 921 | 2026-12-24T02:44:28Z |  Vulnerability scanner written in Go which uses the data provided by OSV. |
+| [go-acme/lego](https://github.com/go-acme/lego) | 10k | 1k | 2026-12-24T02:36:30Z |  Pure Go ACME client library and CLI tool (for use with Let's Encrypt). |
 | [caddyserver/certmagic](https://github.com/caddyserver/certmagic) | 6k | 377 | 2026-12-22T13:31:50Z |  Mature, robust, and powerful ACME client integration for fully-managed TLS certificate issuance and renewal. |
-| [Ullaakut/cameradar](https://github.com/Ullaakut/cameradar) | 5k | 669 | 2026-12-22T03:30:47Z |  Tool and library to remotely hack RTSP streams from surveillance cameras. |
-| [corazawaf/coraza](https://github.com/corazawaf/coraza) | 4k | 413 | 2026-12-23T03:45:14Z |  Enterprise-ready, modsecurity and OWASP CRS compatible WAF library. |
+| [Ullaakut/cameradar](https://github.com/Ullaakut/cameradar) | 5k | 668 | 2026-12-23T20:58:02Z |  Tool and library to remotely hack RTSP streams from surveillance cameras. |
+| [corazawaf/coraza](https://github.com/corazawaf/coraza) | 4k | 412 | 2026-12-24T03:25:50Z |  Enterprise-ready, modsecurity and OWASP CRS compatible WAF library. |
 | [awnumar/memguard](https://github.com/awnumar/memguard) | 3k | 141 | 2026-12-18T21:32:22Z |  A pure Go library for handling sensitive values in memory. |
-| [unrolled/secure](https://github.com/unrolled/secure) | 2k | 147 | 2026-12-04T11:11:12Z |  HTTP middleware for Go that facilitates some quick security wins. |
+| [unrolled/secure](https://github.com/unrolled/secure) | 2k | 148 | 2026-12-04T11:11:12Z |  HTTP middleware for Go that facilitates some quick security wins. |
 | [mariocandela/beelzebub](https://github.com/mariocandela/beelzebub) | 2k | 230 | 2026-12-22T18:36:47Z |  A secure low code honeypot framework, leveraging AI for System Virtualization. |
 | [hlandau/acme](https://github.com/hlandau/acme) | 2k | 127 | 2026-12-14T12:04:49Z |  ACME (Let's Encrypt) client tool with automatic renewal. |
 | [cossacklabs/themis](https://github.com/cossacklabs/themis) | 2k | 159 | 2026-12-19T14:39:34Z |  high-level cryptographic library for solving typical data security tasks (secure data storage, secure messaging, zero-knowledge proof authentication), available for 14 languages, best fit for multi-platform apps. |
 | [cossacklabs/acra](https://github.com/cossacklabs/acra) | 2k | 145 | 2026-12-21T06:47:50Z |  Network encryption proxy to protect database-based applications from data leaks: strong selective encryption, SQL injections prevention, intrusion detection system. |
-| [safedep/vet](https://github.com/safedep/vet) | 1k | 116 | 2026-12-22T04:32:14Z |  Protect against malicious open source packages. |
+| [safedep/vet](https://github.com/safedep/vet) | 1k | 116 | 2026-12-23T15:59:56Z |  Protect against malicious open source packages. |
 | [golang-module/dongle](https://github.com/golang-module/dongle) | 1k | 82 | 2026-12-06T03:15:53Z |  A simple, semantic and developer-friendly golang package for encoding&decoding and encryption&decryption. |
 | [fabriziosalmi/caddy-waf](https://github.com/fabriziosalmi/caddy-waf) | 907 | 39 | 2026-12-21T13:25:37Z |  Web Application Firewall middleware for the Caddy server, with a regex rule engine, anomaly scoring, IP/DNS/ASN/country blacklists and rate limiting. |
 | [anatol/booster](https://github.com/anatol/booster) | 698 | 69 | 2026-12-14T09:36:01Z |  Fast initramfs generator with full-disk encryption support. |
 | [lane-c-wagner/go-password-validator](https://github.com/lane-c-wagner/go-password-validator) | 595 | 48 | 2026-12-21T10:52:11Z |  Password validator based on raw cryptographic entropy values. |
-| [emmansun/gmsm](https://github.com/emmansun/gmsm) | 579 | 99 | 2026-12-22T08:31:50Z |  Go cryptography library implementing ShangMi standards and post-quantum cryptography. |
+| [emmansun/gmsm](https://github.com/emmansun/gmsm) | 581 | 99 | 2026-12-23T14:55:02Z |  Go cryptography library implementing ShangMi standards and post-quantum cryptography. |
 | [kevinburke/nacl](https://github.com/kevinburke/nacl) | 552 | 23 | 2026-11-19T20:33:32Z |  Go implementation of the NaCL set of API's. |
 | [ssh-vault/ssh-vault](https://github.com/ssh-vault/ssh-vault) | 512 | 32 | 2026-11-17T15:30:21Z |  encrypt/decrypt using ssh keys. |
 | [kitabisa/teler-waf](https://github.com/kitabisa/teler-waf) | 408 | 34 | 2026-12-11T08:36:43Z |  teler-waf is a Go HTTP middleware that provide teler IDS functionality to protect against web-based attacks and improve the security of Go-based web applications. It is highly configurable and easy to integrate into existing Go applications. |
@@ -87,20 +87,20 @@ Libraries that are used to help make your application more secure.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [go-acme/lego](https://github.com/go-acme/lego) | 10k | 1k | 2026-12-22T17:59:50Z |  Pure Go ACME client library and CLI tool (for use with Let's Encrypt). |
-| [google/osv-scanner](https://github.com/google/osv-scanner) | 12k | 918 | 2026-12-23T02:21:28Z |  Vulnerability scanner written in Go which uses the data provided by OSV. |
-| [FiloSottile/age](https://github.com/FiloSottile/age) | 25k | 718 | 2026-12-23T01:58:45Z |  A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. |
-| [Ullaakut/cameradar](https://github.com/Ullaakut/cameradar) | 5k | 669 | 2026-12-22T03:30:47Z |  Tool and library to remotely hack RTSP streams from surveillance cameras. |
-| [corazawaf/coraza](https://github.com/corazawaf/coraza) | 4k | 413 | 2026-12-23T03:45:14Z |  Enterprise-ready, modsecurity and OWASP CRS compatible WAF library. |
+| [go-acme/lego](https://github.com/go-acme/lego) | 10k | 1k | 2026-12-24T02:36:30Z |  Pure Go ACME client library and CLI tool (for use with Let's Encrypt). |
+| [google/osv-scanner](https://github.com/google/osv-scanner) | 12k | 921 | 2026-12-24T02:44:28Z |  Vulnerability scanner written in Go which uses the data provided by OSV. |
+| [FiloSottile/age](https://github.com/FiloSottile/age) | 25k | 718 | 2026-12-24T02:45:28Z |  A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. |
+| [Ullaakut/cameradar](https://github.com/Ullaakut/cameradar) | 5k | 668 | 2026-12-23T20:58:02Z |  Tool and library to remotely hack RTSP streams from surveillance cameras. |
+| [corazawaf/coraza](https://github.com/corazawaf/coraza) | 4k | 412 | 2026-12-24T03:25:50Z |  Enterprise-ready, modsecurity and OWASP CRS compatible WAF library. |
 | [caddyserver/certmagic](https://github.com/caddyserver/certmagic) | 6k | 377 | 2026-12-22T13:31:50Z |  Mature, robust, and powerful ACME client integration for fully-managed TLS certificate issuance and renewal. |
 | [mariocandela/beelzebub](https://github.com/mariocandela/beelzebub) | 2k | 230 | 2026-12-22T18:36:47Z |  A secure low code honeypot framework, leveraging AI for System Virtualization. |
 | [cossacklabs/themis](https://github.com/cossacklabs/themis) | 2k | 159 | 2026-12-19T14:39:34Z |  high-level cryptographic library for solving typical data security tasks (secure data storage, secure messaging, zero-knowledge proof authentication), available for 14 languages, best fit for multi-platform apps. |
-| [unrolled/secure](https://github.com/unrolled/secure) | 2k | 147 | 2026-12-04T11:11:12Z |  HTTP middleware for Go that facilitates some quick security wins. |
+| [unrolled/secure](https://github.com/unrolled/secure) | 2k | 148 | 2026-12-04T11:11:12Z |  HTTP middleware for Go that facilitates some quick security wins. |
 | [cossacklabs/acra](https://github.com/cossacklabs/acra) | 2k | 145 | 2026-12-21T06:47:50Z |  Network encryption proxy to protect database-based applications from data leaks: strong selective encryption, SQL injections prevention, intrusion detection system. |
 | [awnumar/memguard](https://github.com/awnumar/memguard) | 3k | 141 | 2026-12-18T21:32:22Z |  A pure Go library for handling sensitive values in memory. |
 | [hlandau/acme](https://github.com/hlandau/acme) | 2k | 127 | 2026-12-14T12:04:49Z |  ACME (Let's Encrypt) client tool with automatic renewal. |
-| [safedep/vet](https://github.com/safedep/vet) | 1k | 116 | 2026-12-22T04:32:14Z |  Protect against malicious open source packages. |
-| [emmansun/gmsm](https://github.com/emmansun/gmsm) | 579 | 99 | 2026-12-22T08:31:50Z |  Go cryptography library implementing ShangMi standards and post-quantum cryptography. |
+| [safedep/vet](https://github.com/safedep/vet) | 1k | 116 | 2026-12-23T15:59:56Z |  Protect against malicious open source packages. |
+| [emmansun/gmsm](https://github.com/emmansun/gmsm) | 581 | 99 | 2026-12-23T14:55:02Z |  Go cryptography library implementing ShangMi standards and post-quantum cryptography. |
 | [golang-module/dongle](https://github.com/golang-module/dongle) | 1k | 82 | 2026-12-06T03:15:53Z |  A simple, semantic and developer-friendly golang package for encoding&decoding and encryption&decryption. |
 | [anatol/booster](https://github.com/anatol/booster) | 698 | 69 | 2026-12-14T09:36:01Z |  Fast initramfs generator with full-disk encryption support. |
 | [lane-c-wagner/go-password-validator](https://github.com/lane-c-wagner/go-password-validator) | 595 | 48 | 2026-12-21T10:52:11Z |  Password validator based on raw cryptographic entropy values. |
@@ -168,16 +168,16 @@ Libraries that are used to help make your application more secure.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [corazawaf/coraza](https://github.com/corazawaf/coraza) | 4k | 413 | 2026-12-23T03:45:14Z |  Enterprise-ready, modsecurity and OWASP CRS compatible WAF library. |
-| [google/osv-scanner](https://github.com/google/osv-scanner) | 12k | 918 | 2026-12-23T02:21:28Z |  Vulnerability scanner written in Go which uses the data provided by OSV. |
-| [FiloSottile/age](https://github.com/FiloSottile/age) | 25k | 718 | 2026-12-23T01:58:45Z |  A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. |
+| [corazawaf/coraza](https://github.com/corazawaf/coraza) | 4k | 412 | 2026-12-24T03:25:50Z |  Enterprise-ready, modsecurity and OWASP CRS compatible WAF library. |
+| [FiloSottile/age](https://github.com/FiloSottile/age) | 25k | 718 | 2026-12-24T02:45:28Z |  A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. |
+| [google/osv-scanner](https://github.com/google/osv-scanner) | 12k | 921 | 2026-12-24T02:44:28Z |  Vulnerability scanner written in Go which uses the data provided by OSV. |
+| [go-acme/lego](https://github.com/go-acme/lego) | 10k | 1k | 2026-12-24T02:36:30Z |  Pure Go ACME client library and CLI tool (for use with Let's Encrypt). |
+| [Ullaakut/cameradar](https://github.com/Ullaakut/cameradar) | 5k | 668 | 2026-12-23T20:58:02Z |  Tool and library to remotely hack RTSP streams from surveillance cameras. |
+| [safedep/vet](https://github.com/safedep/vet) | 1k | 116 | 2026-12-23T15:59:56Z |  Protect against malicious open source packages. |
+| [emmansun/gmsm](https://github.com/emmansun/gmsm) | 581 | 99 | 2026-12-23T14:55:02Z |  Go cryptography library implementing ShangMi standards and post-quantum cryptography. |
 | [jaredfolkins/badactor](https://github.com/jaredfolkins/badactor) | 327 | 17 | 2026-12-23T00:50:28Z |  In-memory, application-driven jailer built in the spirit of fail2ban. |
 | [mariocandela/beelzebub](https://github.com/mariocandela/beelzebub) | 2k | 230 | 2026-12-22T18:36:47Z |  A secure low code honeypot framework, leveraging AI for System Virtualization. |
-| [go-acme/lego](https://github.com/go-acme/lego) | 10k | 1k | 2026-12-22T17:59:50Z |  Pure Go ACME client library and CLI tool (for use with Let's Encrypt). |
 | [caddyserver/certmagic](https://github.com/caddyserver/certmagic) | 6k | 377 | 2026-12-22T13:31:50Z |  Mature, robust, and powerful ACME client integration for fully-managed TLS certificate issuance and renewal. |
-| [emmansun/gmsm](https://github.com/emmansun/gmsm) | 579 | 99 | 2026-12-22T08:31:50Z |  Go cryptography library implementing ShangMi standards and post-quantum cryptography. |
-| [safedep/vet](https://github.com/safedep/vet) | 1k | 116 | 2026-12-22T04:32:14Z |  Protect against malicious open source packages. |
-| [Ullaakut/cameradar](https://github.com/Ullaakut/cameradar) | 5k | 669 | 2026-12-22T03:30:47Z |  Tool and library to remotely hack RTSP streams from surveillance cameras. |
 | [WebDecoy/FCaptcha](https://github.com/WebDecoy/FCaptcha) | 322 | 33 | 2026-12-22T01:12:32Z |  Self-hosted CAPTCHA server and Go client that detects bots, AI agents, and headless browsers through behavioral analysis and proof of work. |
 | [fabriziosalmi/caddy-waf](https://github.com/fabriziosalmi/caddy-waf) | 907 | 39 | 2026-12-21T13:25:37Z |  Web Application Firewall middleware for the Caddy server, with a regex rule engine, anomaly scoring, IP/DNS/ASN/country blacklists and rate limiting. |
 | [everanium/itb](https://github.com/everanium/itb) | 13 | 0 | 2026-12-21T12:47:47Z |  Experimental symmetric cipher construction with Lean 4 formal proofs of its design. |
@@ -199,7 +199,7 @@ Libraries that are used to help make your application more secure.
 | [gmrtd/gmrtd](https://github.com/gmrtd/gmrtd) | 43 | 16 | 2026-12-09T14:41:33Z |  Library for reading and verifying ePassports and ID cards (ICAO Doc 9303) over NFC, including PACE/BAC access control and passive, active and chip authentication. |
 | [djadmin/fort](https://github.com/djadmin/fort) | 84 | 1 | 2026-12-06T15:35:26Z |  Audits macOS security settings across 16 checks, reports a score, and fixes issues where it safely can. Single binary, installable via Homebrew. |
 | [golang-module/dongle](https://github.com/golang-module/dongle) | 1k | 82 | 2026-12-06T03:15:53Z |  A simple, semantic and developer-friendly golang package for encoding&decoding and encryption&decryption. |
-| [unrolled/secure](https://github.com/unrolled/secure) | 2k | 147 | 2026-12-04T11:11:12Z |  HTTP middleware for Go that facilitates some quick security wins. |
+| [unrolled/secure](https://github.com/unrolled/secure) | 2k | 148 | 2026-12-04T11:11:12Z |  HTTP middleware for Go that facilitates some quick security wins. |
 | [zitadel/passwap](https://github.com/zitadel/passwap) | 79 | 12 | 2026-12-04T09:20:04Z |  Provides a unified implementation between different password hashing algorithms |
 | [rafaelperoco/secretgenerator](https://github.com/rafaelperoco/secretgenerator) | 11 | 3 | 2026-12-03T22:14:06Z |  CSPRNG-backed credential generator with a versioned JSON schema for passwords, passphrases, secrets, API keys, and PINs. |
 | [sara-star-quant/Quantum-Go](https://github.com/sara-star-quant/Quantum-Go) | 1 | 3 | 2026-12-01T23:46:50Z |  Post-quantum encrypted tunnels over TCP and UDP using a hybrid ML-KEM-1024 and X25519 handshake. |
