@@ -7,7 +7,7 @@ Libraries for handling errors.
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
 | [hashicorp/go-multierror](https://github.com/hashicorp/go-multierror) | 3k | 148 | 2026-12-10T23:21:34Z |  Go (golang) package for representing a list of errors as a single error. |
-| [cockroachdb/errors](https://github.com/cockroachdb/errors) | 2k | 82 | 2026-12-21T20:19:05Z |  Go error library with error portability over the network. |
+| [cockroachdb/errors](https://github.com/cockroachdb/errors) | 2k | 81 | 2026-12-21T20:19:05Z |  Go error library with error portability over the network. |
 | [rotisserie/eris](https://github.com/rotisserie/eris) | 2k | 58 | 2026-12-23T16:10:06Z |  A better way to handle, trace, and log errors in Go. Compatible with the standard error library and github.com/pkg/errors. |
 | [joomcode/errorx](https://github.com/joomcode/errorx) | 1k | 31 | 2026-12-23T00:50:21Z |  A feature rich error package with stack traces, composition of errors and more. |
 | [uber-go/multierr](https://github.com/uber-go/multierr) | 1k | 50 | 2026-12-23T08:07:41Z |  Package for representing a list of errors as a single error. |
@@ -32,7 +32,7 @@ Libraries for handling errors.
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
 | [hashicorp/go-multierror](https://github.com/hashicorp/go-multierror) | 3k | 148 | 2026-12-10T23:21:34Z |  Go (golang) package for representing a list of errors as a single error. |
-| [cockroachdb/errors](https://github.com/cockroachdb/errors) | 2k | 82 | 2026-12-21T20:19:05Z |  Go error library with error portability over the network. |
+| [cockroachdb/errors](https://github.com/cockroachdb/errors) | 2k | 81 | 2026-12-21T20:19:05Z |  Go error library with error portability over the network. |
 | [rotisserie/eris](https://github.com/rotisserie/eris) | 2k | 58 | 2026-12-23T16:10:06Z |  A better way to handle, trace, and log errors in Go. Compatible with the standard error library and github.com/pkg/errors. |
 | [uber-go/multierr](https://github.com/uber-go/multierr) | 1k | 50 | 2026-12-23T08:07:41Z |  Package for representing a list of errors as a single error. |
 | [samber/oops](https://github.com/samber/oops) | 998 | 47 | 2026-12-18T22:29:29Z |  Error handling with context, stack trace and source fragments. |
@@ -59,7 +59,7 @@ Libraries for handling errors.
 | [rotisserie/eris](https://github.com/rotisserie/eris) | 2k | 58 | 2026-12-23T16:10:06Z |  A better way to handle, trace, and log errors in Go. Compatible with the standard error library and github.com/pkg/errors. |
 | [uber-go/multierr](https://github.com/uber-go/multierr) | 1k | 50 | 2026-12-23T08:07:41Z |  Package for representing a list of errors as a single error. |
 | [joomcode/errorx](https://github.com/joomcode/errorx) | 1k | 31 | 2026-12-23T00:50:21Z |  A feature rich error package with stack traces, composition of errors and more. |
-| [cockroachdb/errors](https://github.com/cockroachdb/errors) | 2k | 82 | 2026-12-21T20:19:05Z |  Go error library with error portability over the network. |
+| [cockroachdb/errors](https://github.com/cockroachdb/errors) | 2k | 81 | 2026-12-21T20:19:05Z |  Go error library with error portability over the network. |
 | [samber/oops](https://github.com/samber/oops) | 998 | 47 | 2026-12-18T22:29:29Z |  Error handling with context, stack trace and source fragments. |
 | [ztrue/tracerr](https://github.com/ztrue/tracerr) | 1k | 43 | 2026-12-18T19:22:11Z |  Golang errors with stack trace and source fragments. |
 | [rbrahul/exception](https://github.com/rbrahul/exception) | 39 | 3 | 2026-12-11T04:28:11Z |  A simple utility package for exception handling with try-catch in Golang. |

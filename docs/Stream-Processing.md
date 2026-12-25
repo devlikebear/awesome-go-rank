@@ -6,7 +6,7 @@ Libraries and tools for stream processing and reactive programming.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [reugn/go-streams](https://github.com/reugn/go-streams) | 2k | 172 | 2026-12-23T08:11:11Z |  Go stream processing library. |
+| [reugn/go-streams](https://github.com/reugn/go-streams) | 2k | 172 | 2026-12-24T13:18:39Z |  Go stream processing library. |
 | [samber/ro](https://github.com/samber/ro) | 698 | 30 | 2026-12-22T16:26:16Z |  Reactive Programming: declarative and composable API for event-driven applications. |
 | [Breeze0806/go-etl](https://github.com/Breeze0806/go-etl) | 193 | 57 | 2026-12-23T03:16:06Z |  A lightweight toolkit for data source extraction, transformation, and loading (ETL). |
 | [mariomac/gostream](https://github.com/mariomac/gostream) | 174 | 10 | 2026-11-24T21:18:38Z |  Type-safe stream processing library inspired by the Java Streams API. |
@@ -21,7 +21,7 @@ Libraries and tools for stream processing and reactive programming.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [reugn/go-streams](https://github.com/reugn/go-streams) | 2k | 172 | 2026-12-23T08:11:11Z |  Go stream processing library. |
+| [reugn/go-streams](https://github.com/reugn/go-streams) | 2k | 172 | 2026-12-24T13:18:39Z |  Go stream processing library. |
 | [Breeze0806/go-etl](https://github.com/Breeze0806/go-etl) | 193 | 57 | 2026-12-23T03:16:06Z |  A lightweight toolkit for data source extraction, transformation, and loading (ETL). |
 | [samber/ro](https://github.com/samber/ro) | 698 | 30 | 2026-12-22T16:26:16Z |  Reactive Programming: declarative and composable API for event-driven applications. |
 | [whitaker-io/machine](https://github.com/whitaker-io/machine) | 168 | 12 | 2026-11-17T02:35:50Z |  Go library for writing and generating stream workers with built in metrics and traceability. |
@@ -36,7 +36,7 @@ Libraries and tools for stream processing and reactive programming.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [reugn/go-streams](https://github.com/reugn/go-streams) | 2k | 172 | 2026-12-23T08:11:11Z |  Go stream processing library. |
+| [reugn/go-streams](https://github.com/reugn/go-streams) | 2k | 172 | 2026-12-24T13:18:39Z |  Go stream processing library. |
 | [Breeze0806/go-etl](https://github.com/Breeze0806/go-etl) | 193 | 57 | 2026-12-23T03:16:06Z |  A lightweight toolkit for data source extraction, transformation, and loading (ETL). |
 | [samber/ro](https://github.com/samber/ro) | 698 | 30 | 2026-12-22T16:26:16Z |  Reactive Programming: declarative and composable API for event-driven applications. |
 | [primetalk/goio](https://github.com/primetalk/goio) | 91 | 1 | 2026-12-04T09:30:50Z |  An implementation of IO, Stream, Fiber for Golang, inspired by awesome Scala libraries cats and fs2. |

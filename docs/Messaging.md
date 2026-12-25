@@ -6,18 +6,18 @@ Libraries that implement messaging systems.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [hibiken/asynq](https://github.com/hibiken/asynq) | 14k | 1k | 2026-12-23T17:49:57Z |  A simple, reliable, and efficient distributed task queue for Go built on top of Redis. |
-| [Shopify/sarama](https://github.com/Shopify/sarama) | 13k | 2k | 2026-12-23T04:19:57Z |  Go library for Apache Kafka. |
-| [centrifugal/centrifugo](https://github.com/centrifugal/centrifugo) | 11k | 774 | 2026-12-24T03:03:33Z |  Real-time messaging (Websockets or SockJS) server in Go. |
-| [ThreeDotsLabs/watermill](https://github.com/ThreeDotsLabs/watermill) | 10k | 519 | 2026-12-23T07:34:52Z |  Working efficiently with message streams. Building event driven applications, enabling event sourcing, RPC over messages, sagas. Can use conventional pub/sub implementations like Kafka or RabbitMQ, but also HTTP or MySQL binlog. |
-| [RichardKnop/machinery](https://github.com/RichardKnop/machinery) | 8k | 932 | 2026-12-24T02:19:49Z |  Asynchronous task queue/job queue based on distributed message passing. |
-| [nats-io/nats.go](https://github.com/nats-io/nats.go) | 7k | 892 | 2026-12-23T16:06:34Z |  Go client for the NATS |
-| [riverqueue/river](https://github.com/riverqueue/river) | 6k | 218 | 2026-12-24T00:36:34Z |  Fast and reliable background jobs on Postgres and SQLite, with transactional enqueueing, scheduling and a web UI. |
+| [hibiken/asynq](https://github.com/hibiken/asynq) | 14k | 1k | 2026-12-24T18:31:57Z |  A simple, reliable, and efficient distributed task queue for Go built on top of Redis. |
+| [Shopify/sarama](https://github.com/Shopify/sarama) | 13k | 2k | 2026-12-24T09:08:03Z |  Go library for Apache Kafka. |
+| [centrifugal/centrifugo](https://github.com/centrifugal/centrifugo) | 11k | 775 | 2026-12-25T03:08:27Z |  Real-time messaging (Websockets or SockJS) server in Go. |
+| [ThreeDotsLabs/watermill](https://github.com/ThreeDotsLabs/watermill) | 10k | 520 | 2026-12-24T16:27:17Z |  Working efficiently with message streams. Building event driven applications, enabling event sourcing, RPC over messages, sagas. Can use conventional pub/sub implementations like Kafka or RabbitMQ, but also HTTP or MySQL binlog. |
+| [RichardKnop/machinery](https://github.com/RichardKnop/machinery) | 8k | 932 | 2026-12-24T09:06:12Z |  Asynchronous task queue/job queue based on distributed message passing. |
+| [nats-io/nats.go](https://github.com/nats-io/nats.go) | 7k | 898 | 2026-12-24T18:32:11Z |  Go client for the NATS |
+| [riverqueue/river](https://github.com/riverqueue/river) | 6k | 220 | 2026-12-25T03:24:22Z |  Fast and reliable background jobs on Postgres and SQLite, with transactional enqueueing, scheduling and a web UI. |
 | [dunglas/mercure](https://github.com/dunglas/mercure) | 5k | 351 | 2026-12-23T21:04:45Z |  Server and library to dispatch server-sent updates using the Mercure protocol (built on top of Server-Sent Events). |
-| [confluentinc/confluent-kafka-go](https://github.com/confluentinc/confluent-kafka-go) | 5k | 709 | 2026-12-23T01:21:57Z |  confluent-kafka-go is Confluent's Golang client for Apache Kafka and the Confluent Platform. |
+| [confluentinc/confluent-kafka-go](https://github.com/confluentinc/confluent-kafka-go) | 5k | 710 | 2026-12-23T01:21:57Z |  confluent-kafka-go is Confluent's Golang client for Apache Kafka and the Confluent Platform. |
 | [olahol/melody](https://github.com/olahol/melody) | 4k | 371 | 2026-12-19T08:15:39Z |  Minimalist framework for dealing with websocket sessions, includes broadcasting and automatic ping/pong handling. |
 | [sideshow/apns2](https://github.com/sideshow/apns2) | 3k | 354 | 2026-12-11T14:57:45Z |  HTTP/2 Apple Push Notification provider for Go - Send push notifications to iOS, tvOS, Safari and OSX apps. |
-| [nsqio/go-nsq](https://github.com/nsqio/go-nsq) | 3k | 438 | 2026-12-14T23:09:32Z |  the official Go package for NSQ. |
+| [nsqio/go-nsq](https://github.com/nsqio/go-nsq) | 3k | 437 | 2026-12-14T23:09:32Z |  the official Go package for NSQ. |
 | [Terry-Mao/gopush-cluster](https://github.com/Terry-Mao/gopush-cluster) | 2k | 543 | 2026-12-09T01:55:09Z |  gopush-cluster is a go push server cluster. |
 | [rabbitmq/amqp091-go](https://github.com/rabbitmq/amqp091-go) | 2k | 191 | 2026-12-23T20:50:21Z |  Go RabbitMQ Client Library. |
 | [asaskevich/EventBus](https://github.com/asaskevich/EventBus) | 2k | 243 | 2026-12-16T21:29:29Z |  The lightweight event bus with async compatibility. |
@@ -75,21 +75,21 @@ Libraries that implement messaging systems.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [Shopify/sarama](https://github.com/Shopify/sarama) | 13k | 2k | 2026-12-23T04:19:57Z |  Go library for Apache Kafka. |
-| [hibiken/asynq](https://github.com/hibiken/asynq) | 14k | 1k | 2026-12-23T17:49:57Z |  A simple, reliable, and efficient distributed task queue for Go built on top of Redis. |
-| [RichardKnop/machinery](https://github.com/RichardKnop/machinery) | 8k | 932 | 2026-12-24T02:19:49Z |  Asynchronous task queue/job queue based on distributed message passing. |
-| [nats-io/nats.go](https://github.com/nats-io/nats.go) | 7k | 892 | 2026-12-23T16:06:34Z |  Go client for the NATS |
-| [centrifugal/centrifugo](https://github.com/centrifugal/centrifugo) | 11k | 774 | 2026-12-24T03:03:33Z |  Real-time messaging (Websockets or SockJS) server in Go. |
-| [confluentinc/confluent-kafka-go](https://github.com/confluentinc/confluent-kafka-go) | 5k | 709 | 2026-12-23T01:21:57Z |  confluent-kafka-go is Confluent's Golang client for Apache Kafka and the Confluent Platform. |
+| [Shopify/sarama](https://github.com/Shopify/sarama) | 13k | 2k | 2026-12-24T09:08:03Z |  Go library for Apache Kafka. |
+| [hibiken/asynq](https://github.com/hibiken/asynq) | 14k | 1k | 2026-12-24T18:31:57Z |  A simple, reliable, and efficient distributed task queue for Go built on top of Redis. |
+| [RichardKnop/machinery](https://github.com/RichardKnop/machinery) | 8k | 932 | 2026-12-24T09:06:12Z |  Asynchronous task queue/job queue based on distributed message passing. |
+| [nats-io/nats.go](https://github.com/nats-io/nats.go) | 7k | 898 | 2026-12-24T18:32:11Z |  Go client for the NATS |
+| [centrifugal/centrifugo](https://github.com/centrifugal/centrifugo) | 11k | 775 | 2026-12-25T03:08:27Z |  Real-time messaging (Websockets or SockJS) server in Go. |
+| [confluentinc/confluent-kafka-go](https://github.com/confluentinc/confluent-kafka-go) | 5k | 710 | 2026-12-23T01:21:57Z |  confluent-kafka-go is Confluent's Golang client for Apache Kafka and the Confluent Platform. |
 | [Terry-Mao/gopush-cluster](https://github.com/Terry-Mao/gopush-cluster) | 2k | 543 | 2026-12-09T01:55:09Z |  gopush-cluster is a go push server cluster. |
-| [ThreeDotsLabs/watermill](https://github.com/ThreeDotsLabs/watermill) | 10k | 519 | 2026-12-23T07:34:52Z |  Working efficiently with message streams. Building event driven applications, enabling event sourcing, RPC over messages, sagas. Can use conventional pub/sub implementations like Kafka or RabbitMQ, but also HTTP or MySQL binlog. |
-| [nsqio/go-nsq](https://github.com/nsqio/go-nsq) | 3k | 438 | 2026-12-14T23:09:32Z |  the official Go package for NSQ. |
+| [ThreeDotsLabs/watermill](https://github.com/ThreeDotsLabs/watermill) | 10k | 520 | 2026-12-24T16:27:17Z |  Working efficiently with message streams. Building event driven applications, enabling event sourcing, RPC over messages, sagas. Can use conventional pub/sub implementations like Kafka or RabbitMQ, but also HTTP or MySQL binlog. |
+| [nsqio/go-nsq](https://github.com/nsqio/go-nsq) | 3k | 437 | 2026-12-14T23:09:32Z |  the official Go package for NSQ. |
 | [olahol/melody](https://github.com/olahol/melody) | 4k | 371 | 2026-12-19T08:15:39Z |  Minimalist framework for dealing with websocket sessions, includes broadcasting and automatic ping/pong handling. |
 | [sideshow/apns2](https://github.com/sideshow/apns2) | 3k | 354 | 2026-12-11T14:57:45Z |  HTTP/2 Apple Push Notification provider for Go - Send push notifications to iOS, tvOS, Safari and OSX apps. |
 | [dunglas/mercure](https://github.com/dunglas/mercure) | 5k | 351 | 2026-12-23T21:04:45Z |  Server and library to dispatch server-sent updates using the Mercure protocol (built on top of Server-Sent Events). |
 | [godbus/dbus](https://github.com/godbus/dbus) | 1k | 258 | 2026-12-23T00:50:18Z |  Native Go bindings for D-Bus. |
 | [asaskevich/EventBus](https://github.com/asaskevich/EventBus) | 2k | 243 | 2026-12-16T21:29:29Z |  The lightweight event bus with async compatibility. |
-| [riverqueue/river](https://github.com/riverqueue/river) | 6k | 218 | 2026-12-24T00:36:34Z |  Fast and reliable background jobs on Postgres and SQLite, with transactional enqueueing, scheduling and a web UI. |
+| [riverqueue/river](https://github.com/riverqueue/river) | 6k | 220 | 2026-12-25T03:24:22Z |  Fast and reliable background jobs on Postgres and SQLite, with transactional enqueueing, scheduling and a web UI. |
 | [uniqush/uniqush-push](https://github.com/uniqush/uniqush-push) | 2k | 204 | 2026-12-23T03:01:35Z |  Redis backed unified push service for server-side notifications to mobile devices. |
 | [rabbitmq/amqp091-go](https://github.com/rabbitmq/amqp091-go) | 2k | 191 | 2026-12-23T20:50:21Z |  Go RabbitMQ Client Library. |
 | [chanify/chanify](https://github.com/chanify/chanify) | 1k | 102 | 2026-12-21T01:50:58Z |  A push notification server send message to your iOS devices. |
@@ -144,25 +144,25 @@ Libraries that implement messaging systems.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [centrifugal/centrifugo](https://github.com/centrifugal/centrifugo) | 11k | 774 | 2026-12-24T03:03:33Z |  Real-time messaging (Websockets or SockJS) server in Go. |
-| [RichardKnop/machinery](https://github.com/RichardKnop/machinery) | 8k | 932 | 2026-12-24T02:19:49Z |  Asynchronous task queue/job queue based on distributed message passing. |
-| [riverqueue/river](https://github.com/riverqueue/river) | 6k | 218 | 2026-12-24T00:36:34Z |  Fast and reliable background jobs on Postgres and SQLite, with transactional enqueueing, scheduling and a web UI. |
+| [riverqueue/river](https://github.com/riverqueue/river) | 6k | 220 | 2026-12-25T03:24:22Z |  Fast and reliable background jobs on Postgres and SQLite, with transactional enqueueing, scheduling and a web UI. |
+| [centrifugal/centrifugo](https://github.com/centrifugal/centrifugo) | 11k | 775 | 2026-12-25T03:08:27Z |  Real-time messaging (Websockets or SockJS) server in Go. |
+| [nats-io/nats.go](https://github.com/nats-io/nats.go) | 7k | 898 | 2026-12-24T18:32:11Z |  Go client for the NATS |
+| [hibiken/asynq](https://github.com/hibiken/asynq) | 14k | 1k | 2026-12-24T18:31:57Z |  A simple, reliable, and efficient distributed task queue for Go built on top of Redis. |
+| [ThreeDotsLabs/watermill](https://github.com/ThreeDotsLabs/watermill) | 10k | 520 | 2026-12-24T16:27:17Z |  Working efficiently with message streams. Building event driven applications, enabling event sourcing, RPC over messages, sagas. Can use conventional pub/sub implementations like Kafka or RabbitMQ, but also HTTP or MySQL binlog. |
+| [Shopify/sarama](https://github.com/Shopify/sarama) | 13k | 2k | 2026-12-24T09:08:03Z |  Go library for Apache Kafka. |
+| [RichardKnop/machinery](https://github.com/RichardKnop/machinery) | 8k | 932 | 2026-12-24T09:06:12Z |  Asynchronous task queue/job queue based on distributed message passing. |
 | [dunglas/mercure](https://github.com/dunglas/mercure) | 5k | 351 | 2026-12-23T21:04:45Z |  Server and library to dispatch server-sent updates using the Mercure protocol (built on top of Server-Sent Events). |
 | [rabbitmq/amqp091-go](https://github.com/rabbitmq/amqp091-go) | 2k | 191 | 2026-12-23T20:50:21Z |  Go RabbitMQ Client Library. |
 | [Clivern/Beaver](https://github.com/Clivern/Beaver) | 2k | 85 | 2026-12-23T20:18:54Z |  A real time messaging server to build a scalable in-app notifications, multiplayer games, chat apps in web and mobile apps. |
 | [timbray/quamina](https://github.com/timbray/quamina) | 513 | 31 | 2026-12-23T20:17:39Z |  Fast pattern-matching for filtering messages and events. |
 | [kirimatt/goncordia](https://github.com/kirimatt/goncordia) | 51 | 3 | 2026-12-23T20:03:33Z |  Background job queue on the database you already use (Postgres, MySQL, SQLite, MongoDB, Redis and more), with transactional enqueue and typed futures. |
 | [goptics/varmq](https://github.com/goptics/varmq) | 209 | 21 | 2026-12-23T18:22:32Z |  A storage-agnostic message queue and worker pool for concurrent Go programs. |
-| [hibiken/asynq](https://github.com/hibiken/asynq) | 14k | 1k | 2026-12-23T17:49:57Z |  A simple, reliable, and efficient distributed task queue for Go built on top of Redis. |
 | [vardius/message-bus](https://github.com/vardius/message-bus) | 295 | 50 | 2026-12-23T17:30:42Z |  messagebus is a Go simple async message bus, perfect for using as event bus when doing event sourcing, CQRS, DDD. |
-| [nats-io/nats.go](https://github.com/nats-io/nats.go) | 7k | 892 | 2026-12-23T16:06:34Z |  Go client for the NATS |
 | [SchwarzDigits/hypermatch](https://github.com/SchwarzDigits/hypermatch) | 42 | 3 | 2026-12-23T14:49:25Z |  Matches events against large sets of rules, with rules written in Go or as JSON. |
 | [rafaelaugustos/kiln](https://github.com/rafaelaugustos/kiln) | 9 | 1 | 2026-12-23T14:48:12Z |  Persistent background jobs in PostgreSQL, MySQL or SQLite, with retries, workflows, recurring jobs and a dashboard. |
 | [Raezil/GoEventBus](https://github.com/Raezil/GoEventBus) | 77 | 10 | 2026-12-23T14:27:26Z |  A blazing‑fast, in‑memory, lock‑free event bus library |
-| [ThreeDotsLabs/watermill](https://github.com/ThreeDotsLabs/watermill) | 10k | 519 | 2026-12-23T07:34:52Z |  Working efficiently with message streams. Building event driven applications, enabling event sourcing, RPC over messages, sagas. Can use conventional pub/sub implementations like Kafka or RabbitMQ, but also HTTP or MySQL binlog. |
-| [Shopify/sarama](https://github.com/Shopify/sarama) | 13k | 2k | 2026-12-23T04:19:57Z |  Go library for Apache Kafka. |
 | [uniqush/uniqush-push](https://github.com/uniqush/uniqush-push) | 2k | 204 | 2026-12-23T03:01:35Z |  Redis backed unified push service for server-side notifications to mobile devices. |
-| [confluentinc/confluent-kafka-go](https://github.com/confluentinc/confluent-kafka-go) | 5k | 709 | 2026-12-23T01:21:57Z |  confluent-kafka-go is Confluent's Golang client for Apache Kafka and the Confluent Platform. |
+| [confluentinc/confluent-kafka-go](https://github.com/confluentinc/confluent-kafka-go) | 5k | 710 | 2026-12-23T01:21:57Z |  confluent-kafka-go is Confluent's Golang client for Apache Kafka and the Confluent Platform. |
 | [godbus/dbus](https://github.com/godbus/dbus) | 1k | 258 | 2026-12-23T00:50:18Z |  Native Go bindings for D-Bus. |
 | [sybrexsys/RapidMQ](https://github.com/sybrexsys/RapidMQ) | 69 | 12 | 2026-12-22T03:03:17Z |  RapidMQ is a lightweight and reliable library for managing of the local messages queue. |
 | [furdarius/rabbitroutine](https://github.com/furdarius/rabbitroutine) | 115 | 17 | 2026-12-21T17:42:57Z |  Lightweight library that handles RabbitMQ auto-reconnect and publishing retries. The library takes into account the need to re-declare entities in RabbitMQ after reconnection. |
@@ -172,7 +172,7 @@ Libraries that implement messaging systems.
 | [asaskevich/EventBus](https://github.com/asaskevich/EventBus) | 2k | 243 | 2026-12-16T21:29:29Z |  The lightweight event bus with async compatibility. |
 | [olebedev/emitter](https://github.com/olebedev/emitter) | 528 | 38 | 2026-12-16T13:01:22Z |  Emits events using Go way, with wildcard, predicates, cancellation possibilities and many other good wins. |
 | [maxatome/go-vitotrol](https://github.com/maxatome/go-vitotrol) | 25 | 9 | 2026-12-15T08:08:36Z |  Client library to Viessmann Vitotrol web service. |
-| [nsqio/go-nsq](https://github.com/nsqio/go-nsq) | 3k | 438 | 2026-12-14T23:09:32Z |  the official Go package for NSQ. |
+| [nsqio/go-nsq](https://github.com/nsqio/go-nsq) | 3k | 437 | 2026-12-14T23:09:32Z |  the official Go package for NSQ. |
 | [sideshow/apns2](https://github.com/sideshow/apns2) | 3k | 354 | 2026-12-11T14:57:45Z |  HTTP/2 Apple Push Notification provider for Go - Send push notifications to iOS, tvOS, Safari and OSX apps. |
 | [agoalofalife/event](https://github.com/agoalofalife/event) | 60 | 12 | 2026-12-10T18:38:10Z |  Implementation of the pattern observer. |
 | [nanomsg/mangos](https://github.com/nanomsg/mangos) | 765 | 84 | 2026-12-10T11:59:50Z |  Pure go implementation of the Nanomsg ("Scalability Protocols") with transport interoperability. |
