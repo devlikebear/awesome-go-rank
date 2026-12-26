@@ -6,9 +6,9 @@ Libraries and tools help with build automation.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [cosmtrek/air](https://github.com/cosmtrek/air) | 24k | 962 | 2026-12-25T03:23:49Z |  Air - Live reload for Go apps. |
-| [go-task/task](https://github.com/go-task/task) | 17k | 978 | 2026-12-25T03:20:23Z |  simple "Make" alternative. |
-| [magefile/mage](https://github.com/magefile/mage) | 5k | 283 | 2026-12-20T10:17:09Z |  Mage is a make/rake-like build tool using Go. |
+| [cosmtrek/air](https://github.com/cosmtrek/air) | 24k | 961 | 2026-12-25T22:59:38Z |  Air - Live reload for Go apps. |
+| [go-task/task](https://github.com/go-task/task) | 17k | 979 | 2026-12-26T03:11:51Z |  simple "Make" alternative. |
+| [magefile/mage](https://github.com/magefile/mage) | 5k | 283 | 2026-12-25T18:27:01Z |  Mage is a make/rake-like build tool using Go. |
 | [tockins/realize](https://github.com/tockins/realize) | 4k | 228 | 2026-12-18T21:46:24Z |  Go build a system with file watchers and live to reload. Run, build and watch file changes with custom paths. |
 | [joerdav/xc](https://github.com/joerdav/xc) | 1k | 38 | 2026-12-24T05:52:31Z |  Task runner with README.md defined tasks, executable markdown. |
 | [goyek/goyek](https://github.com/goyek/goyek) | 702 | 38 | 2026-12-18T15:01:03Z |  Create build pipelines in Go. |
@@ -23,9 +23,9 @@ Libraries and tools help with build automation.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [go-task/task](https://github.com/go-task/task) | 17k | 978 | 2026-12-25T03:20:23Z |  simple "Make" alternative. |
-| [cosmtrek/air](https://github.com/cosmtrek/air) | 24k | 962 | 2026-12-25T03:23:49Z |  Air - Live reload for Go apps. |
-| [magefile/mage](https://github.com/magefile/mage) | 5k | 283 | 2026-12-20T10:17:09Z |  Mage is a make/rake-like build tool using Go. |
+| [go-task/task](https://github.com/go-task/task) | 17k | 979 | 2026-12-26T03:11:51Z |  simple "Make" alternative. |
+| [cosmtrek/air](https://github.com/cosmtrek/air) | 24k | 961 | 2026-12-25T22:59:38Z |  Air - Live reload for Go apps. |
+| [magefile/mage](https://github.com/magefile/mage) | 5k | 283 | 2026-12-25T18:27:01Z |  Mage is a make/rake-like build tool using Go. |
 | [tockins/realize](https://github.com/tockins/realize) | 4k | 228 | 2026-12-18T21:46:24Z |  Go build a system with file watchers and live to reload. Run, build and watch file changes with custom paths. |
 | [taskctl/taskctl](https://github.com/taskctl/taskctl) | 434 | 50 | 2026-12-21T17:13:09Z |  Concurrent task runner. |
 | [joerdav/xc](https://github.com/joerdav/xc) | 1k | 38 | 2026-12-24T05:52:31Z |  Task runner with README.md defined tasks, executable markdown. |
@@ -40,11 +40,11 @@ Libraries and tools help with build automation.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [cosmtrek/air](https://github.com/cosmtrek/air) | 24k | 962 | 2026-12-25T03:23:49Z |  Air - Live reload for Go apps. |
-| [go-task/task](https://github.com/go-task/task) | 17k | 978 | 2026-12-25T03:20:23Z |  simple "Make" alternative. |
+| [go-task/task](https://github.com/go-task/task) | 17k | 979 | 2026-12-26T03:11:51Z |  simple "Make" alternative. |
+| [cosmtrek/air](https://github.com/cosmtrek/air) | 24k | 961 | 2026-12-25T22:59:38Z |  Air - Live reload for Go apps. |
+| [magefile/mage](https://github.com/magefile/mage) | 5k | 283 | 2026-12-25T18:27:01Z |  Mage is a make/rake-like build tool using Go. |
 | [joerdav/xc](https://github.com/joerdav/xc) | 1k | 38 | 2026-12-24T05:52:31Z |  Task runner with README.md defined tasks, executable markdown. |
 | [taskctl/taskctl](https://github.com/taskctl/taskctl) | 434 | 50 | 2026-12-21T17:13:09Z |  Concurrent task runner. |
-| [magefile/mage](https://github.com/magefile/mage) | 5k | 283 | 2026-12-20T10:17:09Z |  Mage is a make/rake-like build tool using Go. |
 | [tockins/realize](https://github.com/tockins/realize) | 4k | 228 | 2026-12-18T21:46:24Z |  Go build a system with file watchers and live to reload. Run, build and watch file changes with custom paths. |
 | [goyek/goyek](https://github.com/goyek/goyek) | 702 | 38 | 2026-12-18T15:01:03Z |  Create build pipelines in Go. |
 | [rexrun-dev/rex](https://github.com/rexrun-dev/rex) | 9 | 0 | 2026-12-17T10:22:10Z |  Zero-config universal project runner. Detects your stack (Go, Node, Python, Rust, PHP, Zig, Elixir) and runs the right command. |
