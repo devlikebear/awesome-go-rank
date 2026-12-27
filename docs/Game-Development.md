@@ -6,11 +6,11 @@ Awesome game development libraries.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [hajimehoshi/ebiten](https://github.com/hajimehoshi/ebiten) | 14k | 824 | 2026-12-26T01:13:31Z |  dead simple 2D game engine in Go. |
+| [hajimehoshi/ebiten](https://github.com/hajimehoshi/ebiten) | 14k | 824 | 2026-12-26T20:35:05Z |  dead simple 2D game engine in Go. |
 | [name5566/leaf](https://github.com/name5566/leaf) | 6k | 1k | 2026-12-23T14:57:17Z |  Lightweight game server framework. |
-| [lonng/nano](https://github.com/lonng/nano) | 3k | 462 | 2026-12-18T05:57:42Z |  Lightweight, facility, high performance golang based game server framework. |
+| [lonng/nano](https://github.com/lonng/nano) | 3k | 462 | 2026-12-26T15:49:03Z |  Lightweight, facility, high performance golang based game server framework. |
 | [g3n/engine](https://github.com/g3n/engine) | 3k | 313 | 2026-12-24T10:34:04Z |  Go 3D Game Engine. |
-| [topfreegames/pitaya](https://github.com/topfreegames/pitaya) | 3k | 553 | 2026-12-25T03:04:49Z |  Scalable game server framework with clustering support and client libraries for iOS, Android, Unity and others through the C SDK. |
+| [topfreegames/pitaya](https://github.com/topfreegames/pitaya) | 3k | 555 | 2026-12-26T09:21:27Z |  Scalable game server framework with clustering support and client libraries for iOS, Android, Unity and others through the C SDK. |
 | [xiaonanln/goworld](https://github.com/xiaonanln/goworld) | 3k | 474 | 2026-12-17T13:06:10Z |  Scalable game server engine, featuring space-entity framework and hot-swapping. |
 | [gen2brain/raylib-go](https://github.com/gen2brain/raylib-go) | 3k | 210 | 2026-12-25T16:23:50Z |  Go bindings for [raylib](https://www.raylib.com/), a simple and easy-to-use library to learn videogames programming. |
 | [veandco/go-sdl2](https://github.com/veandco/go-sdl2) | 2k | 231 | 2026-12-13T01:39:15Z |  Go bindings for the [Simple DirectMedia Layer](https://www.libsdl.org/). |
@@ -40,10 +40,10 @@ Awesome game development libraries.
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
 | [name5566/leaf](https://github.com/name5566/leaf) | 6k | 1k | 2026-12-23T14:57:17Z |  Lightweight game server framework. |
-| [hajimehoshi/ebiten](https://github.com/hajimehoshi/ebiten) | 14k | 824 | 2026-12-26T01:13:31Z |  dead simple 2D game engine in Go. |
-| [topfreegames/pitaya](https://github.com/topfreegames/pitaya) | 3k | 553 | 2026-12-25T03:04:49Z |  Scalable game server framework with clustering support and client libraries for iOS, Android, Unity and others through the C SDK. |
+| [hajimehoshi/ebiten](https://github.com/hajimehoshi/ebiten) | 14k | 824 | 2026-12-26T20:35:05Z |  dead simple 2D game engine in Go. |
+| [topfreegames/pitaya](https://github.com/topfreegames/pitaya) | 3k | 555 | 2026-12-26T09:21:27Z |  Scalable game server framework with clustering support and client libraries for iOS, Android, Unity and others through the C SDK. |
 | [xiaonanln/goworld](https://github.com/xiaonanln/goworld) | 3k | 474 | 2026-12-17T13:06:10Z |  Scalable game server engine, featuring space-entity framework and hot-swapping. |
-| [lonng/nano](https://github.com/lonng/nano) | 3k | 462 | 2026-12-18T05:57:42Z |  Lightweight, facility, high performance golang based game server framework. |
+| [lonng/nano](https://github.com/lonng/nano) | 3k | 462 | 2026-12-26T15:49:03Z |  Lightweight, facility, high performance golang based game server framework. |
 | [g3n/engine](https://github.com/g3n/engine) | 3k | 313 | 2026-12-24T10:34:04Z |  Go 3D Game Engine. |
 | [veandco/go-sdl2](https://github.com/veandco/go-sdl2) | 2k | 231 | 2026-12-13T01:39:15Z |  Go bindings for the [Simple DirectMedia Layer](https://www.libsdl.org/). |
 | [gen2brain/raylib-go](https://github.com/gen2brain/raylib-go) | 3k | 210 | 2026-12-25T16:23:50Z |  Go bindings for [raylib](https://www.raylib.com/), a simple and easy-to-use library to learn videogames programming. |
@@ -72,20 +72,20 @@ Awesome game development libraries.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [hajimehoshi/ebiten](https://github.com/hajimehoshi/ebiten) | 14k | 824 | 2026-12-26T01:13:31Z |  dead simple 2D game engine in Go. |
+| [hajimehoshi/ebiten](https://github.com/hajimehoshi/ebiten) | 14k | 824 | 2026-12-26T20:35:05Z |  dead simple 2D game engine in Go. |
+| [lonng/nano](https://github.com/lonng/nano) | 3k | 462 | 2026-12-26T15:49:03Z |  Lightweight, facility, high performance golang based game server framework. |
+| [topfreegames/pitaya](https://github.com/topfreegames/pitaya) | 3k | 555 | 2026-12-26T09:21:27Z |  Scalable game server framework with clustering support and client libraries for iOS, Android, Unity and others through the C SDK. |
 | [gen2brain/raylib-go](https://github.com/gen2brain/raylib-go) | 3k | 210 | 2026-12-25T16:23:50Z |  Go bindings for [raylib](https://www.raylib.com/), a simple and easy-to-use library to learn videogames programming. |
 | [gravitton/hexagon](https://github.com/gravitton/hexagon) | 10 | 1 | 2026-12-25T09:24:19Z |  Hexagonal grid math: coordinates, ranges, lines and field of view. |
 | [gravitton/geometry](https://github.com/gravitton/geometry) | 5 | 2 | 2026-12-25T09:24:05Z |  Generic, cross-platform deterministic 2D geometry: shapes, paths, collisions and raycasts. |
 | [EngoEngine/engo](https://github.com/EngoEngine/engo) | 2k | 135 | 2026-12-25T08:59:36Z |  Engo is an open-source 2D game engine written in Go. It follows the Entity-Component-System paradigm. |
 | [dobyte/due](https://github.com/dobyte/due) | 1k | 183 | 2026-12-25T04:09:18Z |  Distributed game server framework with a modular component design, providing tcp, kcp, ws and quic gateways. |
-| [topfreegames/pitaya](https://github.com/topfreegames/pitaya) | 3k | 553 | 2026-12-25T03:04:49Z |  Scalable game server framework with clustering support and client libraries for iOS, Android, Unity and others through the C SDK. |
 | [g3n/engine](https://github.com/g3n/engine) | 3k | 313 | 2026-12-24T10:34:04Z |  Go 3D Game Engine. |
 | [s0rg/fantasyname](https://github.com/s0rg/fantasyname) | 45 | 2 | 2026-12-24T02:19:24Z |  Fantasy names generator. |
 | [name5566/leaf](https://github.com/name5566/leaf) | 6k | 1k | 2026-12-23T14:57:17Z |  Lightweight game server framework. |
 | [gogpu/naga](https://github.com/gogpu/naga) | 64 | 17 | 2026-12-23T00:33:26Z | ). |
 | [mlange-42/ark](https://github.com/mlange-42/ark) | 315 | 14 | 2026-12-22T12:13:39Z |  Archetype-based Entity Component System (ECS) for Go. |
 | [Zyko0/go-sdl3](https://github.com/Zyko0/go-sdl3) | 159 | 20 | 2026-12-21T03:09:19Z |  Go bindings for [SDL3](https://www.libsdl.org/). |
-| [lonng/nano](https://github.com/lonng/nano) | 3k | 462 | 2026-12-18T05:57:42Z |  Lightweight, facility, high performance golang based game server framework. |
 | [gopxl/pixel](https://github.com/gopxl/pixel) | 393 | 14 | 2026-12-17T14:37:32Z |  Hand-crafted 2D game library in Go. |
 | [xiaonanln/goworld](https://github.com/xiaonanln/goworld) | 3k | 474 | 2026-12-17T13:06:10Z |  Scalable game server engine, featuring space-entity framework and hot-swapping. |
 | [andygeiss/ecs](https://github.com/andygeiss/ecs) | 179 | 12 | 2026-12-16T00:20:52Z |  Build your own Game-Engine based on the Entity Component System concept in Golang. |
