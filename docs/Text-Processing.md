@@ -6,27 +6,27 @@ Libraries for parsing and manipulating texts.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [asciimoo/colly](https://github.com/asciimoo/colly) | 26k | 2k | 2026-12-26T15:07:36Z |  Fast and Elegant Scraping Framework for Gophers. |
-| [PuerkitoBio/goquery](https://github.com/PuerkitoBio/goquery) | 15k | 966 | 2026-12-23T16:58:48Z |  GoQuery brings a syntax and a set of features similar to jQuery to the Go language. |
-| [mvdan/sh](https://github.com/mvdan/sh) | 9k | 477 | 2026-12-27T01:28:02Z |  Shell parser and formatter. |
+| [asciimoo/colly](https://github.com/asciimoo/colly) | 26k | 2k | 2026-12-28T00:48:53Z |  Fast and Elegant Scraping Framework for Gophers. |
+| [PuerkitoBio/goquery](https://github.com/PuerkitoBio/goquery) | 15k | 968 | 2026-12-27T15:37:39Z |  GoQuery brings a syntax and a set of features similar to jQuery to the Go language. |
+| [mvdan/sh](https://github.com/mvdan/sh) | 9k | 477 | 2026-12-28T01:14:44Z |  Shell parser and formatter. |
 | [russross/blackfriday](https://github.com/russross/blackfriday) | 6k | 599 | 2026-12-22T21:35:10Z |  Markdown processor in Go. |
-| [duke-git/lancet](https://github.com/duke-git/lancet) | 5k | 547 | 2026-12-26T05:46:58Z |  A comprehensive, Lodash-like utility library for Go |
-| [yuin/goldmark](https://github.com/yuin/goldmark) | 5k | 335 | 2026-12-26T19:27:01Z |  A Markdown parser written in Go. Easy to extend, standard (CommonMark) compliant, well structured. |
+| [duke-git/lancet](https://github.com/duke-git/lancet) | 5k | 550 | 2026-12-27T17:50:36Z |  A comprehensive, Lodash-like utility library for Go |
+| [yuin/goldmark](https://github.com/yuin/goldmark) | 5k | 335 | 2026-12-28T03:26:14Z |  A Markdown parser written in Go. Easy to extend, standard (CommonMark) compliant, well structured. |
 | [BurntSushi/toml](https://github.com/BurntSushi/toml) | 5k | 581 | 2026-12-25T21:46:21Z |  TOML configuration format (encoder/decoder with reflection). |
 | [dustin/go-humanize](https://github.com/dustin/go-humanize) | 5k | 298 | 2026-12-26T17:42:51Z |  Formatters for time, numbers, and memory size to human readable format. |
-| [JohannesKaufmann/html-to-markdown](https://github.com/JohannesKaufmann/html-to-markdown) | 4k | 233 | 2026-12-26T11:04:15Z |  Convert HTML to Markdown. Even works with entire websites and can be extended through rules. |
+| [JohannesKaufmann/html-to-markdown](https://github.com/JohannesKaufmann/html-to-markdown) | 4k | 234 | 2026-12-28T02:49:40Z |  Convert HTML to Markdown. Even works with entire websites and can be extended through rules. |
 | [microcosm-cc/bluemonday](https://github.com/microcosm-cc/bluemonday) | 4k | 205 | 2026-12-25T10:45:28Z |  HTML Sanitizer. |
-| [mmcdole/gofeed](https://github.com/mmcdole/gofeed) | 3k | 239 | 2026-12-23T00:50:46Z |  Parse RSS and Atom feeds in Go. |
-| [neilotoole/sq](https://github.com/neilotoole/sq) | 3k | 102 | 2026-12-25T02:57:19Z |  Convert data from SQL databases or document formats like CSV or Excel into formats such as JSON, Excel, CSV, HTML, Markdown, XML, and YAML. |
+| [mmcdole/gofeed](https://github.com/mmcdole/gofeed) | 3k | 242 | 2026-12-23T00:50:46Z |  Parse RSS and Atom feeds in Go. |
+| [neilotoole/sq](https://github.com/neilotoole/sq) | 3k | 106 | 2026-12-27T20:02:20Z |  Convert data from SQL databases or document formats like CSV or Excel into formats such as JSON, Excel, CSV, HTML, Markdown, XML, and YAML. |
 | [google/go-querystring](https://github.com/google/go-querystring) | 2k | 198 | 2026-12-06T03:11:20Z |  Go library for encoding structs into URL query parameters. |
-| [pelletier/go-toml](https://github.com/pelletier/go-toml) | 2k | 274 | 2026-12-25T03:24:19Z |  Go library for the TOML format with query support and handy cli tools. |
+| [pelletier/go-toml](https://github.com/pelletier/go-toml) | 2k | 273 | 2026-12-27T03:18:27Z |  Go library for the TOML format with query support and handy cli tools. |
 | [goforj/godump](https://github.com/goforj/godump) | 2k | 37 | 2026-12-22T23:58:55Z |  Pretty-print Go structs with Laravel/Symfony-style dumps, full type info, colorized CLI output, cycle detection, and private field access. |
-| [olebedev/when](https://github.com/olebedev/when) | 1k | 101 | 2026-12-18T22:29:11Z |  Natural EN and RU language date/time parser with pluggable rules. |
+| [olebedev/when](https://github.com/olebedev/when) | 1k | 102 | 2026-12-18T22:29:11Z |  Natural EN and RU language date/time parser with pluggable rules. |
 | [arunsupe/semantic-grep](https://github.com/arunsupe/semantic-grep) | 1k | 31 | 2026-12-26T20:35:54Z |  A semantic grep tool using word embeddings to find semantically similar matches. For example, searching for "death" will find "dead", "killing", "murder". |
 | [mvdan/xurls](https://github.com/mvdan/xurls) | 1k | 119 | 2026-12-21T13:11:56Z |  Extract urls from text. |
 | [mingrammer/commonregex](https://github.com/mingrammer/commonregex) | 891 | 72 | 2026-12-18T22:35:53Z |  A collection of common regular expressions for Go. |
 | [antchfx/htmlquery](https://github.com/antchfx/htmlquery) | 785 | 85 | 2026-12-16T21:29:46Z |  An XPath query package for HTML, lets you extract data or evaluate from HTML documents by an XPath expression. |
-| [mattn/go-runewidth](https://github.com/mattn/go-runewidth) | 733 | 120 | 2026-12-25T03:24:15Z |  Functions to get fixed width of the character or string. |
+| [mattn/go-runewidth](https://github.com/mattn/go-runewidth) | 733 | 121 | 2026-12-25T03:24:15Z |  Functions to get fixed width of the character or string. |
 | [slotix/dataflowkit](https://github.com/slotix/dataflowkit) | 714 | 81 | 2026-12-11T17:51:21Z |  Web scraping Framework to turn websites into structured data. |
 | [clbanning/mxj](https://github.com/clbanning/mxj) | 627 | 119 | 2026-11-13T15:56:37Z |  Encode / decode XML as JSON or map[string]interface{}; extract values with dot-notation paths and wildcards. Replaces x2j and j2x packages. |
 | [labstack/gommon](https://github.com/labstack/gommon/tree/master/bytes) | 600 | 106 | 2026-12-21T02:49:39Z |  Formats and parses numeric byte values (10K, 2M, 3G, etc.). |
@@ -66,46 +66,47 @@ Libraries for parsing and manipulating texts.
 | [stackerzzq/xj2go](https://github.com/stackerzzq/xj2go) | 36 | 8 | 2025-02-26T03:50:55Z |  Convert xml or json to go struct. |
 | [kkyr/go-recipe](https://github.com/kkyr/go-recipe) | 33 | 3 | 2026-09-01T19:52:40Z |  A package for scraping recipes from websites. |
 | [aerogo/codetree](https://github.com/aerogo/codetree) | 25 | 5 | 2025-04-23T02:06:20Z |  Parses indented code (python, pixy, scarlet, etc.) and returns a tree structure. |
-| [codemodus/kace](https://github.com/codemodus/kace) | 22 | 2 | 2026-05-13T23:18:04Z |  Common case conversions covering common initialisms. |
 | [jeduden/mdsmith](https://github.com/jeduden/mdsmith) | 22 | 3 | 2026-11-24T15:18:09Z |  fast, auto-fixing Markdown linter and formatter. Checks style, readability, structure, and cross-file integrity. |
+| [codemodus/kace](https://github.com/codemodus/kace) | 22 | 2 | 2026-05-13T23:18:04Z |  Common case conversions covering common initialisms. |
 | [Dynom/TySug](https://github.com/Dynom/TySug) | 20 | 4 | 2026-10-20T07:38:41Z |  Alternative suggestions with respect to keyboard layouts. |
 | [drewstinnett/go-output-format](https://github.com/drewstinnett/go-output-format) | 17 | 2 | 2026-12-04T08:47:27Z |  Output go structures into multiple formats (YAML/JSON/etc) in your command line app. |
 | [cyucelen/walker](https://github.com/cyucelen/walker) | 16 | 0 | 2026-10-22T17:48:02Z |  Seamlessly fetch paginated data from any source. Simple and high performance API scraping included. |
-| [hscells/doi](https://github.com/hscells/doi) | 11 | 2 | 2025-01-29T15:25:40Z |  Document object identifier (doi) parser in Go. |
-| [nproc/parseargs-go](https://github.com/nproc/parseargs-go) | 11 | 6 | 2026-10-10T15:39:06Z |  string argument parser that understands quotes and backslashes. |
 | [CalebQ42/bbConvert](https://github.com/CalebQ42/bbConvert) | 11 | 3 | 2026-09-19T19:51:39Z |  Converts bbCode to HTML that allows you to add support for custom bbCode tags. |
+| [nproc/parseargs-go](https://github.com/nproc/parseargs-go) | 11 | 6 | 2026-10-10T15:39:06Z |  string argument parser that understands quotes and backslashes. |
+| [hscells/doi](https://github.com/hscells/doi) | 11 | 2 | 2025-01-29T15:25:40Z |  Document object identifier (doi) parser in Go. |
 | [askeladdk/prattle](https://github.com/askeladdk/prattle) | 10 | 0 | 2026-09-18T12:54:36Z |  Scan and parse LL(1) grammars simply and efficiently. |
 | [Wing924/ltsv](https://github.com/Wing924/ltsv) | 9 | 2 | 2026-02-15T02:22:50Z |  High performance [LTSV (Labeled Tab Separated Value)](http://ltsv.org/) reader for Go. |
 | [aafeher/go-sitemap-parser](https://github.com/aafeher/go-sitemap-parser) | 8 | 1 | 2026-11-11T21:03:55Z |  Go language library for parsing Sitemaps. |
 | [unilibs/uniwidth](https://github.com/unilibs/uniwidth) | 8 | 1 | 2026-08-25T17:28:07Z |  High-performance Unicode character width calculation with SWAR optimization, O(1) lookup tables, and ZWJ emoji support. |
 | [isbm/textwrap](https://github.com/isbm/textwrap) | 7 | 5 | 2026-04-05T19:21:20Z |  Wraps text at end of lines. Implementation of `textwrap` module from Python. |
-| [nikolaydubina/htmlyaml](https://github.com/nikolaydubina/htmlyaml) | 6 | 2 | 2026-11-03T11:10:02Z |  Rich rendering of YAML as HTML in Go. |
+| [motiv8-team/go-ua-parser](https://github.com/motiv8-team/go-ua-parser) | 7 | 0 | 2026-11-03T13:09:49Z |  HTTP User-Agent parser that detects browsers, operating systems, devices, and bots, with Client Hints support. |
 | [dcadolph/slop-chop](https://github.com/dcadolph/slop-chop) | 6 | 0 | 2026-12-23T00:46:51Z |  Deterministic linter that flags and strips AI writing tells such as em dashes, stock phrases, and filler words. |
+| [nikolaydubina/htmlyaml](https://github.com/nikolaydubina/htmlyaml) | 6 | 2 | 2026-11-03T11:10:02Z |  Rich rendering of YAML as HTML in Go. |
 | [bobg/htree](https://github.com/bobg/htree) | 5 | 0 | 2026-07-06T07:25:53Z |  Traverse, navigate, filter, and otherwise process trees of [html.Node](https://pkg.go.dev/golang.org/x/net/html#Node) objects. |
 
 ### Ranked by Forks
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [asciimoo/colly](https://github.com/asciimoo/colly) | 26k | 2k | 2026-12-26T15:07:36Z |  Fast and Elegant Scraping Framework for Gophers. |
-| [PuerkitoBio/goquery](https://github.com/PuerkitoBio/goquery) | 15k | 966 | 2026-12-23T16:58:48Z |  GoQuery brings a syntax and a set of features similar to jQuery to the Go language. |
+| [asciimoo/colly](https://github.com/asciimoo/colly) | 26k | 2k | 2026-12-28T00:48:53Z |  Fast and Elegant Scraping Framework for Gophers. |
+| [PuerkitoBio/goquery](https://github.com/PuerkitoBio/goquery) | 15k | 968 | 2026-12-27T15:37:39Z |  GoQuery brings a syntax and a set of features similar to jQuery to the Go language. |
 | [russross/blackfriday](https://github.com/russross/blackfriday) | 6k | 599 | 2026-12-22T21:35:10Z |  Markdown processor in Go. |
 | [BurntSushi/toml](https://github.com/BurntSushi/toml) | 5k | 581 | 2026-12-25T21:46:21Z |  TOML configuration format (encoder/decoder with reflection). |
-| [duke-git/lancet](https://github.com/duke-git/lancet) | 5k | 547 | 2026-12-26T05:46:58Z |  A comprehensive, Lodash-like utility library for Go |
-| [mvdan/sh](https://github.com/mvdan/sh) | 9k | 477 | 2026-12-27T01:28:02Z |  Shell parser and formatter. |
-| [yuin/goldmark](https://github.com/yuin/goldmark) | 5k | 335 | 2026-12-26T19:27:01Z |  A Markdown parser written in Go. Easy to extend, standard (CommonMark) compliant, well structured. |
+| [duke-git/lancet](https://github.com/duke-git/lancet) | 5k | 550 | 2026-12-27T17:50:36Z |  A comprehensive, Lodash-like utility library for Go |
+| [mvdan/sh](https://github.com/mvdan/sh) | 9k | 477 | 2026-12-28T01:14:44Z |  Shell parser and formatter. |
+| [yuin/goldmark](https://github.com/yuin/goldmark) | 5k | 335 | 2026-12-28T03:26:14Z |  A Markdown parser written in Go. Easy to extend, standard (CommonMark) compliant, well structured. |
 | [dustin/go-humanize](https://github.com/dustin/go-humanize) | 5k | 298 | 2026-12-26T17:42:51Z |  Formatters for time, numbers, and memory size to human readable format. |
-| [pelletier/go-toml](https://github.com/pelletier/go-toml) | 2k | 274 | 2026-12-25T03:24:19Z |  Go library for the TOML format with query support and handy cli tools. |
-| [mmcdole/gofeed](https://github.com/mmcdole/gofeed) | 3k | 239 | 2026-12-23T00:50:46Z |  Parse RSS and Atom feeds in Go. |
-| [JohannesKaufmann/html-to-markdown](https://github.com/JohannesKaufmann/html-to-markdown) | 4k | 233 | 2026-12-26T11:04:15Z |  Convert HTML to Markdown. Even works with entire websites and can be extended through rules. |
+| [pelletier/go-toml](https://github.com/pelletier/go-toml) | 2k | 273 | 2026-12-27T03:18:27Z |  Go library for the TOML format with query support and handy cli tools. |
+| [mmcdole/gofeed](https://github.com/mmcdole/gofeed) | 3k | 242 | 2026-12-23T00:50:46Z |  Parse RSS and Atom feeds in Go. |
+| [JohannesKaufmann/html-to-markdown](https://github.com/JohannesKaufmann/html-to-markdown) | 4k | 234 | 2026-12-28T02:49:40Z |  Convert HTML to Markdown. Even works with entire websites and can be extended through rules. |
 | [microcosm-cc/bluemonday](https://github.com/microcosm-cc/bluemonday) | 4k | 205 | 2026-12-25T10:45:28Z |  HTML Sanitizer. |
 | [google/go-querystring](https://github.com/google/go-querystring) | 2k | 198 | 2026-12-06T03:11:20Z |  Go library for encoding structs into URL query parameters. |
-| [mattn/go-runewidth](https://github.com/mattn/go-runewidth) | 733 | 120 | 2026-12-25T03:24:15Z |  Functions to get fixed width of the character or string. |
+| [mattn/go-runewidth](https://github.com/mattn/go-runewidth) | 733 | 121 | 2026-12-25T03:24:15Z |  Functions to get fixed width of the character or string. |
 | [mvdan/xurls](https://github.com/mvdan/xurls) | 1k | 119 | 2026-12-21T13:11:56Z |  Extract urls from text. |
 | [clbanning/mxj](https://github.com/clbanning/mxj) | 627 | 119 | 2026-11-13T15:56:37Z |  Encode / decode XML as JSON or map[string]interface{}; extract values with dot-notation paths and wildcards. Replaces x2j and j2x packages. |
+| [neilotoole/sq](https://github.com/neilotoole/sq) | 3k | 106 | 2026-12-27T20:02:20Z |  Convert data from SQL databases or document formats like CSV or Excel into formats such as JSON, Excel, CSV, HTML, Markdown, XML, and YAML. |
 | [labstack/gommon](https://github.com/labstack/gommon/tree/master/bytes) | 600 | 106 | 2026-12-21T02:49:39Z |  Formats and parses numeric byte values (10K, 2M, 3G, etc.). |
-| [neilotoole/sq](https://github.com/neilotoole/sq) | 3k | 102 | 2026-12-25T02:57:19Z |  Convert data from SQL databases or document formats like CSV or Excel into formats such as JSON, Excel, CSV, HTML, Markdown, XML, and YAML. |
-| [olebedev/when](https://github.com/olebedev/when) | 1k | 101 | 2026-12-18T22:29:11Z |  Natural EN and RU language date/time parser with pluggable rules. |
+| [olebedev/when](https://github.com/olebedev/when) | 1k | 102 | 2026-12-18T22:29:11Z |  Natural EN and RU language date/time parser with pluggable rules. |
 | [adrianmo/go-nmea](https://github.com/adrianmo/go-nmea) | 268 | 85 | 2026-11-03T11:15:18Z |  NMEA parser library for the Go language. |
 | [antchfx/htmlquery](https://github.com/antchfx/htmlquery) | 785 | 85 | 2026-12-16T21:29:46Z |  An XPath query package for HTML, lets you extract data or evaluate from HTML documents by an XPath expression. |
 | [slotix/dataflowkit](https://github.com/slotix/dataflowkit) | 714 | 81 | 2026-12-11T17:51:21Z |  Web scraping Framework to turn websites into structured data. |
@@ -148,44 +149,45 @@ Libraries for parsing and manipulating texts.
 | [Dynom/TySug](https://github.com/Dynom/TySug) | 20 | 4 | 2026-10-20T07:38:41Z |  Alternative suggestions with respect to keyboard layouts. |
 | [yassinebenaid/godump](https://github.com/yassinebenaid/godump) | 223 | 4 | 2026-12-26T16:06:34Z |  Pretty print any GO variable with ease, an alternative to Go's `fmt.Printf("%#v")`. |
 | [kkyr/go-recipe](https://github.com/kkyr/go-recipe) | 33 | 3 | 2026-09-01T19:52:40Z |  A package for scraping recipes from websites. |
-| [jeduden/mdsmith](https://github.com/jeduden/mdsmith) | 22 | 3 | 2026-11-24T15:18:09Z |  fast, auto-fixing Markdown linter and formatter. Checks style, readability, structure, and cross-file integrity. |
 | [CalebQ42/bbConvert](https://github.com/CalebQ42/bbConvert) | 11 | 3 | 2026-09-19T19:51:39Z |  Converts bbCode to HTML that allows you to add support for custom bbCode tags. |
-| [codemodus/kace](https://github.com/codemodus/kace) | 22 | 2 | 2026-05-13T23:18:04Z |  Common case conversions covering common initialisms. |
-| [drewstinnett/go-output-format](https://github.com/drewstinnett/go-output-format) | 17 | 2 | 2026-12-04T08:47:27Z |  Output go structures into multiple formats (YAML/JSON/etc) in your command line app. |
-| [nikolaydubina/htmlyaml](https://github.com/nikolaydubina/htmlyaml) | 6 | 2 | 2026-11-03T11:10:02Z |  Rich rendering of YAML as HTML in Go. |
-| [hscells/doi](https://github.com/hscells/doi) | 11 | 2 | 2025-01-29T15:25:40Z |  Document object identifier (doi) parser in Go. |
-| [zoomio/tagify](https://github.com/zoomio/tagify) | 39 | 2 | 2025-11-29T12:05:47Z |  Produces a set of tags from given source. |
-| [avito-tech/normalize](https://github.com/avito-tech/normalize) | 53 | 2 | 2026-07-02T07:39:48Z |  Sanitize, normalize and compare fuzzy text. |
+| [jeduden/mdsmith](https://github.com/jeduden/mdsmith) | 22 | 3 | 2026-11-24T15:18:09Z |  fast, auto-fixing Markdown linter and formatter. Checks style, readability, structure, and cross-file integrity. |
 | [Wing924/ltsv](https://github.com/Wing924/ltsv) | 9 | 2 | 2026-02-15T02:22:50Z |  High performance [LTSV (Labeled Tab Separated Value)](http://ltsv.org/) reader for Go. |
+| [avito-tech/normalize](https://github.com/avito-tech/normalize) | 53 | 2 | 2026-07-02T07:39:48Z |  Sanitize, normalize and compare fuzzy text. |
+| [drewstinnett/go-output-format](https://github.com/drewstinnett/go-output-format) | 17 | 2 | 2026-12-04T08:47:27Z |  Output go structures into multiple formats (YAML/JSON/etc) in your command line app. |
+| [zoomio/tagify](https://github.com/zoomio/tagify) | 39 | 2 | 2025-11-29T12:05:47Z |  Produces a set of tags from given source. |
+| [hscells/doi](https://github.com/hscells/doi) | 11 | 2 | 2025-01-29T15:25:40Z |  Document object identifier (doi) parser in Go. |
+| [nikolaydubina/htmlyaml](https://github.com/nikolaydubina/htmlyaml) | 6 | 2 | 2026-11-03T11:10:02Z |  Rich rendering of YAML as HTML in Go. |
+| [codemodus/kace](https://github.com/codemodus/kace) | 22 | 2 | 2026-05-13T23:18:04Z |  Common case conversions covering common initialisms. |
 | [aafeher/go-sitemap-parser](https://github.com/aafeher/go-sitemap-parser) | 8 | 1 | 2026-11-11T21:03:55Z |  Go language library for parsing Sitemaps. |
 | [unilibs/uniwidth](https://github.com/unilibs/uniwidth) | 8 | 1 | 2026-08-25T17:28:07Z |  High-performance Unicode character width calculation with SWAR optimization, O(1) lookup tables, and ZWJ emoji support. |
-| [askeladdk/prattle](https://github.com/askeladdk/prattle) | 10 | 0 | 2026-09-18T12:54:36Z |  Scan and parse LL(1) grammars simply and efficiently. |
 | [cyucelen/walker](https://github.com/cyucelen/walker) | 16 | 0 | 2026-10-22T17:48:02Z |  Seamlessly fetch paginated data from any source. Simple and high performance API scraping included. |
+| [motiv8-team/go-ua-parser](https://github.com/motiv8-team/go-ua-parser) | 7 | 0 | 2026-11-03T13:09:49Z |  HTTP User-Agent parser that detects browsers, operating systems, devices, and bots, with Client Hints support. |
 | [dcadolph/slop-chop](https://github.com/dcadolph/slop-chop) | 6 | 0 | 2026-12-23T00:46:51Z |  Deterministic linter that flags and strips AI writing tells such as em dashes, stock phrases, and filler words. |
+| [askeladdk/prattle](https://github.com/askeladdk/prattle) | 10 | 0 | 2026-09-18T12:54:36Z |  Scan and parse LL(1) grammars simply and efficiently. |
 | [bobg/htree](https://github.com/bobg/htree) | 5 | 0 | 2026-07-06T07:25:53Z |  Traverse, navigate, filter, and otherwise process trees of [html.Node](https://pkg.go.dev/golang.org/x/net/html#Node) objects. |
 
 ### Ranked by Last Updated
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [mvdan/sh](https://github.com/mvdan/sh) | 9k | 477 | 2026-12-27T01:28:02Z |  Shell parser and formatter. |
+| [yuin/goldmark](https://github.com/yuin/goldmark) | 5k | 335 | 2026-12-28T03:26:14Z |  A Markdown parser written in Go. Easy to extend, standard (CommonMark) compliant, well structured. |
+| [JohannesKaufmann/html-to-markdown](https://github.com/JohannesKaufmann/html-to-markdown) | 4k | 234 | 2026-12-28T02:49:40Z |  Convert HTML to Markdown. Even works with entire websites and can be extended through rules. |
+| [mvdan/sh](https://github.com/mvdan/sh) | 9k | 477 | 2026-12-28T01:14:44Z |  Shell parser and formatter. |
+| [asciimoo/colly](https://github.com/asciimoo/colly) | 26k | 2k | 2026-12-28T00:48:53Z |  Fast and Elegant Scraping Framework for Gophers. |
+| [neilotoole/sq](https://github.com/neilotoole/sq) | 3k | 106 | 2026-12-27T20:02:20Z |  Convert data from SQL databases or document formats like CSV or Excel into formats such as JSON, Excel, CSV, HTML, Markdown, XML, and YAML. |
+| [duke-git/lancet](https://github.com/duke-git/lancet) | 5k | 550 | 2026-12-27T17:50:36Z |  A comprehensive, Lodash-like utility library for Go |
+| [PuerkitoBio/goquery](https://github.com/PuerkitoBio/goquery) | 15k | 968 | 2026-12-27T15:37:39Z |  GoQuery brings a syntax and a set of features similar to jQuery to the Go language. |
+| [pelletier/go-toml](https://github.com/pelletier/go-toml) | 2k | 273 | 2026-12-27T03:18:27Z |  Go library for the TOML format with query support and handy cli tools. |
 | [arunsupe/semantic-grep](https://github.com/arunsupe/semantic-grep) | 1k | 31 | 2026-12-26T20:35:54Z |  A semantic grep tool using word embeddings to find semantically similar matches. For example, searching for "death" will find "dead", "killing", "murder". |
-| [yuin/goldmark](https://github.com/yuin/goldmark) | 5k | 335 | 2026-12-26T19:27:01Z |  A Markdown parser written in Go. Easy to extend, standard (CommonMark) compliant, well structured. |
 | [dustin/go-humanize](https://github.com/dustin/go-humanize) | 5k | 298 | 2026-12-26T17:42:51Z |  Formatters for time, numbers, and memory size to human readable format. |
 | [yassinebenaid/godump](https://github.com/yassinebenaid/godump) | 223 | 4 | 2026-12-26T16:06:34Z |  Pretty print any GO variable with ease, an alternative to Go's `fmt.Printf("%#v")`. |
-| [asciimoo/colly](https://github.com/asciimoo/colly) | 26k | 2k | 2026-12-26T15:07:36Z |  Fast and Elegant Scraping Framework for Gophers. |
-| [JohannesKaufmann/html-to-markdown](https://github.com/JohannesKaufmann/html-to-markdown) | 4k | 233 | 2026-12-26T11:04:15Z |  Convert HTML to Markdown. Even works with entire websites and can be extended through rules. |
-| [duke-git/lancet](https://github.com/duke-git/lancet) | 5k | 547 | 2026-12-26T05:46:58Z |  A comprehensive, Lodash-like utility library for Go |
 | [BurntSushi/toml](https://github.com/BurntSushi/toml) | 5k | 581 | 2026-12-25T21:46:21Z |  TOML configuration format (encoder/decoder with reflection). |
 | [andygrunwald/vdf](https://github.com/andygrunwald/vdf) | 67 | 9 | 2026-12-25T19:35:06Z |  A Lexer and Parser for Valves Data Format (known as vdf) written in Go. |
 | [microcosm-cc/bluemonday](https://github.com/microcosm-cc/bluemonday) | 4k | 205 | 2026-12-25T10:45:28Z |  HTML Sanitizer. |
-| [pelletier/go-toml](https://github.com/pelletier/go-toml) | 2k | 274 | 2026-12-25T03:24:19Z |  Go library for the TOML format with query support and handy cli tools. |
-| [mattn/go-runewidth](https://github.com/mattn/go-runewidth) | 733 | 120 | 2026-12-25T03:24:15Z |  Functions to get fixed width of the character or string. |
-| [neilotoole/sq](https://github.com/neilotoole/sq) | 3k | 102 | 2026-12-25T02:57:19Z |  Convert data from SQL databases or document formats like CSV or Excel into formats such as JSON, Excel, CSV, HTML, Markdown, XML, and YAML. |
+| [mattn/go-runewidth](https://github.com/mattn/go-runewidth) | 733 | 121 | 2026-12-25T03:24:15Z |  Functions to get fixed width of the character or string. |
 | [foolin/pagser](https://github.com/foolin/pagser) | 113 | 8 | 2026-12-24T05:23:07Z |  Pagser is a simple, extensible, configurable parse and deserialize html page to struct based on goquery and struct tags for golang crawler. |
-| [PuerkitoBio/goquery](https://github.com/PuerkitoBio/goquery) | 15k | 966 | 2026-12-23T16:58:48Z |  GoQuery brings a syntax and a set of features similar to jQuery to the Go language. |
 | [ockam-network/did](https://github.com/ockam-network/did) | 95 | 20 | 2026-12-23T10:03:30Z |  DID (Decentralized Identifiers) Parser and Stringer in Go. |
-| [mmcdole/gofeed](https://github.com/mmcdole/gofeed) | 3k | 239 | 2026-12-23T00:50:46Z |  Parse RSS and Atom feeds in Go. |
+| [mmcdole/gofeed](https://github.com/mmcdole/gofeed) | 3k | 242 | 2026-12-23T00:50:46Z |  Parse RSS and Atom feeds in Go. |
 | [dcadolph/slop-chop](https://github.com/dcadolph/slop-chop) | 6 | 0 | 2026-12-23T00:46:51Z |  Deterministic linter that flags and strips AI writing tells such as em dashes, stock phrases, and filler words. |
 | [goforj/godump](https://github.com/goforj/godump) | 2k | 37 | 2026-12-22T23:58:55Z |  Pretty-print Go structs with Laravel/Symfony-style dumps, full type info, colorized CLI output, cycle detection, and private field access. |
 | [russross/blackfriday](https://github.com/russross/blackfriday) | 6k | 599 | 2026-12-22T21:35:10Z |  Markdown processor in Go. |
@@ -197,7 +199,7 @@ Libraries for parsing and manipulating texts.
 | [Sriram-PR/doc-scraper](https://github.com/Sriram-PR/doc-scraper) | 112 | 25 | 2026-12-20T09:11:54Z |  Web crawler that converts documentation sites to clean Markdown and JSONL for LLM ingestion (RAG, training data). |
 | [hedhyw/rex](https://github.com/hedhyw/rex) | 212 | 4 | 2026-12-18T22:37:21Z |  Regular expressions builder. |
 | [mingrammer/commonregex](https://github.com/mingrammer/commonregex) | 891 | 72 | 2026-12-18T22:35:53Z |  A collection of common regular expressions for Go. |
-| [olebedev/when](https://github.com/olebedev/when) | 1k | 101 | 2026-12-18T22:29:11Z |  Natural EN and RU language date/time parser with pluggable rules. |
+| [olebedev/when](https://github.com/olebedev/when) | 1k | 102 | 2026-12-18T22:29:11Z |  Natural EN and RU language date/time parser with pluggable rules. |
 | [antchfx/htmlquery](https://github.com/antchfx/htmlquery) | 785 | 85 | 2026-12-16T21:29:46Z |  An XPath query package for HTML, lets you extract data or evaluate from HTML documents by an XPath expression. |
 | [bzick/tokenizer](https://github.com/bzick/tokenizer) | 144 | 11 | 2026-12-16T11:13:51Z |  Parse any string, slice or infinite buffer to any tokens. |
 | [mmalcek/bafi](https://github.com/mmalcek/bafi) | 117 | 10 | 2026-12-11T17:57:27Z |  Universal JSON, BSON, YAML, XML translator to ANY format using templates. |
@@ -216,6 +218,7 @@ Libraries for parsing and manipulating texts.
 | [yourbasic/radix](https://github.com/yourbasic/radix) | 195 | 11 | 2026-11-08T16:03:27Z |  Fast string sorting algorithm. |
 | [oriser/regroup](https://github.com/oriser/regroup) | 151 | 12 | 2026-11-07T13:04:22Z |  Match regex expression named groups into go struct using struct tags and automatic parsing. |
 | [IGLOU-EU/go-wildcard](https://github.com/IGLOU-EU/go-wildcard) | 103 | 8 | 2026-11-04T17:05:34Z |  Simple and lightweight wildcard pattern matching. |
+| [motiv8-team/go-ua-parser](https://github.com/motiv8-team/go-ua-parser) | 7 | 0 | 2026-11-03T13:09:49Z |  HTTP User-Agent parser that detects browsers, operating systems, devices, and bots, with Client Hints support. |
 | [adrianmo/go-nmea](https://github.com/adrianmo/go-nmea) | 268 | 85 | 2026-11-03T11:15:18Z |  NMEA parser library for the Go language. |
 | [nikolaydubina/htmlyaml](https://github.com/nikolaydubina/htmlyaml) | 6 | 2 | 2026-11-03T11:10:02Z |  Rich rendering of YAML as HTML in Go. |
 | [bojanz/address](https://github.com/bojanz/address) | 86 | 6 | 2026-11-02T08:47:53Z |  Handles address representation, validation and formatting. |

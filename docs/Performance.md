@@ -6,10 +6,10 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) | 24k | 3k | 2026-12-27T01:06:25Z |  A distributed tracing system. |
-| [cilium/ebpf](https://github.com/cilium/ebpf) | 8k | 916 | 2026-12-24T14:56:36Z |  Provides utilities for loading, compiling, and debugging eBPF programs. |
-| [pixie-labs/pixie](https://github.com/pixie-labs/pixie) | 7k | 507 | 2026-12-26T16:33:30Z |  No instrumentation tracing for Golang applications via eBPF. |
-| [arl/statsviz](https://github.com/arl/statsviz) | 4k | 126 | 2026-12-25T08:03:05Z |  Live visualization of your Go application runtime statistics. |
+| [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) | 24k | 3k | 2026-12-27T20:52:51Z |  A distributed tracing system. |
+| [cilium/ebpf](https://github.com/cilium/ebpf) | 8k | 916 | 2026-12-28T03:12:16Z |  Provides utilities for loading, compiling, and debugging eBPF programs. |
+| [pixie-labs/pixie](https://github.com/pixie-labs/pixie) | 7k | 507 | 2026-12-28T02:27:16Z |  No instrumentation tracing for Golang applications via eBPF. |
+| [arl/statsviz](https://github.com/arl/statsviz) | 4k | 126 | 2026-12-27T13:14:46Z |  Live visualization of your Go application runtime statistics. |
 | [pkg/profile](https://github.com/pkg/profile) | 2k | 121 | 2026-12-19T03:49:29Z |  Simple profiling support package for Go. |
 | [nikolaydubina/go-instrument](https://github.com/nikolaydubina/go-instrument) | 303 | 17 | 2026-12-04T11:16:46Z |  Automatically add spans to all methods and functions. |
 | [joetifa2003/mm-go](https://github.com/joetifa2003/mm-go) | 196 | 9 | 2026-12-20T02:47:04Z |  Generic manual memory management for golang. |
@@ -21,10 +21,10 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) | 24k | 3k | 2026-12-27T01:06:25Z |  A distributed tracing system. |
-| [cilium/ebpf](https://github.com/cilium/ebpf) | 8k | 916 | 2026-12-24T14:56:36Z |  Provides utilities for loading, compiling, and debugging eBPF programs. |
-| [pixie-labs/pixie](https://github.com/pixie-labs/pixie) | 7k | 507 | 2026-12-26T16:33:30Z |  No instrumentation tracing for Golang applications via eBPF. |
-| [arl/statsviz](https://github.com/arl/statsviz) | 4k | 126 | 2026-12-25T08:03:05Z |  Live visualization of your Go application runtime statistics. |
+| [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) | 24k | 3k | 2026-12-27T20:52:51Z |  A distributed tracing system. |
+| [cilium/ebpf](https://github.com/cilium/ebpf) | 8k | 916 | 2026-12-28T03:12:16Z |  Provides utilities for loading, compiling, and debugging eBPF programs. |
+| [pixie-labs/pixie](https://github.com/pixie-labs/pixie) | 7k | 507 | 2026-12-28T02:27:16Z |  No instrumentation tracing for Golang applications via eBPF. |
+| [arl/statsviz](https://github.com/arl/statsviz) | 4k | 126 | 2026-12-27T13:14:46Z |  Live visualization of your Go application runtime statistics. |
 | [pkg/profile](https://github.com/pkg/profile) | 2k | 121 | 2026-12-19T03:49:29Z |  Simple profiling support package for Go. |
 | [nikolaydubina/go-instrument](https://github.com/nikolaydubina/go-instrument) | 303 | 17 | 2026-12-04T11:16:46Z |  Automatically add spans to all methods and functions. |
 | [joetifa2003/mm-go](https://github.com/joetifa2003/mm-go) | 196 | 9 | 2026-12-20T02:47:04Z |  Generic manual memory management for golang. |
@@ -36,10 +36,10 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) | 24k | 3k | 2026-12-27T01:06:25Z |  A distributed tracing system. |
-| [pixie-labs/pixie](https://github.com/pixie-labs/pixie) | 7k | 507 | 2026-12-26T16:33:30Z |  No instrumentation tracing for Golang applications via eBPF. |
-| [arl/statsviz](https://github.com/arl/statsviz) | 4k | 126 | 2026-12-25T08:03:05Z |  Live visualization of your Go application runtime statistics. |
-| [cilium/ebpf](https://github.com/cilium/ebpf) | 8k | 916 | 2026-12-24T14:56:36Z |  Provides utilities for loading, compiling, and debugging eBPF programs. |
+| [cilium/ebpf](https://github.com/cilium/ebpf) | 8k | 916 | 2026-12-28T03:12:16Z |  Provides utilities for loading, compiling, and debugging eBPF programs. |
+| [pixie-labs/pixie](https://github.com/pixie-labs/pixie) | 7k | 507 | 2026-12-28T02:27:16Z |  No instrumentation tracing for Golang applications via eBPF. |
+| [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) | 24k | 3k | 2026-12-27T20:52:51Z |  A distributed tracing system. |
+| [arl/statsviz](https://github.com/arl/statsviz) | 4k | 126 | 2026-12-27T13:14:46Z |  Live visualization of your Go application runtime statistics. |
 | [joetifa2003/mm-go](https://github.com/joetifa2003/mm-go) | 196 | 9 | 2026-12-20T02:47:04Z |  Generic manual memory management for golang. |
 | [pkg/profile](https://github.com/pkg/profile) | 2k | 121 | 2026-12-19T03:49:29Z |  Simple profiling support package for Go. |
 | [nikolaydubina/go-instrument](https://github.com/nikolaydubina/go-instrument) | 303 | 17 | 2026-12-04T11:16:46Z |  Automatically add spans to all methods and functions. |

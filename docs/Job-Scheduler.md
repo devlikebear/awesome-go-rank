@@ -10,7 +10,7 @@ Libraries for scheduling jobs.
 | [reugn/go-quartz](https://github.com/reugn/go-quartz) | 2k | 105 | 2026-12-14T12:07:47Z |  Simple, zero-dependency scheduling library for Go. |
 | [bamzi/jobrunner](https://github.com/bamzi/jobrunner) | 1k | 96 | 2026-11-17T17:11:07Z |  Smart and featureful cron job scheduler with job queuing and live monitoring built in. |
 | [roylee0704/gron](https://github.com/roylee0704/gron) | 1k | 64 | 2026-11-19T20:01:16Z |  Define time-based tasks using a simple Go API and Gron’s scheduler will run them accordingly. |
-| [adhocore/gronx](https://github.com/adhocore/gronx) | 516 | 54 | 2026-12-18T05:16:49Z |  Cron expression parser, task runner and daemon consuming crontab like task list. |
+| [adhocore/gronx](https://github.com/adhocore/gronx) | 516 | 56 | 2026-12-18T05:16:49Z |  Cron expression parser, task runner and daemon consuming crontab like task list. |
 | [fieldryand/goflow](https://github.com/fieldryand/goflow) | 484 | 37 | 2026-12-14T13:01:20Z |  A simple but powerful DAG scheduler and dashboard. |
 | [carlescere/scheduler](https://github.com/carlescere/scheduler) | 465 | 51 | 2026-12-01T16:12:44Z |  Cronjobs scheduling made easy. |
 | [madflojo/tasks](https://github.com/madflojo/tasks) | 335 | 26 | 2026-12-04T09:29:27Z |  An easy to use in-process scheduler for recurring tasks in Go. |
@@ -39,7 +39,7 @@ Libraries for scheduling jobs.
 | [reugn/go-quartz](https://github.com/reugn/go-quartz) | 2k | 105 | 2026-12-14T12:07:47Z |  Simple, zero-dependency scheduling library for Go. |
 | [bamzi/jobrunner](https://github.com/bamzi/jobrunner) | 1k | 96 | 2026-11-17T17:11:07Z |  Smart and featureful cron job scheduler with job queuing and live monitoring built in. |
 | [roylee0704/gron](https://github.com/roylee0704/gron) | 1k | 64 | 2026-11-19T20:01:16Z |  Define time-based tasks using a simple Go API and Gron’s scheduler will run them accordingly. |
-| [adhocore/gronx](https://github.com/adhocore/gronx) | 516 | 54 | 2026-12-18T05:16:49Z |  Cron expression parser, task runner and daemon consuming crontab like task list. |
+| [adhocore/gronx](https://github.com/adhocore/gronx) | 516 | 56 | 2026-12-18T05:16:49Z |  Cron expression parser, task runner and daemon consuming crontab like task list. |
 | [carlescere/scheduler](https://github.com/carlescere/scheduler) | 465 | 51 | 2026-12-01T16:12:44Z |  Cronjobs scheduling made easy. |
 | [fieldryand/goflow](https://github.com/fieldryand/goflow) | 484 | 37 | 2026-12-14T13:01:20Z |  A simple but powerful DAG scheduler and dashboard. |
 | [madflojo/tasks](https://github.com/madflojo/tasks) | 335 | 26 | 2026-12-04T09:29:27Z |  An easy to use in-process scheduler for recurring tasks in Go. |
@@ -68,7 +68,7 @@ Libraries for scheduling jobs.
 | [netresearch/ofelia](https://github.com/netresearch/ofelia) | 77 | 11 | 2026-12-23T14:46:59Z |  Docker job scheduler (crontab for Docker); fork of mcuadros/ofelia that adds a web UI, job dependencies, retries, and job persistence. |
 | [kahoon/pending](https://github.com/kahoon/pending) | 8 | 0 | 2026-12-23T14:46:43Z |  ID-based debounced task scheduler for deferred tasks with cancellation, graceful shutdown, and optional concurrency limits. |
 | [netresearch/go-cron](https://github.com/netresearch/go-cron) | 70 | 9 | 2026-12-23T00:43:26Z |  Cron job scheduler with runtime schedule updates, per-entry context, resilience middleware (retry, circuit breaker, rate limiting), and observability hooks; successor to robfig/cron. |
-| [adhocore/gronx](https://github.com/adhocore/gronx) | 516 | 54 | 2026-12-18T05:16:49Z |  Cron expression parser, task runner and daemon consuming crontab like task list. |
+| [adhocore/gronx](https://github.com/adhocore/gronx) | 516 | 56 | 2026-12-18T05:16:49Z |  Cron expression parser, task runner and daemon consuming crontab like task list. |
 | [rk/go-cron](https://github.com/rk/go-cron) | 238 | 10 | 2026-12-17T00:17:33Z |  Simple Cron library for go that can execute closures or functions at varying intervals, from once a second to once a year on a specific date and time. Primarily for web applications and long running daemons. |
 | [jasonlvhit/gocron](https://github.com/jasonlvhit/gocron) | 3k | 335 | 2026-12-16T22:02:13Z | . |
 | [fieldryand/goflow](https://github.com/fieldryand/goflow) | 484 | 37 | 2026-12-14T13:01:20Z |  A simple but powerful DAG scheduler and dashboard. |

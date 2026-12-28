@@ -6,8 +6,8 @@ Libraries and tools help with build automation.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [cosmtrek/air](https://github.com/cosmtrek/air) | 24k | 962 | 2026-12-27T02:29:26Z |  Air - Live reload for Go apps. |
-| [go-task/task](https://github.com/go-task/task) | 17k | 980 | 2026-12-26T22:56:19Z |  simple "Make" alternative. |
+| [cosmtrek/air](https://github.com/cosmtrek/air) | 24k | 963 | 2026-12-28T00:28:23Z |  Air - Live reload for Go apps. |
+| [go-task/task](https://github.com/go-task/task) | 17k | 980 | 2026-12-28T03:22:49Z |  simple "Make" alternative. |
 | [magefile/mage](https://github.com/magefile/mage) | 5k | 283 | 2026-12-25T18:27:01Z |  Mage is a make/rake-like build tool using Go. |
 | [tockins/realize](https://github.com/tockins/realize) | 4k | 228 | 2026-12-26T23:40:05Z |  Go build a system with file watchers and live to reload. Run, build and watch file changes with custom paths. |
 | [joerdav/xc](https://github.com/joerdav/xc) | 1k | 38 | 2026-12-24T05:52:31Z |  Task runner with README.md defined tasks, executable markdown. |
@@ -23,8 +23,8 @@ Libraries and tools help with build automation.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [go-task/task](https://github.com/go-task/task) | 17k | 980 | 2026-12-26T22:56:19Z |  simple "Make" alternative. |
-| [cosmtrek/air](https://github.com/cosmtrek/air) | 24k | 962 | 2026-12-27T02:29:26Z |  Air - Live reload for Go apps. |
+| [go-task/task](https://github.com/go-task/task) | 17k | 980 | 2026-12-28T03:22:49Z |  simple "Make" alternative. |
+| [cosmtrek/air](https://github.com/cosmtrek/air) | 24k | 963 | 2026-12-28T00:28:23Z |  Air - Live reload for Go apps. |
 | [magefile/mage](https://github.com/magefile/mage) | 5k | 283 | 2026-12-25T18:27:01Z |  Mage is a make/rake-like build tool using Go. |
 | [tockins/realize](https://github.com/tockins/realize) | 4k | 228 | 2026-12-26T23:40:05Z |  Go build a system with file watchers and live to reload. Run, build and watch file changes with custom paths. |
 | [taskctl/taskctl](https://github.com/taskctl/taskctl) | 434 | 50 | 2026-12-21T17:13:09Z |  Concurrent task runner. |
@@ -40,9 +40,9 @@ Libraries and tools help with build automation.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [cosmtrek/air](https://github.com/cosmtrek/air) | 24k | 962 | 2026-12-27T02:29:26Z |  Air - Live reload for Go apps. |
+| [go-task/task](https://github.com/go-task/task) | 17k | 980 | 2026-12-28T03:22:49Z |  simple "Make" alternative. |
+| [cosmtrek/air](https://github.com/cosmtrek/air) | 24k | 963 | 2026-12-28T00:28:23Z |  Air - Live reload for Go apps. |
 | [tockins/realize](https://github.com/tockins/realize) | 4k | 228 | 2026-12-26T23:40:05Z |  Go build a system with file watchers and live to reload. Run, build and watch file changes with custom paths. |
-| [go-task/task](https://github.com/go-task/task) | 17k | 980 | 2026-12-26T22:56:19Z |  simple "Make" alternative. |
 | [magefile/mage](https://github.com/magefile/mage) | 5k | 283 | 2026-12-25T18:27:01Z |  Mage is a make/rake-like build tool using Go. |
 | [joerdav/xc](https://github.com/joerdav/xc) | 1k | 38 | 2026-12-24T05:52:31Z |  Task runner with README.md defined tasks, executable markdown. |
 | [taskctl/taskctl](https://github.com/taskctl/taskctl) | 434 | 50 | 2026-12-21T17:13:09Z |  Concurrent task runner. |
