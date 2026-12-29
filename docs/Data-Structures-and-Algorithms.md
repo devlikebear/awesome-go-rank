@@ -6,31 +6,31 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [emirpasic/gods](https://github.com/emirpasic/gods) | 17k | 2k | 2026-12-27T05:38:39Z |  Go Data Structures. Containers, Sets, Lists, Stacks, Maps, BidiMaps, Trees, HashSet etc. |
-| [blevesearch/bleve](https://github.com/blevesearch/bleve) | 11k | 729 | 2026-12-27T17:58:54Z |  Modern text indexing library for go. |
-| [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | 9k | 577 | 2026-12-28T02:42:22Z |  Distributed, Fault-tolerant task queue. |
+| [emirpasic/gods](https://github.com/emirpasic/gods) | 17k | 2k | 2026-12-29T02:04:59Z |  Go Data Structures. Containers, Sets, Lists, Stacks, Maps, BidiMaps, Trees, HashSet etc. |
+| [blevesearch/bleve](https://github.com/blevesearch/bleve) | 11k | 730 | 2026-12-29T01:27:54Z |  Modern text indexing library for go. |
+| [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | 9k | 579 | 2026-12-29T02:45:47Z |  Distributed, Fault-tolerant task queue. |
 | [Workiva/go-datastructures](https://github.com/Workiva/go-datastructures) | 8k | 852 | 2026-12-27T22:05:29Z |  Collection of useful, performant, and thread-safe data structures. |
 | [deckarep/golang-set](https://github.com/deckarep/golang-set) | 5k | 296 | 2026-12-22T08:37:51Z |  Thread-Safe and Non-Thread-Safe high-performance sets for Go. |
 | [kniren/gota](https://github.com/kniren/gota) | 3k | 283 | 2026-12-24T20:55:26Z |  Implementation of dataframes, series, and data wrangling methods for Go. |
 | [RoaringBitmap/roaring](https://github.com/RoaringBitmap/roaring) | 3k | 272 | 2026-12-24T22:36:57Z |  Go package implementing compressed bitsets. |
 | [bits-and-blooms/bloom](https://github.com/bits-and-blooms/bloom) | 3k | 261 | 2026-12-16T22:00:39Z |  Go package implementing Bloom filters. |
-| [puzpuzpuz/xsync](https://github.com/puzpuzpuz/xsync) | 2k | 86 | 2026-12-24T05:12:32Z |  Concurrent scalable data structures like `xsync.Map`, a concurrent generic hash table. |
+| [puzpuzpuz/xsync](https://github.com/puzpuzpuz/xsync) | 2k | 85 | 2026-12-24T05:12:32Z |  Concurrent scalable data structures like `xsync.Map`, a concurrent generic hash table. |
 | [tylertreat/BoomFilters](https://github.com/tylertreat/BoomFilters) | 2k | 119 | 2026-12-06T08:15:44Z |  Probabilistic data structures for processing continuous, unbounded streams. |
-| [bits-and-blooms/bitset](https://github.com/bits-and-blooms/bitset) | 2k | 196 | 2026-12-25T03:23:53Z |  Go package implementing bitsets. |
+| [bits-and-blooms/bitset](https://github.com/bits-and-blooms/bitset) | 2k | 196 | 2026-12-28T17:18:37Z |  Go package implementing bitsets. |
 | [seiflotfy/cuckoofilter](https://github.com/seiflotfy/cuckoofilter) | 1k | 118 | 2026-11-13T08:41:55Z |  Cuckoo filter: a good alternative to a counting bloom filter implemented in Go. |
 | [liyue201/gostl](https://github.com/liyue201/gostl) | 1k | 116 | 2026-12-24T16:54:32Z |  Data structure and algorithm library for go, designed to provide functions similar to C++ STL. |
 | [axiomhq/hyperloglog](https://github.com/axiomhq/hyperloglog) | 1k | 86 | 2026-12-24T05:40:25Z |  HyperLogLog implementation with Sparse, LogLog-Beta bias correction and TailCut space reduction. |
 | [shady831213/algorithms](https://github.com/shady831213/algorithms) | 841 | 122 | 2026-12-16T06:00:54Z |  Algorithms and data structures.CLRS study. |
 | [derekparker/trie](https://github.com/derekparker/trie) | 797 | 117 | 2026-12-06T03:16:23Z |  Trie implementation in Go. |
-| [gammazero/deque](https://github.com/gammazero/deque) | 790 | 70 | 2026-12-27T11:19:49Z |  Fast ring-buffer deque (double-ended queue). |
+| [gammazero/deque](https://github.com/gammazero/deque) | 790 | 71 | 2026-12-27T11:19:49Z |  Fast ring-buffer deque (double-ended queue). |
 | [hbollon/go-edlib](https://github.com/hbollon/go-edlib) | 616 | 31 | 2026-12-24T13:16:32Z |  Go string comparison and edit distance algorithms library (Levenshtein, LCS, Hamming, Damerau levenshtein, Jaro-Winkler, etc.) compatible with Unicode. |
 | [agnivade/levenshtein](https://github.com/agnivade/levenshtein) | 483 | 35 | 2026-11-21T18:00:22Z |  Implementation to calculate levenshtein distance in Go. |
 | [enriquebris/goconcurrentqueue](https://github.com/enriquebris/goconcurrentqueue) | 432 | 35 | 2026-12-25T09:00:08Z |  Concurrent FIFO queue. |
-| [huandu/skiplist](https://github.com/huandu/skiplist) | 427 | 73 | 2026-11-14T13:57:07Z |  Fast and easy-to-use skip list for Go. |
+| [huandu/skiplist](https://github.com/huandu/skiplist) | 426 | 72 | 2026-12-28T12:04:44Z |  Fast and easy-to-use skip list for Go. |
 | [plar/go-adaptive-radix-tree](https://github.com/plar/go-adaptive-radix-tree) | 413 | 65 | 2026-10-18T07:22:26Z |  Go implementation of Adaptive Radix Tree. |
 | [kelindar/bitmap](https://github.com/kelindar/bitmap) | 387 | 34 | 2026-12-13T16:52:32Z |  Dense, zero-allocation, SIMD-enabled bitmap/bitset in Go. |
 | [adrianbrad/queue](https://github.com/adrianbrad/queue) | 373 | 16 | 2026-12-22T18:03:15Z |  Multiple thread-safe, generic queue implementations for Go. |
-| [hailocab/go-geoindex](https://github.com/hailocab/go-geoindex) | 359 | 46 | 2026-10-08T15:53:36Z |  In-memory geo index. |
+| [hailocab/go-geoindex](https://github.com/hailocab/go-geoindex) | 359 | 47 | 2026-10-08T15:53:36Z |  In-memory geo index. |
 | [linvon/cuckoo-filter](https://github.com/linvon/cuckoo-filter) | 305 | 31 | 2026-11-10T08:57:16Z |  Cuckoo filter: a comprehensive cuckoo filter, which is configurable and space optimized compared with other implements, and all features mentioned in original paper are available. |
 | [MauriceGit/skiplist](https://github.com/MauriceGit/skiplist) | 296 | 39 | 2026-11-13T07:17:40Z |  Very fast Go Skiplist implementation. |
 | [mhmtszr/concurrent-swiss-map](https://github.com/mhmtszr/concurrent-swiss-map) | 259 | 10 | 2026-12-06T07:50:56Z |  A high-performance, thread-safe generic concurrent hash map implementation with Swiss Map. |
@@ -100,26 +100,26 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [emirpasic/gods](https://github.com/emirpasic/gods) | 17k | 2k | 2026-12-27T05:38:39Z |  Go Data Structures. Containers, Sets, Lists, Stacks, Maps, BidiMaps, Trees, HashSet etc. |
+| [emirpasic/gods](https://github.com/emirpasic/gods) | 17k | 2k | 2026-12-29T02:04:59Z |  Go Data Structures. Containers, Sets, Lists, Stacks, Maps, BidiMaps, Trees, HashSet etc. |
 | [Workiva/go-datastructures](https://github.com/Workiva/go-datastructures) | 8k | 852 | 2026-12-27T22:05:29Z |  Collection of useful, performant, and thread-safe data structures. |
-| [blevesearch/bleve](https://github.com/blevesearch/bleve) | 11k | 729 | 2026-12-27T17:58:54Z |  Modern text indexing library for go. |
-| [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | 9k | 577 | 2026-12-28T02:42:22Z |  Distributed, Fault-tolerant task queue. |
+| [blevesearch/bleve](https://github.com/blevesearch/bleve) | 11k | 730 | 2026-12-29T01:27:54Z |  Modern text indexing library for go. |
+| [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | 9k | 579 | 2026-12-29T02:45:47Z |  Distributed, Fault-tolerant task queue. |
 | [deckarep/golang-set](https://github.com/deckarep/golang-set) | 5k | 296 | 2026-12-22T08:37:51Z |  Thread-Safe and Non-Thread-Safe high-performance sets for Go. |
 | [kniren/gota](https://github.com/kniren/gota) | 3k | 283 | 2026-12-24T20:55:26Z |  Implementation of dataframes, series, and data wrangling methods for Go. |
 | [RoaringBitmap/roaring](https://github.com/RoaringBitmap/roaring) | 3k | 272 | 2026-12-24T22:36:57Z |  Go package implementing compressed bitsets. |
 | [bits-and-blooms/bloom](https://github.com/bits-and-blooms/bloom) | 3k | 261 | 2026-12-16T22:00:39Z |  Go package implementing Bloom filters. |
-| [bits-and-blooms/bitset](https://github.com/bits-and-blooms/bitset) | 2k | 196 | 2026-12-25T03:23:53Z |  Go package implementing bitsets. |
+| [bits-and-blooms/bitset](https://github.com/bits-and-blooms/bitset) | 2k | 196 | 2026-12-28T17:18:37Z |  Go package implementing bitsets. |
 | [shady831213/algorithms](https://github.com/shady831213/algorithms) | 841 | 122 | 2026-12-16T06:00:54Z |  Algorithms and data structures.CLRS study. |
 | [tylertreat/BoomFilters](https://github.com/tylertreat/BoomFilters) | 2k | 119 | 2026-12-06T08:15:44Z |  Probabilistic data structures for processing continuous, unbounded streams. |
 | [seiflotfy/cuckoofilter](https://github.com/seiflotfy/cuckoofilter) | 1k | 118 | 2026-11-13T08:41:55Z |  Cuckoo filter: a good alternative to a counting bloom filter implemented in Go. |
 | [derekparker/trie](https://github.com/derekparker/trie) | 797 | 117 | 2026-12-06T03:16:23Z |  Trie implementation in Go. |
 | [liyue201/gostl](https://github.com/liyue201/gostl) | 1k | 116 | 2026-12-24T16:54:32Z |  Data structure and algorithm library for go, designed to provide functions similar to C++ STL. |
 | [axiomhq/hyperloglog](https://github.com/axiomhq/hyperloglog) | 1k | 86 | 2026-12-24T05:40:25Z |  HyperLogLog implementation with Sparse, LogLog-Beta bias correction and TailCut space reduction. |
-| [puzpuzpuz/xsync](https://github.com/puzpuzpuz/xsync) | 2k | 86 | 2026-12-24T05:12:32Z |  Concurrent scalable data structures like `xsync.Map`, a concurrent generic hash table. |
-| [huandu/skiplist](https://github.com/huandu/skiplist) | 427 | 73 | 2026-11-14T13:57:07Z |  Fast and easy-to-use skip list for Go. |
-| [gammazero/deque](https://github.com/gammazero/deque) | 790 | 70 | 2026-12-27T11:19:49Z |  Fast ring-buffer deque (double-ended queue). |
+| [puzpuzpuz/xsync](https://github.com/puzpuzpuz/xsync) | 2k | 85 | 2026-12-24T05:12:32Z |  Concurrent scalable data structures like `xsync.Map`, a concurrent generic hash table. |
+| [huandu/skiplist](https://github.com/huandu/skiplist) | 426 | 72 | 2026-12-28T12:04:44Z |  Fast and easy-to-use skip list for Go. |
+| [gammazero/deque](https://github.com/gammazero/deque) | 790 | 71 | 2026-12-27T11:19:49Z |  Fast ring-buffer deque (double-ended queue). |
 | [plar/go-adaptive-radix-tree](https://github.com/plar/go-adaptive-radix-tree) | 413 | 65 | 2026-10-18T07:22:26Z |  Go implementation of Adaptive Radix Tree. |
-| [hailocab/go-geoindex](https://github.com/hailocab/go-geoindex) | 359 | 46 | 2026-10-08T15:53:36Z |  In-memory geo index. |
+| [hailocab/go-geoindex](https://github.com/hailocab/go-geoindex) | 359 | 47 | 2026-10-08T15:53:36Z |  In-memory geo index. |
 | [MauriceGit/skiplist](https://github.com/MauriceGit/skiplist) | 296 | 39 | 2026-11-13T07:17:40Z |  Very fast Go Skiplist implementation. |
 | [zhuangsirui/binpacker](https://github.com/zhuangsirui/binpacker) | 234 | 38 | 2026-08-08T13:35:30Z |  Binary packer and unpacker helps user build custom binary stream. |
 | [agnivade/levenshtein](https://github.com/agnivade/levenshtein) | 483 | 35 | 2026-11-21T18:00:22Z |  Implementation to calculate levenshtein distance in Go. |
@@ -194,21 +194,22 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | 9k | 577 | 2026-12-28T02:42:22Z |  Distributed, Fault-tolerant task queue. |
+| [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | 9k | 579 | 2026-12-29T02:45:47Z |  Distributed, Fault-tolerant task queue. |
+| [emirpasic/gods](https://github.com/emirpasic/gods) | 17k | 2k | 2026-12-29T02:04:59Z |  Go Data Structures. Containers, Sets, Lists, Stacks, Maps, BidiMaps, Trees, HashSet etc. |
+| [blevesearch/bleve](https://github.com/blevesearch/bleve) | 11k | 730 | 2026-12-29T01:27:54Z |  Modern text indexing library for go. |
+| [bits-and-blooms/bitset](https://github.com/bits-and-blooms/bitset) | 2k | 196 | 2026-12-28T17:18:37Z |  Go package implementing bitsets. |
+| [huandu/skiplist](https://github.com/huandu/skiplist) | 426 | 72 | 2026-12-28T12:04:44Z |  Fast and easy-to-use skip list for Go. |
 | [Workiva/go-datastructures](https://github.com/Workiva/go-datastructures) | 8k | 852 | 2026-12-27T22:05:29Z |  Collection of useful, performant, and thread-safe data structures. |
-| [blevesearch/bleve](https://github.com/blevesearch/bleve) | 11k | 729 | 2026-12-27T17:58:54Z |  Modern text indexing library for go. |
-| [gammazero/deque](https://github.com/gammazero/deque) | 790 | 70 | 2026-12-27T11:19:49Z |  Fast ring-buffer deque (double-ended queue). |
-| [emirpasic/gods](https://github.com/emirpasic/gods) | 17k | 2k | 2026-12-27T05:38:39Z |  Go Data Structures. Containers, Sets, Lists, Stacks, Maps, BidiMaps, Trees, HashSet etc. |
+| [gammazero/deque](https://github.com/gammazero/deque) | 790 | 71 | 2026-12-27T11:19:49Z |  Fast ring-buffer deque (double-ended queue). |
 | [yourbasic/bloom](https://github.com/yourbasic/bloom) | 87 | 9 | 2026-12-27T03:30:49Z |  Golang Bloom filter implementation. |
 | [enriquebris/goconcurrentqueue](https://github.com/enriquebris/goconcurrentqueue) | 432 | 35 | 2026-12-25T09:00:08Z |  Concurrent FIFO queue. |
-| [bits-and-blooms/bitset](https://github.com/bits-and-blooms/bitset) | 2k | 196 | 2026-12-25T03:23:53Z |  Go package implementing bitsets. |
 | [RoaringBitmap/roaring](https://github.com/RoaringBitmap/roaring) | 3k | 272 | 2026-12-24T22:36:57Z |  Go package implementing compressed bitsets. |
 | [kniren/gota](https://github.com/kniren/gota) | 3k | 283 | 2026-12-24T20:55:26Z |  Implementation of dataframes, series, and data wrangling methods for Go. |
 | [liyue201/gostl](https://github.com/liyue201/gostl) | 1k | 116 | 2026-12-24T16:54:32Z |  Data structure and algorithm library for go, designed to provide functions similar to C++ STL. |
 | [barweiss/go-tuple](https://github.com/barweiss/go-tuple) | 99 | 4 | 2026-12-24T13:18:43Z |  Generic tuple implementation for Go 1.18+. |
 | [hbollon/go-edlib](https://github.com/hbollon/go-edlib) | 616 | 31 | 2026-12-24T13:16:32Z |  Go string comparison and edit distance algorithms library (Levenshtein, LCS, Hamming, Damerau levenshtein, Jaro-Winkler, etc.) compatible with Unicode. |
 | [axiomhq/hyperloglog](https://github.com/axiomhq/hyperloglog) | 1k | 86 | 2026-12-24T05:40:25Z |  HyperLogLog implementation with Sparse, LogLog-Beta bias correction and TailCut space reduction. |
-| [puzpuzpuz/xsync](https://github.com/puzpuzpuz/xsync) | 2k | 86 | 2026-12-24T05:12:32Z |  Concurrent scalable data structures like `xsync.Map`, a concurrent generic hash table. |
+| [puzpuzpuz/xsync](https://github.com/puzpuzpuz/xsync) | 2k | 85 | 2026-12-24T05:12:32Z |  Concurrent scalable data structures like `xsync.Map`, a concurrent generic hash table. |
 | [aurelien-rainone/go-rquad](https://github.com/aurelien-rainone/go-rquad) | 140 | 9 | 2026-12-23T23:45:29Z |  Region quadtrees with efficient point location and neighbour finding. |
 | [gurukami/typ](https://github.com/gurukami/typ) | 45 | 4 | 2026-12-23T08:38:27Z |  Null Types, Safe primitive type conversion and fetching value from complex structures. |
 | [TheTannerRyan/ring](https://github.com/TheTannerRyan/ring) | 146 | 17 | 2026-12-23T00:51:47Z |  Go implementation of a high performance, thread safe bloom filter. |
@@ -232,7 +233,6 @@
 | [igrmk/treemap](https://github.com/igrmk/treemap) | 69 | 11 | 2026-11-20T18:20:56Z |  Generic key-sorted map using a red-black tree under the hood. |
 | [nwillc/genfuncs](https://github.com/nwillc/genfuncs) | 50 | 5 | 2026-11-18T16:20:51Z |  Go 1.18+ generics package inspired by Kotlin's Sequence and Map. |
 | [bobg/combo](https://github.com/bobg/combo) | 5 | 0 | 2026-11-15T00:01:36Z |  Combinatorial operations including permutations, combinations, and combinations-with-replacement. |
-| [huandu/skiplist](https://github.com/huandu/skiplist) | 427 | 73 | 2026-11-14T13:57:07Z |  Fast and easy-to-use skip list for Go. |
 | [alvii147/gloop](https://github.com/alvii147/gloop) | 29 | 0 | 2026-11-14T12:51:42Z |  Convenient looping using Go's range-over-func feature. |
 | [seiflotfy/cuckoofilter](https://github.com/seiflotfy/cuckoofilter) | 1k | 118 | 2026-11-13T08:41:55Z |  Cuckoo filter: a good alternative to a counting bloom filter implemented in Go. |
 | [MauriceGit/skiplist](https://github.com/MauriceGit/skiplist) | 296 | 39 | 2026-11-13T07:17:40Z |  Very fast Go Skiplist implementation. |
@@ -249,7 +249,7 @@
 | [plar/go-adaptive-radix-tree](https://github.com/plar/go-adaptive-radix-tree) | 413 | 65 | 2026-10-18T07:22:26Z |  Go implementation of Adaptive Radix Tree. |
 | [aio-arch/graphlib](https://github.com/aio-arch/graphlib) | 5 | 0 | 2026-10-11T03:27:15Z |  Topological sort lib,Sorting and pruning of DAG graphs. |
 | [emvi/hide](https://github.com/emvi/hide) | 72 | 6 | 2026-10-08T15:55:29Z |  ID type with marshalling to/from hash to prevent sending IDs to clients. |
-| [hailocab/go-geoindex](https://github.com/hailocab/go-geoindex) | 359 | 46 | 2026-10-08T15:53:36Z |  In-memory geo index. |
+| [hailocab/go-geoindex](https://github.com/hailocab/go-geoindex) | 359 | 47 | 2026-10-08T15:53:36Z |  In-memory geo index. |
 | [yourbasic/bit](https://github.com/yourbasic/bit) | 169 | 25 | 2026-10-05T22:17:43Z |  Golang set data structure with bonus bit-twiddling functions. |
 | [gansidui/skiplist](https://github.com/gansidui/skiplist) | 84 | 24 | 2026-09-24T09:46:07Z |  Skiplist implementation in Go. |
 | [cocoonspace/fsm](https://github.com/cocoonspace/fsm) | 88 | 5 | 2026-09-17T19:11:26Z |  Finite-State Machine package. |

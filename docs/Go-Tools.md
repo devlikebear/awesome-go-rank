@@ -7,12 +7,12 @@
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
 | [go-swagger/go-swagger](https://github.com/go-swagger/go-swagger) | 10k | 1k | 2026-12-23T03:42:11Z |  Swagger 2.0 implementation for go. Swagger is a simple yet powerful representation of your RESTful API. |
-| [TrueFurby/go-callvis](https://github.com/TrueFurby/go-callvis) | 7k | 431 | 2026-12-28T03:22:48Z |  Visualize call graph of your Go program using dot format. |
+| [TrueFurby/go-callvis](https://github.com/TrueFurby/go-callvis) | 7k | 432 | 2026-12-28T03:22:48Z |  Visualize call graph of your Go program using dot format. |
 | [OctoLinker/browser-extension](https://github.com/OctoLinker/browser-extension) | 5k | 286 | 2026-12-26T16:20:03Z |  Navigate through go files efficiently with the OctoLinker browser extension for GitHub. |
 | [loov/lensm](https://github.com/loov/lensm) | 4k | 129 | 2026-12-18T22:36:53Z |  Go assembly and source viewer. |
 | [Zxilly/go-size-analyzer](https://github.com/Zxilly/go-size-analyzer) | 2k | 46 | 2026-12-25T10:15:44Z |  Analyze and visualize the size of dependencies in compiled Golang binaries, providing insight into their impact on the final build. |
 | [kyoh86/richgo](https://github.com/kyoh86/richgo) | 856 | 27 | 2026-12-03T21:02:43Z |  Enrich `go test` outputs with text decorations. |
-| [doganarif/govisual](https://github.com/doganarif/govisual) | 685 | 22 | 2026-12-24T19:02:00Z |  Zero-config, pure-Go HTTP request visualizer & debugger for local Go web development. |
+| [doganarif/govisual](https://github.com/doganarif/govisual) | 686 | 22 | 2026-12-28T10:19:07Z |  Zero-config, pure-Go HTTP request visualizer & debugger for local Go web development. |
 | [iyashjayesh/monigo](https://github.com/iyashjayesh/monigo) | 413 | 20 | 2026-11-25T18:53:57Z |  A performance monitoring library for Go applications. It provides real-time insights into application performance! 🚀 |
 | [galeone/rts](https://github.com/galeone/rts) | 258 | 11 | 2026-07-22T20:03:14Z |  RTS: response to struct. Generates Go structs from server responses. |
 | [becheran/roumon](https://github.com/becheran/roumon) | 238 | 11 | 2026-12-23T03:26:03Z |  Monitor current state of all active goroutines via a command line interface. |
@@ -34,12 +34,12 @@
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
 | [go-swagger/go-swagger](https://github.com/go-swagger/go-swagger) | 10k | 1k | 2026-12-23T03:42:11Z |  Swagger 2.0 implementation for go. Swagger is a simple yet powerful representation of your RESTful API. |
-| [TrueFurby/go-callvis](https://github.com/TrueFurby/go-callvis) | 7k | 431 | 2026-12-28T03:22:48Z |  Visualize call graph of your Go program using dot format. |
+| [TrueFurby/go-callvis](https://github.com/TrueFurby/go-callvis) | 7k | 432 | 2026-12-28T03:22:48Z |  Visualize call graph of your Go program using dot format. |
 | [OctoLinker/browser-extension](https://github.com/OctoLinker/browser-extension) | 5k | 286 | 2026-12-26T16:20:03Z |  Navigate through go files efficiently with the OctoLinker browser extension for GitHub. |
 | [loov/lensm](https://github.com/loov/lensm) | 4k | 129 | 2026-12-18T22:36:53Z |  Go assembly and source viewer. |
 | [Zxilly/go-size-analyzer](https://github.com/Zxilly/go-size-analyzer) | 2k | 46 | 2026-12-25T10:15:44Z |  Analyze and visualize the size of dependencies in compiled Golang binaries, providing insight into their impact on the final build. |
 | [kyoh86/richgo](https://github.com/kyoh86/richgo) | 856 | 27 | 2026-12-03T21:02:43Z |  Enrich `go test` outputs with text decorations. |
-| [doganarif/govisual](https://github.com/doganarif/govisual) | 685 | 22 | 2026-12-24T19:02:00Z |  Zero-config, pure-Go HTTP request visualizer & debugger for local Go web development. |
+| [doganarif/govisual](https://github.com/doganarif/govisual) | 686 | 22 | 2026-12-28T10:19:07Z |  Zero-config, pure-Go HTTP request visualizer & debugger for local Go web development. |
 | [iyashjayesh/monigo](https://github.com/iyashjayesh/monigo) | 413 | 20 | 2026-11-25T18:53:57Z |  A performance monitoring library for Go applications. It provides real-time insights into application performance! 🚀 |
 | [dtgorski/typex](https://github.com/dtgorski/typex) | 204 | 12 | 2026-08-01T14:29:32Z |  Examine Go types and their transitive dependencies, alternatively export results as TypeScript value objects (or types) declaration. |
 | [galeone/rts](https://github.com/galeone/rts) | 258 | 11 | 2026-07-22T20:03:14Z |  RTS: response to struct. Generates Go structs from server responses. |
@@ -60,11 +60,11 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [TrueFurby/go-callvis](https://github.com/TrueFurby/go-callvis) | 7k | 431 | 2026-12-28T03:22:48Z |  Visualize call graph of your Go program using dot format. |
+| [doganarif/govisual](https://github.com/doganarif/govisual) | 686 | 22 | 2026-12-28T10:19:07Z |  Zero-config, pure-Go HTTP request visualizer & debugger for local Go web development. |
+| [TrueFurby/go-callvis](https://github.com/TrueFurby/go-callvis) | 7k | 432 | 2026-12-28T03:22:48Z |  Visualize call graph of your Go program using dot format. |
 | [OctoLinker/browser-extension](https://github.com/OctoLinker/browser-extension) | 5k | 286 | 2026-12-26T16:20:03Z |  Navigate through go files efficiently with the OctoLinker browser extension for GitHub. |
 | [Zxilly/go-size-analyzer](https://github.com/Zxilly/go-size-analyzer) | 2k | 46 | 2026-12-25T10:15:44Z |  Analyze and visualize the size of dependencies in compiled Golang binaries, providing insight into their impact on the final build. |
 | [bitfield/gotestdox](https://github.com/bitfield/gotestdox) | 207 | 6 | 2026-12-24T22:39:54Z |  Show Go test results as readable sentences. |
-| [doganarif/govisual](https://github.com/doganarif/govisual) | 685 | 22 | 2026-12-24T19:02:00Z |  Zero-config, pure-Go HTTP request visualizer & debugger for local Go web development. |
 | [go-swagger/go-swagger](https://github.com/go-swagger/go-swagger) | 10k | 1k | 2026-12-23T03:42:11Z |  Swagger 2.0 implementation for go. Swagger is a simple yet powerful representation of your RESTful API. |
 | [becheran/roumon](https://github.com/becheran/roumon) | 238 | 11 | 2026-12-23T03:26:03Z |  Monitor current state of all active goroutines via a command line interface. |
 | [loov/lensm](https://github.com/loov/lensm) | 4k | 129 | 2026-12-18T22:36:53Z |  Go assembly and source viewer. |

@@ -6,20 +6,20 @@ Libraries for scientific computing and data analyzing.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [gonum/gonum](https://github.com/gonum/gonum) | 8k | 611 | 2026-12-27T03:29:59Z |  Gonum is a set of numeric libraries for the Go programming language. It contains libraries for matrices, statistics, optimization, and more. |
-| [montanaflynn/stats](https://github.com/montanaflynn/stats) | 3k | 195 | 2026-12-24T04:15:36Z |  Statistics package with common functions missing from the Golang standard library. |
+| [gonum/gonum](https://github.com/gonum/gonum) | 8k | 615 | 2026-12-28T13:15:17Z |  Gonum is a set of numeric libraries for the Go programming language. It contains libraries for matrices, statistics, optimization, and more. |
+| [montanaflynn/stats](https://github.com/montanaflynn/stats) | 3k | 196 | 2026-12-24T04:15:36Z |  Statistics package with common functions missing from the Golang standard library. |
 | [gonum/plot](https://github.com/gonum/plot) | 3k | 209 | 2026-12-16T23:24:39Z |  gonum/plot provides an API for building and drawing plots in Go. |
 | [cpmech/gosl](https://github.com/cpmech/gosl) | 2k | 148 | 2026-12-14T12:06:54Z |  Go scientific library for linear algebra, FFT, geometry, NURBS, numerical methods, probabilities, optimisation, differential equations, and more. |
 | [nytlabs/streamtools](https://github.com/nytlabs/streamtools) | 1k | 103 | 2026-12-16T22:39:02Z |  general purpose, graphical tool for dealing with streams of data. |
 | [rocketlaunchr/dataframe-go](https://github.com/rocketlaunchr/dataframe-go) | 1k | 99 | 2026-12-27T23:36:38Z |  Dataframes for machine-learning and statistics (similar to pandas). |
-| [paulmach/orb](https://github.com/paulmach/orb) | 1k | 157 | 2026-12-27T22:17:54Z |  2D geometry types with clipping, GeoJSON and Mapbox Vector Tile support. |
+| [paulmach/orb](https://github.com/paulmach/orb) | 1k | 158 | 2026-12-28T21:01:03Z |  2D geometry types with clipping, GeoJSON and Mapbox Vector Tile support. |
 | [mjibson/go-dsp](https://github.com/mjibson/go-dsp) | 913 | 88 | 2026-12-26T22:30:20Z |  Digital Signal Processing for Go. |
 | [vdobler/chart](https://github.com/vdobler/chart) | 775 | 106 | 2026-12-10T11:36:51Z |  Simple Chart Plotting library for Go. Supports many graphs types. |
 | [yourbasic/graph](https://github.com/yourbasic/graph) | 749 | 59 | 2026-12-27T03:30:48Z |  Library of basic graph algorithms. |
 | [gyuho/goraph](https://github.com/gyuho/goraph) | 744 | 76 | 2026-12-13T00:05:56Z |  Pure Go graph theory library(data structure, algorithm visualization). |
 | [bebop/poly](https://github.com/bebop/poly) | 739 | 71 | 2026-12-22T06:06:36Z |  A Go package for engineering organisms. |
 | [shenwei356/taxonkit](https://github.com/shenwei356/taxonkit) | 487 | 31 | 2026-12-27T21:50:14Z |  A practical and efficient NCBI taxonomy toolkit; supports querying lineage, reformatting, filtering, and creating custom taxdump files. |
-| [VividCortex/ewma](https://github.com/VividCortex/ewma) | 446 | 37 | 2026-12-27T16:36:39Z |  Exponentially-weighted moving averages. |
+| [VividCortex/ewma](https://github.com/VividCortex/ewma) | 447 | 37 | 2026-12-28T21:07:58Z |  Exponentially-weighted moving averages. |
 | [nikolaydubina/calendarheatmap](https://github.com/nikolaydubina/calendarheatmap) | 409 | 18 | 2026-12-09T18:23:24Z |  Calendar heatmap in plain Go inspired by Github contribution activity. |
 | [go-hep/hep](https://github.com/go-hep/hep) | 254 | 39 | 2026-09-30T13:22:54Z |  A set of libraries and tools for performing High Energy Physics analyses with ease. |
 | [DavidBelicza/TextRank](https://github.com/DavidBelicza/TextRank) | 225 | 24 | 2026-11-29T04:21:16Z |  TextRank implementation in Golang with extendable features (summarization, weighting, phrase extraction) and multithreading (goroutine) support. |
@@ -54,10 +54,10 @@ Libraries for scientific computing and data analyzing.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [gonum/gonum](https://github.com/gonum/gonum) | 8k | 611 | 2026-12-27T03:29:59Z |  Gonum is a set of numeric libraries for the Go programming language. It contains libraries for matrices, statistics, optimization, and more. |
+| [gonum/gonum](https://github.com/gonum/gonum) | 8k | 615 | 2026-12-28T13:15:17Z |  Gonum is a set of numeric libraries for the Go programming language. It contains libraries for matrices, statistics, optimization, and more. |
 | [gonum/plot](https://github.com/gonum/plot) | 3k | 209 | 2026-12-16T23:24:39Z |  gonum/plot provides an API for building and drawing plots in Go. |
-| [montanaflynn/stats](https://github.com/montanaflynn/stats) | 3k | 195 | 2026-12-24T04:15:36Z |  Statistics package with common functions missing from the Golang standard library. |
-| [paulmach/orb](https://github.com/paulmach/orb) | 1k | 157 | 2026-12-27T22:17:54Z |  2D geometry types with clipping, GeoJSON and Mapbox Vector Tile support. |
+| [montanaflynn/stats](https://github.com/montanaflynn/stats) | 3k | 196 | 2026-12-24T04:15:36Z |  Statistics package with common functions missing from the Golang standard library. |
+| [paulmach/orb](https://github.com/paulmach/orb) | 1k | 158 | 2026-12-28T21:01:03Z |  2D geometry types with clipping, GeoJSON and Mapbox Vector Tile support. |
 | [cpmech/gosl](https://github.com/cpmech/gosl) | 2k | 148 | 2026-12-14T12:06:54Z |  Go scientific library for linear algebra, FFT, geometry, NURBS, numerical methods, probabilities, optimisation, differential equations, and more. |
 | [vdobler/chart](https://github.com/vdobler/chart) | 775 | 106 | 2026-12-10T11:36:51Z |  Simple Chart Plotting library for Go. Supports many graphs types. |
 | [nytlabs/streamtools](https://github.com/nytlabs/streamtools) | 1k | 103 | 2026-12-16T22:39:02Z |  general purpose, graphical tool for dealing with streams of data. |
@@ -67,7 +67,7 @@ Libraries for scientific computing and data analyzing.
 | [bebop/poly](https://github.com/bebop/poly) | 739 | 71 | 2026-12-22T06:06:36Z |  A Go package for engineering organisms. |
 | [yourbasic/graph](https://github.com/yourbasic/graph) | 749 | 59 | 2026-12-27T03:30:48Z |  Library of basic graph algorithms. |
 | [go-hep/hep](https://github.com/go-hep/hep) | 254 | 39 | 2026-09-30T13:22:54Z |  A set of libraries and tools for performing High Energy Physics analyses with ease. |
-| [VividCortex/ewma](https://github.com/VividCortex/ewma) | 446 | 37 | 2026-12-27T16:36:39Z |  Exponentially-weighted moving averages. |
+| [VividCortex/ewma](https://github.com/VividCortex/ewma) | 447 | 37 | 2026-12-28T21:07:58Z |  Exponentially-weighted moving averages. |
 | [hmdsefi/gograph](https://github.com/hmdsefi/gograph) | 157 | 35 | 2026-12-25T00:37:19Z |  A golang generic graph library that provides mathematical graph-theory and algorithms. |
 | [shenwei356/taxonkit](https://github.com/shenwei356/taxonkit) | 487 | 31 | 2026-12-27T21:50:14Z |  A practical and efficient NCBI taxonomy toolkit; supports querying lineage, reformatting, filtering, and creating custom taxdump files. |
 | [DavidBelicza/TextRank](https://github.com/DavidBelicza/TextRank) | 225 | 24 | 2026-11-29T04:21:16Z |  TextRank implementation in Golang with extendable features (summarization, weighting, phrase extraction) and multithreading (goroutine) support. |
@@ -102,16 +102,16 @@ Libraries for scientific computing and data analyzing.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [VividCortex/ewma](https://github.com/VividCortex/ewma) | 447 | 37 | 2026-12-28T21:07:58Z |  Exponentially-weighted moving averages. |
+| [paulmach/orb](https://github.com/paulmach/orb) | 1k | 158 | 2026-12-28T21:01:03Z |  2D geometry types with clipping, GeoJSON and Mapbox Vector Tile support. |
+| [gonum/gonum](https://github.com/gonum/gonum) | 8k | 615 | 2026-12-28T13:15:17Z |  Gonum is a set of numeric libraries for the Go programming language. It contains libraries for matrices, statistics, optimization, and more. |
 | [rocketlaunchr/dataframe-go](https://github.com/rocketlaunchr/dataframe-go) | 1k | 99 | 2026-12-27T23:36:38Z |  Dataframes for machine-learning and statistics (similar to pandas). |
-| [paulmach/orb](https://github.com/paulmach/orb) | 1k | 157 | 2026-12-27T22:17:54Z |  2D geometry types with clipping, GeoJSON and Mapbox Vector Tile support. |
 | [shenwei356/taxonkit](https://github.com/shenwei356/taxonkit) | 487 | 31 | 2026-12-27T21:50:14Z |  A practical and efficient NCBI taxonomy toolkit; supports querying lineage, reformatting, filtering, and creating custom taxdump files. |
-| [VividCortex/ewma](https://github.com/VividCortex/ewma) | 446 | 37 | 2026-12-27T16:36:39Z |  Exponentially-weighted moving averages. |
 | [yourbasic/graph](https://github.com/yourbasic/graph) | 749 | 59 | 2026-12-27T03:30:48Z |  Library of basic graph algorithms. |
-| [gonum/gonum](https://github.com/gonum/gonum) | 8k | 611 | 2026-12-27T03:29:59Z |  Gonum is a set of numeric libraries for the Go programming language. It contains libraries for matrices, statistics, optimization, and more. |
 | [mjibson/go-dsp](https://github.com/mjibson/go-dsp) | 913 | 88 | 2026-12-26T22:30:20Z |  Digital Signal Processing for Go. |
 | [HazelnutParadise/insyra](https://github.com/HazelnutParadise/insyra) | 59 | 4 | 2026-12-26T11:53:34Z |  Data analysis library with statistics, visualization, Parquet support, and Python integration. |
 | [hmdsefi/gograph](https://github.com/hmdsefi/gograph) | 157 | 35 | 2026-12-25T00:37:19Z |  A golang generic graph library that provides mathematical graph-theory and algorithms. |
-| [montanaflynn/stats](https://github.com/montanaflynn/stats) | 3k | 195 | 2026-12-24T04:15:36Z |  Statistics package with common functions missing from the Golang standard library. |
+| [montanaflynn/stats](https://github.com/montanaflynn/stats) | 3k | 196 | 2026-12-24T04:15:36Z |  Statistics package with common functions missing from the Golang standard library. |
 | [bebop/poly](https://github.com/bebop/poly) | 739 | 71 | 2026-12-22T06:06:36Z |  A Go package for engineering organisms. |
 | [gonum/plot](https://github.com/gonum/plot) | 3k | 209 | 2026-12-16T23:24:39Z |  gonum/plot provides an API for building and drawing plots in Go. |
 | [nytlabs/streamtools](https://github.com/nytlabs/streamtools) | 1k | 103 | 2026-12-16T22:39:02Z |  general purpose, graphical tool for dealing with streams of data. |
