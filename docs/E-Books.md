@@ -6,10 +6,10 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [dariubs/GoBooks](https://github.com/dariubs/GoBooks) | 20k | 2k | 2026-12-29T02:57:14Z |  A curated list of Go books. |
-| [polaris1119/The-Golang-Standard-Library-by-Example](https://github.com/polaris1119/The-Golang-Standard-Library-by-Example) | 10k | 2k | 2026-12-29T02:21:52Z |  |
-| [chai2010/go-ast-book](https://github.com/chai2010/go-ast-book) | 5k | 651 | 2026-12-28T15:49:16Z |  A book focusing on Go `go/*` packages. |
-| [thewhitetulip/web-dev-golang-anti-textbook](https://github.com/thewhitetulip/web-dev-golang-anti-textbook/) | 3k | 267 | 2026-12-15T17:11:42Z |  |
+| [dariubs/GoBooks](https://github.com/dariubs/GoBooks) | 20k | 2k | 2026-12-30T02:33:15Z |  A curated list of Go books. |
+| [polaris1119/The-Golang-Standard-Library-by-Example](https://github.com/polaris1119/The-Golang-Standard-Library-by-Example) | 10k | 2k | 2026-12-29T14:54:37Z |  |
+| [chai2010/go-ast-book](https://github.com/chai2010/go-ast-book) | 5k | 651 | 2026-12-29T07:41:00Z |  A book focusing on Go `go/*` packages. |
+| [thewhitetulip/web-dev-golang-anti-textbook](https://github.com/thewhitetulip/web-dev-golang-anti-textbook/) | 3k | 267 | 2026-12-29T18:37:31Z |  |
 | [karlseguin/the-little-go-book](https://github.com/karlseguin/the-little-go-book) | 2k | 271 | 2026-12-24T01:53:00Z |  |
 | [volodymyrprokopyuk/go-blockchain](https://github.com/volodymyrprokopyuk/go-blockchain) | 553 | 47 | 2026-12-23T03:06:55Z |  The foundational and practical guide for effectively learning and progressively building a blockchain from scratch in Go with gRPC. |
 | [thedevsir/gosuccinctly](https://github.com/thedevsir/gosuccinctly) | 23 | 1 | 2025-10-08T19:24:28Z |  in Persian. |
@@ -18,11 +18,11 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [dariubs/GoBooks](https://github.com/dariubs/GoBooks) | 20k | 2k | 2026-12-29T02:57:14Z |  A curated list of Go books. |
-| [polaris1119/The-Golang-Standard-Library-by-Example](https://github.com/polaris1119/The-Golang-Standard-Library-by-Example) | 10k | 2k | 2026-12-29T02:21:52Z |  |
-| [chai2010/go-ast-book](https://github.com/chai2010/go-ast-book) | 5k | 651 | 2026-12-28T15:49:16Z |  A book focusing on Go `go/*` packages. |
+| [dariubs/GoBooks](https://github.com/dariubs/GoBooks) | 20k | 2k | 2026-12-30T02:33:15Z |  A curated list of Go books. |
+| [polaris1119/The-Golang-Standard-Library-by-Example](https://github.com/polaris1119/The-Golang-Standard-Library-by-Example) | 10k | 2k | 2026-12-29T14:54:37Z |  |
+| [chai2010/go-ast-book](https://github.com/chai2010/go-ast-book) | 5k | 651 | 2026-12-29T07:41:00Z |  A book focusing on Go `go/*` packages. |
 | [karlseguin/the-little-go-book](https://github.com/karlseguin/the-little-go-book) | 2k | 271 | 2026-12-24T01:53:00Z |  |
-| [thewhitetulip/web-dev-golang-anti-textbook](https://github.com/thewhitetulip/web-dev-golang-anti-textbook/) | 3k | 267 | 2026-12-15T17:11:42Z |  |
+| [thewhitetulip/web-dev-golang-anti-textbook](https://github.com/thewhitetulip/web-dev-golang-anti-textbook/) | 3k | 267 | 2026-12-29T18:37:31Z |  |
 | [volodymyrprokopyuk/go-blockchain](https://github.com/volodymyrprokopyuk/go-blockchain) | 553 | 47 | 2026-12-23T03:06:55Z |  The foundational and practical guide for effectively learning and progressively building a blockchain from scratch in Go with gRPC. |
 | [thedevsir/gosuccinctly](https://github.com/thedevsir/gosuccinctly) | 23 | 1 | 2025-10-08T19:24:28Z |  in Persian. |
 
@@ -30,11 +30,11 @@
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [dariubs/GoBooks](https://github.com/dariubs/GoBooks) | 20k | 2k | 2026-12-29T02:57:14Z |  A curated list of Go books. |
-| [polaris1119/The-Golang-Standard-Library-by-Example](https://github.com/polaris1119/The-Golang-Standard-Library-by-Example) | 10k | 2k | 2026-12-29T02:21:52Z |  |
-| [chai2010/go-ast-book](https://github.com/chai2010/go-ast-book) | 5k | 651 | 2026-12-28T15:49:16Z |  A book focusing on Go `go/*` packages. |
+| [dariubs/GoBooks](https://github.com/dariubs/GoBooks) | 20k | 2k | 2026-12-30T02:33:15Z |  A curated list of Go books. |
+| [thewhitetulip/web-dev-golang-anti-textbook](https://github.com/thewhitetulip/web-dev-golang-anti-textbook/) | 3k | 267 | 2026-12-29T18:37:31Z |  |
+| [polaris1119/The-Golang-Standard-Library-by-Example](https://github.com/polaris1119/The-Golang-Standard-Library-by-Example) | 10k | 2k | 2026-12-29T14:54:37Z |  |
+| [chai2010/go-ast-book](https://github.com/chai2010/go-ast-book) | 5k | 651 | 2026-12-29T07:41:00Z |  A book focusing on Go `go/*` packages. |
 | [karlseguin/the-little-go-book](https://github.com/karlseguin/the-little-go-book) | 2k | 271 | 2026-12-24T01:53:00Z |  |
 | [volodymyrprokopyuk/go-blockchain](https://github.com/volodymyrprokopyuk/go-blockchain) | 553 | 47 | 2026-12-23T03:06:55Z |  The foundational and practical guide for effectively learning and progressively building a blockchain from scratch in Go with gRPC. |
-| [thewhitetulip/web-dev-golang-anti-textbook](https://github.com/thewhitetulip/web-dev-golang-anti-textbook/) | 3k | 267 | 2026-12-15T17:11:42Z |  |
 | [thedevsir/gosuccinctly](https://github.com/thedevsir/gosuccinctly) | 23 | 1 | 2025-10-08T19:24:28Z |  in Persian. |
 

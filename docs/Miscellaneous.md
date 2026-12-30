@@ -6,34 +6,34 @@ These libraries were placed here because none of the other categories seemed to 
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [TwinProduction/gatus](https://github.com/TwinProduction/gatus) | 13k | 992 | 2026-12-29T03:32:58Z |  Automated service health dashboard. |
+| [TwinProduction/gatus](https://github.com/TwinProduction/gatus) | 13k | 993 | 2026-12-30T02:21:52Z |  Automated service health dashboard. |
 | [shirou/gopsutil](https://github.com/shirou/gopsutil) | 12k | 2k | 2026-12-24T13:17:08Z |  Cross-platform library for retrieving process and system utilization(CPU, Memory, Disks, etc). |
-| [Melkeydev/go-blueprint](https://github.com/Melkeydev/go-blueprint) | 9k | 494 | 2026-12-29T00:11:45Z |  Allows users to spin up a quick Go project using a popular framework. |
-| [uber-go/fx](https://github.com/uber-go/fx) | 8k | 358 | 2026-12-28T13:39:20Z |  A dependency injection based application framework for Go (built on top of dig). |
-| [brianvoe/gofakeit](https://github.com/brianvoe/gofakeit) | 5k | 327 | 2026-12-28T07:44:27Z |  Random data generator written in go. |
+| [Melkeydev/go-blueprint](https://github.com/Melkeydev/go-blueprint) | 9k | 494 | 2026-12-30T03:22:03Z |  Allows users to spin up a quick Go project using a popular framework. |
+| [uber-go/fx](https://github.com/uber-go/fx) | 8k | 358 | 2026-12-30T01:23:37Z |  A dependency injection based application framework for Go (built on top of dig). |
+| [brianvoe/gofakeit](https://github.com/brianvoe/gofakeit) | 5k | 331 | 2026-12-28T07:44:27Z |  Random data generator written in go. |
 | [uber-go/dig](https://github.com/uber-go/dig) | 5k | 230 | 2026-12-20T10:16:57Z |  A reflection based dependency injection toolkit for Go. |
-| [ebitengine/purego](https://github.com/ebitengine/purego) | 4k | 151 | 2026-12-28T18:04:12Z |  A library for calling C functions from Go without Cgo. |
-| [shpota/goxygen](https://github.com/shpota/goxygen) | 4k | 218 | 2026-12-28T14:05:48Z |  Generate a modern Web project with Go and Angular, React, or Vue in seconds. |
+| [ebitengine/purego](https://github.com/ebitengine/purego) | 4k | 151 | 2026-12-30T02:13:27Z |  A library for calling C functions from Go without Cgo. |
+| [shpota/goxygen](https://github.com/shpota/goxygen) | 4k | 218 | 2026-12-29T15:05:58Z |  Generate a modern Web project with Go and Angular, React, or Vue in seconds. |
 | [mikestefanello/pagoda](https://github.com/mikestefanello/pagoda) | 3k | 155 | 2026-12-28T21:48:52Z |  Rapid, easy full-stack web development starter kit built in Go. |
-| [samber/do](https://github.com/samber/do) | 3k | 117 | 2026-12-28T09:22:08Z |  A dependency injection framework based on Generics. |
-| [go-nunu/nunu](https://github.com/go-nunu/nunu) | 3k | 207 | 2026-12-28T21:41:06Z |  Nunu is a scaffolding tool for building Go applications. |
+| [samber/do](https://github.com/samber/do) | 3k | 118 | 2026-12-29T07:56:27Z |  A dependency injection framework based on Generics. |
+| [go-nunu/nunu](https://github.com/go-nunu/nunu) | 3k | 207 | 2026-12-29T14:08:13Z |  Nunu is a scaffolding tool for building Go applications. |
 | [eapache/go-resiliency](https://github.com/eapache/go-resiliency) | 2k | 154 | 2026-12-16T02:59:36Z |  Resiliency patterns for golang. |
 | [mojocn/base64Captcha](https://github.com/mojocn/base64Captcha) | 2k | 313 | 2026-12-27T04:23:09Z |  Base64captch supports digit, number, alphabet, arithmetic, audio and digit-alphabet captcha. |
 | [sagikazarmark/modern-go-application](https://github.com/sagikazarmark/modern-go-application) | 2k | 177 | 2026-11-23T08:08:12Z |  Go application boilerplate and example applying modern practices. |
 | [containrrr/shoutrrr](https://github.com/containrrr/shoutrrr) | 2k | 109 | 2026-12-28T21:49:36Z |  Notification library providing easy access to various messaging services like slack, mattermost, gotify and smtp among others. |
 | [haxpax/gosms](https://github.com/haxpax/gosms) | 1k | 148 | 2026-12-24T02:42:46Z |  Your own local SMS gateway in Go that can be used to send SMS. |
-| [huandu/xstrings](https://github.com/huandu/xstrings) | 1k | 93 | 2026-12-23T00:50:30Z |  Collection of useful string functions ported from other languages. |
-| [qmuntal/stateless](https://github.com/qmuntal/stateless) | 1k | 69 | 2026-12-26T07:22:53Z |  A fluent library for creating state machines. |
+| [huandu/xstrings](https://github.com/huandu/xstrings) | 1k | 94 | 2026-12-23T00:50:30Z |  Collection of useful string functions ported from other languages. |
+| [qmuntal/stateless](https://github.com/qmuntal/stateless) | 1k | 69 | 2026-12-29T05:14:03Z |  A fluent library for creating state machines. |
 | [abhimanyu003/sttr](https://github.com/abhimanyu003/sttr) | 1k | 51 | 2026-12-22T03:37:31Z |  cross-platform, cli app to perform various operations on string. |
-| [llir/llvm](https://github.com/llir/llvm) | 1k | 86 | 2026-12-28T14:06:16Z |  Library for interacting with LLVM IR in pure Go. |
+| [llir/llvm](https://github.com/llir/llvm) | 1k | 86 | 2026-12-29T15:05:55Z |  Library for interacting with LLVM IR in pure Go. |
 | [jolestar/go-commons-pool](https://github.com/jolestar/go-commons-pool) | 1k | 148 | 2026-12-24T01:08:20Z |  Generic object pool for Golang. |
 | [naughtygopher/goapp](https://github.com/naughtygopher/goapp) | 1k | 61 | 2026-12-23T04:27:00Z |  An opinionated guideline to structure & develop a Go web application/service. |
 | [teris-io/shortid](https://github.com/teris-io/shortid) | 957 | 69 | 2026-11-19T19:50:13Z |  Distributed generation of super short, unique, non-sequential, URL friendly IDs. |
+| [sklinkert/go-ddd](https://github.com/sklinkert/go-ddd) | 834 | 67 | 2026-12-29T06:31:42Z |  Domain-Driven Design template with CQRS, value objects, idempotent commands, and a transactional outbox. |
 | [alexliesenfeld/health](https://github.com/alexliesenfeld/health) | 833 | 45 | 2026-12-21T15:38:06Z |  A simple and flexible health check library for Go. |
-| [sklinkert/go-ddd](https://github.com/sklinkert/go-ddd) | 833 | 67 | 2026-12-29T03:41:32Z |  Domain-Driven Design template with CQRS, value objects, idempotent commands, and a transactional outbox. |
 | [lacion/cookiecutter-golang](https://github.com/lacion/cookiecutter-golang) | 734 | 172 | 2026-12-24T13:29:56Z |  A Go application boilerplate template for quick starting projects following production best practices. |
 | [allaboutapps/go-starter](https://github.com/allaboutapps/go-starter) | 626 | 75 | 2026-12-26T01:32:02Z |  An opinionated production-ready RESTful JSON backend template, highly integrated with VSCode DevContainers. |
-| [golobby/container](https://github.com/golobby/container) | 609 | 35 | 2026-12-27T06:56:43Z |  GoLobby Container is a lightweight yet powerful IoC dependency injection container for the Go programming language. |
+| [golobby/container](https://github.com/golobby/container) | 609 | 36 | 2026-12-27T06:56:43Z |  GoLobby Container is a lightweight yet powerful IoC dependency injection container for the Go programming language. |
 | [ulikunitz/xz](https://github.com/ulikunitz/xz) | 565 | 64 | 2026-12-19T20:58:19Z |  Pure golang package for reading and writing xz-compressed files. |
 | [golang-templates/seed](https://github.com/golang-templates/seed) | 564 | 55 | 2026-12-28T20:12:13Z |  Go application GitHub repository template. |
 | [dimiro1/banner](https://github.com/dimiro1/banner) | 462 | 23 | 2026-11-08T16:01:54Z |  Add beautiful banners into your Go applications. |
@@ -128,30 +128,30 @@ These libraries were placed here because none of the other categories seemed to 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
 | [shirou/gopsutil](https://github.com/shirou/gopsutil) | 12k | 2k | 2026-12-24T13:17:08Z |  Cross-platform library for retrieving process and system utilization(CPU, Memory, Disks, etc). |
-| [TwinProduction/gatus](https://github.com/TwinProduction/gatus) | 13k | 992 | 2026-12-29T03:32:58Z |  Automated service health dashboard. |
-| [Melkeydev/go-blueprint](https://github.com/Melkeydev/go-blueprint) | 9k | 494 | 2026-12-29T00:11:45Z |  Allows users to spin up a quick Go project using a popular framework. |
-| [uber-go/fx](https://github.com/uber-go/fx) | 8k | 358 | 2026-12-28T13:39:20Z |  A dependency injection based application framework for Go (built on top of dig). |
-| [brianvoe/gofakeit](https://github.com/brianvoe/gofakeit) | 5k | 327 | 2026-12-28T07:44:27Z |  Random data generator written in go. |
+| [TwinProduction/gatus](https://github.com/TwinProduction/gatus) | 13k | 993 | 2026-12-30T02:21:52Z |  Automated service health dashboard. |
+| [Melkeydev/go-blueprint](https://github.com/Melkeydev/go-blueprint) | 9k | 494 | 2026-12-30T03:22:03Z |  Allows users to spin up a quick Go project using a popular framework. |
+| [uber-go/fx](https://github.com/uber-go/fx) | 8k | 358 | 2026-12-30T01:23:37Z |  A dependency injection based application framework for Go (built on top of dig). |
+| [brianvoe/gofakeit](https://github.com/brianvoe/gofakeit) | 5k | 331 | 2026-12-28T07:44:27Z |  Random data generator written in go. |
 | [mojocn/base64Captcha](https://github.com/mojocn/base64Captcha) | 2k | 313 | 2026-12-27T04:23:09Z |  Base64captch supports digit, number, alphabet, arithmetic, audio and digit-alphabet captcha. |
 | [uber-go/dig](https://github.com/uber-go/dig) | 5k | 230 | 2026-12-20T10:16:57Z |  A reflection based dependency injection toolkit for Go. |
-| [shpota/goxygen](https://github.com/shpota/goxygen) | 4k | 218 | 2026-12-28T14:05:48Z |  Generate a modern Web project with Go and Angular, React, or Vue in seconds. |
-| [go-nunu/nunu](https://github.com/go-nunu/nunu) | 3k | 207 | 2026-12-28T21:41:06Z |  Nunu is a scaffolding tool for building Go applications. |
+| [shpota/goxygen](https://github.com/shpota/goxygen) | 4k | 218 | 2026-12-29T15:05:58Z |  Generate a modern Web project with Go and Angular, React, or Vue in seconds. |
+| [go-nunu/nunu](https://github.com/go-nunu/nunu) | 3k | 207 | 2026-12-29T14:08:13Z |  Nunu is a scaffolding tool for building Go applications. |
 | [sagikazarmark/modern-go-application](https://github.com/sagikazarmark/modern-go-application) | 2k | 177 | 2026-11-23T08:08:12Z |  Go application boilerplate and example applying modern practices. |
 | [lacion/cookiecutter-golang](https://github.com/lacion/cookiecutter-golang) | 734 | 172 | 2026-12-24T13:29:56Z |  A Go application boilerplate template for quick starting projects following production best practices. |
 | [mikestefanello/pagoda](https://github.com/mikestefanello/pagoda) | 3k | 155 | 2026-12-28T21:48:52Z |  Rapid, easy full-stack web development starter kit built in Go. |
 | [eapache/go-resiliency](https://github.com/eapache/go-resiliency) | 2k | 154 | 2026-12-16T02:59:36Z |  Resiliency patterns for golang. |
-| [ebitengine/purego](https://github.com/ebitengine/purego) | 4k | 151 | 2026-12-28T18:04:12Z |  A library for calling C functions from Go without Cgo. |
+| [ebitengine/purego](https://github.com/ebitengine/purego) | 4k | 151 | 2026-12-30T02:13:27Z |  A library for calling C functions from Go without Cgo. |
 | [jolestar/go-commons-pool](https://github.com/jolestar/go-commons-pool) | 1k | 148 | 2026-12-24T01:08:20Z |  Generic object pool for Golang. |
 | [haxpax/gosms](https://github.com/haxpax/gosms) | 1k | 148 | 2026-12-24T02:42:46Z |  Your own local SMS gateway in Go that can be used to send SMS. |
-| [samber/do](https://github.com/samber/do) | 3k | 117 | 2026-12-28T09:22:08Z |  A dependency injection framework based on Generics. |
+| [samber/do](https://github.com/samber/do) | 3k | 118 | 2026-12-29T07:56:27Z |  A dependency injection framework based on Generics. |
 | [containrrr/shoutrrr](https://github.com/containrrr/shoutrrr) | 2k | 109 | 2026-12-28T21:49:36Z |  Notification library providing easy access to various messaging services like slack, mattermost, gotify and smtp among others. |
-| [huandu/xstrings](https://github.com/huandu/xstrings) | 1k | 93 | 2026-12-23T00:50:30Z |  Collection of useful string functions ported from other languages. |
-| [llir/llvm](https://github.com/llir/llvm) | 1k | 86 | 2026-12-28T14:06:16Z |  Library for interacting with LLVM IR in pure Go. |
+| [huandu/xstrings](https://github.com/huandu/xstrings) | 1k | 94 | 2026-12-23T00:50:30Z |  Collection of useful string functions ported from other languages. |
+| [llir/llvm](https://github.com/llir/llvm) | 1k | 86 | 2026-12-29T15:05:55Z |  Library for interacting with LLVM IR in pure Go. |
 | [allaboutapps/go-starter](https://github.com/allaboutapps/go-starter) | 626 | 75 | 2026-12-26T01:32:02Z |  An opinionated production-ready RESTful JSON backend template, highly integrated with VSCode DevContainers. |
 | [pariz/gountries](https://github.com/pariz/gountries) | 435 | 72 | 2026-11-19T19:50:47Z |  Package that exposes country and subdivision data. |
-| [qmuntal/stateless](https://github.com/qmuntal/stateless) | 1k | 69 | 2026-12-26T07:22:53Z |  A fluent library for creating state machines. |
+| [qmuntal/stateless](https://github.com/qmuntal/stateless) | 1k | 69 | 2026-12-29T05:14:03Z |  A fluent library for creating state machines. |
 | [teris-io/shortid](https://github.com/teris-io/shortid) | 957 | 69 | 2026-11-19T19:50:13Z |  Distributed generation of super short, unique, non-sequential, URL friendly IDs. |
-| [sklinkert/go-ddd](https://github.com/sklinkert/go-ddd) | 833 | 67 | 2026-12-29T03:41:32Z |  Domain-Driven Design template with CQRS, value objects, idempotent commands, and a transactional outbox. |
+| [sklinkert/go-ddd](https://github.com/sklinkert/go-ddd) | 834 | 67 | 2026-12-29T06:31:42Z |  Domain-Driven Design template with CQRS, value objects, idempotent commands, and a transactional outbox. |
 | [ulikunitz/xz](https://github.com/ulikunitz/xz) | 565 | 64 | 2026-12-19T20:58:19Z |  Pure golang package for reading and writing xz-compressed files. |
 | [hyperboloide/lk](https://github.com/hyperboloide/lk) | 424 | 63 | 2026-12-05T01:57:11Z |  A simple licensing library for golang. |
 | [mholt/archives](https://github.com/mholt/archives) | 459 | 62 | 2026-12-18T08:49:19Z |  a cross-platform, multi-format Go library for working with archives and compression formats with a unified API and as virtual file systems compatible with io/fs. |
@@ -164,8 +164,8 @@ These libraries were placed here because none of the other categories seemed to 
 | [Fs02/go-todo-backend](https://github.com/Fs02/go-todo-backend) | 339 | 39 | 2026-11-19T21:52:56Z |  Go Todo Backend example using modular project layout for product microservice. |
 | [dimiro1/health](https://github.com/dimiro1/health) | 449 | 38 | 2026-11-05T01:15:05Z |  Easy to use, extensible health check library. |
 | [antoniopaya22/go-rest-template](https://github.com/antoniopaya22/go-rest-template) | 175 | 38 | 2026-12-23T19:28:53Z |  REST API template with chi, an OpenAPI 3.1 contract, JWT authentication, PostgreSQL or SQLite, and an init tool that removes the features you do not need. |
+| [golobby/container](https://github.com/golobby/container) | 609 | 36 | 2026-12-27T06:56:43Z |  GoLobby Container is a lightweight yet powerful IoC dependency injection container for the Go programming language. |
 | [distatus/battery](https://github.com/distatus/battery) | 276 | 36 | 2026-12-02T10:29:09Z |  Cross-platform, normalized battery information library. |
-| [golobby/container](https://github.com/golobby/container) | 609 | 35 | 2026-12-27T06:56:43Z |  GoLobby Container is a lightweight yet powerful IoC dependency injection container for the Go programming language. |
 | [vahiiiid/go-rest-api-boilerplate](https://github.com/vahiiiid/go-rest-api-boilerplate) | 76 | 31 | 2026-12-24T03:34:01Z |  AI-friendly, production-ready Go REST API boilerplate with clean architecture, JWT authentication, RBAC, PostgreSQL, Docker hot-reload, and Swagger documentation. |
 | [etherlabsio/healthcheck](https://github.com/etherlabsio/healthcheck) | 274 | 30 | 2026-12-29T02:54:24Z |  An opinionated and concurrent health-check HTTP handler for RESTful services. |
 | [catchplay/scaffold](https://github.com/catchplay/scaffold) | 150 | 28 | 2026-05-13T23:15:51Z |  Scaffold generates a starter Go project layout. Lets you focus on business logic implemented. |
@@ -248,23 +248,23 @@ These libraries were placed here because none of the other categories seemed to 
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [sklinkert/go-ddd](https://github.com/sklinkert/go-ddd) | 833 | 67 | 2026-12-29T03:41:32Z |  Domain-Driven Design template with CQRS, value objects, idempotent commands, and a transactional outbox. |
-| [TwinProduction/gatus](https://github.com/TwinProduction/gatus) | 13k | 992 | 2026-12-29T03:32:58Z |  Automated service health dashboard. |
+| [Melkeydev/go-blueprint](https://github.com/Melkeydev/go-blueprint) | 9k | 494 | 2026-12-30T03:22:03Z |  Allows users to spin up a quick Go project using a popular framework. |
+| [TwinProduction/gatus](https://github.com/TwinProduction/gatus) | 13k | 993 | 2026-12-30T02:21:52Z |  Automated service health dashboard. |
+| [ebitengine/purego](https://github.com/ebitengine/purego) | 4k | 151 | 2026-12-30T02:13:27Z |  A library for calling C functions from Go without Cgo. |
+| [uber-go/fx](https://github.com/uber-go/fx) | 8k | 358 | 2026-12-30T01:23:37Z |  A dependency injection based application framework for Go (built on top of dig). |
+| [shpota/goxygen](https://github.com/shpota/goxygen) | 4k | 218 | 2026-12-29T15:05:58Z |  Generate a modern Web project with Go and Angular, React, or Vue in seconds. |
+| [llir/llvm](https://github.com/llir/llvm) | 1k | 86 | 2026-12-29T15:05:55Z |  Library for interacting with LLVM IR in pure Go. |
+| [go-nunu/nunu](https://github.com/go-nunu/nunu) | 3k | 207 | 2026-12-29T14:08:13Z |  Nunu is a scaffolding tool for building Go applications. |
+| [samber/do](https://github.com/samber/do) | 3k | 118 | 2026-12-29T07:56:27Z |  A dependency injection framework based on Generics. |
+| [sklinkert/go-ddd](https://github.com/sklinkert/go-ddd) | 834 | 67 | 2026-12-29T06:31:42Z |  Domain-Driven Design template with CQRS, value objects, idempotent commands, and a transactional outbox. |
+| [qmuntal/stateless](https://github.com/qmuntal/stateless) | 1k | 69 | 2026-12-29T05:14:03Z |  A fluent library for creating state machines. |
 | [etherlabsio/healthcheck](https://github.com/etherlabsio/healthcheck) | 274 | 30 | 2026-12-29T02:54:24Z |  An opinionated and concurrent health-check HTTP handler for RESTful services. |
-| [Melkeydev/go-blueprint](https://github.com/Melkeydev/go-blueprint) | 9k | 494 | 2026-12-29T00:11:45Z |  Allows users to spin up a quick Go project using a popular framework. |
 | [containrrr/shoutrrr](https://github.com/containrrr/shoutrrr) | 2k | 109 | 2026-12-28T21:49:36Z |  Notification library providing easy access to various messaging services like slack, mattermost, gotify and smtp among others. |
 | [mikestefanello/pagoda](https://github.com/mikestefanello/pagoda) | 3k | 155 | 2026-12-28T21:48:52Z |  Rapid, easy full-stack web development starter kit built in Go. |
-| [go-nunu/nunu](https://github.com/go-nunu/nunu) | 3k | 207 | 2026-12-28T21:41:06Z |  Nunu is a scaffolding tool for building Go applications. |
 | [golang-templates/seed](https://github.com/golang-templates/seed) | 564 | 55 | 2026-12-28T20:12:13Z |  Go application GitHub repository template. |
-| [ebitengine/purego](https://github.com/ebitengine/purego) | 4k | 151 | 2026-12-28T18:04:12Z |  A library for calling C functions from Go without Cgo. |
-| [llir/llvm](https://github.com/llir/llvm) | 1k | 86 | 2026-12-28T14:06:16Z |  Library for interacting with LLVM IR in pure Go. |
-| [shpota/goxygen](https://github.com/shpota/goxygen) | 4k | 218 | 2026-12-28T14:05:48Z |  Generate a modern Web project with Go and Angular, React, or Vue in seconds. |
-| [uber-go/fx](https://github.com/uber-go/fx) | 8k | 358 | 2026-12-28T13:39:20Z |  A dependency injection based application framework for Go (built on top of dig). |
-| [samber/do](https://github.com/samber/do) | 3k | 117 | 2026-12-28T09:22:08Z |  A dependency injection framework based on Generics. |
-| [brianvoe/gofakeit](https://github.com/brianvoe/gofakeit) | 5k | 327 | 2026-12-28T07:44:27Z |  Random data generator written in go. |
-| [golobby/container](https://github.com/golobby/container) | 609 | 35 | 2026-12-27T06:56:43Z |  GoLobby Container is a lightweight yet powerful IoC dependency injection container for the Go programming language. |
+| [brianvoe/gofakeit](https://github.com/brianvoe/gofakeit) | 5k | 331 | 2026-12-28T07:44:27Z |  Random data generator written in go. |
+| [golobby/container](https://github.com/golobby/container) | 609 | 36 | 2026-12-27T06:56:43Z |  GoLobby Container is a lightweight yet powerful IoC dependency injection container for the Go programming language. |
 | [mojocn/base64Captcha](https://github.com/mojocn/base64Captcha) | 2k | 313 | 2026-12-27T04:23:09Z |  Base64captch supports digit, number, alphabet, arithmetic, audio and digit-alphabet captcha. |
-| [qmuntal/stateless](https://github.com/qmuntal/stateless) | 1k | 69 | 2026-12-26T07:22:53Z |  A fluent library for creating state machines. |
 | [allaboutapps/go-starter](https://github.com/allaboutapps/go-starter) | 626 | 75 | 2026-12-26T01:32:02Z |  An opinionated production-ready RESTful JSON backend template, highly integrated with VSCode DevContainers. |
 | [go-webgpu/goffi](https://github.com/go-webgpu/goffi) | 117 | 17 | 2026-12-25T05:57:53Z |  Pure Go FFI with libffi-style typed call interface and structured error handling for calling C libraries without CGO. |
 | [octomation/go-module](https://github.com/octomation/go-module) | 40 | 2 | 2026-12-24T15:00:42Z |  Template for a typical module written on Go. |
@@ -277,7 +277,7 @@ These libraries were placed here because none of the other categories seemed to 
 | [jolestar/go-commons-pool](https://github.com/jolestar/go-commons-pool) | 1k | 148 | 2026-12-24T01:08:20Z |  Generic object pool for Golang. |
 | [antoniopaya22/go-rest-template](https://github.com/antoniopaya22/go-rest-template) | 175 | 38 | 2026-12-23T19:28:53Z |  REST API template with chi, an OpenAPI 3.1 contract, JWT authentication, PostgreSQL or SQLite, and an init tool that removes the features you do not need. |
 | [naughtygopher/goapp](https://github.com/naughtygopher/goapp) | 1k | 61 | 2026-12-23T04:27:00Z |  An opinionated guideline to structure & develop a Go web application/service. |
-| [huandu/xstrings](https://github.com/huandu/xstrings) | 1k | 93 | 2026-12-23T00:50:30Z |  Collection of useful string functions ported from other languages. |
+| [huandu/xstrings](https://github.com/huandu/xstrings) | 1k | 94 | 2026-12-23T00:50:30Z |  Collection of useful string functions ported from other languages. |
 | [Wissance/stringFormatter](https://github.com/Wissance/stringFormatter) | 139 | 7 | 2026-12-22T19:44:42Z |  String formatting like in Python or C# manner with the additional text formatting features. |
 | [abhimanyu003/sttr](https://github.com/abhimanyu003/sttr) | 1k | 51 | 2026-12-22T03:37:31Z |  cross-platform, cli app to perform various operations on string. |
 | [magic003/alice](https://github.com/magic003/alice) | 50 | 3 | 2026-12-22T03:03:18Z |  Additive dependency injection container for Golang. |
