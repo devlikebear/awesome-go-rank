@@ -6,26 +6,26 @@ Libraries for generating and working with log files.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [sirupsen/logrus](https://github.com/sirupsen/logrus) | 26k | 2k | 2026-12-29T21:54:17Z | plug-in to send errors to a [Loggly](https://www.loggly.com/). |
-| [sirupsen/logrus](https://github.com/sirupsen/logrus) | 26k | 2k | 2026-12-29T21:54:17Z | logger. |
-| [Sirupsen/logrus](https://github.com/Sirupsen/logrus) | 26k | 2k | 2026-12-29T21:54:17Z |  Structured logger for Go. |
-| [uber-go/zap](https://github.com/uber-go/zap) | 25k | 2k | 2026-12-29T20:45:16Z |  Fast, structured, leveled logging in Go. |
-| [rs/zerolog](https://github.com/rs/zerolog) | 13k | 699 | 2026-12-29T00:49:49Z |  Zero-allocation JSON logger. |
-| [visionmedia/debug](https://github.com/visionmedia/debug) | 11k | 1k | 2026-12-28T19:36:39Z | , great for CLI tools and applications. |
+| [sirupsen/logrus](https://github.com/sirupsen/logrus) | 26k | 2k | 2026-12-31T00:23:12Z | plug-in to send errors to a [Loggly](https://www.loggly.com/). |
+| [sirupsen/logrus](https://github.com/sirupsen/logrus) | 26k | 2k | 2026-12-31T00:23:12Z | logger. |
+| [Sirupsen/logrus](https://github.com/Sirupsen/logrus) | 26k | 2k | 2026-12-31T00:23:12Z |  Structured logger for Go. |
+| [uber-go/zap](https://github.com/uber-go/zap) | 25k | 2k | 2026-12-30T09:48:58Z |  Fast, structured, leveled logging in Go. |
+| [rs/zerolog](https://github.com/rs/zerolog) | 13k | 701 | 2026-12-30T23:41:02Z |  Zero-allocation JSON logger. |
+| [visionmedia/debug](https://github.com/visionmedia/debug) | 11k | 1k | 2026-12-30T11:32:05Z | , great for CLI tools and applications. |
 | [davecgh/go-spew](https://github.com/davecgh/go-spew) | 6k | 379 | 2026-12-29T14:36:38Z |  Implements a deep pretty printer for Go data structures to aid in debugging. |
-| [natefinch/lumberjack](https://github.com/natefinch/lumberjack) | 5k | 658 | 2026-12-29T18:10:16Z |  Simple rolling logger, implements io.WriteCloser. |
-| [golang/glog](https://github.com/golang/glog) | 4k | 923 | 2026-12-28T08:41:21Z |  Leveled execution logs for Go. |
+| [natefinch/lumberjack](https://github.com/natefinch/lumberjack) | 5k | 658 | 2026-12-31T03:50:35Z |  Simple rolling logger, implements io.WriteCloser. |
+| [golang/glog](https://github.com/golang/glog) | 4k | 923 | 2026-12-30T07:40:23Z |  Leveled execution logs for Go. |
 | [hpcloud/tail](https://github.com/hpcloud/tail) | 3k | 498 | 2026-12-23T09:39:52Z |  Go package striving to emulate the features of the BSD tail program. |
-| [k0kubun/pp](https://github.com/k0kubun/pp) | 2k | 112 | 2026-12-02T10:03:03Z |  Colored pretty printer for Go language. |
+| [k0kubun/pp](https://github.com/k0kubun/pp) | 2k | 113 | 2026-12-31T02:20:52Z |  Colored pretty printer for Go language. |
 | [cihub/seelog](https://github.com/cihub/seelog) | 2k | 239 | 2026-11-22T21:25:27Z |  Logging functionality with flexible dispatching, filtering, and formatting. |
-| [Lifailon/lazyjournal](https://github.com/Lifailon/lazyjournal) | 1k | 40 | 2026-12-28T07:08:18Z |  A TUI for reading and filtering logs from journalctl, file system, Docker and Podman containers, as well Kubernetes pods. |
-| [lmittmann/tint](https://github.com/lmittmann/tint) | 1k | 71 | 2026-12-28T03:16:55Z |  A slog.Handler that writes tinted logs. |
+| [Lifailon/lazyjournal](https://github.com/Lifailon/lazyjournal) | 1k | 40 | 2026-12-30T08:44:17Z |  A TUI for reading and filtering logs from journalctl, file system, Docker and Podman containers, as well Kubernetes pods. |
+| [lmittmann/tint](https://github.com/lmittmann/tint) | 1k | 71 | 2026-12-30T15:17:00Z |  A slog.Handler that writes tinted logs. |
 | [apex/log](https://github.com/apex/log) | 1k | 115 | 2026-11-19T19:49:33Z |  Structured logging package for Go. |
-| [getsentry/sentry-go](https://github.com/getsentry/sentry-go) | 1k | 270 | 2026-12-25T14:54:27Z |  Sentry SDK for Go. Helps monitor and track errors with real-time alerts and performance monitoring. |
+| [getsentry/sentry-go](https://github.com/getsentry/sentry-go) | 1k | 269 | 2026-12-25T14:54:27Z |  Sentry SDK for Go. Helps monitor and track errors with real-time alerts and performance monitoring. |
 | [inconshreveable/log15](https://github.com/inconshreveable/log15) | 1k | 144 | 2026-11-19T06:30:12Z |  Simple, powerful logging for Go. |
 | [phuslu/log](https://github.com/phuslu/log) | 883 | 66 | 2026-12-28T22:26:36Z |  High performance structured logging. |
-| [samber/slog-multi](https://github.com/samber/slog-multi) | 648 | 30 | 2026-12-28T22:26:37Z |  Chain of slog.Handler (pipeline, fanout...). |
-| [gookit/slog](https://github.com/gookit/slog) | 559 | 47 | 2026-12-23T22:19:48Z |  Lightweight, configurable, extensible logger for Go. |
+| [samber/slog-multi](https://github.com/samber/slog-multi) | 646 | 30 | 2026-12-30T08:34:55Z |  Chain of slog.Handler (pipeline, fanout...). |
+| [gookit/slog](https://github.com/gookit/slog) | 559 | 49 | 2026-12-23T22:19:48Z |  Lightweight, configurable, extensible logger for Go. |
 | [henvic/httpretty](https://github.com/henvic/httpretty) | 457 | 17 | 2026-11-19T21:40:48Z |  Pretty-prints your regular HTTP requests on your terminal for debugging (similar to http.DumpRequest). |
 | [francoispqt/onelog](https://github.com/francoispqt/onelog) | 414 | 17 | 2026-11-23T05:32:56Z |  Onelog is a dead simple but very efficient JSON logger. It is the fastest JSON logger out there in all scenarios. Also, it is one of the logger with the lowest allocation. |
 | [simukti/sqldb-logger](https://github.com/simukti/sqldb-logger) | 381 | 23 | 2026-12-14T16:19:42Z |  A logger for Go SQL database driver without modify existing \*sql.DB stdlib usage. |
@@ -34,7 +34,7 @@ Libraries for generating and working with log files.
 | [go-playground/log](https://github.com/go-playground/log) | 293 | 19 | 2026-04-07T13:58:46Z |  Simple, configurable and scalable Structured Logging for Go. |
 | [arthurkiller/rollingWriter](https://github.com/arthurkiller/rollingWriter) | 292 | 44 | 2026-10-08T07:24:54Z |  RollingWriter is an auto-rotate `io.Writer` implementation with multi policies to provide log file rotation. |
 | [apsdehal/go-logger](https://github.com/apsdehal/go-logger) | 286 | 51 | 2026-12-19T19:51:12Z |  Simple logger of Go Programs, with level handlers. |
-| [samber/slog-formatter](https://github.com/samber/slog-formatter) | 233 | 8 | 2026-12-26T13:16:57Z |  Common formatters for slog and helpers to build your own. |
+| [samber/slog-formatter](https://github.com/samber/slog-formatter) | 232 | 8 | 2026-12-30T08:34:58Z |  Common formatters for slog and helpers to build your own. |
 | [kpango/glg](https://github.com/kpango/glg) | 193 | 17 | 2026-07-06T08:44:39Z |  glg is simple and fast leveled logging library for Go. |
 | [DeRuina/timberjack](https://github.com/DeRuina/timberjack) | 177 | 24 | 2026-12-19T09:57:43Z |  Rolling logger with size-based, time-based, and scheduled clock-based rotation, supporting compression and cleanup. |
 | [azer/logger](https://github.com/azer/logger) | 159 | 17 | 2026-07-06T07:20:34Z |  Minimalistic logging library for Go. |
@@ -84,31 +84,31 @@ Libraries for generating and working with log files.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [sirupsen/logrus](https://github.com/sirupsen/logrus) | 26k | 2k | 2026-12-29T21:54:17Z | plug-in to send errors to a [Loggly](https://www.loggly.com/). |
-| [sirupsen/logrus](https://github.com/sirupsen/logrus) | 26k | 2k | 2026-12-29T21:54:17Z | logger. |
-| [Sirupsen/logrus](https://github.com/Sirupsen/logrus) | 26k | 2k | 2026-12-29T21:54:17Z |  Structured logger for Go. |
-| [uber-go/zap](https://github.com/uber-go/zap) | 25k | 2k | 2026-12-29T20:45:16Z |  Fast, structured, leveled logging in Go. |
-| [visionmedia/debug](https://github.com/visionmedia/debug) | 11k | 1k | 2026-12-28T19:36:39Z | , great for CLI tools and applications. |
-| [golang/glog](https://github.com/golang/glog) | 4k | 923 | 2026-12-28T08:41:21Z |  Leveled execution logs for Go. |
-| [rs/zerolog](https://github.com/rs/zerolog) | 13k | 699 | 2026-12-29T00:49:49Z |  Zero-allocation JSON logger. |
-| [natefinch/lumberjack](https://github.com/natefinch/lumberjack) | 5k | 658 | 2026-12-29T18:10:16Z |  Simple rolling logger, implements io.WriteCloser. |
+| [sirupsen/logrus](https://github.com/sirupsen/logrus) | 26k | 2k | 2026-12-31T00:23:12Z | plug-in to send errors to a [Loggly](https://www.loggly.com/). |
+| [sirupsen/logrus](https://github.com/sirupsen/logrus) | 26k | 2k | 2026-12-31T00:23:12Z | logger. |
+| [Sirupsen/logrus](https://github.com/Sirupsen/logrus) | 26k | 2k | 2026-12-31T00:23:12Z |  Structured logger for Go. |
+| [uber-go/zap](https://github.com/uber-go/zap) | 25k | 2k | 2026-12-30T09:48:58Z |  Fast, structured, leveled logging in Go. |
+| [visionmedia/debug](https://github.com/visionmedia/debug) | 11k | 1k | 2026-12-30T11:32:05Z | , great for CLI tools and applications. |
+| [golang/glog](https://github.com/golang/glog) | 4k | 923 | 2026-12-30T07:40:23Z |  Leveled execution logs for Go. |
+| [rs/zerolog](https://github.com/rs/zerolog) | 13k | 701 | 2026-12-30T23:41:02Z |  Zero-allocation JSON logger. |
+| [natefinch/lumberjack](https://github.com/natefinch/lumberjack) | 5k | 658 | 2026-12-31T03:50:35Z |  Simple rolling logger, implements io.WriteCloser. |
 | [hpcloud/tail](https://github.com/hpcloud/tail) | 3k | 498 | 2026-12-23T09:39:52Z |  Go package striving to emulate the features of the BSD tail program. |
 | [davecgh/go-spew](https://github.com/davecgh/go-spew) | 6k | 379 | 2026-12-29T14:36:38Z |  Implements a deep pretty printer for Go data structures to aid in debugging. |
-| [getsentry/sentry-go](https://github.com/getsentry/sentry-go) | 1k | 270 | 2026-12-25T14:54:27Z |  Sentry SDK for Go. Helps monitor and track errors with real-time alerts and performance monitoring. |
+| [getsentry/sentry-go](https://github.com/getsentry/sentry-go) | 1k | 269 | 2026-12-25T14:54:27Z |  Sentry SDK for Go. Helps monitor and track errors with real-time alerts and performance monitoring. |
 | [cihub/seelog](https://github.com/cihub/seelog) | 2k | 239 | 2026-11-22T21:25:27Z |  Logging functionality with flexible dispatching, filtering, and formatting. |
 | [inconshreveable/log15](https://github.com/inconshreveable/log15) | 1k | 144 | 2026-11-19T06:30:12Z |  Simple, powerful logging for Go. |
 | [apex/log](https://github.com/apex/log) | 1k | 115 | 2026-11-19T19:49:33Z |  Structured logging package for Go. |
-| [k0kubun/pp](https://github.com/k0kubun/pp) | 2k | 112 | 2026-12-02T10:03:03Z |  Colored pretty printer for Go language. |
-| [lmittmann/tint](https://github.com/lmittmann/tint) | 1k | 71 | 2026-12-28T03:16:55Z |  A slog.Handler that writes tinted logs. |
+| [k0kubun/pp](https://github.com/k0kubun/pp) | 2k | 113 | 2026-12-31T02:20:52Z |  Colored pretty printer for Go language. |
+| [lmittmann/tint](https://github.com/lmittmann/tint) | 1k | 71 | 2026-12-30T15:17:00Z |  A slog.Handler that writes tinted logs. |
 | [phuslu/log](https://github.com/phuslu/log) | 883 | 66 | 2026-12-28T22:26:36Z |  High performance structured logging. |
 | [apsdehal/go-logger](https://github.com/apsdehal/go-logger) | 286 | 51 | 2026-12-19T19:51:12Z |  Simple logger of Go Programs, with level handlers. |
+| [gookit/slog](https://github.com/gookit/slog) | 559 | 49 | 2026-12-23T22:19:48Z |  Lightweight, configurable, extensible logger for Go. |
 | [mgutz/logxi](https://github.com/mgutz/logxi) | 354 | 49 | 2026-10-02T08:23:22Z |  12-factor app logger that is fast and makes you happy. |
-| [gookit/slog](https://github.com/gookit/slog) | 559 | 47 | 2026-12-23T22:19:48Z |  Lightweight, configurable, extensible logger for Go. |
 | [arthurkiller/rollingWriter](https://github.com/arthurkiller/rollingWriter) | 292 | 44 | 2026-10-08T07:24:54Z |  RollingWriter is an auto-rotate `io.Writer` implementation with multi policies to provide log file rotation. |
-| [Lifailon/lazyjournal](https://github.com/Lifailon/lazyjournal) | 1k | 40 | 2026-12-28T07:08:18Z |  A TUI for reading and filtering logs from journalctl, file system, Docker and Podman containers, as well Kubernetes pods. |
+| [Lifailon/lazyjournal](https://github.com/Lifailon/lazyjournal) | 1k | 40 | 2026-12-30T08:44:17Z |  A TUI for reading and filtering logs from journalctl, file system, Docker and Podman containers, as well Kubernetes pods. |
 | [hashicorp/logutils](https://github.com/hashicorp/logutils) | 372 | 35 | 2026-12-04T13:05:21Z |  Utilities for slightly better logging in Go (Golang) extending the standard logger. |
 | [go-ozzo/ozzo-log](https://github.com/go-ozzo/ozzo-log) | 123 | 30 | 2026-10-27T14:23:07Z |  High performance logging supporting log severity, categorization, and filtering. Can send filtered log messages to various targets (e.g. console, network, mail). |
-| [samber/slog-multi](https://github.com/samber/slog-multi) | 648 | 30 | 2026-12-28T22:26:37Z |  Chain of slog.Handler (pipeline, fanout...). |
+| [samber/slog-multi](https://github.com/samber/slog-multi) | 646 | 30 | 2026-12-30T08:34:55Z |  Chain of slog.Handler (pipeline, fanout...). |
 | [DeRuina/timberjack](https://github.com/DeRuina/timberjack) | 177 | 24 | 2026-12-19T09:57:43Z |  Rolling logger with size-based, time-based, and scheduled clock-based rotation, supporting compression and cleanup. |
 | [simukti/sqldb-logger](https://github.com/simukti/sqldb-logger) | 381 | 23 | 2026-12-14T16:19:42Z |  A logger for Go SQL database driver without modify existing \*sql.DB stdlib usage. |
 | [ian-kent/go-log](https://github.com/ian-kent/go-log) | 42 | 22 | 2025-11-04T23:28:13Z |  Log4j implementation in Go. |
@@ -127,7 +127,7 @@ Libraries for generating and working with log files.
 | [One-com/gone](https://github.com/One-com/gone/tree/master/log) | 51 | 8 | 2025-10-18T10:02:28Z |  Fast, extendable, full-featured, std-lib source compatible log library. |
 | [utahta/go-cronowriter](https://github.com/utahta/go-cronowriter) | 56 | 8 | 2026-04-09T09:52:12Z |  Simple writer that rotate log files automatically based on current date and time, like cronolog. |
 | [samber/slog-zap](https://github.com/samber/slog-zap) | 56 | 8 | 2026-12-06T07:38:58Z |  A slog handler for Zap. |
-| [samber/slog-formatter](https://github.com/samber/slog-formatter) | 233 | 8 | 2026-12-26T13:16:57Z |  Common formatters for slog and helpers to build your own. |
+| [samber/slog-formatter](https://github.com/samber/slog-formatter) | 232 | 8 | 2026-12-30T08:34:58Z |  Common formatters for slog and helpers to build your own. |
 | [samber/slog-zerolog](https://github.com/samber/slog-zerolog) | 78 | 7 | 2026-12-06T07:38:56Z |  A slog handler for Zerolog. |
 | [amoghe/distillog](https://github.com/amoghe/distillog) | 32 | 7 | 2026-11-02T08:39:21Z |  distilled levelled logging (think of it as stdlib + log levels). |
 | [subchen/go-log](https://github.com/subchen/go-log) | 14 | 7 | 2023-04-28T08:50:54Z |  Simple and configurable Logging in Go, with level, formatters and writers. |
@@ -162,22 +162,23 @@ Libraries for generating and working with log files.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [sirupsen/logrus](https://github.com/sirupsen/logrus) | 26k | 2k | 2026-12-29T21:54:17Z | logger. |
-| [Sirupsen/logrus](https://github.com/Sirupsen/logrus) | 26k | 2k | 2026-12-29T21:54:17Z |  Structured logger for Go. |
-| [sirupsen/logrus](https://github.com/sirupsen/logrus) | 26k | 2k | 2026-12-29T21:54:17Z | plug-in to send errors to a [Loggly](https://www.loggly.com/). |
-| [uber-go/zap](https://github.com/uber-go/zap) | 25k | 2k | 2026-12-29T20:45:16Z |  Fast, structured, leveled logging in Go. |
-| [natefinch/lumberjack](https://github.com/natefinch/lumberjack) | 5k | 658 | 2026-12-29T18:10:16Z |  Simple rolling logger, implements io.WriteCloser. |
+| [natefinch/lumberjack](https://github.com/natefinch/lumberjack) | 5k | 658 | 2026-12-31T03:50:35Z |  Simple rolling logger, implements io.WriteCloser. |
+| [k0kubun/pp](https://github.com/k0kubun/pp) | 2k | 113 | 2026-12-31T02:20:52Z |  Colored pretty printer for Go language. |
+| [Sirupsen/logrus](https://github.com/Sirupsen/logrus) | 26k | 2k | 2026-12-31T00:23:12Z |  Structured logger for Go. |
+| [sirupsen/logrus](https://github.com/sirupsen/logrus) | 26k | 2k | 2026-12-31T00:23:12Z | logger. |
+| [sirupsen/logrus](https://github.com/sirupsen/logrus) | 26k | 2k | 2026-12-31T00:23:12Z | plug-in to send errors to a [Loggly](https://www.loggly.com/). |
+| [rs/zerolog](https://github.com/rs/zerolog) | 13k | 701 | 2026-12-30T23:41:02Z |  Zero-allocation JSON logger. |
+| [lmittmann/tint](https://github.com/lmittmann/tint) | 1k | 71 | 2026-12-30T15:17:00Z |  A slog.Handler that writes tinted logs. |
+| [visionmedia/debug](https://github.com/visionmedia/debug) | 11k | 1k | 2026-12-30T11:32:05Z | , great for CLI tools and applications. |
+| [uber-go/zap](https://github.com/uber-go/zap) | 25k | 2k | 2026-12-30T09:48:58Z |  Fast, structured, leveled logging in Go. |
+| [Lifailon/lazyjournal](https://github.com/Lifailon/lazyjournal) | 1k | 40 | 2026-12-30T08:44:17Z |  A TUI for reading and filtering logs from journalctl, file system, Docker and Podman containers, as well Kubernetes pods. |
+| [samber/slog-formatter](https://github.com/samber/slog-formatter) | 232 | 8 | 2026-12-30T08:34:58Z |  Common formatters for slog and helpers to build your own. |
+| [samber/slog-multi](https://github.com/samber/slog-multi) | 646 | 30 | 2026-12-30T08:34:55Z |  Chain of slog.Handler (pipeline, fanout...). |
+| [golang/glog](https://github.com/golang/glog) | 4k | 923 | 2026-12-30T07:40:23Z |  Leveled execution logs for Go. |
 | [davecgh/go-spew](https://github.com/davecgh/go-spew) | 6k | 379 | 2026-12-29T14:36:38Z |  Implements a deep pretty printer for Go data structures to aid in debugging. |
-| [rs/zerolog](https://github.com/rs/zerolog) | 13k | 699 | 2026-12-29T00:49:49Z |  Zero-allocation JSON logger. |
-| [samber/slog-multi](https://github.com/samber/slog-multi) | 648 | 30 | 2026-12-28T22:26:37Z |  Chain of slog.Handler (pipeline, fanout...). |
 | [phuslu/log](https://github.com/phuslu/log) | 883 | 66 | 2026-12-28T22:26:36Z |  High performance structured logging. |
-| [visionmedia/debug](https://github.com/visionmedia/debug) | 11k | 1k | 2026-12-28T19:36:39Z | , great for CLI tools and applications. |
-| [golang/glog](https://github.com/golang/glog) | 4k | 923 | 2026-12-28T08:41:21Z |  Leveled execution logs for Go. |
-| [Lifailon/lazyjournal](https://github.com/Lifailon/lazyjournal) | 1k | 40 | 2026-12-28T07:08:18Z |  A TUI for reading and filtering logs from journalctl, file system, Docker and Podman containers, as well Kubernetes pods. |
-| [lmittmann/tint](https://github.com/lmittmann/tint) | 1k | 71 | 2026-12-28T03:16:55Z |  A slog.Handler that writes tinted logs. |
-| [samber/slog-formatter](https://github.com/samber/slog-formatter) | 233 | 8 | 2026-12-26T13:16:57Z |  Common formatters for slog and helpers to build your own. |
-| [getsentry/sentry-go](https://github.com/getsentry/sentry-go) | 1k | 270 | 2026-12-25T14:54:27Z |  Sentry SDK for Go. Helps monitor and track errors with real-time alerts and performance monitoring. |
-| [gookit/slog](https://github.com/gookit/slog) | 559 | 47 | 2026-12-23T22:19:48Z |  Lightweight, configurable, extensible logger for Go. |
+| [getsentry/sentry-go](https://github.com/getsentry/sentry-go) | 1k | 269 | 2026-12-25T14:54:27Z |  Sentry SDK for Go. Helps monitor and track errors with real-time alerts and performance monitoring. |
+| [gookit/slog](https://github.com/gookit/slog) | 559 | 49 | 2026-12-23T22:19:48Z |  Lightweight, configurable, extensible logger for Go. |
 | [samber/slog-sentry](https://github.com/samber/slog-sentry) | 55 | 5 | 2026-12-23T19:59:32Z |  A slog handler for Sentry. |
 | [hpcloud/tail](https://github.com/hpcloud/tail) | 3k | 498 | 2026-12-23T09:39:52Z |  Go package striving to emulate the features of the BSD tail program. |
 | [samber/slog-loki](https://github.com/samber/slog-loki) | 83 | 8 | 2026-12-21T18:04:54Z |  A slog handler for Grafana Loki. |
@@ -188,7 +189,6 @@ Libraries for generating and working with log files.
 | [samber/slog-zap](https://github.com/samber/slog-zap) | 56 | 8 | 2026-12-06T07:38:58Z |  A slog handler for Zap. |
 | [samber/slog-zerolog](https://github.com/samber/slog-zerolog) | 78 | 7 | 2026-12-06T07:38:56Z |  A slog handler for Zerolog. |
 | [hashicorp/logutils](https://github.com/hashicorp/logutils) | 372 | 35 | 2026-12-04T13:05:21Z |  Utilities for slightly better logging in Go (Golang) extending the standard logger. |
-| [k0kubun/pp](https://github.com/k0kubun/pp) | 2k | 112 | 2026-12-02T10:03:03Z |  Colored pretty printer for Go language. |
 | [siddontang/go-log](https://github.com/siddontang/go-log) | 41 | 22 | 2026-11-23T15:02:24Z |  Log lib supports level and multi handlers. |
 | [francoispqt/onelog](https://github.com/francoispqt/onelog) | 414 | 17 | 2026-11-23T05:32:56Z |  Onelog is a dead simple but very efficient JSON logger. It is the fastest JSON logger out there in all scenarios. Also, it is one of the logger with the lowest allocation. |
 | [cihub/seelog](https://github.com/cihub/seelog) | 2k | 239 | 2026-11-22T21:25:27Z |  Logging functionality with flexible dispatching, filtering, and formatting. |

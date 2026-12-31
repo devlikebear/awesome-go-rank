@@ -6,7 +6,7 @@ Libraries for scheduling jobs.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [jasonlvhit/gocron](https://github.com/jasonlvhit/gocron) | 3k | 335 | 2026-12-30T03:20:14Z | . |
+| [jasonlvhit/gocron](https://github.com/jasonlvhit/gocron) | 3k | 335 | 2026-12-31T02:35:43Z | . |
 | [reugn/go-quartz](https://github.com/reugn/go-quartz) | 2k | 105 | 2026-12-14T12:07:47Z |  Simple, zero-dependency scheduling library for Go. |
 | [bamzi/jobrunner](https://github.com/bamzi/jobrunner) | 1k | 96 | 2026-11-17T17:11:07Z |  Smart and featureful cron job scheduler with job queuing and live monitoring built in. |
 | [roylee0704/gron](https://github.com/roylee0704/gron) | 1k | 64 | 2026-11-19T20:01:16Z |  Define time-based tasks using a simple Go API and Gron’s scheduler will run them accordingly. |
@@ -35,7 +35,7 @@ Libraries for scheduling jobs.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [jasonlvhit/gocron](https://github.com/jasonlvhit/gocron) | 3k | 335 | 2026-12-30T03:20:14Z | . |
+| [jasonlvhit/gocron](https://github.com/jasonlvhit/gocron) | 3k | 335 | 2026-12-31T02:35:43Z | . |
 | [reugn/go-quartz](https://github.com/reugn/go-quartz) | 2k | 105 | 2026-12-14T12:07:47Z |  Simple, zero-dependency scheduling library for Go. |
 | [bamzi/jobrunner](https://github.com/bamzi/jobrunner) | 1k | 96 | 2026-11-17T17:11:07Z |  Smart and featureful cron job scheduler with job queuing and live monitoring built in. |
 | [roylee0704/gron](https://github.com/roylee0704/gron) | 1k | 64 | 2026-11-19T20:01:16Z |  Define time-based tasks using a simple Go API and Gron’s scheduler will run them accordingly. |
@@ -64,7 +64,7 @@ Libraries for scheduling jobs.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [jasonlvhit/gocron](https://github.com/jasonlvhit/gocron) | 3k | 335 | 2026-12-30T03:20:14Z | . |
+| [jasonlvhit/gocron](https://github.com/jasonlvhit/gocron) | 3k | 335 | 2026-12-31T02:35:43Z | . |
 | [netresearch/ofelia](https://github.com/netresearch/ofelia) | 78 | 11 | 2026-12-29T11:26:34Z |  Docker job scheduler (crontab for Docker); fork of mcuadros/ofelia that adds a web UI, job dependencies, retries, and job persistence. |
 | [runwisp/runwisp](https://github.com/runwisp/runwisp) | 130 | 12 | 2026-12-26T14:16:07Z |  Single-binary replacement for cron and supervisord that keeps the exit code and output of every run, with a web UI and a TUI. |
 | [kahoon/pending](https://github.com/kahoon/pending) | 8 | 0 | 2026-12-23T14:46:43Z |  ID-based debounced task scheduler for deferred tasks with cancellation, graceful shutdown, and optional concurrency limits. |

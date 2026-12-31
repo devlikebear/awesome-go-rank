@@ -6,14 +6,14 @@ Geographic tools and servers
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [tidwall/tile38](https://github.com/tidwall/tile38) | 10k | 628 | 2026-12-27T22:32:43Z |  Geolocation DB with spatial index and realtime geofencing. |
-| [golang/geo](https://github.com/golang/geo) | 2k | 212 | 2026-12-28T18:10:19Z |  S2 geometry library in Go. |
+| [tidwall/tile38](https://github.com/tidwall/tile38) | 10k | 628 | 2026-12-31T02:28:15Z |  Geolocation DB with spatial index and realtime geofencing. |
+| [golang/geo](https://github.com/golang/geo) | 2k | 213 | 2026-12-30T17:46:23Z |  S2 geometry library in Go. |
 | [consbio/mbtileserver](https://github.com/consbio/mbtileserver) | 796 | 121 | 2026-11-30T05:42:12Z |  A simple Go-based server for map tiles stored in mbtiles format. |
 | [spatial-go/geoos](https://github.com/spatial-go/geoos) | 533 | 108 | 2026-12-27T22:19:08Z |  A library provides spatial data and geometric algorithms. |
 | [paulmach/osm](https://github.com/paulmach/osm) | 470 | 61 | 2026-12-21T19:58:10Z |  Library for reading, writing and working with OpenStreetMap data and APIs. |
-| [uber/h3-go](https://github.com/uber/h3-go) | 464 | 75 | 2026-12-24T13:25:18Z |  Go bindings for H3, a hierarchical hexagonal geospatial indexing system. |
+| [uber/h3-go](https://github.com/uber/h3-go) | 463 | 75 | 2026-12-31T03:45:56Z |  Go bindings for H3, a hierarchical hexagonal geospatial indexing system. |
 | [airbusgeo/godal](https://github.com/airbusgeo/godal) | 184 | 38 | 2026-12-28T05:02:01Z |  Go wrapper for GDAL. |
-| [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) | 179 | 45 | 2026-12-23T22:11:53Z |  simplesfeatures is a 2D geometry library that provides Go types that model geometries, as well as algorithms that operate on them. |
+| [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) | 179 | 46 | 2026-12-23T22:11:53Z |  simplesfeatures is a 2D geometry library that provides Go types that model geometries, as well as algorithms that operate on them. |
 | [wroge/wgs84](https://github.com/wroge/wgs84) | 142 | 20 | 2026-12-06T12:19:55Z |  Library for Coordinate Conversion and Transformation (ETRS89, OSGB36, NAD83, RGF93, Web Mercator, UTM). |
 | [hishamkaram/geoserver](https://github.com/hishamkaram/geoserver) | 94 | 22 | 2026-07-27T06:00:10Z |  geoserver Is a Go Package For Manipulating a GeoServer Instance via the GeoServer REST API. |
 | [maguro/pbf](https://github.com/maguro/pbf) | 57 | 11 | 2026-12-01T03:20:10Z |  OpenStreetMap PBF golang encoder/decoder. |
@@ -29,13 +29,13 @@ Geographic tools and servers
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [tidwall/tile38](https://github.com/tidwall/tile38) | 10k | 628 | 2026-12-27T22:32:43Z |  Geolocation DB with spatial index and realtime geofencing. |
-| [golang/geo](https://github.com/golang/geo) | 2k | 212 | 2026-12-28T18:10:19Z |  S2 geometry library in Go. |
+| [tidwall/tile38](https://github.com/tidwall/tile38) | 10k | 628 | 2026-12-31T02:28:15Z |  Geolocation DB with spatial index and realtime geofencing. |
+| [golang/geo](https://github.com/golang/geo) | 2k | 213 | 2026-12-30T17:46:23Z |  S2 geometry library in Go. |
 | [consbio/mbtileserver](https://github.com/consbio/mbtileserver) | 796 | 121 | 2026-11-30T05:42:12Z |  A simple Go-based server for map tiles stored in mbtiles format. |
 | [spatial-go/geoos](https://github.com/spatial-go/geoos) | 533 | 108 | 2026-12-27T22:19:08Z |  A library provides spatial data and geometric algorithms. |
-| [uber/h3-go](https://github.com/uber/h3-go) | 464 | 75 | 2026-12-24T13:25:18Z |  Go bindings for H3, a hierarchical hexagonal geospatial indexing system. |
+| [uber/h3-go](https://github.com/uber/h3-go) | 463 | 75 | 2026-12-31T03:45:56Z |  Go bindings for H3, a hierarchical hexagonal geospatial indexing system. |
 | [paulmach/osm](https://github.com/paulmach/osm) | 470 | 61 | 2026-12-21T19:58:10Z |  Library for reading, writing and working with OpenStreetMap data and APIs. |
-| [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) | 179 | 45 | 2026-12-23T22:11:53Z |  simplesfeatures is a 2D geometry library that provides Go types that model geometries, as well as algorithms that operate on them. |
+| [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) | 179 | 46 | 2026-12-23T22:11:53Z |  simplesfeatures is a 2D geometry library that provides Go types that model geometries, as well as algorithms that operate on them. |
 | [airbusgeo/godal](https://github.com/airbusgeo/godal) | 184 | 38 | 2026-12-28T05:02:01Z |  Go wrapper for GDAL. |
 | [hishamkaram/geoserver](https://github.com/hishamkaram/geoserver) | 94 | 22 | 2026-07-27T06:00:10Z |  geoserver Is a Go Package For Manipulating a GeoServer Instance via the GeoServer REST API. |
 | [wroge/wgs84](https://github.com/wroge/wgs84) | 142 | 20 | 2026-12-06T12:19:55Z |  Library for Coordinate Conversion and Transformation (ETRS89, OSGB36, NAD83, RGF93, Web Mercator, UTM). |
@@ -52,12 +52,12 @@ Geographic tools and servers
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [golang/geo](https://github.com/golang/geo) | 2k | 212 | 2026-12-28T18:10:19Z |  S2 geometry library in Go. |
+| [uber/h3-go](https://github.com/uber/h3-go) | 463 | 75 | 2026-12-31T03:45:56Z |  Go bindings for H3, a hierarchical hexagonal geospatial indexing system. |
+| [tidwall/tile38](https://github.com/tidwall/tile38) | 10k | 628 | 2026-12-31T02:28:15Z |  Geolocation DB with spatial index and realtime geofencing. |
+| [golang/geo](https://github.com/golang/geo) | 2k | 213 | 2026-12-30T17:46:23Z |  S2 geometry library in Go. |
 | [airbusgeo/godal](https://github.com/airbusgeo/godal) | 184 | 38 | 2026-12-28T05:02:01Z |  Go wrapper for GDAL. |
-| [tidwall/tile38](https://github.com/tidwall/tile38) | 10k | 628 | 2026-12-27T22:32:43Z |  Geolocation DB with spatial index and realtime geofencing. |
 | [spatial-go/geoos](https://github.com/spatial-go/geoos) | 533 | 108 | 2026-12-27T22:19:08Z |  A library provides spatial data and geometric algorithms. |
-| [uber/h3-go](https://github.com/uber/h3-go) | 464 | 75 | 2026-12-24T13:25:18Z |  Go bindings for H3, a hierarchical hexagonal geospatial indexing system. |
-| [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) | 179 | 45 | 2026-12-23T22:11:53Z |  simplesfeatures is a 2D geometry library that provides Go types that model geometries, as well as algorithms that operate on them. |
+| [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) | 179 | 46 | 2026-12-23T22:11:53Z |  simplesfeatures is a 2D geometry library that provides Go types that model geometries, as well as algorithms that operate on them. |
 | [paulmach/osm](https://github.com/paulmach/osm) | 470 | 61 | 2026-12-21T19:58:10Z |  Library for reading, writing and working with OpenStreetMap data and APIs. |
 | [hishamkaram/gismanager](https://github.com/hishamkaram/gismanager) | 55 | 10 | 2026-12-17T14:09:50Z |  Publish Your GIS Data(Vector Data) to PostGIS and Geoserver. |
 | [AlexG695/geo-engine-go](https://github.com/AlexG695/geo-engine-go) | 1 | 0 | 2026-12-13T11:46:42Z |  Official Go SDK for GeoEngine, offering high-performance geospatial data ingestion with single-digit millisecond latency. |
