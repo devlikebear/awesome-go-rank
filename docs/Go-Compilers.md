@@ -6,7 +6,7 @@ Tools for compiling Go to other languages and vice-versa.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [gopherjs/gopherjs](https://github.com/gopherjs/gopherjs) | 13k | 593 | 2026-12-30T09:53:09Z |  Compiler from Go to JavaScript. |
+| [gopherjs/gopherjs](https://github.com/gopherjs/gopherjs) | 13k | 593 | 2026-12-31T09:49:46Z |  Compiler from Go to JavaScript. |
 | [yassinebenaid/bunster](https://github.com/yassinebenaid/bunster) | 3k | 72 | 2026-12-28T17:07:20Z |  Compile shell scripts to Go. |
 | [gotranspile/cxgo](https://github.com/gotranspile/cxgo) | 399 | 26 | 2026-12-30T12:22:16Z |  Transpile C code to Go code. |
 | [Konstantin8105/c4go](https://github.com/Konstantin8105/c4go) | 378 | 41 | 2026-12-03T07:28:02Z |  Transpile C code to Go code. |
@@ -18,7 +18,7 @@ Tools for compiling Go to other languages and vice-versa.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [gopherjs/gopherjs](https://github.com/gopherjs/gopherjs) | 13k | 593 | 2026-12-30T09:53:09Z |  Compiler from Go to JavaScript. |
+| [gopherjs/gopherjs](https://github.com/gopherjs/gopherjs) | 13k | 593 | 2026-12-31T09:49:46Z |  Compiler from Go to JavaScript. |
 | [yassinebenaid/bunster](https://github.com/yassinebenaid/bunster) | 3k | 72 | 2026-12-28T17:07:20Z |  Compile shell scripts to Go. |
 | [Konstantin8105/c4go](https://github.com/Konstantin8105/c4go) | 378 | 41 | 2026-12-03T07:28:02Z |  Transpile C code to Go code. |
 | [gotranspile/cxgo](https://github.com/gotranspile/cxgo) | 399 | 26 | 2026-12-30T12:22:16Z |  Transpile C code to Go code. |
@@ -30,8 +30,8 @@ Tools for compiling Go to other languages and vice-versa.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [gopherjs/gopherjs](https://github.com/gopherjs/gopherjs) | 13k | 593 | 2026-12-31T09:49:46Z |  Compiler from Go to JavaScript. |
 | [gotranspile/cxgo](https://github.com/gotranspile/cxgo) | 399 | 26 | 2026-12-30T12:22:16Z |  Transpile C code to Go code. |
-| [gopherjs/gopherjs](https://github.com/gopherjs/gopherjs) | 13k | 593 | 2026-12-30T09:53:09Z |  Compiler from Go to JavaScript. |
 | [yassinebenaid/bunster](https://github.com/yassinebenaid/bunster) | 3k | 72 | 2026-12-28T17:07:20Z |  Compile shell scripts to Go. |
 | [andygeiss/esp32-transpiler](https://github.com/andygeiss/esp32-transpiler) | 100 | 4 | 2026-12-09T11:51:15Z |  Transpile Go into Arduino code. |
 | [Konstantin8105/c4go](https://github.com/Konstantin8105/c4go) | 378 | 41 | 2026-12-03T07:28:02Z |  Transpile C code to Go code. |

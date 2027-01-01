@@ -6,13 +6,13 @@ Tools for managing and working with Goroutines.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [panjf2000/ants](https://github.com/panjf2000/ants) | 15k | 1k | 2026-12-29T03:44:55Z |  A high-performance and low-cost goroutine pool in Go. |
-| [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 369 | 2026-12-30T05:03:41Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
+| [panjf2000/ants](https://github.com/panjf2000/ants) | 15k | 1k | 2026-12-31T07:52:39Z |  A high-performance and low-cost goroutine pool in Go. |
+| [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 369 | 2026-12-31T11:16:06Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
 | [Jeffail/tunny](https://github.com/Jeffail/tunny) | 4k | 305 | 2026-12-30T07:33:25Z |  Goroutine pool for golang. |
 | [benmanns/goworker](https://github.com/benmanns/goworker) | 3k | 239 | 2026-12-06T03:20:41Z |  goworker is a Go-based background worker. |
-| [alitto/pond](https://github.com/alitto/pond) | 2k | 97 | 2026-12-29T16:31:38Z |  Minimalistic and High-performance goroutine worker pool written in Go. |
+| [alitto/pond](https://github.com/alitto/pond) | 2k | 97 | 2026-12-31T21:13:03Z |  Minimalistic and High-performance goroutine worker pool written in Go. |
 | [destel/rill](https://github.com/destel/rill) | 2k | 35 | 2026-12-30T12:48:14Z |  Go toolkit for clean, composable, channel-based concurrency. |
-| [gammazero/workerpool](https://github.com/gammazero/workerpool) | 1k | 151 | 2026-12-30T07:58:25Z |  Goroutine pool that limits the concurrency of task execution, not the number of tasks queued. |
+| [gammazero/workerpool](https://github.com/gammazero/workerpool) | 1k | 152 | 2026-12-30T07:58:25Z |  Goroutine pool that limits the concurrency of task execution, not the number of tasks queued. |
 | [ivpusic/grpool](https://github.com/ivpusic/grpool) | 732 | 99 | 2026-12-11T13:02:02Z |  Lightweight Goroutine pool. |
 | [go-playground/pool](https://github.com/go-playground/pool) | 718 | 63 | 2026-12-28T14:01:57Z |  Limited consumer goroutine or unlimited goroutine pool for easier goroutine handling and cancellation. |
 | [xxjwxc/gowp](https://github.com/xxjwxc/gowp) | 513 | 66 | 2026-12-28T14:06:44Z |  gowp is concurrency limiting goroutine pool. |
@@ -65,13 +65,13 @@ Tools for managing and working with Goroutines.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [panjf2000/ants](https://github.com/panjf2000/ants) | 15k | 1k | 2026-12-29T03:44:55Z |  A high-performance and low-cost goroutine pool in Go. |
-| [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 369 | 2026-12-30T05:03:41Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
+| [panjf2000/ants](https://github.com/panjf2000/ants) | 15k | 1k | 2026-12-31T07:52:39Z |  A high-performance and low-cost goroutine pool in Go. |
+| [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 369 | 2026-12-31T11:16:06Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
 | [Jeffail/tunny](https://github.com/Jeffail/tunny) | 4k | 305 | 2026-12-30T07:33:25Z |  Goroutine pool for golang. |
 | [benmanns/goworker](https://github.com/benmanns/goworker) | 3k | 239 | 2026-12-06T03:20:41Z |  goworker is a Go-based background worker. |
-| [gammazero/workerpool](https://github.com/gammazero/workerpool) | 1k | 151 | 2026-12-30T07:58:25Z |  Goroutine pool that limits the concurrency of task execution, not the number of tasks queued. |
+| [gammazero/workerpool](https://github.com/gammazero/workerpool) | 1k | 152 | 2026-12-30T07:58:25Z |  Goroutine pool that limits the concurrency of task execution, not the number of tasks queued. |
 | [ivpusic/grpool](https://github.com/ivpusic/grpool) | 732 | 99 | 2026-12-11T13:02:02Z |  Lightweight Goroutine pool. |
-| [alitto/pond](https://github.com/alitto/pond) | 2k | 97 | 2026-12-29T16:31:38Z |  Minimalistic and High-performance goroutine worker pool written in Go. |
+| [alitto/pond](https://github.com/alitto/pond) | 2k | 97 | 2026-12-31T21:13:03Z |  Minimalistic and High-performance goroutine worker pool written in Go. |
 | [xxjwxc/gowp](https://github.com/xxjwxc/gowp) | 513 | 66 | 2026-12-28T14:06:44Z |  gowp is concurrency limiting goroutine pool. |
 | [go-playground/pool](https://github.com/go-playground/pool) | 718 | 63 | 2026-12-28T14:01:57Z |  Limited consumer goroutine or unlimited goroutine pool for easier goroutine handling and cancellation. |
 | [Yiming1997/agilePool](https://github.com/Yiming1997/agilePool) | 341 | 57 | 2026-12-30T07:32:28Z |  Goroutine pool with adaptive worker scaling, bounded concurrency, and overflow task buffering. |
@@ -124,14 +124,14 @@ Tools for managing and working with Goroutines.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
+| [alitto/pond](https://github.com/alitto/pond) | 2k | 97 | 2026-12-31T21:13:03Z |  Minimalistic and High-performance goroutine worker pool written in Go. |
+| [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 369 | 2026-12-31T11:16:06Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
+| [panjf2000/ants](https://github.com/panjf2000/ants) | 15k | 1k | 2026-12-31T07:52:39Z |  A high-performance and low-cost goroutine pool in Go. |
 | [destel/rill](https://github.com/destel/rill) | 2k | 35 | 2026-12-30T12:48:14Z |  Go toolkit for clean, composable, channel-based concurrency. |
-| [gammazero/workerpool](https://github.com/gammazero/workerpool) | 1k | 151 | 2026-12-30T07:58:25Z |  Goroutine pool that limits the concurrency of task execution, not the number of tasks queued. |
+| [gammazero/workerpool](https://github.com/gammazero/workerpool) | 1k | 152 | 2026-12-30T07:58:25Z |  Goroutine pool that limits the concurrency of task execution, not the number of tasks queued. |
 | [Jeffail/tunny](https://github.com/Jeffail/tunny) | 4k | 305 | 2026-12-30T07:33:25Z |  Goroutine pool for golang. |
 | [Yiming1997/agilePool](https://github.com/Yiming1997/agilePool) | 341 | 57 | 2026-12-30T07:32:28Z |  Goroutine pool with adaptive worker scaling, bounded concurrency, and overflow task buffering. |
-| [sourcegraph/conc](https://github.com/sourcegraph/conc) | 10k | 369 | 2026-12-30T05:03:41Z |  `conc` is your toolbelt for structured concurrency in go, making common tasks easier and safer. |
 | [carlmjohnson/flowmatic](https://github.com/carlmjohnson/flowmatic) | 405 | 9 | 2026-12-30T04:59:39Z |  Structured concurrency made easy. |
-| [alitto/pond](https://github.com/alitto/pond) | 2k | 97 | 2026-12-29T16:31:38Z |  Minimalistic and High-performance goroutine worker pool written in Go. |
-| [panjf2000/ants](https://github.com/panjf2000/ants) | 15k | 1k | 2026-12-29T03:44:55Z |  A high-performance and low-cost goroutine pool in Go. |
 | [xxjwxc/gowp](https://github.com/xxjwxc/gowp) | 513 | 66 | 2026-12-28T14:06:44Z |  gowp is concurrency limiting goroutine pool. |
 | [go-playground/pool](https://github.com/go-playground/pool) | 718 | 63 | 2026-12-28T14:01:57Z |  Limited consumer goroutine or unlimited goroutine pool for easier goroutine handling and cancellation. |
 | [vladopajic/go-actor](https://github.com/vladopajic/go-actor) | 318 | 19 | 2026-12-27T07:27:29Z |  A tiny library for writing concurrent programs using actor model. |

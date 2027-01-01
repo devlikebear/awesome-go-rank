@@ -22,7 +22,7 @@ Libraries for manipulating audio and music.
 | [tphakala/go-aac](https://github.com/tphakala/go-aac) | 10 | 4 | 2026-12-30T09:22:35Z |  Pure-Go AAC-LC encoder and decoder ported from FFmpeg. |
 | [tphakala/go-wav](https://github.com/tphakala/go-wav) | 7 | 2 | 2026-12-08T10:33:13Z |  Pure-Go WAV/RIFF reader and writer with RF64 and BW64 support for files larger than 4 GiB. |
 | [tphakala/go-opus](https://github.com/tphakala/go-opus) | 7 | 2 | 2026-12-29T21:26:27Z |  Native Go implementation of the Opus audio codec (RFC 6716) with RFC-compliant decoder. |
-| [tphakala/go-flac](https://github.com/tphakala/go-flac) | 6 | 3 | 2026-12-08T10:33:37Z |  Native Go FLAC encoder and decoder with SIMD acceleration. |
+| [tphakala/go-flac](https://github.com/tphakala/go-flac) | 6 | 4 | 2026-12-08T10:33:37Z |  Native Go FLAC encoder and decoder with SIMD acceleration. |
 | [Voxray-AI/Voxray](https://github.com/Voxray-AI/Voxray) | 4 | 3 | 2026-12-03T12:28:01Z |  AI voice agents with a JSON configuration, STT → LLM → TTS pipelines over WebSocket and WebRTC. |
 | [iSerganov/gocue](https://github.com/iSerganov/gocue) | 1 | 1 | 2026-11-20T16:02:23Z |  Audio analysis CLI that detects cue-in, cue-out, and overlay points and measures EBU R128 loudness, emitting JSON for Liquidsoap. |
 | [gojargo/go-resample](https://github.com/gojargo/go-resample) | 1 | 2 | 2026-11-27T15:51:14Z |  Pure-Go (no cgo) audio sample-rate converter with sinc, linear, and zero-order-hold converters. |
@@ -44,7 +44,7 @@ Libraries for manipulating audio and music.
 | [dh1tw/gosamplerate](https://github.com/dh1tw/gosamplerate) | 39 | 11 | 2026-07-15T14:45:37Z |  libsamplerate bindings for go. |
 | [tphakala/go-audio-resampler](https://github.com/tphakala/go-audio-resampler) | 12 | 10 | 2026-11-09T07:12:26Z |  Pure-Go, high-quality audio resampler with SIMD acceleration. |
 | [tphakala/go-aac](https://github.com/tphakala/go-aac) | 10 | 4 | 2026-12-30T09:22:35Z |  Pure-Go AAC-LC encoder and decoder ported from FFmpeg. |
-| [tphakala/go-flac](https://github.com/tphakala/go-flac) | 6 | 3 | 2026-12-08T10:33:37Z |  Native Go FLAC encoder and decoder with SIMD acceleration. |
+| [tphakala/go-flac](https://github.com/tphakala/go-flac) | 6 | 4 | 2026-12-08T10:33:37Z |  Native Go FLAC encoder and decoder with SIMD acceleration. |
 | [Voxray-AI/Voxray](https://github.com/Voxray-AI/Voxray) | 4 | 3 | 2026-12-03T12:28:01Z |  AI voice agents with a JSON configuration, STT → LLM → TTS pipelines over WebSocket and WebRTC. |
 | [tphakala/go-wav](https://github.com/tphakala/go-wav) | 7 | 2 | 2026-12-08T10:33:13Z |  Pure-Go WAV/RIFF reader and writer with RF64 and BW64 support for files larger than 4 GiB. |
 | [tphakala/go-opus](https://github.com/tphakala/go-opus) | 7 | 2 | 2026-12-29T21:26:27Z |  Native Go implementation of the Opus audio codec (RFC 6716) with RFC-compliant decoder. |
@@ -63,7 +63,7 @@ Libraries for manipulating audio and music.
 | [gopxl/beep](https://github.com/gopxl/beep) | 612 | 35 | 2026-12-26T13:30:08Z |  A simple library for playback and audio manipulation. |
 | [DylanMeeus/GoAudio](https://github.com/DylanMeeus/GoAudio) | 445 | 39 | 2026-12-13T12:42:17Z |  Native Go Audio Processing Library. |
 | [mewkiz/flac](https://github.com/mewkiz/flac) | 368 | 61 | 2026-12-11T15:31:39Z |  Native Go FLAC encoder/decoder with support for FLAC streams. |
-| [tphakala/go-flac](https://github.com/tphakala/go-flac) | 6 | 3 | 2026-12-08T10:33:37Z |  Native Go FLAC encoder and decoder with SIMD acceleration. |
+| [tphakala/go-flac](https://github.com/tphakala/go-flac) | 6 | 4 | 2026-12-08T10:33:37Z |  Native Go FLAC encoder and decoder with SIMD acceleration. |
 | [tphakala/go-wav](https://github.com/tphakala/go-wav) | 7 | 2 | 2026-12-08T10:33:13Z |  Pure-Go WAV/RIFF reader and writer with RF64 and BW64 support for files larger than 4 GiB. |
 | [gordonklaus/portaudio](https://github.com/gordonklaus/portaudio) | 845 | 109 | 2026-12-06T19:38:44Z |  Go bindings for the PortAudio audio I/O library. |
 | [Voxray-AI/Voxray](https://github.com/Voxray-AI/Voxray) | 4 | 3 | 2026-12-03T12:28:01Z |  AI voice agents with a JSON configuration, STT → LLM → TTS pipelines over WebSocket and WebRTC. |

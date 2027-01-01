@@ -6,17 +6,17 @@ Libraries for handling files and file systems.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-31T03:26:00Z | ). |
-| [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu) | 9k | 662 | 2026-12-31T01:57:31Z |  PDF processor. |
-| [spf13/afero](https://github.com/spf13/afero) | 7k | 631 | 2026-12-31T03:53:52Z |  FileSystem Abstraction System for Go. |
-| [dundee/gdu](https://github.com/dundee/gdu) | 6k | 301 | 2026-12-30T01:34:50Z |  Disk usage analyzer with console interface. |
-| [todotxt/todo.txt](https://github.com/todotxt/todo.txt) | 3k | 136 | 2026-12-30T21:27:33Z | . |
+| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2027-01-01T02:49:52Z | ). |
+| [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu) | 9k | 662 | 2026-12-31T12:15:33Z |  PDF processor. |
+| [spf13/afero](https://github.com/spf13/afero) | 7k | 630 | 2026-12-31T21:12:41Z |  FileSystem Abstraction System for Go. |
+| [dundee/gdu](https://github.com/dundee/gdu) | 6k | 304 | 2026-12-31T08:37:33Z |  Disk usage analyzer with console interface. |
+| [todotxt/todo.txt](https://github.com/todotxt/todo.txt) | 3k | 136 | 2027-01-01T01:57:41Z | . |
 | [SebastiaanKlippert/go-wkhtmltopdf](https://github.com/SebastiaanKlippert/go-wkhtmltopdf) | 1k | 160 | 2026-12-15T12:18:40Z |  A package to convert an HTML template to a PDF file. |
-| [rjeczalik/notify](https://github.com/rjeczalik/notify) | 937 | 146 | 2026-12-24T13:18:48Z |  File system event notification library with simple API, similar to os/signal. |
+| [rjeczalik/notify](https://github.com/rjeczalik/notify) | 937 | 147 | 2026-12-24T13:18:48Z |  File system event notification library with simple API, similar to os/signal. |
 | [otiai10/copy](https://github.com/otiai10/copy) | 772 | 124 | 2026-12-29T11:35:46Z |  Copy directory recursively. |
 | [no-src/gofs](https://github.com/no-src/gofs) | 527 | 41 | 2026-12-30T09:58:36Z |  A cross-platform real-time file synchronization tool out of the box. |
 | [viant/afs](https://github.com/viant/afs) | 423 | 41 | 2026-12-26T18:47:07Z |  Abstract File Storage (mem, scp, zip, tar, cloud: s3, gs) for Go. |
-| [C2FO/vfs](https://github.com/C2FO/vfs) | 372 | 34 | 2026-12-11T21:38:06Z |  A pluggable, extensible, and opinionated set of filesystem functionality for Go across a number of filesystem types such as os, S3, and GCS. |
+| [C2FO/vfs](https://github.com/C2FO/vfs) | 372 | 35 | 2026-12-31T23:34:59Z |  A pluggable, extensible, and opinionated set of filesystem functionality for Go across a number of filesystem types such as os, S3, and GCS. |
 | [barasher/go-exiftool](https://github.com/barasher/go-exiftool) | 299 | 48 | 2026-12-15T13:41:35Z |  Go bindings for ExifTool, the well-known library used to extract as much metadata as possible (EXIF, IPTC, ...) from files (pictures, PDF, office, ...). |
 | [kdomanski/iso9660](https://github.com/kdomanski/iso9660) | 287 | 46 | 2026-11-09T23:00:27Z |  A package for reading and creating ISO9660 disk images |
 | [artonge/go-csv-tag](https://github.com/artonge/go-csv-tag) | 130 | 33 | 2026-10-25T14:24:56Z |  Load csv file using tag. |
@@ -42,19 +42,19 @@ Libraries for handling files and file systems.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-31T03:26:00Z | ). |
-| [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu) | 9k | 662 | 2026-12-31T01:57:31Z |  PDF processor. |
-| [spf13/afero](https://github.com/spf13/afero) | 7k | 631 | 2026-12-31T03:53:52Z |  FileSystem Abstraction System for Go. |
-| [dundee/gdu](https://github.com/dundee/gdu) | 6k | 301 | 2026-12-30T01:34:50Z |  Disk usage analyzer with console interface. |
+| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2027-01-01T02:49:52Z | ). |
+| [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu) | 9k | 662 | 2026-12-31T12:15:33Z |  PDF processor. |
+| [spf13/afero](https://github.com/spf13/afero) | 7k | 630 | 2026-12-31T21:12:41Z |  FileSystem Abstraction System for Go. |
+| [dundee/gdu](https://github.com/dundee/gdu) | 6k | 304 | 2026-12-31T08:37:33Z |  Disk usage analyzer with console interface. |
 | [SebastiaanKlippert/go-wkhtmltopdf](https://github.com/SebastiaanKlippert/go-wkhtmltopdf) | 1k | 160 | 2026-12-15T12:18:40Z |  A package to convert an HTML template to a PDF file. |
-| [rjeczalik/notify](https://github.com/rjeczalik/notify) | 937 | 146 | 2026-12-24T13:18:48Z |  File system event notification library with simple API, similar to os/signal. |
-| [todotxt/todo.txt](https://github.com/todotxt/todo.txt) | 3k | 136 | 2026-12-30T21:27:33Z | . |
+| [rjeczalik/notify](https://github.com/rjeczalik/notify) | 937 | 147 | 2026-12-24T13:18:48Z |  File system event notification library with simple API, similar to os/signal. |
+| [todotxt/todo.txt](https://github.com/todotxt/todo.txt) | 3k | 136 | 2027-01-01T01:57:41Z | . |
 | [otiai10/copy](https://github.com/otiai10/copy) | 772 | 124 | 2026-12-29T11:35:46Z |  Copy directory recursively. |
 | [barasher/go-exiftool](https://github.com/barasher/go-exiftool) | 299 | 48 | 2026-12-15T13:41:35Z |  Go bindings for ExifTool, the well-known library used to extract as much metadata as possible (EXIF, IPTC, ...) from files (pictures, PDF, office, ...). |
 | [kdomanski/iso9660](https://github.com/kdomanski/iso9660) | 287 | 46 | 2026-11-09T23:00:27Z |  A package for reading and creating ISO9660 disk images |
 | [no-src/gofs](https://github.com/no-src/gofs) | 527 | 41 | 2026-12-30T09:58:36Z |  A cross-platform real-time file synchronization tool out of the box. |
 | [viant/afs](https://github.com/viant/afs) | 423 | 41 | 2026-12-26T18:47:07Z |  Abstract File Storage (mem, scp, zip, tar, cloud: s3, gs) for Go. |
-| [C2FO/vfs](https://github.com/C2FO/vfs) | 372 | 34 | 2026-12-11T21:38:06Z |  A pluggable, extensible, and opinionated set of filesystem functionality for Go across a number of filesystem types such as os, S3, and GCS. |
+| [C2FO/vfs](https://github.com/C2FO/vfs) | 372 | 35 | 2026-12-31T23:34:59Z |  A pluggable, extensible, and opinionated set of filesystem functionality for Go across a number of filesystem types such as os, S3, and GCS. |
 | [artonge/go-csv-tag](https://github.com/artonge/go-csv-tag) | 130 | 33 | 2026-10-25T14:24:56Z |  Load csv file using tag. |
 | [artonge/go-gtfs](https://github.com/artonge/go-gtfs) | 48 | 22 | 2026-09-28T20:16:30Z |  Load gtfs files in go. |
 | [codingsince1985/checksum](https://github.com/codingsince1985/checksum) | 112 | 16 | 2026-07-19T17:12:47Z |  Compute message digest, like MD5, SHA256, SHA1, CRC or BLAKE2s, for large files. |
@@ -78,23 +78,23 @@ Libraries for handling files and file systems.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [spf13/afero](https://github.com/spf13/afero) | 7k | 631 | 2026-12-31T03:53:52Z |  FileSystem Abstraction System for Go. |
-| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2026-12-31T03:26:00Z | ). |
-| [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu) | 9k | 662 | 2026-12-31T01:57:31Z |  PDF processor. |
-| [todotxt/todo.txt](https://github.com/todotxt/todo.txt) | 3k | 136 | 2026-12-30T21:27:33Z | . |
+| [junegunn/fzf](https://github.com/junegunn/fzf) | 85k | 3k | 2027-01-01T02:49:52Z | ). |
+| [todotxt/todo.txt](https://github.com/todotxt/todo.txt) | 3k | 136 | 2027-01-01T01:57:41Z | . |
+| [C2FO/vfs](https://github.com/C2FO/vfs) | 372 | 35 | 2026-12-31T23:34:59Z |  A pluggable, extensible, and opinionated set of filesystem functionality for Go across a number of filesystem types such as os, S3, and GCS. |
+| [spf13/afero](https://github.com/spf13/afero) | 7k | 630 | 2026-12-31T21:12:41Z |  FileSystem Abstraction System for Go. |
+| [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu) | 9k | 662 | 2026-12-31T12:15:33Z |  PDF processor. |
+| [dundee/gdu](https://github.com/dundee/gdu) | 6k | 304 | 2026-12-31T08:37:33Z |  Disk usage analyzer with console interface. |
 | [no-src/gofs](https://github.com/no-src/gofs) | 527 | 41 | 2026-12-30T09:58:36Z |  A cross-platform real-time file synchronization tool out of the box. |
-| [dundee/gdu](https://github.com/dundee/gdu) | 6k | 301 | 2026-12-30T01:34:50Z |  Disk usage analyzer with console interface. |
 | [otiai10/copy](https://github.com/otiai10/copy) | 772 | 124 | 2026-12-29T11:35:46Z |  Copy directory recursively. |
 | [viant/afs](https://github.com/viant/afs) | 423 | 41 | 2026-12-26T18:47:07Z |  Abstract File Storage (mem, scp, zip, tar, cloud: s3, gs) for Go. |
 | [parsyl/parquet](https://github.com/parsyl/parquet) | 128 | 12 | 2026-12-25T19:50:47Z |  Read and write [parquet](https://parquet.apache.org) files. |
-| [rjeczalik/notify](https://github.com/rjeczalik/notify) | 937 | 146 | 2026-12-24T13:18:48Z |  File system event notification library with simple API, similar to os/signal. |
+| [rjeczalik/notify](https://github.com/rjeczalik/notify) | 937 | 147 | 2026-12-24T13:18:48Z |  File system event notification library with simple API, similar to os/signal. |
 | [dixonwille/skywalker](https://github.com/dixonwille/skywalker) | 100 | 5 | 2026-12-24T13:18:45Z |  Package to allow one to concurrently go through a filesystem with ease. |
 | [coregx/gxpdf](https://github.com/coregx/gxpdf) | 60 | 11 | 2026-12-23T13:54:55Z |  Modern full-lifecycle PDF library for Go — parse, extract tables, generate, and sign documents with zero CGO dependencies. |
 | [Sriram-PR/go-ignore](https://github.com/Sriram-PR/go-ignore) | 1 | 2 | 2026-12-23T00:48:44Z |  Match paths against .gitignore rules and walk a tree the way git does, checked against git check-ignore. |
 | [voidrab/gopdfrab](https://github.com/voidrab/gopdfrab) | 3 | 1 | 2026-12-16T18:38:25Z |  PDF/A processing for Go. |
 | [barasher/go-exiftool](https://github.com/barasher/go-exiftool) | 299 | 48 | 2026-12-15T13:41:35Z |  Go bindings for ExifTool, the well-known library used to extract as much metadata as possible (EXIF, IPTC, ...) from files (pictures, PDF, office, ...). |
 | [SebastiaanKlippert/go-wkhtmltopdf](https://github.com/SebastiaanKlippert/go-wkhtmltopdf) | 1k | 160 | 2026-12-15T12:18:40Z |  A package to convert an HTML template to a PDF file. |
-| [C2FO/vfs](https://github.com/C2FO/vfs) | 372 | 34 | 2026-12-11T21:38:06Z |  A pluggable, extensible, and opinionated set of filesystem functionality for Go across a number of filesystem types such as os, S3, and GCS. |
 | [1set/gut](https://github.com/1set/gut) | 28 | 8 | 2026-11-21T22:35:38Z |  Simple and reliable package for file operations like copy/move/diff/list on files, directories and symbolic links. |
 | [abemedia/go-cabinet](https://github.com/abemedia/go-cabinet) | 4 | 2 | 2026-11-10T19:01:25Z |  Read, write and extract Microsoft Cabinet (.cab) files, with MSZIP and LZX compression and io/fs support. |
 | [kdomanski/iso9660](https://github.com/kdomanski/iso9660) | 287 | 46 | 2026-11-09T23:00:27Z |  A package for reading and creating ISO9660 disk images |
