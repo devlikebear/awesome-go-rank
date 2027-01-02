@@ -6,45 +6,45 @@ Geographic tools and servers
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [tidwall/tile38](https://github.com/tidwall/tile38) | 10k | 629 | 2026-12-31T21:12:50Z |  Geolocation DB with spatial index and realtime geofencing. |
-| [golang/geo](https://github.com/golang/geo) | 2k | 213 | 2026-12-30T17:46:23Z |  S2 geometry library in Go. |
-| [consbio/mbtileserver](https://github.com/consbio/mbtileserver) | 796 | 121 | 2026-11-30T05:42:12Z |  A simple Go-based server for map tiles stored in mbtiles format. |
+| [tidwall/tile38](https://github.com/tidwall/tile38) | 10k | 629 | 2027-01-02T01:16:04Z |  Geolocation DB with spatial index and realtime geofencing. |
+| [golang/geo](https://github.com/golang/geo) | 2k | 214 | 2027-01-02T01:16:07Z |  S2 geometry library in Go. |
+| [consbio/mbtileserver](https://github.com/consbio/mbtileserver) | 795 | 121 | 2027-01-02T01:16:11Z |  A simple Go-based server for map tiles stored in mbtiles format. |
 | [spatial-go/geoos](https://github.com/spatial-go/geoos) | 533 | 108 | 2026-12-27T22:19:08Z |  A library provides spatial data and geometric algorithms. |
-| [paulmach/osm](https://github.com/paulmach/osm) | 470 | 61 | 2026-12-21T19:58:10Z |  Library for reading, writing and working with OpenStreetMap data and APIs. |
+| [paulmach/osm](https://github.com/paulmach/osm) | 469 | 61 | 2027-01-02T01:16:10Z |  Library for reading, writing and working with OpenStreetMap data and APIs. |
 | [uber/h3-go](https://github.com/uber/h3-go) | 463 | 75 | 2026-12-31T03:45:56Z |  Go bindings for H3, a hierarchical hexagonal geospatial indexing system. |
-| [airbusgeo/godal](https://github.com/airbusgeo/godal) | 184 | 38 | 2026-12-28T05:02:01Z |  Go wrapper for GDAL. |
-| [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) | 180 | 47 | 2026-12-31T19:07:11Z |  simplesfeatures is a 2D geometry library that provides Go types that model geometries, as well as algorithms that operate on them. |
-| [wroge/wgs84](https://github.com/wroge/wgs84) | 142 | 20 | 2026-12-06T12:19:55Z |  Library for Coordinate Conversion and Transformation (ETRS89, OSGB36, NAD83, RGF93, Web Mercator, UTM). |
-| [hishamkaram/geoserver](https://github.com/hishamkaram/geoserver) | 94 | 22 | 2026-07-27T06:00:10Z |  geoserver Is a Go Package For Manipulating a GeoServer Instance via the GeoServer REST API. |
-| [maguro/pbf](https://github.com/maguro/pbf) | 57 | 11 | 2026-12-01T03:20:10Z |  OpenStreetMap PBF golang encoder/decoder. |
-| [hishamkaram/gismanager](https://github.com/hishamkaram/gismanager) | 55 | 10 | 2026-12-17T14:09:50Z |  Publish Your GIS Data(Vector Data) to PostGIS and Geoserver. |
-| [pantrif/s2-geojson](https://github.com/pantrif/s2-geojson) | 37 | 13 | 2026-03-04T13:29:01Z |  Convert geojson to s2 cells & demonstrating some S2 geometry features on map. |
-| [jorelosorio/web-mercator-projection](https://github.com/jorelosorio/web-mercator-projection) | 10 | 3 | 2026-06-12T07:43:42Z | A project to easily use and convert LonLat, Point and Tile to display info, markers, etc, in a map using the Web Mercator Projection. |
-| [mmadfox/go-geojson2h3](https://github.com/mmadfox/go-geojson2h3) | 7 | 1 | 2026-07-06T09:06:17Z |  Conversion utilities between H3 indexes and GeoJSON. |
-| [mmadfox/go-h3geo-dist](https://github.com/mmadfox/go-h3geo-dist) | 2 | 1 | 2023-12-09T19:50:19Z |  Distribution of Uber H3geo cells by virtual nodes. |
+| [airbusgeo/godal](https://github.com/airbusgeo/godal) | 183 | 38 | 2027-01-02T01:16:14Z |  Go wrapper for GDAL. |
+| [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) | 179 | 48 | 2027-01-02T01:16:06Z |  simplesfeatures is a 2D geometry library that provides Go types that model geometries, as well as algorithms that operate on them. |
+| [wroge/wgs84](https://github.com/wroge/wgs84) | 141 | 20 | 2027-01-02T01:16:02Z |  Library for Coordinate Conversion and Transformation (ETRS89, OSGB36, NAD83, RGF93, Web Mercator, UTM). |
+| [hishamkaram/geoserver](https://github.com/hishamkaram/geoserver) | 93 | 22 | 2027-01-02T01:16:16Z |  geoserver Is a Go Package For Manipulating a GeoServer Instance via the GeoServer REST API. |
+| [maguro/pbf](https://github.com/maguro/pbf) | 56 | 11 | 2027-01-02T01:16:09Z |  OpenStreetMap PBF golang encoder/decoder. |
+| [hishamkaram/gismanager](https://github.com/hishamkaram/gismanager) | 54 | 10 | 2027-01-02T01:16:15Z |  Publish Your GIS Data(Vector Data) to PostGIS and Geoserver. |
+| [pantrif/s2-geojson](https://github.com/pantrif/s2-geojson) | 36 | 13 | 2027-01-02T01:16:08Z |  Convert geojson to s2 cells & demonstrating some S2 geometry features on map. |
+| [jorelosorio/web-mercator-projection](https://github.com/jorelosorio/web-mercator-projection) | 9 | 3 | 2027-01-02T01:16:03Z | A project to easily use and convert LonLat, Point and Tile to display info, markers, etc, in a map using the Web Mercator Projection. |
+| [mmadfox/go-geojson2h3](https://github.com/mmadfox/go-geojson2h3) | 6 | 1 | 2027-01-02T01:16:13Z |  Conversion utilities between H3 indexes and GeoJSON. |
 | [kpfaulkner/borders](https://github.com/kpfaulkner/borders) | 1 | 0 | 2026-07-06T08:44:42Z |  Detects image borders and converts to GeoJSON for GIS operations. |
+| [mmadfox/go-h3geo-dist](https://github.com/mmadfox/go-h3geo-dist) | 1 | 1 | 2027-01-02T01:16:12Z |  Distribution of Uber H3geo cells by virtual nodes. |
 | [AlexG695/geo-engine-go](https://github.com/AlexG695/geo-engine-go) | 1 | 0 | 2026-12-13T11:46:42Z |  Official Go SDK for GeoEngine, offering high-performance geospatial data ingestion with single-digit millisecond latency. |
 
 ### Ranked by Forks
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [tidwall/tile38](https://github.com/tidwall/tile38) | 10k | 629 | 2026-12-31T21:12:50Z |  Geolocation DB with spatial index and realtime geofencing. |
-| [golang/geo](https://github.com/golang/geo) | 2k | 213 | 2026-12-30T17:46:23Z |  S2 geometry library in Go. |
-| [consbio/mbtileserver](https://github.com/consbio/mbtileserver) | 796 | 121 | 2026-11-30T05:42:12Z |  A simple Go-based server for map tiles stored in mbtiles format. |
+| [tidwall/tile38](https://github.com/tidwall/tile38) | 10k | 629 | 2027-01-02T01:16:04Z |  Geolocation DB with spatial index and realtime geofencing. |
+| [golang/geo](https://github.com/golang/geo) | 2k | 214 | 2027-01-02T01:16:07Z |  S2 geometry library in Go. |
+| [consbio/mbtileserver](https://github.com/consbio/mbtileserver) | 795 | 121 | 2027-01-02T01:16:11Z |  A simple Go-based server for map tiles stored in mbtiles format. |
 | [spatial-go/geoos](https://github.com/spatial-go/geoos) | 533 | 108 | 2026-12-27T22:19:08Z |  A library provides spatial data and geometric algorithms. |
 | [uber/h3-go](https://github.com/uber/h3-go) | 463 | 75 | 2026-12-31T03:45:56Z |  Go bindings for H3, a hierarchical hexagonal geospatial indexing system. |
-| [paulmach/osm](https://github.com/paulmach/osm) | 470 | 61 | 2026-12-21T19:58:10Z |  Library for reading, writing and working with OpenStreetMap data and APIs. |
-| [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) | 180 | 47 | 2026-12-31T19:07:11Z |  simplesfeatures is a 2D geometry library that provides Go types that model geometries, as well as algorithms that operate on them. |
-| [airbusgeo/godal](https://github.com/airbusgeo/godal) | 184 | 38 | 2026-12-28T05:02:01Z |  Go wrapper for GDAL. |
-| [hishamkaram/geoserver](https://github.com/hishamkaram/geoserver) | 94 | 22 | 2026-07-27T06:00:10Z |  geoserver Is a Go Package For Manipulating a GeoServer Instance via the GeoServer REST API. |
-| [wroge/wgs84](https://github.com/wroge/wgs84) | 142 | 20 | 2026-12-06T12:19:55Z |  Library for Coordinate Conversion and Transformation (ETRS89, OSGB36, NAD83, RGF93, Web Mercator, UTM). |
-| [pantrif/s2-geojson](https://github.com/pantrif/s2-geojson) | 37 | 13 | 2026-03-04T13:29:01Z |  Convert geojson to s2 cells & demonstrating some S2 geometry features on map. |
-| [maguro/pbf](https://github.com/maguro/pbf) | 57 | 11 | 2026-12-01T03:20:10Z |  OpenStreetMap PBF golang encoder/decoder. |
-| [hishamkaram/gismanager](https://github.com/hishamkaram/gismanager) | 55 | 10 | 2026-12-17T14:09:50Z |  Publish Your GIS Data(Vector Data) to PostGIS and Geoserver. |
-| [jorelosorio/web-mercator-projection](https://github.com/jorelosorio/web-mercator-projection) | 10 | 3 | 2026-06-12T07:43:42Z | A project to easily use and convert LonLat, Point and Tile to display info, markers, etc, in a map using the Web Mercator Projection. |
-| [mmadfox/go-geojson2h3](https://github.com/mmadfox/go-geojson2h3) | 7 | 1 | 2026-07-06T09:06:17Z |  Conversion utilities between H3 indexes and GeoJSON. |
-| [mmadfox/go-h3geo-dist](https://github.com/mmadfox/go-h3geo-dist) | 2 | 1 | 2023-12-09T19:50:19Z |  Distribution of Uber H3geo cells by virtual nodes. |
+| [paulmach/osm](https://github.com/paulmach/osm) | 469 | 61 | 2027-01-02T01:16:10Z |  Library for reading, writing and working with OpenStreetMap data and APIs. |
+| [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) | 179 | 48 | 2027-01-02T01:16:06Z |  simplesfeatures is a 2D geometry library that provides Go types that model geometries, as well as algorithms that operate on them. |
+| [airbusgeo/godal](https://github.com/airbusgeo/godal) | 183 | 38 | 2027-01-02T01:16:14Z |  Go wrapper for GDAL. |
+| [hishamkaram/geoserver](https://github.com/hishamkaram/geoserver) | 93 | 22 | 2027-01-02T01:16:16Z |  geoserver Is a Go Package For Manipulating a GeoServer Instance via the GeoServer REST API. |
+| [wroge/wgs84](https://github.com/wroge/wgs84) | 141 | 20 | 2027-01-02T01:16:02Z |  Library for Coordinate Conversion and Transformation (ETRS89, OSGB36, NAD83, RGF93, Web Mercator, UTM). |
+| [pantrif/s2-geojson](https://github.com/pantrif/s2-geojson) | 36 | 13 | 2027-01-02T01:16:08Z |  Convert geojson to s2 cells & demonstrating some S2 geometry features on map. |
+| [maguro/pbf](https://github.com/maguro/pbf) | 56 | 11 | 2027-01-02T01:16:09Z |  OpenStreetMap PBF golang encoder/decoder. |
+| [hishamkaram/gismanager](https://github.com/hishamkaram/gismanager) | 54 | 10 | 2027-01-02T01:16:15Z |  Publish Your GIS Data(Vector Data) to PostGIS and Geoserver. |
+| [jorelosorio/web-mercator-projection](https://github.com/jorelosorio/web-mercator-projection) | 9 | 3 | 2027-01-02T01:16:03Z | A project to easily use and convert LonLat, Point and Tile to display info, markers, etc, in a map using the Web Mercator Projection. |
+| [mmadfox/go-geojson2h3](https://github.com/mmadfox/go-geojson2h3) | 6 | 1 | 2027-01-02T01:16:13Z |  Conversion utilities between H3 indexes and GeoJSON. |
+| [mmadfox/go-h3geo-dist](https://github.com/mmadfox/go-h3geo-dist) | 1 | 1 | 2027-01-02T01:16:12Z |  Distribution of Uber H3geo cells by virtual nodes. |
 | [kpfaulkner/borders](https://github.com/kpfaulkner/borders) | 1 | 0 | 2026-07-06T08:44:42Z |  Detects image borders and converts to GeoJSON for GIS operations. |
 | [AlexG695/geo-engine-go](https://github.com/AlexG695/geo-engine-go) | 1 | 0 | 2026-12-13T11:46:42Z |  Official Go SDK for GeoEngine, offering high-performance geospatial data ingestion with single-digit millisecond latency. |
 
@@ -52,22 +52,22 @@ Geographic tools and servers
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [tidwall/tile38](https://github.com/tidwall/tile38) | 10k | 629 | 2026-12-31T21:12:50Z |  Geolocation DB with spatial index and realtime geofencing. |
-| [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) | 180 | 47 | 2026-12-31T19:07:11Z |  simplesfeatures is a 2D geometry library that provides Go types that model geometries, as well as algorithms that operate on them. |
+| [hishamkaram/geoserver](https://github.com/hishamkaram/geoserver) | 93 | 22 | 2027-01-02T01:16:16Z |  geoserver Is a Go Package For Manipulating a GeoServer Instance via the GeoServer REST API. |
+| [hishamkaram/gismanager](https://github.com/hishamkaram/gismanager) | 54 | 10 | 2027-01-02T01:16:15Z |  Publish Your GIS Data(Vector Data) to PostGIS and Geoserver. |
+| [airbusgeo/godal](https://github.com/airbusgeo/godal) | 183 | 38 | 2027-01-02T01:16:14Z |  Go wrapper for GDAL. |
+| [mmadfox/go-geojson2h3](https://github.com/mmadfox/go-geojson2h3) | 6 | 1 | 2027-01-02T01:16:13Z |  Conversion utilities between H3 indexes and GeoJSON. |
+| [mmadfox/go-h3geo-dist](https://github.com/mmadfox/go-h3geo-dist) | 1 | 1 | 2027-01-02T01:16:12Z |  Distribution of Uber H3geo cells by virtual nodes. |
+| [consbio/mbtileserver](https://github.com/consbio/mbtileserver) | 795 | 121 | 2027-01-02T01:16:11Z |  A simple Go-based server for map tiles stored in mbtiles format. |
+| [paulmach/osm](https://github.com/paulmach/osm) | 469 | 61 | 2027-01-02T01:16:10Z |  Library for reading, writing and working with OpenStreetMap data and APIs. |
+| [maguro/pbf](https://github.com/maguro/pbf) | 56 | 11 | 2027-01-02T01:16:09Z |  OpenStreetMap PBF golang encoder/decoder. |
+| [pantrif/s2-geojson](https://github.com/pantrif/s2-geojson) | 36 | 13 | 2027-01-02T01:16:08Z |  Convert geojson to s2 cells & demonstrating some S2 geometry features on map. |
+| [golang/geo](https://github.com/golang/geo) | 2k | 214 | 2027-01-02T01:16:07Z |  S2 geometry library in Go. |
+| [peterstace/simplefeatures](https://github.com/peterstace/simplefeatures) | 179 | 48 | 2027-01-02T01:16:06Z |  simplesfeatures is a 2D geometry library that provides Go types that model geometries, as well as algorithms that operate on them. |
+| [tidwall/tile38](https://github.com/tidwall/tile38) | 10k | 629 | 2027-01-02T01:16:04Z |  Geolocation DB with spatial index and realtime geofencing. |
+| [jorelosorio/web-mercator-projection](https://github.com/jorelosorio/web-mercator-projection) | 9 | 3 | 2027-01-02T01:16:03Z | A project to easily use and convert LonLat, Point and Tile to display info, markers, etc, in a map using the Web Mercator Projection. |
+| [wroge/wgs84](https://github.com/wroge/wgs84) | 141 | 20 | 2027-01-02T01:16:02Z |  Library for Coordinate Conversion and Transformation (ETRS89, OSGB36, NAD83, RGF93, Web Mercator, UTM). |
 | [uber/h3-go](https://github.com/uber/h3-go) | 463 | 75 | 2026-12-31T03:45:56Z |  Go bindings for H3, a hierarchical hexagonal geospatial indexing system. |
-| [golang/geo](https://github.com/golang/geo) | 2k | 213 | 2026-12-30T17:46:23Z |  S2 geometry library in Go. |
-| [airbusgeo/godal](https://github.com/airbusgeo/godal) | 184 | 38 | 2026-12-28T05:02:01Z |  Go wrapper for GDAL. |
 | [spatial-go/geoos](https://github.com/spatial-go/geoos) | 533 | 108 | 2026-12-27T22:19:08Z |  A library provides spatial data and geometric algorithms. |
-| [paulmach/osm](https://github.com/paulmach/osm) | 470 | 61 | 2026-12-21T19:58:10Z |  Library for reading, writing and working with OpenStreetMap data and APIs. |
-| [hishamkaram/gismanager](https://github.com/hishamkaram/gismanager) | 55 | 10 | 2026-12-17T14:09:50Z |  Publish Your GIS Data(Vector Data) to PostGIS and Geoserver. |
 | [AlexG695/geo-engine-go](https://github.com/AlexG695/geo-engine-go) | 1 | 0 | 2026-12-13T11:46:42Z |  Official Go SDK for GeoEngine, offering high-performance geospatial data ingestion with single-digit millisecond latency. |
-| [wroge/wgs84](https://github.com/wroge/wgs84) | 142 | 20 | 2026-12-06T12:19:55Z |  Library for Coordinate Conversion and Transformation (ETRS89, OSGB36, NAD83, RGF93, Web Mercator, UTM). |
-| [maguro/pbf](https://github.com/maguro/pbf) | 57 | 11 | 2026-12-01T03:20:10Z |  OpenStreetMap PBF golang encoder/decoder. |
-| [consbio/mbtileserver](https://github.com/consbio/mbtileserver) | 796 | 121 | 2026-11-30T05:42:12Z |  A simple Go-based server for map tiles stored in mbtiles format. |
-| [hishamkaram/geoserver](https://github.com/hishamkaram/geoserver) | 94 | 22 | 2026-07-27T06:00:10Z |  geoserver Is a Go Package For Manipulating a GeoServer Instance via the GeoServer REST API. |
-| [mmadfox/go-geojson2h3](https://github.com/mmadfox/go-geojson2h3) | 7 | 1 | 2026-07-06T09:06:17Z |  Conversion utilities between H3 indexes and GeoJSON. |
 | [kpfaulkner/borders](https://github.com/kpfaulkner/borders) | 1 | 0 | 2026-07-06T08:44:42Z |  Detects image borders and converts to GeoJSON for GIS operations. |
-| [jorelosorio/web-mercator-projection](https://github.com/jorelosorio/web-mercator-projection) | 10 | 3 | 2026-06-12T07:43:42Z | A project to easily use and convert LonLat, Point and Tile to display info, markers, etc, in a map using the Web Mercator Projection. |
-| [pantrif/s2-geojson](https://github.com/pantrif/s2-geojson) | 37 | 13 | 2026-03-04T13:29:01Z |  Convert geojson to s2 cells & demonstrating some S2 geometry features on map. |
-| [mmadfox/go-h3geo-dist](https://github.com/mmadfox/go-h3geo-dist) | 2 | 1 | 2023-12-09T19:50:19Z |  Distribution of Uber H3geo cells by virtual nodes. |
 

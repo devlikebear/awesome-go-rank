@@ -6,90 +6,90 @@ Libraries for Machine Learning.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [gorse-io/gorse](https://github.com/gorse-io/gorse) | 10k | 944 | 2026-12-30T05:15:44Z |  An offline recommender system backend based on collaborative filtering written in Go. |
-| [sjwhitworth/golearn](https://github.com/sjwhitworth/golearn) | 9k | 1k | 2026-12-31T04:30:39Z |  General Machine Learning library for Go. |
-| [gorgonia/gorgonia](https://github.com/gorgonia/gorgonia) | 6k | 450 | 2026-12-31T06:26:15Z |  graph-based computational library like Theano for Go that provides primitives for building various machine learning and neural network algorithms. |
-| [otiai10/gosseract](https://github.com/otiai10/gosseract) | 3k | 302 | 2026-12-31T19:30:14Z |  Go package for OCR (Optical Character Recognition), by using Tesseract C++ library. |
-| [BayesWitnesses/m2cgen](https://github.com/BayesWitnesses/m2cgen) | 3k | 274 | 2026-12-19T07:56:19Z |  A CLI tool to transpile trained classic ML models into a native Go code with zero dependencies, written in Python with Go language support. |
-| [galeone/tfgo](https://github.com/galeone/tfgo) | 2k | 159 | 2026-12-22T06:58:25Z |  Easy to use Tensorflow bindings: simplifies the usage of the official Tensorflow Go bindings. Define computational graphs in Go, load and execute models trained in Python. |
-| [gomlx/gomlx](https://github.com/gomlx/gomlx) | 2k | 97 | 2026-12-30T10:48:36Z |  An accelerated Machine Learning framework for Go. |
-| [cdipaolo/goml](https://github.com/cdipaolo/goml) | 2k | 134 | 2026-11-25T09:08:19Z |  On-line Machine Learning in Go. |
-| [owulveryck/onnx-go](https://github.com/owulveryck/onnx-go) | 912 | 84 | 2026-12-29T14:59:38Z |  Go Interface to Open Neural Network Exchange (ONNX). |
-| [MaxHalford/eaopt](https://github.com/MaxHalford/eaopt) | 908 | 96 | 2026-11-06T13:13:10Z |  An evolutionary optimization library. |
-| [jbrukh/bayesian](https://github.com/jbrukh/bayesian) | 815 | 127 | 2026-12-06T17:58:21Z |  Naive Bayesian Classification for Golang. |
-| [otiai10/ocrserver](https://github.com/otiai10/ocrserver) | 769 | 148 | 2026-12-28T14:01:52Z |  A simple OCR API server, seriously easy to be deployed by Docker and Heroku. |
-| [ryanbressler/CloudForest](https://github.com/ryanbressler/CloudForest) | 749 | 89 | 2026-12-03T07:32:21Z |  Fast, flexible, multi-threaded ensembles of decision trees for machine learning in pure Go. |
-| [knights-analytics/hugot](https://github.com/knights-analytics/hugot) | 673 | 53 | 2026-12-26T17:15:43Z |  Huggingface transformer pipelines for golang with onnxruntime. |
-| [goml/gobrain](https://github.com/goml/gobrain) | 568 | 60 | 2026-12-20T02:16:17Z |  Neural Networks written in go. |
-| [patrikeh/go-deep](https://github.com/patrikeh/go-deep) | 558 | 69 | 2026-12-18T18:02:23Z |  A feature-rich neural network library in Go. |
-| [muesli/regommend](https://github.com/muesli/regommend) | 314 | 28 | 2026-12-28T12:25:42Z |  Recommendation & collaborative filtering engine. |
-| [c-bata/goptuna](https://github.com/c-bata/goptuna) | 282 | 26 | 2026-10-13T13:14:36Z |  Bayesian optimization framework for black-box functions written in Go. Everything will be optimized. |
-| [tomcraven/goga](https://github.com/tomcraven/goga) | 224 | 18 | 2026-08-19T08:55:58Z |  Genetic algorithm library for Go. |
-| [timkaye11/goRecommend](https://github.com/timkaye11/goRecommend) | 205 | 22 | 2025-12-27T09:24:23Z |  Recommendation Algorithms library written in Go. |
-| [thoj/go-galib](https://github.com/thoj/go-galib) | 202 | 41 | 2026-04-07T12:35:13Z |  Genetic Algorithms library written in Go / golang. |
-| [eaigner/shield](https://github.com/eaigner/shield) | 160 | 31 | 2026-03-19T21:15:28Z |  Bayesian text classifier with flexible tokenizers and storage backends for Go. |
+| [gorse-io/gorse](https://github.com/gorse-io/gorse) | 10k | 945 | 2027-01-02T01:11:10Z |  An offline recommender system backend based on collaborative filtering written in Go. |
+| [sjwhitworth/golearn](https://github.com/sjwhitworth/golearn) | 9k | 1k | 2027-01-02T01:11:19Z |  General Machine Learning library for Go. |
+| [gorgonia/gorgonia](https://github.com/gorgonia/gorgonia) | 6k | 450 | 2027-01-02T01:11:12Z |  graph-based computational library like Theano for Go that provides primitives for building various machine learning and neural network algorithms. |
+| [otiai10/gosseract](https://github.com/otiai10/gosseract) | 3k | 302 | 2027-01-02T01:11:08Z |  Go package for OCR (Optical Character Recognition), by using Tesseract C++ library. |
+| [BayesWitnesses/m2cgen](https://github.com/BayesWitnesses/m2cgen) | 3k | 274 | 2027-01-02T01:36:00Z |  A CLI tool to transpile trained classic ML models into a native Go code with zero dependencies, written in Python with Go language support. |
+| [galeone/tfgo](https://github.com/galeone/tfgo) | 2k | 159 | 2027-01-02T01:10:51Z |  Easy to use Tensorflow bindings: simplifies the usage of the official Tensorflow Go bindings. Define computational graphs in Go, load and execute models trained in Python. |
+| [gomlx/gomlx](https://github.com/gomlx/gomlx) | 2k | 97 | 2027-01-02T02:41:53Z |  An accelerated Machine Learning framework for Go. |
+| [cdipaolo/goml](https://github.com/cdipaolo/goml) | 2k | 134 | 2027-01-02T01:11:16Z |  On-line Machine Learning in Go. |
+| [owulveryck/onnx-go](https://github.com/owulveryck/onnx-go) | 911 | 84 | 2027-01-02T01:10:57Z |  Go Interface to Open Neural Network Exchange (ONNX). |
+| [MaxHalford/eaopt](https://github.com/MaxHalford/eaopt) | 907 | 96 | 2027-01-02T01:11:33Z |  An evolutionary optimization library. |
+| [jbrukh/bayesian](https://github.com/jbrukh/bayesian) | 814 | 127 | 2027-01-02T01:11:36Z |  Naive Bayesian Classification for Golang. |
+| [otiai10/ocrserver](https://github.com/otiai10/ocrserver) | 768 | 148 | 2027-01-02T01:10:58Z |  A simple OCR API server, seriously easy to be deployed by Docker and Heroku. |
+| [ryanbressler/CloudForest](https://github.com/ryanbressler/CloudForest) | 748 | 89 | 2027-01-02T01:11:35Z |  Fast, flexible, multi-threaded ensembles of decision trees for machine learning in pure Go. |
+| [knights-analytics/hugot](https://github.com/knights-analytics/hugot) | 674 | 53 | 2027-01-01T21:34:32Z |  Huggingface transformer pipelines for golang with onnxruntime. |
+| [goml/gobrain](https://github.com/goml/gobrain) | 567 | 60 | 2027-01-02T01:11:23Z |  Neural Networks written in go. |
+| [patrikeh/go-deep](https://github.com/patrikeh/go-deep) | 557 | 69 | 2027-01-02T01:11:28Z |  A feature-rich neural network library in Go. |
+| [muesli/regommend](https://github.com/muesli/regommend) | 313 | 28 | 2027-01-02T01:10:54Z |  Recommendation & collaborative filtering engine. |
+| [c-bata/goptuna](https://github.com/c-bata/goptuna) | 281 | 26 | 2027-01-02T01:11:14Z |  Bayesian optimization framework for black-box functions written in Go. Everything will be optimized. |
+| [tomcraven/goga](https://github.com/tomcraven/goga) | 223 | 18 | 2027-01-02T01:11:20Z |  Genetic algorithm library for Go. |
+| [timkaye11/goRecommend](https://github.com/timkaye11/goRecommend) | 204 | 22 | 2027-01-02T01:11:13Z |  Recommendation Algorithms library written in Go. |
+| [thoj/go-galib](https://github.com/thoj/go-galib) | 201 | 41 | 2027-01-02T01:11:25Z |  Genetic Algorithms library written in Go / golang. |
+| [eaigner/shield](https://github.com/eaigner/shield) | 159 | 31 | 2027-01-02T01:10:52Z |  Bayesian text classifier with flexible tokenizers and storage backends for Go. |
 | [born-ml/born](https://github.com/born-ml/born) | 148 | 22 | 2026-12-30T11:14:24Z |  Deep learning framework inspired by Burn (Rust), with autograd, type-safe tensors, and zero-CGO GPU acceleration. |
-| [white-pony/go-fann](https://github.com/white-pony/go-fann) | 121 | 21 | 2026-11-30T19:46:07Z |  Go bindings for Fast Artificial Neural Networks(FANN) library. |
-| [asafschers/goscore](https://github.com/asafschers/goscore) | 101 | 22 | 2025-10-30T07:52:50Z |  Go Scoring API for PMML. |
-| [surenderthakran/gomind](https://github.com/surenderthakran/gomind) | 98 | 8 | 2025-09-02T03:11:24Z |  A simplistic Neural Network Library in Go. |
-| [Fontinalis/fonet](https://github.com/Fontinalis/fonet) | 86 | 17 | 2025-06-27T14:52:20Z |  A Deep Neural Network library written in Go. |
-| [dathoangnd/gonet](https://github.com/dathoangnd/gonet) | 82 | 9 | 2026-03-30T05:36:28Z |  Neural Network for Go. |
-| [datastream/libsvm](https://github.com/datastream/libsvm) | 73 | 11 | 2026-09-22T10:11:17Z |  libsvm golang version derived work based on LIBSVM 3.14. |
-| [schuyler/neural-go](https://github.com/schuyler/neural-go) | 73 | 15 | 2025-12-29T11:43:38Z |  Multilayer perceptron network implemented in Go, with training via backpropagation. |
-| [daviddengcn/go-pr](https://github.com/daviddengcn/go-pr) | 70 | 14 | 2026-11-26T18:31:51Z |  Pattern recognition package in Go lang. |
-| [malaschitz/randomForest](https://github.com/malaschitz/randomForest) | 62 | 14 | 2026-11-14T13:17:47Z |  Easy to use Random Forest library for Go. |
-| [Xamber/Varis](https://github.com/Xamber/Varis) | 55 | 7 | 2025-07-30T21:51:37Z |  Golang Neural Network. |
-| [e-dard/godist](https://github.com/e-dard/godist) | 44 | 8 | 2026-09-22T19:31:58Z |  Various probability distributions, and associated methods. |
-| [e-XpertSolutions/go-cluster](https://github.com/e-XpertSolutions/go-cluster) | 44 | 9 | 2025-05-26T01:44:14Z |  Go implementation of the k-modes and k-prototypes clustering algorithms. |
-| [sgrodriguez/ddt](https://github.com/sgrodriguez/ddt) | 42 | 4 | 2025-12-31T04:46:42Z |  Dynamic decision tree, create trees defining customizable rules. |
+| [white-pony/go-fann](https://github.com/white-pony/go-fann) | 121 | 21 | 2027-01-02T01:11:27Z |  Go bindings for Fast Artificial Neural Networks(FANN) library. |
+| [asafschers/goscore](https://github.com/asafschers/goscore) | 100 | 22 | 2027-01-02T01:11:09Z |  Go Scoring API for PMML. |
+| [surenderthakran/gomind](https://github.com/surenderthakran/gomind) | 97 | 8 | 2027-01-02T01:11:17Z |  A simplistic Neural Network Library in Go. |
+| [Fontinalis/fonet](https://github.com/Fontinalis/fonet) | 85 | 17 | 2027-01-02T01:11:30Z |  A Deep Neural Network library written in Go. |
+| [dathoangnd/gonet](https://github.com/dathoangnd/gonet) | 81 | 9 | 2027-01-02T01:11:15Z |  Neural Network for Go. |
+| [datastream/libsvm](https://github.com/datastream/libsvm) | 72 | 11 | 2027-01-02T01:11:07Z |  libsvm golang version derived work based on LIBSVM 3.14. |
+| [schuyler/neural-go](https://github.com/schuyler/neural-go) | 72 | 15 | 2027-01-02T01:10:59Z |  Multilayer perceptron network implemented in Go, with training via backpropagation. |
+| [daviddengcn/go-pr](https://github.com/daviddengcn/go-pr) | 69 | 14 | 2027-01-02T01:11:24Z |  Pattern recognition package in Go lang. |
+| [malaschitz/randomForest](https://github.com/malaschitz/randomForest) | 61 | 14 | 2027-01-02T01:10:55Z |  Easy to use Random Forest library for Go. |
+| [Xamber/Varis](https://github.com/Xamber/Varis) | 54 | 7 | 2027-01-02T01:10:50Z |  Golang Neural Network. |
+| [e-dard/godist](https://github.com/e-dard/godist) | 43 | 8 | 2027-01-02T01:11:22Z |  Various probability distributions, and associated methods. |
+| [e-XpertSolutions/go-cluster](https://github.com/e-XpertSolutions/go-cluster) | 43 | 9 | 2027-01-02T01:11:29Z |  Go implementation of the k-modes and k-prototypes clustering algorithms. |
+| [sgrodriguez/ddt](https://github.com/sgrodriguez/ddt) | 41 | 4 | 2027-01-02T01:11:34Z |  Dynamic decision tree, create trees defining customizable rules. |
 | [georgebuilds/anneal](https://github.com/georgebuilds/anneal) | 38 | 0 | 2026-12-27T20:29:10Z |  Machine learning compiler in Go, a from-scratch tinygrad port with a WebGPU backend. |
-| [khezen/evoli](https://github.com/khezen/evoli) | 33 | 9 | 2026-02-26T10:46:14Z |  Genetic Algorithm and Particle Swarm Optimization library. |
+| [khezen/evoli](https://github.com/khezen/evoli) | 32 | 9 | 2027-01-02T01:11:32Z |  Genetic Algorithm and Particle Swarm Optimization library. |
 | [mirecl/catboost-cgo](https://github.com/mirecl/catboost-cgo) | 26 | 2 | 2026-11-07T05:27:14Z |  Fast, scalable, high performance Gradient Boosting on Decision Trees library. Golang using Cgo for blazing fast inference CatBoost Model. |
-| [ThePaw/probab](https://github.com/ThePaw/probab) | 22 | 7 | 2025-10-05T17:55:02Z |  Probability distribution functions. Bayesian inference. Written in pure Go. |
+| [ThePaw/probab](https://github.com/ThePaw/probab) | 21 | 7 | 2027-01-02T01:10:56Z |  Probability distribution functions. Bayesian inference. Written in pure Go. |
 | [rbmuller/datatrax](https://github.com/rbmuller/datatrax) | 10 | 1 | 2026-07-06T09:41:42Z |  Data engineering and classic ML toolkit with batch processing, type coercion, and 7 algorithms in pure Go with zero dependencies. |
 
 ### Ranked by Forks
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [sjwhitworth/golearn](https://github.com/sjwhitworth/golearn) | 9k | 1k | 2026-12-31T04:30:39Z |  General Machine Learning library for Go. |
-| [gorse-io/gorse](https://github.com/gorse-io/gorse) | 10k | 944 | 2026-12-30T05:15:44Z |  An offline recommender system backend based on collaborative filtering written in Go. |
-| [gorgonia/gorgonia](https://github.com/gorgonia/gorgonia) | 6k | 450 | 2026-12-31T06:26:15Z |  graph-based computational library like Theano for Go that provides primitives for building various machine learning and neural network algorithms. |
-| [otiai10/gosseract](https://github.com/otiai10/gosseract) | 3k | 302 | 2026-12-31T19:30:14Z |  Go package for OCR (Optical Character Recognition), by using Tesseract C++ library. |
-| [BayesWitnesses/m2cgen](https://github.com/BayesWitnesses/m2cgen) | 3k | 274 | 2026-12-19T07:56:19Z |  A CLI tool to transpile trained classic ML models into a native Go code with zero dependencies, written in Python with Go language support. |
-| [galeone/tfgo](https://github.com/galeone/tfgo) | 2k | 159 | 2026-12-22T06:58:25Z |  Easy to use Tensorflow bindings: simplifies the usage of the official Tensorflow Go bindings. Define computational graphs in Go, load and execute models trained in Python. |
-| [otiai10/ocrserver](https://github.com/otiai10/ocrserver) | 769 | 148 | 2026-12-28T14:01:52Z |  A simple OCR API server, seriously easy to be deployed by Docker and Heroku. |
-| [cdipaolo/goml](https://github.com/cdipaolo/goml) | 2k | 134 | 2026-11-25T09:08:19Z |  On-line Machine Learning in Go. |
-| [jbrukh/bayesian](https://github.com/jbrukh/bayesian) | 815 | 127 | 2026-12-06T17:58:21Z |  Naive Bayesian Classification for Golang. |
-| [gomlx/gomlx](https://github.com/gomlx/gomlx) | 2k | 97 | 2026-12-30T10:48:36Z |  An accelerated Machine Learning framework for Go. |
-| [MaxHalford/eaopt](https://github.com/MaxHalford/eaopt) | 908 | 96 | 2026-11-06T13:13:10Z |  An evolutionary optimization library. |
-| [ryanbressler/CloudForest](https://github.com/ryanbressler/CloudForest) | 749 | 89 | 2026-12-03T07:32:21Z |  Fast, flexible, multi-threaded ensembles of decision trees for machine learning in pure Go. |
-| [owulveryck/onnx-go](https://github.com/owulveryck/onnx-go) | 912 | 84 | 2026-12-29T14:59:38Z |  Go Interface to Open Neural Network Exchange (ONNX). |
-| [patrikeh/go-deep](https://github.com/patrikeh/go-deep) | 558 | 69 | 2026-12-18T18:02:23Z |  A feature-rich neural network library in Go. |
-| [goml/gobrain](https://github.com/goml/gobrain) | 568 | 60 | 2026-12-20T02:16:17Z |  Neural Networks written in go. |
-| [knights-analytics/hugot](https://github.com/knights-analytics/hugot) | 673 | 53 | 2026-12-26T17:15:43Z |  Huggingface transformer pipelines for golang with onnxruntime. |
-| [thoj/go-galib](https://github.com/thoj/go-galib) | 202 | 41 | 2026-04-07T12:35:13Z |  Genetic Algorithms library written in Go / golang. |
-| [eaigner/shield](https://github.com/eaigner/shield) | 160 | 31 | 2026-03-19T21:15:28Z |  Bayesian text classifier with flexible tokenizers and storage backends for Go. |
-| [muesli/regommend](https://github.com/muesli/regommend) | 314 | 28 | 2026-12-28T12:25:42Z |  Recommendation & collaborative filtering engine. |
-| [c-bata/goptuna](https://github.com/c-bata/goptuna) | 282 | 26 | 2026-10-13T13:14:36Z |  Bayesian optimization framework for black-box functions written in Go. Everything will be optimized. |
-| [timkaye11/goRecommend](https://github.com/timkaye11/goRecommend) | 205 | 22 | 2025-12-27T09:24:23Z |  Recommendation Algorithms library written in Go. |
+| [sjwhitworth/golearn](https://github.com/sjwhitworth/golearn) | 9k | 1k | 2027-01-02T01:11:19Z |  General Machine Learning library for Go. |
+| [gorse-io/gorse](https://github.com/gorse-io/gorse) | 10k | 945 | 2027-01-02T01:11:10Z |  An offline recommender system backend based on collaborative filtering written in Go. |
+| [gorgonia/gorgonia](https://github.com/gorgonia/gorgonia) | 6k | 450 | 2027-01-02T01:11:12Z |  graph-based computational library like Theano for Go that provides primitives for building various machine learning and neural network algorithms. |
+| [otiai10/gosseract](https://github.com/otiai10/gosseract) | 3k | 302 | 2027-01-02T01:11:08Z |  Go package for OCR (Optical Character Recognition), by using Tesseract C++ library. |
+| [BayesWitnesses/m2cgen](https://github.com/BayesWitnesses/m2cgen) | 3k | 274 | 2027-01-02T01:36:00Z |  A CLI tool to transpile trained classic ML models into a native Go code with zero dependencies, written in Python with Go language support. |
+| [galeone/tfgo](https://github.com/galeone/tfgo) | 2k | 159 | 2027-01-02T01:10:51Z |  Easy to use Tensorflow bindings: simplifies the usage of the official Tensorflow Go bindings. Define computational graphs in Go, load and execute models trained in Python. |
+| [otiai10/ocrserver](https://github.com/otiai10/ocrserver) | 768 | 148 | 2027-01-02T01:10:58Z |  A simple OCR API server, seriously easy to be deployed by Docker and Heroku. |
+| [cdipaolo/goml](https://github.com/cdipaolo/goml) | 2k | 134 | 2027-01-02T01:11:16Z |  On-line Machine Learning in Go. |
+| [jbrukh/bayesian](https://github.com/jbrukh/bayesian) | 814 | 127 | 2027-01-02T01:11:36Z |  Naive Bayesian Classification for Golang. |
+| [gomlx/gomlx](https://github.com/gomlx/gomlx) | 2k | 97 | 2027-01-02T02:41:53Z |  An accelerated Machine Learning framework for Go. |
+| [MaxHalford/eaopt](https://github.com/MaxHalford/eaopt) | 907 | 96 | 2027-01-02T01:11:33Z |  An evolutionary optimization library. |
+| [ryanbressler/CloudForest](https://github.com/ryanbressler/CloudForest) | 748 | 89 | 2027-01-02T01:11:35Z |  Fast, flexible, multi-threaded ensembles of decision trees for machine learning in pure Go. |
+| [owulveryck/onnx-go](https://github.com/owulveryck/onnx-go) | 911 | 84 | 2027-01-02T01:10:57Z |  Go Interface to Open Neural Network Exchange (ONNX). |
+| [patrikeh/go-deep](https://github.com/patrikeh/go-deep) | 557 | 69 | 2027-01-02T01:11:28Z |  A feature-rich neural network library in Go. |
+| [goml/gobrain](https://github.com/goml/gobrain) | 567 | 60 | 2027-01-02T01:11:23Z |  Neural Networks written in go. |
+| [knights-analytics/hugot](https://github.com/knights-analytics/hugot) | 674 | 53 | 2027-01-01T21:34:32Z |  Huggingface transformer pipelines for golang with onnxruntime. |
+| [thoj/go-galib](https://github.com/thoj/go-galib) | 201 | 41 | 2027-01-02T01:11:25Z |  Genetic Algorithms library written in Go / golang. |
+| [eaigner/shield](https://github.com/eaigner/shield) | 159 | 31 | 2027-01-02T01:10:52Z |  Bayesian text classifier with flexible tokenizers and storage backends for Go. |
+| [muesli/regommend](https://github.com/muesli/regommend) | 313 | 28 | 2027-01-02T01:10:54Z |  Recommendation & collaborative filtering engine. |
+| [c-bata/goptuna](https://github.com/c-bata/goptuna) | 281 | 26 | 2027-01-02T01:11:14Z |  Bayesian optimization framework for black-box functions written in Go. Everything will be optimized. |
+| [timkaye11/goRecommend](https://github.com/timkaye11/goRecommend) | 204 | 22 | 2027-01-02T01:11:13Z |  Recommendation Algorithms library written in Go. |
 | [born-ml/born](https://github.com/born-ml/born) | 148 | 22 | 2026-12-30T11:14:24Z |  Deep learning framework inspired by Burn (Rust), with autograd, type-safe tensors, and zero-CGO GPU acceleration. |
-| [asafschers/goscore](https://github.com/asafschers/goscore) | 101 | 22 | 2025-10-30T07:52:50Z |  Go Scoring API for PMML. |
-| [white-pony/go-fann](https://github.com/white-pony/go-fann) | 121 | 21 | 2026-11-30T19:46:07Z |  Go bindings for Fast Artificial Neural Networks(FANN) library. |
-| [tomcraven/goga](https://github.com/tomcraven/goga) | 224 | 18 | 2026-08-19T08:55:58Z |  Genetic algorithm library for Go. |
-| [Fontinalis/fonet](https://github.com/Fontinalis/fonet) | 86 | 17 | 2025-06-27T14:52:20Z |  A Deep Neural Network library written in Go. |
-| [schuyler/neural-go](https://github.com/schuyler/neural-go) | 73 | 15 | 2025-12-29T11:43:38Z |  Multilayer perceptron network implemented in Go, with training via backpropagation. |
-| [daviddengcn/go-pr](https://github.com/daviddengcn/go-pr) | 70 | 14 | 2026-11-26T18:31:51Z |  Pattern recognition package in Go lang. |
-| [malaschitz/randomForest](https://github.com/malaschitz/randomForest) | 62 | 14 | 2026-11-14T13:17:47Z |  Easy to use Random Forest library for Go. |
-| [datastream/libsvm](https://github.com/datastream/libsvm) | 73 | 11 | 2026-09-22T10:11:17Z |  libsvm golang version derived work based on LIBSVM 3.14. |
-| [dathoangnd/gonet](https://github.com/dathoangnd/gonet) | 82 | 9 | 2026-03-30T05:36:28Z |  Neural Network for Go. |
-| [khezen/evoli](https://github.com/khezen/evoli) | 33 | 9 | 2026-02-26T10:46:14Z |  Genetic Algorithm and Particle Swarm Optimization library. |
-| [e-XpertSolutions/go-cluster](https://github.com/e-XpertSolutions/go-cluster) | 44 | 9 | 2025-05-26T01:44:14Z |  Go implementation of the k-modes and k-prototypes clustering algorithms. |
-| [e-dard/godist](https://github.com/e-dard/godist) | 44 | 8 | 2026-09-22T19:31:58Z |  Various probability distributions, and associated methods. |
-| [surenderthakran/gomind](https://github.com/surenderthakran/gomind) | 98 | 8 | 2025-09-02T03:11:24Z |  A simplistic Neural Network Library in Go. |
-| [Xamber/Varis](https://github.com/Xamber/Varis) | 55 | 7 | 2025-07-30T21:51:37Z |  Golang Neural Network. |
-| [ThePaw/probab](https://github.com/ThePaw/probab) | 22 | 7 | 2025-10-05T17:55:02Z |  Probability distribution functions. Bayesian inference. Written in pure Go. |
-| [sgrodriguez/ddt](https://github.com/sgrodriguez/ddt) | 42 | 4 | 2025-12-31T04:46:42Z |  Dynamic decision tree, create trees defining customizable rules. |
+| [asafschers/goscore](https://github.com/asafschers/goscore) | 100 | 22 | 2027-01-02T01:11:09Z |  Go Scoring API for PMML. |
+| [white-pony/go-fann](https://github.com/white-pony/go-fann) | 121 | 21 | 2027-01-02T01:11:27Z |  Go bindings for Fast Artificial Neural Networks(FANN) library. |
+| [tomcraven/goga](https://github.com/tomcraven/goga) | 223 | 18 | 2027-01-02T01:11:20Z |  Genetic algorithm library for Go. |
+| [Fontinalis/fonet](https://github.com/Fontinalis/fonet) | 85 | 17 | 2027-01-02T01:11:30Z |  A Deep Neural Network library written in Go. |
+| [schuyler/neural-go](https://github.com/schuyler/neural-go) | 72 | 15 | 2027-01-02T01:10:59Z |  Multilayer perceptron network implemented in Go, with training via backpropagation. |
+| [daviddengcn/go-pr](https://github.com/daviddengcn/go-pr) | 69 | 14 | 2027-01-02T01:11:24Z |  Pattern recognition package in Go lang. |
+| [malaschitz/randomForest](https://github.com/malaschitz/randomForest) | 61 | 14 | 2027-01-02T01:10:55Z |  Easy to use Random Forest library for Go. |
+| [datastream/libsvm](https://github.com/datastream/libsvm) | 72 | 11 | 2027-01-02T01:11:07Z |  libsvm golang version derived work based on LIBSVM 3.14. |
+| [dathoangnd/gonet](https://github.com/dathoangnd/gonet) | 81 | 9 | 2027-01-02T01:11:15Z |  Neural Network for Go. |
+| [khezen/evoli](https://github.com/khezen/evoli) | 32 | 9 | 2027-01-02T01:11:32Z |  Genetic Algorithm and Particle Swarm Optimization library. |
+| [e-XpertSolutions/go-cluster](https://github.com/e-XpertSolutions/go-cluster) | 43 | 9 | 2027-01-02T01:11:29Z |  Go implementation of the k-modes and k-prototypes clustering algorithms. |
+| [e-dard/godist](https://github.com/e-dard/godist) | 43 | 8 | 2027-01-02T01:11:22Z |  Various probability distributions, and associated methods. |
+| [surenderthakran/gomind](https://github.com/surenderthakran/gomind) | 97 | 8 | 2027-01-02T01:11:17Z |  A simplistic Neural Network Library in Go. |
+| [Xamber/Varis](https://github.com/Xamber/Varis) | 54 | 7 | 2027-01-02T01:10:50Z |  Golang Neural Network. |
+| [ThePaw/probab](https://github.com/ThePaw/probab) | 21 | 7 | 2027-01-02T01:10:56Z |  Probability distribution functions. Bayesian inference. Written in pure Go. |
+| [sgrodriguez/ddt](https://github.com/sgrodriguez/ddt) | 41 | 4 | 2027-01-02T01:11:34Z |  Dynamic decision tree, create trees defining customizable rules. |
 | [mirecl/catboost-cgo](https://github.com/mirecl/catboost-cgo) | 26 | 2 | 2026-11-07T05:27:14Z |  Fast, scalable, high performance Gradient Boosting on Decision Trees library. Golang using Cgo for blazing fast inference CatBoost Model. |
 | [rbmuller/datatrax](https://github.com/rbmuller/datatrax) | 10 | 1 | 2026-07-06T09:41:42Z |  Data engineering and classic ML toolkit with batch processing, type coercion, and 7 algorithms in pure Go with zero dependencies. |
 | [georgebuilds/anneal](https://github.com/georgebuilds/anneal) | 38 | 0 | 2026-12-27T20:29:10Z |  Machine learning compiler in Go, a from-scratch tinygrad port with a WebGPU backend. |
@@ -98,45 +98,45 @@ Libraries for Machine Learning.
 
 | Repository | Stars | Forks | Last Updated | Description | 
 |------------|-------|-------|--------------|-------------|
-| [otiai10/gosseract](https://github.com/otiai10/gosseract) | 3k | 302 | 2026-12-31T19:30:14Z |  Go package for OCR (Optical Character Recognition), by using Tesseract C++ library. |
-| [gorgonia/gorgonia](https://github.com/gorgonia/gorgonia) | 6k | 450 | 2026-12-31T06:26:15Z |  graph-based computational library like Theano for Go that provides primitives for building various machine learning and neural network algorithms. |
-| [sjwhitworth/golearn](https://github.com/sjwhitworth/golearn) | 9k | 1k | 2026-12-31T04:30:39Z |  General Machine Learning library for Go. |
+| [gomlx/gomlx](https://github.com/gomlx/gomlx) | 2k | 97 | 2027-01-02T02:41:53Z |  An accelerated Machine Learning framework for Go. |
+| [BayesWitnesses/m2cgen](https://github.com/BayesWitnesses/m2cgen) | 3k | 274 | 2027-01-02T01:36:00Z |  A CLI tool to transpile trained classic ML models into a native Go code with zero dependencies, written in Python with Go language support. |
+| [jbrukh/bayesian](https://github.com/jbrukh/bayesian) | 814 | 127 | 2027-01-02T01:11:36Z |  Naive Bayesian Classification for Golang. |
+| [ryanbressler/CloudForest](https://github.com/ryanbressler/CloudForest) | 748 | 89 | 2027-01-02T01:11:35Z |  Fast, flexible, multi-threaded ensembles of decision trees for machine learning in pure Go. |
+| [sgrodriguez/ddt](https://github.com/sgrodriguez/ddt) | 41 | 4 | 2027-01-02T01:11:34Z |  Dynamic decision tree, create trees defining customizable rules. |
+| [MaxHalford/eaopt](https://github.com/MaxHalford/eaopt) | 907 | 96 | 2027-01-02T01:11:33Z |  An evolutionary optimization library. |
+| [khezen/evoli](https://github.com/khezen/evoli) | 32 | 9 | 2027-01-02T01:11:32Z |  Genetic Algorithm and Particle Swarm Optimization library. |
+| [Fontinalis/fonet](https://github.com/Fontinalis/fonet) | 85 | 17 | 2027-01-02T01:11:30Z |  A Deep Neural Network library written in Go. |
+| [e-XpertSolutions/go-cluster](https://github.com/e-XpertSolutions/go-cluster) | 43 | 9 | 2027-01-02T01:11:29Z |  Go implementation of the k-modes and k-prototypes clustering algorithms. |
+| [patrikeh/go-deep](https://github.com/patrikeh/go-deep) | 557 | 69 | 2027-01-02T01:11:28Z |  A feature-rich neural network library in Go. |
+| [white-pony/go-fann](https://github.com/white-pony/go-fann) | 121 | 21 | 2027-01-02T01:11:27Z |  Go bindings for Fast Artificial Neural Networks(FANN) library. |
+| [thoj/go-galib](https://github.com/thoj/go-galib) | 201 | 41 | 2027-01-02T01:11:25Z |  Genetic Algorithms library written in Go / golang. |
+| [daviddengcn/go-pr](https://github.com/daviddengcn/go-pr) | 69 | 14 | 2027-01-02T01:11:24Z |  Pattern recognition package in Go lang. |
+| [goml/gobrain](https://github.com/goml/gobrain) | 567 | 60 | 2027-01-02T01:11:23Z |  Neural Networks written in go. |
+| [e-dard/godist](https://github.com/e-dard/godist) | 43 | 8 | 2027-01-02T01:11:22Z |  Various probability distributions, and associated methods. |
+| [tomcraven/goga](https://github.com/tomcraven/goga) | 223 | 18 | 2027-01-02T01:11:20Z |  Genetic algorithm library for Go. |
+| [sjwhitworth/golearn](https://github.com/sjwhitworth/golearn) | 9k | 1k | 2027-01-02T01:11:19Z |  General Machine Learning library for Go. |
+| [surenderthakran/gomind](https://github.com/surenderthakran/gomind) | 97 | 8 | 2027-01-02T01:11:17Z |  A simplistic Neural Network Library in Go. |
+| [cdipaolo/goml](https://github.com/cdipaolo/goml) | 2k | 134 | 2027-01-02T01:11:16Z |  On-line Machine Learning in Go. |
+| [dathoangnd/gonet](https://github.com/dathoangnd/gonet) | 81 | 9 | 2027-01-02T01:11:15Z |  Neural Network for Go. |
+| [c-bata/goptuna](https://github.com/c-bata/goptuna) | 281 | 26 | 2027-01-02T01:11:14Z |  Bayesian optimization framework for black-box functions written in Go. Everything will be optimized. |
+| [timkaye11/goRecommend](https://github.com/timkaye11/goRecommend) | 204 | 22 | 2027-01-02T01:11:13Z |  Recommendation Algorithms library written in Go. |
+| [gorgonia/gorgonia](https://github.com/gorgonia/gorgonia) | 6k | 450 | 2027-01-02T01:11:12Z |  graph-based computational library like Theano for Go that provides primitives for building various machine learning and neural network algorithms. |
+| [gorse-io/gorse](https://github.com/gorse-io/gorse) | 10k | 945 | 2027-01-02T01:11:10Z |  An offline recommender system backend based on collaborative filtering written in Go. |
+| [asafschers/goscore](https://github.com/asafschers/goscore) | 100 | 22 | 2027-01-02T01:11:09Z |  Go Scoring API for PMML. |
+| [otiai10/gosseract](https://github.com/otiai10/gosseract) | 3k | 302 | 2027-01-02T01:11:08Z |  Go package for OCR (Optical Character Recognition), by using Tesseract C++ library. |
+| [datastream/libsvm](https://github.com/datastream/libsvm) | 72 | 11 | 2027-01-02T01:11:07Z |  libsvm golang version derived work based on LIBSVM 3.14. |
+| [schuyler/neural-go](https://github.com/schuyler/neural-go) | 72 | 15 | 2027-01-02T01:10:59Z |  Multilayer perceptron network implemented in Go, with training via backpropagation. |
+| [otiai10/ocrserver](https://github.com/otiai10/ocrserver) | 768 | 148 | 2027-01-02T01:10:58Z |  A simple OCR API server, seriously easy to be deployed by Docker and Heroku. |
+| [owulveryck/onnx-go](https://github.com/owulveryck/onnx-go) | 911 | 84 | 2027-01-02T01:10:57Z |  Go Interface to Open Neural Network Exchange (ONNX). |
+| [ThePaw/probab](https://github.com/ThePaw/probab) | 21 | 7 | 2027-01-02T01:10:56Z |  Probability distribution functions. Bayesian inference. Written in pure Go. |
+| [malaschitz/randomForest](https://github.com/malaschitz/randomForest) | 61 | 14 | 2027-01-02T01:10:55Z |  Easy to use Random Forest library for Go. |
+| [muesli/regommend](https://github.com/muesli/regommend) | 313 | 28 | 2027-01-02T01:10:54Z |  Recommendation & collaborative filtering engine. |
+| [eaigner/shield](https://github.com/eaigner/shield) | 159 | 31 | 2027-01-02T01:10:52Z |  Bayesian text classifier with flexible tokenizers and storage backends for Go. |
+| [galeone/tfgo](https://github.com/galeone/tfgo) | 2k | 159 | 2027-01-02T01:10:51Z |  Easy to use Tensorflow bindings: simplifies the usage of the official Tensorflow Go bindings. Define computational graphs in Go, load and execute models trained in Python. |
+| [Xamber/Varis](https://github.com/Xamber/Varis) | 54 | 7 | 2027-01-02T01:10:50Z |  Golang Neural Network. |
+| [knights-analytics/hugot](https://github.com/knights-analytics/hugot) | 674 | 53 | 2027-01-01T21:34:32Z |  Huggingface transformer pipelines for golang with onnxruntime. |
 | [born-ml/born](https://github.com/born-ml/born) | 148 | 22 | 2026-12-30T11:14:24Z |  Deep learning framework inspired by Burn (Rust), with autograd, type-safe tensors, and zero-CGO GPU acceleration. |
-| [gomlx/gomlx](https://github.com/gomlx/gomlx) | 2k | 97 | 2026-12-30T10:48:36Z |  An accelerated Machine Learning framework for Go. |
-| [gorse-io/gorse](https://github.com/gorse-io/gorse) | 10k | 944 | 2026-12-30T05:15:44Z |  An offline recommender system backend based on collaborative filtering written in Go. |
-| [owulveryck/onnx-go](https://github.com/owulveryck/onnx-go) | 912 | 84 | 2026-12-29T14:59:38Z |  Go Interface to Open Neural Network Exchange (ONNX). |
-| [otiai10/ocrserver](https://github.com/otiai10/ocrserver) | 769 | 148 | 2026-12-28T14:01:52Z |  A simple OCR API server, seriously easy to be deployed by Docker and Heroku. |
-| [muesli/regommend](https://github.com/muesli/regommend) | 314 | 28 | 2026-12-28T12:25:42Z |  Recommendation & collaborative filtering engine. |
 | [georgebuilds/anneal](https://github.com/georgebuilds/anneal) | 38 | 0 | 2026-12-27T20:29:10Z |  Machine learning compiler in Go, a from-scratch tinygrad port with a WebGPU backend. |
-| [knights-analytics/hugot](https://github.com/knights-analytics/hugot) | 673 | 53 | 2026-12-26T17:15:43Z |  Huggingface transformer pipelines for golang with onnxruntime. |
-| [galeone/tfgo](https://github.com/galeone/tfgo) | 2k | 159 | 2026-12-22T06:58:25Z |  Easy to use Tensorflow bindings: simplifies the usage of the official Tensorflow Go bindings. Define computational graphs in Go, load and execute models trained in Python. |
-| [goml/gobrain](https://github.com/goml/gobrain) | 568 | 60 | 2026-12-20T02:16:17Z |  Neural Networks written in go. |
-| [BayesWitnesses/m2cgen](https://github.com/BayesWitnesses/m2cgen) | 3k | 274 | 2026-12-19T07:56:19Z |  A CLI tool to transpile trained classic ML models into a native Go code with zero dependencies, written in Python with Go language support. |
-| [patrikeh/go-deep](https://github.com/patrikeh/go-deep) | 558 | 69 | 2026-12-18T18:02:23Z |  A feature-rich neural network library in Go. |
-| [jbrukh/bayesian](https://github.com/jbrukh/bayesian) | 815 | 127 | 2026-12-06T17:58:21Z |  Naive Bayesian Classification for Golang. |
-| [ryanbressler/CloudForest](https://github.com/ryanbressler/CloudForest) | 749 | 89 | 2026-12-03T07:32:21Z |  Fast, flexible, multi-threaded ensembles of decision trees for machine learning in pure Go. |
-| [white-pony/go-fann](https://github.com/white-pony/go-fann) | 121 | 21 | 2026-11-30T19:46:07Z |  Go bindings for Fast Artificial Neural Networks(FANN) library. |
-| [daviddengcn/go-pr](https://github.com/daviddengcn/go-pr) | 70 | 14 | 2026-11-26T18:31:51Z |  Pattern recognition package in Go lang. |
-| [cdipaolo/goml](https://github.com/cdipaolo/goml) | 2k | 134 | 2026-11-25T09:08:19Z |  On-line Machine Learning in Go. |
-| [malaschitz/randomForest](https://github.com/malaschitz/randomForest) | 62 | 14 | 2026-11-14T13:17:47Z |  Easy to use Random Forest library for Go. |
 | [mirecl/catboost-cgo](https://github.com/mirecl/catboost-cgo) | 26 | 2 | 2026-11-07T05:27:14Z |  Fast, scalable, high performance Gradient Boosting on Decision Trees library. Golang using Cgo for blazing fast inference CatBoost Model. |
-| [MaxHalford/eaopt](https://github.com/MaxHalford/eaopt) | 908 | 96 | 2026-11-06T13:13:10Z |  An evolutionary optimization library. |
-| [c-bata/goptuna](https://github.com/c-bata/goptuna) | 282 | 26 | 2026-10-13T13:14:36Z |  Bayesian optimization framework for black-box functions written in Go. Everything will be optimized. |
-| [e-dard/godist](https://github.com/e-dard/godist) | 44 | 8 | 2026-09-22T19:31:58Z |  Various probability distributions, and associated methods. |
-| [datastream/libsvm](https://github.com/datastream/libsvm) | 73 | 11 | 2026-09-22T10:11:17Z |  libsvm golang version derived work based on LIBSVM 3.14. |
-| [tomcraven/goga](https://github.com/tomcraven/goga) | 224 | 18 | 2026-08-19T08:55:58Z |  Genetic algorithm library for Go. |
 | [rbmuller/datatrax](https://github.com/rbmuller/datatrax) | 10 | 1 | 2026-07-06T09:41:42Z |  Data engineering and classic ML toolkit with batch processing, type coercion, and 7 algorithms in pure Go with zero dependencies. |
-| [thoj/go-galib](https://github.com/thoj/go-galib) | 202 | 41 | 2026-04-07T12:35:13Z |  Genetic Algorithms library written in Go / golang. |
-| [dathoangnd/gonet](https://github.com/dathoangnd/gonet) | 82 | 9 | 2026-03-30T05:36:28Z |  Neural Network for Go. |
-| [eaigner/shield](https://github.com/eaigner/shield) | 160 | 31 | 2026-03-19T21:15:28Z |  Bayesian text classifier with flexible tokenizers and storage backends for Go. |
-| [khezen/evoli](https://github.com/khezen/evoli) | 33 | 9 | 2026-02-26T10:46:14Z |  Genetic Algorithm and Particle Swarm Optimization library. |
-| [sgrodriguez/ddt](https://github.com/sgrodriguez/ddt) | 42 | 4 | 2025-12-31T04:46:42Z |  Dynamic decision tree, create trees defining customizable rules. |
-| [schuyler/neural-go](https://github.com/schuyler/neural-go) | 73 | 15 | 2025-12-29T11:43:38Z |  Multilayer perceptron network implemented in Go, with training via backpropagation. |
-| [timkaye11/goRecommend](https://github.com/timkaye11/goRecommend) | 205 | 22 | 2025-12-27T09:24:23Z |  Recommendation Algorithms library written in Go. |
-| [asafschers/goscore](https://github.com/asafschers/goscore) | 101 | 22 | 2025-10-30T07:52:50Z |  Go Scoring API for PMML. |
-| [ThePaw/probab](https://github.com/ThePaw/probab) | 22 | 7 | 2025-10-05T17:55:02Z |  Probability distribution functions. Bayesian inference. Written in pure Go. |
-| [surenderthakran/gomind](https://github.com/surenderthakran/gomind) | 98 | 8 | 2025-09-02T03:11:24Z |  A simplistic Neural Network Library in Go. |
-| [Xamber/Varis](https://github.com/Xamber/Varis) | 55 | 7 | 2025-07-30T21:51:37Z |  Golang Neural Network. |
-| [Fontinalis/fonet](https://github.com/Fontinalis/fonet) | 86 | 17 | 2025-06-27T14:52:20Z |  A Deep Neural Network library written in Go. |
-| [e-XpertSolutions/go-cluster](https://github.com/e-XpertSolutions/go-cluster) | 44 | 9 | 2025-05-26T01:44:14Z |  Go implementation of the k-modes and k-prototypes clustering algorithms. |
 
